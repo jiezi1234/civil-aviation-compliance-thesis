@@ -1,0 +1,40 @@
+---
+config:
+  theme: base
+  themeVariables:
+    fontFamily: 'Microsoft YaHei, Noto Sans CJK SC, sans-serif'
+    fontSize: '17px'
+    primaryColor: '#f2f6fa'
+    primaryTextColor: '#142f47'
+    primaryBorderColor: '#96afc2'
+    lineColor: '#546d81'
+    edgeLabelBackground: '#ffffff'
+  flowchart:
+    curve: linear
+    nodeSpacing: 22
+    rankSpacing: 46
+    diagramPadding: 18
+    padding: 13
+    wrappingWidth: 370
+    useMaxWidth: false
+---
+flowchart TB
+    accTitle: 国家层面的民航立法与配套文件
+    A("法律<br/>全国人大及其常委会"):::ink -->|提供依据| B("行政法规<br/>国务院"):::blue
+    A -->|提供依据| C("部门规章 · CCAR<br/>交通运输部等"):::blue
+    B -->|提供依据| C
+    C -.->|配套实施| D("民航规范性文件<br/>中国民航局等"):::teal
+    D --> D1("AC<br/>咨询通告")
+    D --> D2("AP<br/>管理程序")
+    D --> D3("MD<br/>管理文件")
+    D --> D4("IB<br/>信息通告")
+    D --> D5("其他文件")
+    C -.->|企业落实| E("企业内部制度<br/>航司、机场、维修单位等"):::gold
+    D2 -.->|按适用范围落实| E
+    D1 -.-> E
+    D3 -.-> E
+    classDef ink fill:#16364d,stroke:#16364d,color:#ffffff
+    classDef blue fill:#e4f0ff,stroke:#568ac3,color:#133d68
+    classDef teal fill:#def4ec,stroke:#42937e,color:#124e42
+    classDef gold fill:#fff2d9,stroke:#cb9142,color:#703f09
+    classDef slate fill:#f3f4f6,stroke:#98a3ad,color:#3b4b59

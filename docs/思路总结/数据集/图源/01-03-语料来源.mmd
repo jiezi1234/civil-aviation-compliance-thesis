@@ -1,0 +1,40 @@
+---
+config:
+  theme: base
+  themeVariables:
+    fontFamily: 'Microsoft YaHei, Noto Sans CJK SC, sans-serif'
+    fontSize: '17px'
+    primaryColor: '#f2f6fa'
+    primaryTextColor: '#142f47'
+    primaryBorderColor: '#96afc2'
+    lineColor: '#546d81'
+    edgeLabelBackground: '#ffffff'
+  flowchart:
+    curve: linear
+    nodeSpacing: 22
+    rankSpacing: 46
+    diagramPadding: 18
+    padding: 13
+    wrappingWidth: 370
+    useMaxWidth: false
+---
+flowchart LR
+    accTitle: 以 CCAR 为核心的语料来源
+    A("民航合规语料"):::ink --> B("法律"):::blue
+    A --> C("行政法规"):::blue
+    A --> D("民航规章 · CCAR"):::teal
+    A --> E("配套规范性文件"):::teal
+    A --> F("企业制度"):::gold
+    B --> B1("民用航空法、安全生产法")
+    C --> C1("民用机场管理条例")
+    D --> D1("飞行运行、适航与维修")
+    D --> D2("机场运行、航空运输")
+    D --> D3("空中交通管理等其他领域")
+    E --> E1("咨询通告 AC、管理程序 AP")
+    E --> E2("管理文件 MD 等")
+    F --> F1("公开或经授权的航司、机场制度")
+    classDef ink fill:#16364d,stroke:#16364d,color:#ffffff
+    classDef blue fill:#e4f0ff,stroke:#568ac3,color:#133d68
+    classDef teal fill:#def4ec,stroke:#42937e,color:#124e42
+    classDef gold fill:#fff2d9,stroke:#cb9142,color:#703f09
+    classDef slate fill:#f3f4f6,stroke:#98a3ad,color:#3b4b59

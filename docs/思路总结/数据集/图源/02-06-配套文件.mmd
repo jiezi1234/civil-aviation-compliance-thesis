@@ -1,0 +1,30 @@
+---
+config:
+  theme: base
+  themeVariables:
+    fontFamily: 'Microsoft YaHei, Noto Sans CJK SC, sans-serif'
+    fontSize: '17px'
+    primaryColor: '#f2f6fa'
+    primaryTextColor: '#142f47'
+    primaryBorderColor: '#96afc2'
+    lineColor: '#546d81'
+    edgeLabelBackground: '#ffffff'
+  flowchart:
+    curve: linear
+    nodeSpacing: 22
+    rankSpacing: 46
+    diagramPadding: 18
+    padding: 13
+    wrappingWidth: 370
+    useMaxWidth: false
+---
+flowchart LR
+    accTitle: 与 CCAR-121 部关联的三份文件
+    B("AC-121-FS-45R2<br/>飞行数据分析方案实施与管理要求"):::teal -->|制定依据| A("CCAR-121 部"):::ink
+    C("AC-121-FS-101R2<br/>大型飞机公共航空运输航空卫生工作要求"):::teal -.->|相关业务| A
+    D("MD-121-FS-101-R1<br/>飞行员心理健康促进工作指南"):::gold -->|适用对象涉及| A
+    classDef ink fill:#16364d,stroke:#16364d,color:#ffffff
+    classDef blue fill:#e4f0ff,stroke:#568ac3,color:#133d68
+    classDef teal fill:#def4ec,stroke:#42937e,color:#124e42
+    classDef gold fill:#fff2d9,stroke:#cb9142,color:#703f09
+    classDef slate fill:#f3f4f6,stroke:#98a3ad,color:#3b4b59

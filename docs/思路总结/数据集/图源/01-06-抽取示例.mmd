@@ -1,0 +1,34 @@
+---
+config:
+  theme: base
+  themeVariables:
+    fontFamily: 'Microsoft YaHei, Noto Sans CJK SC, sans-serif'
+    fontSize: '17px'
+    primaryColor: '#f2f6fa'
+    primaryTextColor: '#142f47'
+    primaryBorderColor: '#96afc2'
+    lineColor: '#546d81'
+    edgeLabelBackground: '#ffffff'
+  flowchart:
+    curve: linear
+    nodeSpacing: 22
+    rankSpacing: 46
+    diagramPadding: 18
+    padding: 13
+    wrappingWidth: 370
+    useMaxWidth: false
+---
+flowchart LR
+    accTitle: 从模拟条款抽取责任、动作、条件与出处
+    A("机场运营人"):::ink -->|承担| B("组织清除外来物"):::teal
+    B -->|适用条件| C("发现影响运行安全的外来物"):::blue
+    B -->|时间要求| D("立即")
+    B -->|义务用语| E("应当")
+    B -->|管理对象| F("外来物")
+    B -->|出处| G("模拟条款"):::gold
+    G -->|归属| H("教学示例"):::gold
+    classDef ink fill:#16364d,stroke:#16364d,color:#ffffff
+    classDef blue fill:#e4f0ff,stroke:#568ac3,color:#133d68
+    classDef teal fill:#def4ec,stroke:#42937e,color:#124e42
+    classDef gold fill:#fff2d9,stroke:#cb9142,color:#703f09
+    classDef slate fill:#f3f4f6,stroke:#98a3ad,color:#3b4b59

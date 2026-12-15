@@ -1,0 +1,42 @@
+---
+config:
+  theme: base
+  themeVariables:
+    fontFamily: 'Microsoft YaHei, Noto Sans CJK SC, sans-serif'
+    fontSize: '17px'
+    primaryColor: '#f2f6fa'
+    primaryTextColor: '#142f47'
+    primaryBorderColor: '#96afc2'
+    lineColor: '#546d81'
+    edgeLabelBackground: '#ffffff'
+  flowchart:
+    curve: linear
+    nodeSpacing: 22
+    rankSpacing: 46
+    diagramPadding: 18
+    padding: 13
+    wrappingWidth: 370
+    useMaxWidth: false
+---
+flowchart LR
+    accTitle: 民航合规业务领域与场景举例
+    A("民航合规知识"):::ink --> B("航空器运行")
+    A --> C("机场运行"):::blue
+    A --> D("航空器适航与维修")
+    A --> E("航空运输")
+    A --> F("空中交通管理")
+    A --> G("民航安全管理"):::teal
+    A --> H("人员资质管理")
+    C --> C1("外来物管理 · FOD"):::gold
+    C --> C2("鸟击及动物侵入防范")
+    C --> C3("飞行区场地管理")
+    C --> C4("机场应急救援")
+    C --> C5("机坪运行管理")
+    G --> G1("安全信息报告")
+    G --> G2("安全风险管理")
+    G --> G3("安全隐患排查")
+    classDef ink fill:#16364d,stroke:#16364d,color:#ffffff
+    classDef blue fill:#e4f0ff,stroke:#568ac3,color:#133d68
+    classDef teal fill:#def4ec,stroke:#42937e,color:#124e42
+    classDef gold fill:#fff2d9,stroke:#cb9142,color:#703f09
+    classDef slate fill:#f3f4f6,stroke:#98a3ad,color:#3b4b59
