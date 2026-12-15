@@ -1,0 +1,38 @@
+---
+config:
+  theme: base
+  themeVariables:
+    fontFamily: 'Microsoft YaHei, Noto Sans CJK SC, sans-serif'
+    fontSize: '17px'
+    primaryColor: '#f2f6fa'
+    primaryTextColor: '#142f47'
+    primaryBorderColor: '#96afc2'
+    lineColor: '#546d81'
+    edgeLabelBackground: '#ffffff'
+  flowchart:
+    curve: linear
+    nodeSpacing: 22
+    rankSpacing: 46
+    diagramPadding: 18
+    padding: 13
+    wrappingWidth: 370
+    useMaxWidth: false
+---
+flowchart TB
+    accTitle: 从官方目录到可供抽取的条款
+    A("民航局官方栏目"):::ink --> B("采集目录快照<br/>栏目、页码、序号和发布链接"):::blue
+    B --> C("访问发布页<br/>核对标题、文号与附件列表")
+    C --> H("原始 HTML<br/>保留公告与网页正文"):::blue
+    C --> P("附件原件<br/>PDF、Word、表格等"):::blue
+    H --> D("检查文件完整性<br/>记录来源、时间与 SHA-256")
+    P --> D
+    D -->|缺页、错页、下载失败| X("记录原因并安排重试"):::gold
+    D -->|文件齐全| E("形成原始文档集<br/>原件与来源清单"):::ink
+    E --> F("区分公告、正文与附件<br/>比对重复发布，核验适用日期")
+    F -->|有疑问| Y("人工复核<br/>保留原件，暂缓发布"):::gold
+    F -->|已核实| G("条款切分与定位<br/>供图谱抽取和向量索引使用"):::teal
+    classDef ink fill:#16364d,stroke:#16364d,color:#ffffff
+    classDef blue fill:#e4f0ff,stroke:#568ac3,color:#133d68
+    classDef teal fill:#def4ec,stroke:#42937e,color:#124e42
+    classDef gold fill:#fff2d9,stroke:#cb9142,color:#703f09
+    classDef slate fill:#f3f4f6,stroke:#98a3ad,color:#3b4b59

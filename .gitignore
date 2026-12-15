@@ -3,5 +3,6 @@
 /.venv/
 /data/chroma/
 /data/*.sqlite3*
+/data/caac/
 __pycache__/
 .pytest_cache/

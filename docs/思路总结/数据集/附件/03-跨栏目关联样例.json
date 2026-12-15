@@ -1,0 +1,182 @@
+{
+  "snapshot": "2026-12-15",
+  "nodes": [
+    {
+      "uid": "law",
+      "kind": "DocumentFamily",
+      "label": "中华人民共和国民用航空法"
+    },
+    {
+      "uid": "work",
+      "kind": "DocumentFamily",
+      "label": "中华人民共和国安全生产法"
+    },
+    {
+      "uid": "airport",
+      "kind": "DocumentFamily",
+      "label": "民用机场管理条例"
+    },
+    {
+      "uid": "mh5001",
+      "kind": "DocumentFamily",
+      "label": "民用机场飞行区技术标准（MH 5001）"
+    }
+  ],
+  "edges": [
+    {
+      "source": "caac-mhgz-20251201_229272",
+      "target": "law",
+      "relation": "BASIS",
+      "evidence_url": "https://www.caac.gov.cn/XXGK/XXGK/MHGZ/202512/P020251201579890911902.pdf#page=5",
+      "locator": "第1条",
+      "note": "原文列明制定依据，不指定具体版本。",
+      "origin": "explicit"
+    },
+    {
+      "source": "caac-mhgz-20251201_229272",
+      "target": "work",
+      "relation": "BASIS",
+      "evidence_url": "https://www.caac.gov.cn/XXGK/XXGK/MHGZ/202512/P020251201579890911902.pdf#page=5",
+      "locator": "第1条",
+      "note": "原文列明制定依据，不指定具体版本。",
+      "origin": "explicit"
+    },
+    {
+      "source": "caac-mhgz-20251201_229272",
+      "target": "airport",
+      "relation": "BASIS",
+      "evidence_url": "https://www.caac.gov.cn/XXGK/XXGK/MHGZ/202512/P020251201579890911902.pdf#page=5",
+      "locator": "第1条",
+      "note": "原文列明制定依据，不指定具体版本。",
+      "origin": "explicit"
+    },
+    {
+      "source": "caac-mhgz-20251201_229272",
+      "target": "mh5001",
+      "relation": "REFERS_TO",
+      "evidence_url": "https://www.caac.gov.cn/XXGK/XXGK/MHGZ/202512/P020251201579890911902.pdf#page=15",
+      "locator": "第30条",
+      "note": "条款引用标准系列 MH 5001，具体适用版本需按日期核验。",
+      "origin": "explicit"
+    },
+    {
+      "source": "caac-mhgz-20251201_229272",
+      "target": "mh5001",
+      "relation": "REFERS_TO",
+      "evidence_url": "https://www.caac.gov.cn/XXGK/XXGK/MHGZ/202512/P020251201579890911902.pdf#page=18",
+      "locator": "第40条",
+      "note": "条款引用标准系列 MH 5001，具体适用版本需按日期核验。",
+      "origin": "explicit"
+    },
+    {
+      "source": "caac-mhgz-20251201_229272",
+      "target": "mh5001",
+      "relation": "REFERS_TO",
+      "evidence_url": "https://www.caac.gov.cn/XXGK/XXGK/MHGZ/202512/P020251201579890911902.pdf#page=29",
+      "locator": "第80条",
+      "note": "条款引用标准系列 MH 5001，具体适用版本需按日期核验。",
+      "origin": "explicit"
+    },
+    {
+      "source": "caac-mhgz-20251201_229272",
+      "target": "mh5001",
+      "relation": "REFERS_TO",
+      "evidence_url": "https://www.caac.gov.cn/XXGK/XXGK/MHGZ/202512/P020251201579890911902.pdf#page=31",
+      "locator": "第86条",
+      "note": "条款引用标准系列 MH 5001，具体适用版本需按日期核验。",
+      "origin": "explicit"
+    },
+    {
+      "source": "caac-mhgz-20251201_229272",
+      "target": "mh5001",
+      "relation": "REFERS_TO",
+      "evidence_url": "https://www.caac.gov.cn/XXGK/XXGK/MHGZ/202512/P020251201579890911902.pdf#page=41",
+      "locator": "第122条",
+      "note": "条款引用标准系列 MH 5001，具体适用版本需按日期核验。",
+      "origin": "explicit"
+    },
+    {
+      "source": "caac-mhgz-20251201_229272",
+      "target": "mh5001",
+      "relation": "REFERS_TO",
+      "evidence_url": "https://www.caac.gov.cn/XXGK/XXGK/MHGZ/202512/P020251201579890911902.pdf#page=42",
+      "locator": "第125条",
+      "note": "条款引用标准系列 MH 5001，具体适用版本需按日期核验。",
+      "origin": "explicit"
+    },
+    {
+      "source": "caac-flfg-20251227_229597",
+      "target": "law",
+      "relation": "EDITION_OF",
+      "evidence_url": "https://www.caac.gov.cn/XXGK/XXGK/FLFG/202512/t20251227_229597.html",
+      "locator": "题名与发布信息",
+      "note": "归属文件系列，不据此判定生效区间。",
+      "origin": "explicit"
+    },
+    {
+      "source": "caac-flfg-20151029_2777",
+      "target": "law",
+      "relation": "EDITION_OF",
+      "evidence_url": "https://www.caac.gov.cn/XXGK/XXGK/FLFG/201510/t20151029_2777.html",
+      "locator": "题名与发布信息",
+      "note": "归属文件系列，不据此判定生效区间。",
+      "origin": "explicit"
+    },
+    {
+      "source": "caac-flfg-20151029_2785",
+      "target": "airport",
+      "relation": "EDITION_OF",
+      "evidence_url": "https://www.caac.gov.cn/XXGK/XXGK/FLFG/201510/t20151029_2785.html",
+      "locator": "题名与发布信息",
+      "note": "归属文件系列，不据此判定生效区间。",
+      "origin": "explicit"
+    },
+    {
+      "source": "caac-bzgf-20211201_210343",
+      "target": "mh5001",
+      "relation": "EDITION_OF",
+      "evidence_url": "https://www.caac.gov.cn/XXGK/XXGK/BZGF/HYBZ/202112/t20211201_210343.html",
+      "locator": "题名与发布信息",
+      "note": "归属文件系列，不据此判定生效区间。",
+      "origin": "explicit"
+    },
+    {
+      "source": "caac-bzgf-20240108_222597",
+      "target": "caac-bzgf-20211201_210343",
+      "relation": "AMENDS",
+      "evidence_url": "https://www.caac.gov.cn/XXGK/XXGK/BZGF/HYBZ/202401/t20240108_222597.html",
+      "locator": "第一修订案公告正文（MH5001-2021）",
+      "note": "公告列明自 2024 年 11 月 28 日起施行。核对具体受影响条款后再适用。",
+      "origin": "explicit"
+    },
+    {
+      "source": "caac-bzgf-20240129_222809",
+      "target": "caac-bzgf-20211201_210343",
+      "relation": "AMENDS",
+      "evidence_url": "https://www.caac.gov.cn/XXGK/XXGK/BZGF/HYBZ/202401/t20240129_222809.html",
+      "locator": "第二修订案公告正文（MH5001-2021）",
+      "note": "公告列明自发布之日起施行。核对具体受影响条款后再适用。",
+      "origin": "explicit"
+    },
+    {
+      "source": "caac-mhgz-20251201_229272",
+      "target": "caac-gfxwj-20220523_213369",
+      "relation": "REFINES_PROCEDURE",
+      "evidence_url": "https://www.caac.gov.cn/XXGK/XXGK/MHGZ/202512/P020251201579890911902.pdf#page=28",
+      "locator": "第76条 → 第28条",
+      "note": "Q04 的人工检索路径，补充确认表上传责任。",
+      "origin": "curated_retrieval",
+      "second_url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202205/P020220523405546118006.pdf#page=12"
+    },
+    {
+      "source": "caac-gfxwj-20220523_213369",
+      "target": "caac-mhgz-20220718_214443",
+      "relation": "SPECIFIES_DEADLINE",
+      "evidence_url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202205/P020220523405546118006.pdf#page=12",
+      "locator": "第28条 → 重公布正文第14条",
+      "note": "Q04 已给定境内紧急事件等前提，查安全信息报告表时限。",
+      "origin": "curated_retrieval",
+      "second_url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202207/t20220718_214443.html"
+    }
+  ]
+}

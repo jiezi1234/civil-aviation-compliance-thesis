@@ -1,0 +1,36 @@
+name: caac-thesis
+services:
+  neo4j:
+    # Community 5.26.33, pinned to the image verified on this host.
+    image: neo4j@sha256:577eb43120e8688e62e753e962c47d30044ecaa95147ee5386c29f226b878008
+    user: "${THESIS_UID:?}:${THESIS_GID:?}"
+    restart: unless-stopped
+    mem_limit: 1g
+    cpus: 1.5
+    stop_grace_period: 60s
+    ports:
+      - "127.0.0.1:17474:7474"
+      - "127.0.0.1:17687:7687"
+    environment:
+      NEO4J_AUTH_FILE: /run/secrets/neo4j-auth
+      NEO4J_server_bolt_advertised__address: "127.0.0.1:17687"
+      NEO4J_server_http_advertised__address: "127.0.0.1:17474"
+      NEO4J_server_memory_heap_initial__size: 192m
+      NEO4J_server_memory_heap_max__size: 384m
+      NEO4J_server_memory_pagecache_size: 128m
+      NEO4J_dbms_usage__report_enabled: "false"
+    volumes:
+      - ../../.dev/linux/neo4j/data:/data
+      - ../../.dev/linux/neo4j/logs:/logs
+      - ../../.dev/linux/neo4j/auth:/run/secrets/neo4j-auth:ro
+    healthcheck:
+      test: ["CMD", "bash", "-c", "true >/dev/tcp/127.0.0.1/7687"]
+      interval: 20s
+      timeout: 5s
+      retries: 5
+      start_period: 60s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

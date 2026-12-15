@@ -19,12 +19,14 @@ config:
     useMaxWidth: false
 ---
 flowchart LR
-    accTitle: 以 CCAR 为核心的语料来源
+    accTitle: 方案 C 下四个公开栏目的采集范围与企业制度补充来源
     A("民航合规语料"):::ink --> B("法律"):::blue
     A --> C("行政法规"):::blue
     A --> D("民航规章 · CCAR"):::teal
     A --> E("配套规范性文件"):::teal
-    A --> F("企业制度"):::gold
+    A --> S("标准规范"):::teal
+    S --> S1("行业标准、技术标准规定等")
+    A -.-> F("企业制度 · 单独补充"):::gold
     B --> B1("民用航空法、安全生产法")
     C --> C1("民用机场管理条例")
     D --> D1("飞行运行、适航与维修")

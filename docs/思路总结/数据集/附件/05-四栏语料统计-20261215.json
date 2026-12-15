@@ -1,0 +1,168 @@
+{
+  "snapshot": "2026-12-15",
+  "counts": {
+    "total": {
+      "sources": 2890,
+      "catalog_effective": 1932,
+      "pages": 2890,
+      "links": 3052,
+      "attachments": 3050,
+      "text_sources": 2501,
+      "any_text": 2582,
+      "sources_with_article": 679,
+      "flagged": 1700,
+      "pdf_pages": 125028,
+      "sparse_pages": 12569,
+      "bad_pages": 1178,
+      "bytes": 5612682984,
+      "units": 238424,
+      "articles": 43168,
+      "sections": 129283,
+      "chars": 124098398,
+      "chunks": 366475
+    },
+    "FLFG": {
+      "sources": 47,
+      "catalog_effective": 45,
+      "pages": 47,
+      "links": 20,
+      "attachments": 19,
+      "text_sources": 46,
+      "any_text": 46,
+      "sources_with_article": 25,
+      "flagged": 11,
+      "pdf_pages": 257,
+      "sparse_pages": 130,
+      "bad_pages": 0,
+      "bytes": 42922431,
+      "units": 1727,
+      "articles": 1609,
+      "sections": 0,
+      "chars": 276634,
+      "chunks": 2413
+    },
+    "MHGZ": {
+      "sources": 310,
+      "catalog_effective": 134,
+      "pages": 310,
+      "links": 348,
+      "attachments": 347,
+      "text_sources": 296,
+      "any_text": 300,
+      "sources_with_article": 275,
+      "flagged": 147,
+      "pdf_pages": 12310,
+      "sparse_pages": 1342,
+      "bad_pages": 38,
+      "bytes": 639269477,
+      "units": 35281,
+      "articles": 29964,
+      "sections": 599,
+      "chars": 9397691,
+      "chunks": 53008
+    },
+    "GFXWJ": {
+      "sources": 1365,
+      "catalog_effective": 878,
+      "pages": 1365,
+      "links": 1447,
+      "attachments": 1447,
+      "text_sources": 1149,
+      "any_text": 1155,
+      "sources_with_article": 363,
+      "flagged": 819,
+      "pdf_pages": 78845,
+      "sparse_pages": 7963,
+      "bad_pages": 743,
+      "bytes": 3138694983,
+      "units": 123370,
+      "articles": 11577,
+      "sections": 72057,
+      "chars": 94992557,
+      "chunks": 228712
+    },
+    "BZGF": {
+      "sources": 1168,
+      "catalog_effective": 875,
+      "pages": 1168,
+      "links": 1237,
+      "attachments": 1237,
+      "text_sources": 1010,
+      "any_text": 1081,
+      "sources_with_article": 16,
+      "flagged": 723,
+      "pdf_pages": 33616,
+      "sparse_pages": 3134,
+      "bad_pages": 397,
+      "bytes": 1791796093,
+      "units": 78046,
+      "articles": 18,
+      "sections": 56627,
+      "chars": 19431516,
+      "chunks": 82342
+    }
+  },
+  "original_files": 5940,
+  "distinct_originals": 5930,
+  "unit_kinds": {
+    "passage": 31153,
+    "article": 43168,
+    "notice": 273,
+    "appendix": 19413,
+    "section": 129283,
+    "contents_candidate": 29,
+    "table": 15105
+  },
+  "engines": {
+    "lxml": 2890,
+    "pymupdf": 2912,
+    "failed": 160,
+    "olefile-word97": 51,
+    "xls": 8,
+    "pdf-pages": 10,
+    "rar-index": 5
+  },
+  "issues_by_source": {
+    "条号重复": 129,
+    "低文本量页": 1241,
+    "疑似扫描件": 340,
+    "空文本附件": 342,
+    "字体或乱码待查": 532,
+    "格式或压缩包成员待处理": 19,
+    "表格待核": 29,
+    "未提取可用文本": 308,
+    "缺附件": 2,
+    "仅短文或发布说明": 81
+  },
+  "missing": [
+    {
+      "source_id": "caac-flfg-20151029_2787",
+      "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/FLFG/201510/W020151030499206853382.pdf",
+      "error": "invalid attachment, bytes=0"
+    },
+    {
+      "source_id": "caac-mhgz-20151102_8561",
+      "url": "https://www.caac.gov.cn/XXGK/XXGK/MHGZ/201511/W020151103350195419205.pdf",
+      "error": "invalid attachment, bytes=0"
+    }
+  ],
+  "sample_checks": 48,
+  "review_status": "pending",
+  "ocr": {
+    "status": {
+      "OCR 全页待核": 38,
+      "OCR 部分页待补": 264,
+      "无附件且正文为空": 6
+    },
+    "pages": 467,
+    "nonempty_pages": 466,
+    "queue_pdf_pages": 8559
+  },
+  "article_body_hashes": 37296,
+  "article_rows_by_catalog_status": {
+    "历史版本": 4393,
+    "失效": 15354,
+    "废止": 1230,
+    "有效": 22191
+  }
+}

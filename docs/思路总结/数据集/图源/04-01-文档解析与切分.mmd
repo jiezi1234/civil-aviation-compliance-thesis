@@ -1,0 +1,45 @@
+---
+config:
+  theme: base
+  themeVariables:
+    fontFamily: 'Microsoft YaHei, Noto Sans CJK SC, sans-serif'
+    fontSize: '17px'
+    primaryColor: '#f2f6fa'
+    primaryTextColor: '#142f47'
+    primaryBorderColor: '#96afc2'
+    lineColor: '#546d81'
+    edgeLabelBackground: '#ffffff'
+  flowchart:
+    curve: linear
+    nodeSpacing: 22
+    rankSpacing: 46
+    diagramPadding: 18
+    padding: 13
+    wrappingWidth: 370
+    useMaxWidth: false
+---
+flowchart TB
+    accTitle: 保留原件和位置，再从条款生成两类派生数据
+    A("原件与采集清单<br/>来源、版本候选、SHA-256"):::ink --> B("按载体选择解析器")
+    B --> C("HTML / Word<br/>段落、样式、表格坐标"):::blue
+    B --> D("文字型 PDF<br/>文本块、页码、坐标框"):::blue
+    B --> E("扫描页或乱码页<br/>换解析器或局部 OCR"):::blue
+    C --> F("保留原始块，另存清洗结果<br/>过滤页眉页脚、接合跨页续句")
+    D --> F
+    E --> F
+    F --> G("先分正文、决定、目录和附件")
+    G --> H("章条式正文<br/>章、节、条、款、项"):::teal
+    G --> I("技术标准<br/>编号层级、表格与注释"):::teal
+    G --> J("附件和表单<br/>附件号、页块和单元格"):::teal
+    H --> K("核对边界、数字、单位、版本和出处")
+    I --> K
+    J --> K
+    K -->|异常| L("保留原件，人工复核"):::gold
+    K -->|通过| M("条款与附件证据库"):::ink
+    M --> N("按完整条款抽取<br/>主体、动作、条件与关系"):::teal
+    M --> O("按语义段检索<br/>命中片段后回查原条"):::blue
+    classDef ink fill:#16364d,stroke:#16364d,color:#ffffff
+    classDef blue fill:#e4f0ff,stroke:#568ac3,color:#133d68
+    classDef teal fill:#def4ec,stroke:#42937e,color:#124e42
+    classDef gold fill:#fff2d9,stroke:#cb9142,color:#703f09
+    classDef slate fill:#f3f4f6,stroke:#98a3ad,color:#3b4b59

@@ -1,0 +1,38 @@
+---
+config:
+  theme: base
+  themeVariables:
+    fontFamily: 'Microsoft YaHei, Noto Sans CJK SC, sans-serif'
+    fontSize: '17px'
+    primaryColor: '#f2f6fa'
+    primaryTextColor: '#142f47'
+    primaryBorderColor: '#96afc2'
+    lineColor: '#546d81'
+    edgeLabelBackground: '#ffffff'
+  flowchart:
+    curve: linear
+    nodeSpacing: 22
+    rankSpacing: 46
+    diagramPadding: 18
+    padding: 13
+    wrappingWidth: 370
+    useMaxWidth: false
+---
+flowchart TB
+    accTitle: 一条原文和三个检索片段的对应关系
+    A("《民用航空安全信息管理规定》<br/>重公布正文 · 第三章 · 第十四条"):::ink
+    A --> B("保留完整条文 A14<br/>引导句和三个列项"):::blue
+    B --> C("第（一）项<br/>电话报告"):::teal
+    B --> D("第（二）项<br/>填报时限与适用地区"):::teal
+    B --> E("第（三）项<br/>特殊主体的口径"):::teal
+    C --> F("A14:I1<br/>引导句 ＋ 第（一）项")
+    D --> G("A14:I2<br/>引导句 ＋ 第（二）项")
+    E --> H("A14:I3<br/>引导句 ＋ 第（三）项")
+    F --> J("按条款版本 ID 回查原文<br/>核对问题条件，必要时补读其他项"):::gold
+    G --> J
+    H --> J
+    classDef ink fill:#16364d,stroke:#16364d,color:#ffffff
+    classDef blue fill:#e4f0ff,stroke:#568ac3,color:#133d68
+    classDef teal fill:#def4ec,stroke:#42937e,color:#124e42
+    classDef gold fill:#fff2d9,stroke:#cb9142,color:#703f09
+    classDef slate fill:#f3f4f6,stroke:#98a3ad,color:#3b4b59

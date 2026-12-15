@@ -1,0 +1,114 @@
+[
+  {
+    "column": "FLFG",
+    "name": "法律法规",
+    "pages": 5,
+    "end_row": 47,
+    "checked_pages": [
+      {
+        "page": 1,
+        "url": "https://www.caac.gov.cn/was5/web/search?page=1&channelid=211383&fl=12",
+        "retrieved_at": "2026-12-15T14:21:12+08:00",
+        "rows": 10,
+        "start": 1,
+        "end": 10,
+        "last_title": "全国人民代表大会常务委员会关于修改《中华人民共和国会计法》等十一部法律的决定",
+        "sha256": "26678bee8ef9de51a05e4e23c7ae29e67d84207d980cdd62b0d98462a915bf2c"
+      },
+      {
+        "page": 5,
+        "url": "https://www.caac.gov.cn/was5/web/search?page=5&channelid=211383&fl=12",
+        "retrieved_at": "2026-12-15T14:21:13+08:00",
+        "rows": 7,
+        "start": 41,
+        "end": 47,
+        "last_title": "国务院、中央军委关于使用飞机进行人工降水问题的通知",
+        "sha256": "fe87f74a39d7e65d38f1ae3c5b6bf1f7ba23f4c0f2de6ee98d7af914e8482546"
+      }
+    ]
+  },
+  {
+    "column": "MHGZ",
+    "name": "民航规章",
+    "pages": 31,
+    "end_row": 310,
+    "checked_pages": [
+      {
+        "page": 1,
+        "url": "https://www.caac.gov.cn/was5/web/search?page=1&channelid=269689",
+        "retrieved_at": "2026-12-15T14:21:27+08:00",
+        "rows": 10,
+        "start": 1,
+        "end": 10,
+        "last_title": "正常类旋翼航空器适航规定",
+        "sha256": "dbea04de309b331ef2c77a121db656b96c0fa2a0098e0cae1cdcbe754b7137ae"
+      },
+      {
+        "page": 31,
+        "url": "https://www.caac.gov.cn/was5/web/search?page=31&channelid=269689",
+        "retrieved_at": "2026-12-15T14:21:27+08:00",
+        "rows": 10,
+        "start": 301,
+        "end": 310,
+        "last_title": "运输类飞机适航标准",
+        "sha256": "13272a510fd9ee361a095335807f4750e9782beada716f7607a483034a94d481"
+      }
+    ]
+  },
+  {
+    "column": "GFXWJ",
+    "name": "规范性文件",
+    "pages": 137,
+    "end_row": 1365,
+    "checked_pages": [
+      {
+        "page": 1,
+        "url": "https://www.caac.gov.cn/was5/web/search?page=1&channelid=238066&fl=14",
+        "retrieved_at": "2026-12-15T14:21:25+08:00",
+        "rows": 10,
+        "start": 1,
+        "end": 10,
+        "last_title": "飞行训练中心质量管理体系建设要求",
+        "sha256": "d5663c64501b1eefd8a41b6bac26bb1ab8eb11ff17723e982f262631d0924243"
+      },
+      {
+        "page": 137,
+        "url": "https://www.caac.gov.cn/was5/web/search?page=137&channelid=238066&fl=14",
+        "retrieved_at": "2026-12-15T14:21:26+08:00",
+        "rows": 5,
+        "start": 1361,
+        "end": 1365,
+        "last_title": "关于国产民用航空产品服务通告管理规定",
+        "sha256": "091bb35fcd031c926ce5e08c5c677e8428d0d04d7cf5a8c71060c0aad816ef0c"
+      }
+    ]
+  },
+  {
+    "column": "BZGF",
+    "name": "标准规范",
+    "pages": 117,
+    "end_row": 1168,
+    "checked_pages": [
+      {
+        "page": 1,
+        "url": "https://www.caac.gov.cn/was5/web/search?page=1&channelid=211383&fl=15",
+        "retrieved_at": "2026-12-15T14:21:14+08:00",
+        "rows": 10,
+        "start": 1,
+        "end": 10,
+        "last_title": "航空油料材料相容性试验方法 第3部分：航空涡轮发动机润滑油与非金属材料",
+        "sha256": "d58b4ad442f746119b40d6f8a108f323c94f0819c376bdea7ecf4c7e8fbf4571"
+      },
+      {
+        "page": 117,
+        "url": "https://www.caac.gov.cn/was5/web/search?page=117&channelid=211383&fl=15",
+        "retrieved_at": "2026-12-15T14:21:27+08:00",
+        "rows": 8,
+        "start": 1161,
+        "end": 1168,
+        "last_title": "航空器飞行数据记录器",
+        "sha256": "62187a99b9aab892971b04e58de1e83a8a9d9bf6733341603da5961ff29421d9"
+      }
+    ]
+  }
+]

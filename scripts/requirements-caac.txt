@@ -1,0 +1,8 @@
+# Python 3.12, same environment as the verified snapshot.
+requests==2.34.2
+lxml==6.2.1
+pymupdf==2.2
+olefile==0.47
+python-docx==1.2.0
+xlrd==2.0.2
+openpyxl==3.1.5
