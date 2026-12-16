@@ -53,7 +53,7 @@ ssh -N -L 17474:127.0.0.1:17474 -L 17687:127.0.0.1:17687 服务器别名
 | 图数据库 | [原 Q04 脚本](../../../scripts/check_q04.py)通过一跳和两跳查询。测试在独立事务内构造关系后回滚，检查未发现测试节点残留。 |
 | 正式语料 | [语料自检](../../../scripts/server/check_corpus.py)从实际 SQLite 读取 4 条依据，校验正文与原件哈希，按偏移还原 6 个片段，通过两跳路径和证据回查。关系由开发样例指定，尚待实现自动抽取。 |
 | 向量存储 | 临时向量集合的写入和版本过滤通过。另在正式 Chroma 目录中用两个进程测试持久化写入和重新打开查询，验收后只清理了测试集合。未生成全库语义向量。 |
-| 在线模型 | OpenAI 兼容 SDK 2.54.0 已安装。`DASHSCOPE_API_KEY` 为空，未发送真实模型请求。 |
+| 在线模型 | 已配置百炼。服务器通过 OpenAI 兼容接口调用 `qwen-plus`，D22 结构化抽取校验通过。[试验范围与结果](../知识图谱/04-知识抽取方案设计.md)见第 7 节。 |
 
 ## 4　维护与待办
 
@@ -61,5 +61,5 @@ ssh -N -L 17474:127.0.0.1:17474 -L 17687:127.0.0.1:17687 服务器别名
 - [图数据库管理脚本](../../../scripts/server/graph.sh)使用[独立 Compose 配置](../../../scripts/server/compose.yaml)。数据库与日志位于 `.dev/linux/neo4j/data/` 和 `.dev/linux/neo4j/logs/`。这些路径、Chroma 和原始语料均需单独备份。避免清空服务器的 `.dev/` 或直接用 Windows 目录覆盖服务器。
 - [一键自检](../../../scripts/server/check.sh)覆盖常规依赖、PDF、Neo4j、Q04、正式语料及单页 OCR。Q04 结果保存在 `.dev/linux/checks/q04.json`。RAR 和 48 条样例是本次另做的验收。
 - [OCR 脚本](../../../scripts/caac_ocr.py)按系统选择引擎并保留引擎标记。[附件解析](../../../scripts/caac_extract.py)在 Ubuntu 使用 bsdtar。原有 Windows 路径保留，现有语料及 OCR 缓存未重建。
-- 待接入百炼时，先在服务器私有配置中填写有效密钥。确认可用额度和调用范围后再运行 `python scripts/check_dev.py --model`，该命令会发送一次工具调用测试和一次向量请求。
+- 百炼配置可用 `.venv/bin/python -B scripts/check_bailian_extract.py` 离线检查。加 `--live` 将发送一条公开条文，可能产生费用。单独的 `python scripts/check_dev.py --model` 涉及工具和向量请求，本次未执行。
 - 下一阶段建议用[四栏语料验收记录](../数据集/05-四栏原始文档与条款数据集构建及验收.md)中的待复核条文做抽取试验，先验证主体、动作、条件和版本，再扩展到批量入库。

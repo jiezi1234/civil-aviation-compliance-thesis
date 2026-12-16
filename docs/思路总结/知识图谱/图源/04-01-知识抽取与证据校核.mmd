@@ -1,0 +1,19 @@
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"Microsoft YaHei, sans-serif","fontSize":"16px","lineColor":"#526d85","edgeLabelBackground":"#ffffff"},"flowchart":{"htmlLabels":true,"curve":"basis","nodeSpacing":40,"rankSpacing":33,"padding":12,"useMaxWidth":false}}}%%
+flowchart TB
+  A["条文集 v1<br/>18,222 条"]:::src
+  B["程序映射<br/>文件与条号"]:::rule
+  C["规则定位<br/>模型拆分要求"]:::llm
+  D["核验原句、数值<br/>及关系端点"]:::rule
+  E["校核主体归属<br/>条件与例外"]:::check
+  F["归并与关联<br/>核查两端证据"]:::check
+  G["核准后同步更新<br/>图谱与向量索引"]:::src
+  X["暂存待核记录<br/>修正后复验"]:::hold
+  A --> B & C
+  B & C --> D
+  D --> E --> F --> G
+  D & E & F -.-> X
+  classDef src fill:#e9f0ff,stroke:#537bb5,color:#143867,stroke-width:1.5px
+  classDef rule fill:#ddf5ee,stroke:#22836a,color:#075c4b
+  classDef llm fill:#ede8fc,stroke:#8a72be,color:#483278
+  classDef check fill:#f3f7fa,stroke:#8da5b8,color:#153950
+  classDef hold fill:#fff4df,stroke:#c88b30,color:#76470b
