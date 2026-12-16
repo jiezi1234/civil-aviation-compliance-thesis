@@ -1,0 +1,42 @@
+---
+config:
+  theme: base
+  themeVariables:
+    fontFamily: 'Microsoft YaHei, Noto Sans CJK SC, sans-serif'
+    fontSize: '17px'
+    primaryColor: '#f2f6fa'
+    primaryTextColor: '#142f47'
+    primaryBorderColor: '#96afc2'
+    lineColor: '#546d81'
+    edgeLabelBackground: '#ffffff'
+  flowchart:
+    curve: linear
+    nodeSpacing: 22
+    rankSpacing: 46
+    diagramPadding: 18
+    padding: 13
+    wrappingWidth: 370
+    useMaxWidth: false
+---
+flowchart TB
+    accTitle: 候选条文质量检查与分流
+    A["43,168 行候选条文<br/>679 条发布记录 · 792 份原件"]:::ink
+    B["20,977 行<br/>失效、废止或历史版本"]:::slate
+    C["22,191 行<br/>目录标为有效"]:::blue
+    D["1,444 行<br/>同源同文合并"]:::slate
+    E["28 行<br/>另取原文或回接续句等"]:::slate
+    F["5,121 行<br/>优先核对原件"]:::gold
+    G["15,598 行<br/>可用于试抽取"]:::teal
+    H["353 条来源 · 24,736 个检索片段<br/>版本与语义仍待人工校核"]:::ink
+    A --> B
+    A --> C
+    C --> D
+    C --> E
+    C --> F
+    C --> G
+    G --> H
+    classDef ink fill:#16364d,stroke:#16364d,color:#ffffff
+    classDef blue fill:#e4f0ff,stroke:#568ac3,color:#133d68
+    classDef teal fill:#def4ec,stroke:#42937e,color:#124e42
+    classDef gold fill:#fff2d9,stroke:#cb9142,color:#703f09
+    classDef slate fill:#f3f4f6,stroke:#98a3ad,color:#3b4b59

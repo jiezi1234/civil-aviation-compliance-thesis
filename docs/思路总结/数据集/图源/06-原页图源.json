@@ -1,0 +1,114 @@
+[
+  {
+    "image": "06-02-引用造成误切.png",
+    "title": "民用航空预先飞行计划管理办法",
+    "source_id": "caac-mhgz-20151102_8466",
+    "path": "data/caac/2026-12-15/raw/caac-mhgz-20151102_8466/001.pdf",
+    "sha256": "8f2daf55d45c3f6310b66da7653b05745d2876cdfff8ed6d980f5dd75b845b06",
+    "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201511/P020151103349979158862.pdf",
+    "page": 2,
+    "clip": [
+      18.0,
+      132.93869018554688,
+      577.219970703125,
+      298.9386901855469
+    ],
+    "scale": 1.6
+  },
+  {
+    "image": "06-03-两条不可合并.png",
+    "title": "民用航空行政许可工作规则",
+    "source_id": "caac-mhgz-20151102_8471",
+    "path": "data/caac/2026-12-15/raw/caac-mhgz-20151102_8471/001.pdf",
+    "sha256": "7f3efcdd837ac89ddab66a7ee45b12dc3a43b99cd79222e657ba9cfae9f2f139",
+    "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201511/P020151103349989099797.pdf",
+    "page": 14,
+    "clip": [
+      18.0,
+      339.0616760253906,
+      577.219970703125,
+      505.0616760253906
+    ],
+    "scale": 1.6
+  },
+  {
+    "image": "06-04-正文缺失回查.png",
+    "title": "民用航空预先飞行计划管理办法",
+    "source_id": "caac-mhgz-20151102_8466",
+    "path": "data/caac/2026-12-15/raw/caac-mhgz-20151102_8466/001.pdf",
+    "sha256": "8f2daf55d45c3f6310b66da7653b05745d2876cdfff8ed6d980f5dd75b845b06",
+    "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201511/P020151103349979158862.pdf",
+    "page": 11,
+    "clip": [
+      18.0,
+      557.9779663085938,
+      577.219970703125,
+      723.9779663085938
+    ],
+    "scale": 1.6
+  },
+  {
+    "image": "06-05-完整短条.png",
+    "title": "民用航空油料适航规定",
+    "source_id": "caac-mhgz-20151102_8487",
+    "path": "data/caac/2026-12-15/raw/caac-mhgz-20151102_8487/001.pdf",
+    "sha256": "71843b09084ad37429dd6abc5cd2b8830e632b3ae3edf78294bf68d74db9dacb",
+    "url": "https://www.caac.gov.cn/XXGK/XXGK/MHGZ/201511/P020151103350025667466.pdf",
+    "page": 6,
+    "clip": [
+      18.0,
+      279.5827941894531,
+      577.219970703125,
+      445.5827941894531
+    ],
+    "scale": 1.6
+  },
+  {
+    "image": "06-06-小数条号引用.png",
+    "title": "交通运输部关于修改《民用航空产品和零部件合格审定规定》的决定",
+    "source_id": "caac-mhgz-20240313_223201",
+    "path": "data/caac/2026-12-15/raw/caac-mhgz-20240313_223201/001.pdf",
+    "sha256": "51b8f078c64d43750102b05404f901df698b2c77944a74537e86e6c63d119de3",
+    "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202403/P020240313332916593770.pdf",
+    "page": 73,
+    "clip": [
+      18.0,
+      662.9032592773438,
+      577.2999877929688,
+      828.9032592773438
+    ],
+    "scale": 1.6
+  },
+  {
+    "image": "06-07-条文与附录.png",
+    "title": "中华人民共和国搜寻援救民用航空器规定",
+    "source_id": "caac-flfg-20151029_2787",
+    "path": "data/caac/2026-12-15/raw/caac-flfg-20151029_2787/001.pdf",
+    "sha256": "4559a8f75919324add76379a150211f2a62888c100ce1d2feaa23ae57b27cfaf",
+    "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/FLFG/201510/P020151030499206292960.pdf",
+    "page": 5,
+    "clip": [
+      18.0,
+      235.74099731445312,
+      577.219970703125,
+      401.7409973144531
+    ],
+    "scale": 1.6
+  },
+  {
+    "image": "06-08-技术标准内的引用.png",
+    "title": "航空5G AeroMACS技术应用要求 场面滑行引导可视化服务",
+    "source_id": "caac-bzgf-20261109_232037",
+    "path": "data/caac/2026-12-15/raw/caac-bzgf-20261109_232037/001.pdf",
+    "sha256": "c4de5f3f669713e8735718acd3220886b2f68ad179e1b503d89a52c186e03970",
+    "url": "https://www.caac.gov.cn/XXGK/XXGK/BZGF/HYBZ/202611/P020261109632910948798.pdf",
+    "page": 6,
+    "clip": [
+      18.0,
+      481.0234375,
+      577.2999877929688,
+      647.0234375
+    ],
+    "scale": 1.6
+  }
+]
