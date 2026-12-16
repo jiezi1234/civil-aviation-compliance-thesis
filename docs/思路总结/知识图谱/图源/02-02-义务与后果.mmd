@@ -1,0 +1,20 @@
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"Microsoft YaHei, sans-serif","fontSize":"16px","lineColor":"#526d85","edgeLabelBackground":"#ffffff"},"flowchart":{"htmlLabels":true,"curve":"basis","nodeSpacing":22,"rankSpacing":51,"padding":13,"useMaxWidth":false}}}%%
+flowchart LR
+    C["第八条<br/>义务依据"]:::src
+    R["在指定的<br/>职责范围内<br/>提供服务"]:::req
+    subgraph S["第一百五十条中的三项后果"]
+    A["责令限期改正"]:::effect
+    B["警告"]:::effect
+    D["罚款"]:::effect
+    end
+    style S fill:#f7fafc,stroke:#b7c9d9,color:#203c58
+    K["逾期未改正<br/>或造成严重后果"]:::cond
+    C -->|规定| R
+    R -->|超范围服务| A
+    R -->|超范围服务| B
+    R -->|超范围服务| D
+    D -->|另须满足| K
+    classDef src fill:#e9f0ff,stroke:#537bb5,color:#143867,stroke-width:1.5px
+    classDef req fill:#ddf5ee,stroke:#22836a,color:#075c4b,stroke-width:1.5px
+    classDef effect fill:#f3f7fa,stroke:#8da5b8,color:#153950
+    classDef cond fill:#fff4df,stroke:#c88b30,color:#76470b

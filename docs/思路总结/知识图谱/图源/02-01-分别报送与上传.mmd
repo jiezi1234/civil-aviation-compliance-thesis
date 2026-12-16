@@ -1,0 +1,21 @@
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"Microsoft YaHei, sans-serif","fontSize":"16px","lineColor":"#526d85","edgeLabelBackground":"#ffffff"},"flowchart":{"htmlLabels":true,"curve":"basis","nodeSpacing":21,"rankSpacing":66,"padding":13,"useMaxWidth":false}}}%%
+flowchart LR
+    C["外来物防范办法<br/>第二十八条<br/>第一句"]:::src
+    R1["报送事件信息<br/>三方分别报送"]:::req
+    R2["上传签字的<br/>《确认表》"]:::req
+    A["航空运输企业"]:::actor
+    B["航空器维修单位"]:::actor
+    D["机场管理机构"]:::actor
+    M["《确认表》"]:::material
+    C -->|规定| R1
+    C -->|规定| R2
+    R1 -->|责任主体| A
+    R1 -->|责任主体| B
+    R1 -->|责任主体| D
+    R2 -->|责任主体| D
+    R1 -->|依据其内容| M
+    R2 -->|上传签字件| M
+    classDef src fill:#e9f0ff,stroke:#537bb5,color:#143867,stroke-width:1.5px
+    classDef req fill:#ddf5ee,stroke:#22836a,color:#075c4b,stroke-width:1.5px
+    classDef actor fill:#f3f7fa,stroke:#8da5b8,color:#153950
+    classDef material fill:#fff4df,stroke:#c88b30,color:#76470b

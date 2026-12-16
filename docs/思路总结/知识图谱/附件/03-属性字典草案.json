@@ -1,0 +1,499 @@
+{
+  "status": "proposed",
+  "version": "0.1",
+  "type_reference": "02-关系类型表-v0.2.json",
+  "description": "属性讨论稿。required 指对应记录存在时需要的基本字段，optional 按原文和适用条件填写。联合约束见第 03 篇。",
+  "common": {
+    "node": {
+      "required": {
+        "release_id": "string",
+        "node_id": "string",
+        "node_type": "string",
+        "attributes": "object",
+        "review_status": "Review",
+        "evidence_ids": "string[]"
+      },
+      "optional": {}
+    },
+    "edge": {
+      "required": {
+        "release_id": "string",
+        "assertion_id": "string",
+        "relation_type": "string",
+        "from_node_id": "string",
+        "to_node_id": "string",
+        "attributes": "object",
+        "origin": "Origin",
+        "review_status": "Review",
+        "evidence_ids": "string[]"
+      },
+      "optional": {
+        "support_roles": "object"
+      }
+    }
+  },
+  "node_attributes": {
+    "Document": {
+      "required": {
+        "title": "string",
+        "document_type": "string"
+      },
+      "optional": {
+        "aliases": "string[]",
+        "issuer": "string"
+      }
+    },
+    "DocumentVersion": {
+      "required": {
+        "version_key": "string",
+        "sources": "Source[]"
+      },
+      "optional": {
+        "document_no": "string",
+        "issuing_body": "string",
+        "published_on": "date",
+        "effective_from": "date",
+        "effective_to": "date",
+        "validity_note": "string"
+      }
+    },
+    "ClauseVersion": {
+      "required": {
+        "dataset_id": "string",
+        "unit_id": "string",
+        "article_no": "string",
+        "body_text": "string",
+        "body_sha256": "string",
+        "source_locator": "Locator"
+      },
+      "optional": {
+        "heading_path": "string[]",
+        "clause_id": "string",
+        "effective_from": "date",
+        "effective_to": "date"
+      }
+    },
+    "Requirement": {
+      "required": {
+        "kind": "Kind",
+        "action_text": "string",
+        "modality": "Modality"
+      },
+      "optional": {
+        "modal_text": "string",
+        "action_code": "string",
+        "responsibility_mode": "ResponsibilityMode",
+        "channel": "string",
+        "timing": "Timing",
+        "amount": "Amount",
+        "threshold": "Threshold",
+        "consequence_type": "string",
+        "combination_text": "string"
+      }
+    },
+    "Actor": {
+      "required": {
+        "name": "string",
+        "actor_type": "string"
+      },
+      "optional": {
+        "aliases": "string[]",
+        "scope": "string"
+      }
+    },
+    "Condition": {
+      "required": {
+        "description": "string"
+      },
+      "optional": {
+        "fact_key": "string",
+        "operator": "Operator",
+        "expected_value": "scalar|scalar[]",
+        "unit": "string"
+      }
+    },
+    "RegulatedObject": {
+      "required": {
+        "name": "string",
+        "object_type": "string"
+      },
+      "optional": {
+        "aliases": "string[]",
+        "scope": "string"
+      }
+    },
+    "Activity": {
+      "required": {
+        "name": "string",
+        "activity_type": "string"
+      },
+      "optional": {
+        "aliases": "string[]",
+        "scope": "string"
+      }
+    },
+    "EventType": {
+      "required": {
+        "name": "string",
+        "event_category": "string"
+      },
+      "optional": {
+        "aliases": "string[]",
+        "scope": "string"
+      }
+    },
+    "Material": {
+      "required": {
+        "name": "string",
+        "material_type": "string"
+      },
+      "optional": {
+        "aliases": "string[]",
+        "form_no": "string",
+        "scope": "string"
+      }
+    }
+  },
+  "edge_attributes": {
+    "HAS_VERSION": {
+      "required": {},
+      "optional": {
+        "version_basis": "string"
+      }
+    },
+    "CONTAINS": {
+      "required": {},
+      "optional": {
+        "ordinal": "integer"
+      }
+    },
+    "STATES": {
+      "required": {},
+      "optional": {
+        "section_ref": "string"
+      }
+    },
+    "DEFINES": {
+      "required": {
+        "source_term": "string",
+        "definition_text": "string"
+      },
+      "optional": {
+        "scope": "string"
+      }
+    },
+    "APPLIES_TO": {
+      "required": {
+        "scope": "string"
+      },
+      "optional": {
+        "source_term": "string"
+      }
+    },
+    "REFERS_TO": {
+      "required": {
+        "citation_text": "string"
+      },
+      "optional": {
+        "target_locator": "string"
+      }
+    },
+    "RESPONSIBLE": {
+      "required": {
+        "source_term": "string"
+      },
+      "optional": {
+        "role_note": "string"
+      }
+    },
+    "NOTIFIES": {
+      "required": {
+        "source_term": "string",
+        "recipient_role": "RecipientRole"
+      },
+      "optional": {}
+    },
+    "REQUIRES_CONDITION": {
+      "required": {
+        "logic_path": "string[]"
+      },
+      "optional": {
+        "trigger_text": "string"
+      }
+    },
+    "EXCEPT_WHEN": {
+      "required": {
+        "logic_path": "string[]"
+      },
+      "optional": {
+        "exception_text": "string"
+      }
+    },
+    "REGULATES_OBJECT": {
+      "required": {
+        "source_term": "string"
+      },
+      "optional": {
+        "qualifier": "string"
+      }
+    },
+    "CONCERNS_ACTIVITY": {
+      "required": {
+        "source_term": "string"
+      },
+      "optional": {
+        "stage": "string"
+      }
+    },
+    "CONCERNS_EVENT": {
+      "required": {
+        "source_term": "string"
+      },
+      "optional": {
+        "qualifier": "string"
+      }
+    },
+    "USES_MATERIAL": {
+      "required": {
+        "usage": "string"
+      },
+      "optional": {
+        "source_term": "string",
+        "qualifier": "string"
+      }
+    },
+    "REFINES_PROCEDURE": {
+      "required": {
+        "reason": "string",
+        "aspect": "string"
+      },
+      "optional": {
+        "scope": "string"
+      }
+    },
+    "SPECIFIES_DEADLINE": {
+      "required": {
+        "reason": "string",
+        "scope": "string"
+      },
+      "optional": {}
+    },
+    "BASED_ON": {
+      "required": {
+        "scope": "string",
+        "target_locator": "string"
+      },
+      "optional": {
+        "effective_from": "date",
+        "effective_to": "date"
+      }
+    },
+    "AMENDS": {
+      "required": {
+        "scope": "string",
+        "target_locator": "string"
+      },
+      "optional": {
+        "effective_from": "date",
+        "effective_to": "date"
+      }
+    },
+    "REPEALS": {
+      "required": {
+        "scope": "string",
+        "target_locator": "string"
+      },
+      "optional": {
+        "effective_from": "date",
+        "effective_to": "date"
+      }
+    },
+    "SUPERSEDES": {
+      "required": {
+        "scope": "string",
+        "target_locator": "string"
+      },
+      "optional": {
+        "effective_from": "date",
+        "effective_to": "date"
+      }
+    },
+    "HAS_CONSEQUENCE": {
+      "required": {
+        "violation_text": "string"
+      },
+      "optional": {
+        "scope": "string"
+      }
+    },
+    "ENFORCED_BY": {
+      "required": {
+        "source_term": "string"
+      },
+      "optional": {
+        "role_note": "string"
+      }
+    },
+    "TARGETS_PARTY": {
+      "required": {
+        "source_term": "string"
+      },
+      "optional": {
+        "role_note": "string"
+      }
+    }
+  },
+  "structures": {
+    "Source": {
+      "required": {
+        "source_url": "string",
+        "file_sha256": "string"
+      },
+      "optional": {
+        "path": "string",
+        "artifact_id": "string"
+      }
+    },
+    "Locator": {
+      "required": {
+        "source_url": "string",
+        "file_sha256": "string"
+      },
+      "optional": {
+        "page_start": "integer",
+        "page_end": "integer",
+        "section_ref": "string",
+        "path": "string"
+      }
+    },
+    "EvidenceSpan": {
+      "required": {
+        "evidence_id": "string",
+        "dataset_id": "string",
+        "unit_id": "string",
+        "body_sha256": "string",
+        "source_locator": "Locator",
+        "start_offset": "integer",
+        "end_offset": "integer",
+        "quote": "string"
+      },
+      "optional": {
+        "section_ref": "string"
+      }
+    },
+    "Timing": {
+      "required": {
+        "purpose": "TimePurpose",
+        "kind": "TimeKind",
+        "source_text": "string"
+      },
+      "optional": {
+        "anchor": "string",
+        "value": "number",
+        "unit": "TimeUnit",
+        "direction": "string"
+      }
+    },
+    "Amount": {
+      "required": {
+        "source_text": "string",
+        "mode": "AmountMode"
+      },
+      "optional": {
+        "min": "decimal-string",
+        "max": "decimal-string",
+        "currency": "string",
+        "min_inclusive": "boolean",
+        "max_inclusive": "boolean",
+        "base": "string",
+        "multiplier": "decimal-string"
+      }
+    },
+    "Threshold": {
+      "required": {
+        "source_text": "string",
+        "metric": "string",
+        "operator": "Operator",
+        "value": "number",
+        "unit": "string"
+      },
+      "optional": {}
+    }
+  },
+  "enums": {
+    "Review": [
+      "pending",
+      "approved",
+      "rejected"
+    ],
+    "Origin": [
+      "structural",
+      "extracted",
+      "curated"
+    ],
+    "Kind": [
+      "obligation",
+      "prohibition",
+      "permission",
+      "constraint",
+      "consequence"
+    ],
+    "Modality": [
+      "must",
+      "must_not",
+      "may",
+      "should",
+      "stated",
+      "unknown"
+    ],
+    "ResponsibilityMode": [
+      "single",
+      "separate",
+      "joint",
+      "alternative",
+      "unknown"
+    ],
+    "Operator": [
+      "eq",
+      "in",
+      "lt",
+      "lte",
+      "gt",
+      "gte",
+      "ne"
+    ],
+    "RecipientRole": [
+      "direct",
+      "primary",
+      "copy",
+      "unknown"
+    ],
+    "TimePurpose": [
+      "deadline",
+      "retention",
+      "validity",
+      "frequency"
+    ],
+    "TimeKind": [
+      "immediate",
+      "timely",
+      "elapsed",
+      "agreement",
+      "unspecified"
+    ],
+    "TimeUnit": [
+      "minute",
+      "hour",
+      "day",
+      "workday",
+      "month",
+      "year"
+    ],
+    "AmountMode": [
+      "fixed",
+      "range",
+      "multiple",
+      "unspecified"
+    ]
+  }
+}

@@ -1,0 +1,691 @@
+{
+  "status": "illustration",
+  "note": "仅用于属性讨论的局部子图。示例 ID 不用于生产。未穷举各条的全部要求，证据来自条文集 v1。",
+  "nodes": [
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "node_id": "考核18",
+      "node_type": "ClauseVersion",
+      "attributes": {
+        "dataset_id": "articles-v1-2026-12-15",
+        "unit_id": "caac-gfxwj-20151102_8274:F001:b95a60b11ff8:U00028",
+        "body_sha256": "efb76c03fb4bf9c6b20509ccd14a7740a85eb3ac8d20c6e315fe138d9169f05c",
+        "source_locator": {
+          "file_sha256": "b95a60b11ff89f6f0255e024b7391800535994dc025fd736d31e8c8750a08bc6",
+          "source_url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103347412870211.pdf",
+          "path": "raw/caac-gfxwj-20151102_8274/001.pdf",
+          "page_start": 6,
+          "page_end": 6
+        },
+        "article_no": "第十八条",
+        "body_text": "第十八条技能考核结束后10个工作日内，地区管理局应当将本次考核的地点、参加考核人员清单、技能考核合格证颁发清单，连同申请人的《民用航空情报员执照技能考核申请书》和技能考核记录一并整理归档保存，保存期为5年。",
+        "heading_path": [
+          "第三章"
+        ]
+      },
+      "evidence_ids": [
+        "P1"
+      ]
+    },
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "node_id": "地区管理局-考核",
+      "node_type": "Actor",
+      "attributes": {
+        "name": "地区管理局",
+        "actor_type": "监管机构",
+        "scope": "考核管理办法"
+      },
+      "evidence_ids": [
+        "P1"
+      ]
+    },
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "node_id": "整理归档",
+      "node_type": "Requirement",
+      "attributes": {
+        "kind": "obligation",
+        "action_text": "整理归档",
+        "modality": "must",
+        "modal_text": "应当",
+        "timing": {
+          "purpose": "deadline",
+          "kind": "elapsed",
+          "value": 10,
+          "unit": "workday",
+          "direction": "within_after",
+          "anchor": "技能考核结束",
+          "source_text": "技能考核结束后10个工作日内"
+        }
+      },
+      "evidence_ids": [
+        "P1"
+      ]
+    },
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "node_id": "保存",
+      "node_type": "Requirement",
+      "attributes": {
+        "kind": "obligation",
+        "action_text": "保存",
+        "modality": "must",
+        "modal_text": "应当",
+        "timing": {
+          "purpose": "retention",
+          "kind": "elapsed",
+          "value": 5,
+          "unit": "year",
+          "source_text": "保存期为5年"
+        }
+      },
+      "evidence_ids": [
+        "P1"
+      ]
+    },
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "node_id": "外来物28",
+      "node_type": "ClauseVersion",
+      "attributes": {
+        "dataset_id": "articles-v1-2026-12-15",
+        "unit_id": "caac-gfxwj-20220523_213369:F001:fd9cf306d072:U00029",
+        "body_sha256": "2e08202e7ab2cf4954aed83bd63e494add7ec2e875fdebf8a988327cdb0374c3",
+        "source_locator": {
+          "file_sha256": "fd9cf306d0722c91f69edb6da8c0eb85da50853eff833b8bb9dd29f705cce921",
+          "source_url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202205/P020220523405546118006.pdf",
+          "path": "raw/caac-gfxwj-20220523_213369/001.pdf",
+          "page_start": 12,
+          "page_end": 12
+        },
+        "article_no": "第二十八条",
+        "body_text": "第二十八条　机场管理机构、航空运输企业和航空器维修单位应当依据《确认表》内容按照规定的时限要求分别向“中国民用航空安全信息系统”报送事件信息，包含现场照片、鉴定报告等资料，并由机场管理机构上传签字的《确认表》。《确认表》应当逐项完整填写，未上传《确认表》或者《确认表》填写不完整的，应当说明具体原因。",
+        "heading_path": [
+          "第二章外来物防范管理",
+          "第四节外来物损伤航空器事件确认和报告"
+        ]
+      },
+      "evidence_ids": [
+        "P2"
+      ]
+    },
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "node_id": "确认表",
+      "node_type": "Material",
+      "attributes": {
+        "name": "《确认表》",
+        "material_type": "Form",
+        "scope": "外来物防范管理办法"
+      },
+      "evidence_ids": [
+        "P2"
+      ]
+    },
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "node_id": "报送",
+      "node_type": "Requirement",
+      "attributes": {
+        "kind": "obligation",
+        "action_text": "报送事件信息",
+        "modality": "must",
+        "modal_text": "应当",
+        "channel": "中国民用航空安全信息系统",
+        "responsibility_mode": "separate"
+      },
+      "evidence_ids": [
+        "P2"
+      ]
+    },
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "node_id": "上传",
+      "node_type": "Requirement",
+      "attributes": {
+        "kind": "obligation",
+        "action_text": "上传签字的《确认表》",
+        "modality": "must",
+        "responsibility_mode": "single"
+      },
+      "evidence_ids": [
+        "P2"
+      ]
+    },
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "node_id": "机场管理机构",
+      "node_type": "Actor",
+      "attributes": {
+        "name": "机场管理机构",
+        "actor_type": "单位"
+      },
+      "evidence_ids": [
+        "P2"
+      ]
+    },
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "node_id": "航空运输企业",
+      "node_type": "Actor",
+      "attributes": {
+        "name": "航空运输企业",
+        "actor_type": "单位"
+      },
+      "evidence_ids": [
+        "P2"
+      ]
+    },
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "node_id": "航空器维修单位",
+      "node_type": "Actor",
+      "attributes": {
+        "name": "航空器维修单位",
+        "actor_type": "单位"
+      },
+      "evidence_ids": [
+        "P2"
+      ]
+    },
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "node_id": "通信8",
+      "node_type": "ClauseVersion",
+      "attributes": {
+        "dataset_id": "articles-v1-2026-12-15",
+        "unit_id": "caac-mhgz-20160530_37623:F000:c679cd50801e:U00008",
+        "body_sha256": "7ec7e66f174a909a82303e64df41653ae8970cf9dd06fca15eded519de9cfa80",
+        "source_locator": {
+          "file_sha256": "c679cd50801e665ab7ae5db146df126e730b5366c5a59d07b137812cfb33a622",
+          "source_url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201605/t20160530_37623.html",
+          "path": "raw/caac-mhgz-20160530_37623/publication.html"
+        },
+        "article_no": "第八条",
+        "body_text": "第八条　通信导航监视服务由通信导航监视运行保障单位提供。通信导航监视运行保障单位应当在指定的职责范围内提供通信导航监视服务。",
+        "heading_path": [
+          "第二章机构与人员",
+          "第一节机构"
+        ]
+      },
+      "evidence_ids": [
+        "P3"
+      ]
+    },
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "node_id": "通信150",
+      "node_type": "ClauseVersion",
+      "attributes": {
+        "dataset_id": "articles-v1-2026-12-15",
+        "unit_id": "caac-mhgz-20160530_37623:F000:c679cd50801e:U00150",
+        "body_sha256": "23b6eced066602c3980e91b7986210333e1228724cbba4934baa0100ac5fd520",
+        "source_locator": {
+          "file_sha256": "c679cd50801e665ab7ae5db146df126e730b5366c5a59d07b137812cfb33a622",
+          "source_url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201605/t20160530_37623.html",
+          "path": "raw/caac-mhgz-20160530_37623/publication.html"
+        },
+        "article_no": "第一百五十条",
+        "body_text": "第一百五十条　通信导航监视运行保障单位违反本规则第八条规定，超越指定的职责范围提供通信导航监视服务的，由地区管理局责令限期改正，给予警告；逾期未改正或者造成严重后果的，对单位处以1万元以上3万元以下罚款。",
+        "heading_path": [
+          "第九章法律责任"
+        ]
+      },
+      "evidence_ids": [
+        "P4"
+      ]
+    },
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "node_id": "范围要求",
+      "node_type": "Requirement",
+      "attributes": {
+        "kind": "obligation",
+        "action_text": "在指定的职责范围内提供通信导航监视服务",
+        "modality": "must",
+        "modal_text": "应当"
+      },
+      "evidence_ids": [
+        "P3"
+      ]
+    },
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "node_id": "罚款规则",
+      "node_type": "Requirement",
+      "attributes": {
+        "kind": "consequence",
+        "action_text": "对单位处以罚款",
+        "modality": "stated",
+        "modal_text": "处以",
+        "consequence_type": "罚款",
+        "amount": {
+          "source_text": "1万元以上3万元以下",
+          "mode": "range",
+          "min": "10000",
+          "max": "30000",
+          "currency": "CNY",
+          "min_inclusive": true,
+          "max_inclusive": true
+        }
+      },
+      "evidence_ids": [
+        "P4"
+      ]
+    },
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "node_id": "out_of_scope",
+      "node_type": "Condition",
+      "attributes": {
+        "description": "超越指定的职责范围提供通信导航监视服务",
+        "fact_key": "out_of_scope",
+        "operator": "eq",
+        "expected_value": true
+      },
+      "evidence_ids": [
+        "P4"
+      ]
+    },
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "node_id": "not_corrected",
+      "node_type": "Condition",
+      "attributes": {
+        "description": "逾期未改正",
+        "fact_key": "not_corrected",
+        "operator": "eq",
+        "expected_value": true
+      },
+      "evidence_ids": [
+        "P4"
+      ]
+    },
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "node_id": "serious_result",
+      "node_type": "Condition",
+      "attributes": {
+        "description": "造成严重后果",
+        "fact_key": "serious_result",
+        "operator": "eq",
+        "expected_value": true
+      },
+      "evidence_ids": [
+        "P4"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "assertion_id": "edge-01",
+      "relation_type": "STATES",
+      "from_node_id": "考核18",
+      "to_node_id": "整理归档",
+      "attributes": {},
+      "evidence_ids": [
+        "P1"
+      ],
+      "origin": "curated"
+    },
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "assertion_id": "edge-02",
+      "relation_type": "RESPONSIBLE",
+      "from_node_id": "整理归档",
+      "to_node_id": "地区管理局-考核",
+      "attributes": {
+        "source_term": "地区管理局"
+      },
+      "evidence_ids": [
+        "P1"
+      ],
+      "origin": "curated"
+    },
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "assertion_id": "edge-03",
+      "relation_type": "STATES",
+      "from_node_id": "考核18",
+      "to_node_id": "保存",
+      "attributes": {},
+      "evidence_ids": [
+        "P1"
+      ],
+      "origin": "curated"
+    },
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "assertion_id": "edge-04",
+      "relation_type": "RESPONSIBLE",
+      "from_node_id": "保存",
+      "to_node_id": "地区管理局-考核",
+      "attributes": {
+        "source_term": "地区管理局"
+      },
+      "evidence_ids": [
+        "P1"
+      ],
+      "origin": "curated"
+    },
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "assertion_id": "edge-05",
+      "relation_type": "STATES",
+      "from_node_id": "外来物28",
+      "to_node_id": "报送",
+      "attributes": {},
+      "evidence_ids": [
+        "P2"
+      ],
+      "origin": "curated"
+    },
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "assertion_id": "edge-06",
+      "relation_type": "STATES",
+      "from_node_id": "外来物28",
+      "to_node_id": "上传",
+      "attributes": {},
+      "evidence_ids": [
+        "P2"
+      ],
+      "origin": "curated"
+    },
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "assertion_id": "edge-07",
+      "relation_type": "RESPONSIBLE",
+      "from_node_id": "报送",
+      "to_node_id": "机场管理机构",
+      "attributes": {
+        "source_term": "机场管理机构"
+      },
+      "evidence_ids": [
+        "P2"
+      ],
+      "origin": "curated"
+    },
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "assertion_id": "edge-08",
+      "relation_type": "RESPONSIBLE",
+      "from_node_id": "报送",
+      "to_node_id": "航空运输企业",
+      "attributes": {
+        "source_term": "航空运输企业"
+      },
+      "evidence_ids": [
+        "P2"
+      ],
+      "origin": "curated"
+    },
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "assertion_id": "edge-09",
+      "relation_type": "RESPONSIBLE",
+      "from_node_id": "报送",
+      "to_node_id": "航空器维修单位",
+      "attributes": {
+        "source_term": "航空器维修单位"
+      },
+      "evidence_ids": [
+        "P2"
+      ],
+      "origin": "curated"
+    },
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "assertion_id": "edge-10",
+      "relation_type": "RESPONSIBLE",
+      "from_node_id": "上传",
+      "to_node_id": "机场管理机构",
+      "attributes": {
+        "source_term": "机场管理机构"
+      },
+      "evidence_ids": [
+        "P2"
+      ],
+      "origin": "curated"
+    },
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "assertion_id": "edge-11",
+      "relation_type": "USES_MATERIAL",
+      "from_node_id": "报送",
+      "to_node_id": "确认表",
+      "attributes": {
+        "usage": "依据",
+        "source_term": "《确认表》"
+      },
+      "evidence_ids": [
+        "P2"
+      ],
+      "origin": "curated"
+    },
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "assertion_id": "edge-12",
+      "relation_type": "USES_MATERIAL",
+      "from_node_id": "上传",
+      "to_node_id": "确认表",
+      "attributes": {
+        "usage": "上传",
+        "source_term": "《确认表》",
+        "qualifier": "签字"
+      },
+      "evidence_ids": [
+        "P2"
+      ],
+      "origin": "curated"
+    },
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "assertion_id": "edge-13",
+      "relation_type": "REFERS_TO",
+      "from_node_id": "通信150",
+      "to_node_id": "通信8",
+      "attributes": {
+        "citation_text": "本规则第八条"
+      },
+      "evidence_ids": [
+        "P4"
+      ],
+      "origin": "curated"
+    },
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "assertion_id": "edge-14",
+      "relation_type": "STATES",
+      "from_node_id": "通信8",
+      "to_node_id": "范围要求",
+      "attributes": {},
+      "evidence_ids": [
+        "P3"
+      ],
+      "origin": "curated"
+    },
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "assertion_id": "edge-15",
+      "relation_type": "STATES",
+      "from_node_id": "通信150",
+      "to_node_id": "罚款规则",
+      "attributes": {},
+      "evidence_ids": [
+        "P4"
+      ],
+      "origin": "curated"
+    },
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "assertion_id": "edge-16",
+      "relation_type": "HAS_CONSEQUENCE",
+      "from_node_id": "范围要求",
+      "to_node_id": "罚款规则",
+      "attributes": {
+        "violation_text": "超越指定的职责范围提供通信导航监视服务"
+      },
+      "evidence_ids": [
+        "P3",
+        "P4"
+      ],
+      "origin": "curated",
+      "support_roles": {
+        "P3": "from_basis",
+        "P4": "to_basis"
+      }
+    },
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "assertion_id": "edge-17",
+      "relation_type": "REQUIRES_CONDITION",
+      "from_node_id": "罚款规则",
+      "to_node_id": "out_of_scope",
+      "attributes": {
+        "logic_path": [
+          "all:1"
+        ]
+      },
+      "evidence_ids": [
+        "P4"
+      ],
+      "origin": "curated"
+    },
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "assertion_id": "edge-18",
+      "relation_type": "REQUIRES_CONDITION",
+      "from_node_id": "罚款规则",
+      "to_node_id": "not_corrected",
+      "attributes": {
+        "logic_path": [
+          "all:1",
+          "any:2"
+        ]
+      },
+      "evidence_ids": [
+        "P4"
+      ],
+      "origin": "curated"
+    },
+    {
+      "release_id": "demo-03",
+      "review_status": "pending",
+      "assertion_id": "edge-19",
+      "relation_type": "REQUIRES_CONDITION",
+      "from_node_id": "罚款规则",
+      "to_node_id": "serious_result",
+      "attributes": {
+        "logic_path": [
+          "all:1",
+          "any:2"
+        ]
+      },
+      "evidence_ids": [
+        "P4"
+      ],
+      "origin": "curated"
+    }
+  ],
+  "evidence": [
+    {
+      "dataset_id": "articles-v1-2026-12-15",
+      "unit_id": "caac-gfxwj-20151102_8274:F001:b95a60b11ff8:U00028",
+      "body_sha256": "efb76c03fb4bf9c6b20509ccd14a7740a85eb3ac8d20c6e315fe138d9169f05c",
+      "source_locator": {
+        "file_sha256": "b95a60b11ff89f6f0255e024b7391800535994dc025fd736d31e8c8750a08bc6",
+        "source_url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103347412870211.pdf",
+        "path": "raw/caac-gfxwj-20151102_8274/001.pdf",
+        "page_start": 6,
+        "page_end": 6
+      },
+      "evidence_id": "P1",
+      "start_offset": 0,
+      "end_offset": 103,
+      "quote": "第十八条技能考核结束后10个工作日内，地区管理局应当将本次考核的地点、参加考核人员清单、技能考核合格证颁发清单，连同申请人的《民用航空情报员执照技能考核申请书》和技能考核记录一并整理归档保存，保存期为5年。"
+    },
+    {
+      "dataset_id": "articles-v1-2026-12-15",
+      "unit_id": "caac-gfxwj-20220523_213369:F001:fd9cf306d072:U00029",
+      "body_sha256": "2e08202e7ab2cf4954aed83bd63e494add7ec2e875fdebf8a988327cdb0374c3",
+      "source_locator": {
+        "file_sha256": "fd9cf306d0722c91f69edb6da8c0eb85da50853eff833b8bb9dd29f705cce921",
+        "source_url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202205/P020220523405546118006.pdf",
+        "path": "raw/caac-gfxwj-20220523_213369/001.pdf",
+        "page_start": 12,
+        "page_end": 12
+      },
+      "evidence_id": "P2",
+      "start_offset": 6,
+      "end_offset": 105,
+      "quote": "机场管理机构、航空运输企业和航空器维修单位应当依据《确认表》内容按照规定的时限要求分别向“中国民用航空安全信息系统”报送事件信息，包含现场照片、鉴定报告等资料，并由机场管理机构上传签字的《确认表》。"
+    },
+    {
+      "dataset_id": "articles-v1-2026-12-15",
+      "unit_id": "caac-mhgz-20160530_37623:F000:c679cd50801e:U00008",
+      "body_sha256": "7ec7e66f174a909a82303e64df41653ae8970cf9dd06fca15eded519de9cfa80",
+      "source_locator": {
+        "file_sha256": "c679cd50801e665ab7ae5db146df126e730b5366c5a59d07b137812cfb33a622",
+        "source_url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201605/t20160530_37623.html",
+        "path": "raw/caac-mhgz-20160530_37623/publication.html"
+      },
+      "evidence_id": "P3",
+      "start_offset": 28,
+      "end_offset": 62,
+      "quote": "通信导航监视运行保障单位应当在指定的职责范围内提供通信导航监视服务。"
+    },
+    {
+      "dataset_id": "articles-v1-2026-12-15",
+      "unit_id": "caac-mhgz-20160530_37623:F000:c679cd50801e:U00150",
+      "body_sha256": "23b6eced066602c3980e91b7986210333e1228724cbba4934baa0100ac5fd520",
+      "source_locator": {
+        "file_sha256": "c679cd50801e665ab7ae5db146df126e730b5366c5a59d07b137812cfb33a622",
+        "source_url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201605/t20160530_37623.html",
+        "path": "raw/caac-mhgz-20160530_37623/publication.html"
+      },
+      "evidence_id": "P4",
+      "start_offset": 0,
+      "end_offset": 102,
+      "quote": "第一百五十条　通信导航监视运行保障单位违反本规则第八条规定，超越指定的职责范围提供通信导航监视服务的，由地区管理局责令限期改正，给予警告；逾期未改正或者造成严重后果的，对单位处以1万元以上3万元以下罚款。"
+    }
+  ]
+}

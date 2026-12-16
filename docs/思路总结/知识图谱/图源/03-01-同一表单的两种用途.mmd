@@ -1,0 +1,9 @@
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"Microsoft YaHei, sans-serif","fontSize":"16px","lineColor":"#526d85","edgeLabelBackground":"#ffffff"},"flowchart":{"htmlLabels":true,"curve":"basis","nodeSpacing":28,"rankSpacing":76,"padding":13,"useMaxWidth":false}}}%%
+flowchart LR
+    R1["报送事件信息<br/>履行方式 · 分别"]:::req
+    R2["上传确认表<br/>履行方式 · 单独"]:::req
+    M["同一份表单<br/>《确认表》"]:::material
+    R1 -->|"用途 · 报送依据"| M
+    R2 -->|"用途 · 上传材料<br/>限定 · 须签字"| M
+    classDef req fill:#ddf5ee,stroke:#22836a,color:#075c4b,stroke-width:1.5px
+    classDef material fill:#e9f0ff,stroke:#537bb5,color:#143867,stroke-width:1.5px

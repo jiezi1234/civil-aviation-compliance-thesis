@@ -1,0 +1,18 @@
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"Microsoft YaHei, sans-serif","fontSize":"16px","lineColor":"#567489","edgeLabelBackground":"#ffffff"},"flowchart":{"htmlLabels":true,"curve":"basis","nodeSpacing":24,"rankSpacing":52,"padding":13,"useMaxWidth":false}}}%%
+flowchart LR
+    C["考核管理办法<br/>第十八条<br/>原件第 6 页"]:::src
+    R1["要求一<br/>整理归档"]:::req
+    R2["要求二<br/>保存归档材料"]:::req
+    A["主体<br/>地区管理局"]:::entity
+    M["材料<br/>人员清单<br/>申请书<br/>考核记录等"]:::entity
+    T1["办理期限<br/>技能考核结束后<br/>10 个工作日内"]:::attr
+    T2["保存期限<br/>5 年"]:::attr
+    C --> R1 & R2
+    R1 -.-> T1
+    R1 --> A & M
+    R2 --> A & M
+    R2 -.-> T2
+    classDef src fill:#e9f0ff,stroke:#537bb5,color:#143867,stroke-width:1.5px
+    classDef req fill:#ddf5ee,stroke:#22836a,color:#075c4b,stroke-width:1.5px
+    classDef entity fill:#f3f7fa,stroke:#8da5b8,color:#153950
+    classDef attr fill:#fff4df,stroke:#c88b30,color:#76470b,stroke-dasharray:5 3

@@ -1,0 +1,203 @@
+{
+  "version": "0.1",
+  "status": "proposed",
+  "node_types": {
+    "Document": "文件",
+    "DocumentVersion": "文件版本",
+    "ClauseVersion": "条款版本",
+    "Requirement": "监管要求",
+    "Actor": "主体",
+    "Condition": "适用条件",
+    "RegulatedObject": "监管对象",
+    "Activity": "业务活动",
+    "EventType": "事件类型",
+    "Material": "业务材料与凭证"
+  },
+  "relations": [
+    {
+      "group": "文件结构",
+      "code": "HAS_VERSION",
+      "name": "有版本",
+      "from": "Document",
+      "to": [
+        "DocumentVersion"
+      ],
+      "rule": "按公布、修订依据确认版本，同一文件的网页与 PDF 可对应同一版。",
+      "origin": "structural"
+    },
+    {
+      "group": "文件结构",
+      "code": "CONTAINS",
+      "name": "收录条款",
+      "from": "DocumentVersion",
+      "to": [
+        "ClauseVersion"
+      ],
+      "rule": "指向该版的具体条文，条号相同不能跨版本合并。",
+      "origin": "structural"
+    },
+    {
+      "group": "条文语义",
+      "code": "STATES",
+      "name": "规定要求",
+      "from": "ClauseVersion",
+      "to": [
+        "Requirement"
+      ],
+      "rule": "一项可单独判断的要求建一条边。纯定义条款可没有此边。",
+      "origin": "extracted"
+    },
+    {
+      "group": "条文语义",
+      "code": "DEFINES",
+      "name": "定义",
+      "from": "ClauseVersion",
+      "to": [
+        "Actor",
+        "RegulatedObject",
+        "Activity",
+        "EventType",
+        "Material"
+      ],
+      "rule": "保留术语、释义及定义适用范围。如本规定所称的不定期飞行。",
+      "origin": "extracted"
+    },
+    {
+      "group": "条文语义",
+      "code": "APPLIES_TO",
+      "name": "适用于",
+      "from": "ClauseVersion",
+      "to": [
+        "Actor",
+        "RegulatedObject",
+        "Activity",
+        "EventType"
+      ],
+      "rule": "只连原文明示的适用范围，标明范围覆盖本文件、本章还是本条。",
+      "origin": "extracted"
+    },
+    {
+      "group": "条文语义",
+      "code": "REFERS_TO",
+      "name": "明确引用",
+      "from": "ClauseVersion",
+      "to": [
+        "Document",
+        "DocumentVersion",
+        "ClauseVersion"
+      ],
+      "rule": "按可确定的最细层级连接。明确文件名但版本不明时只连文件。",
+      "origin": "extracted"
+    },
+    {
+      "group": "要求明细",
+      "code": "RESPONSIBLE",
+      "name": "由谁履行",
+      "from": "Requirement",
+      "to": [
+        "Actor"
+      ],
+      "rule": "保留主体原称，注明单独、分别、共同或择一。主体不明不猜补。",
+      "origin": "extracted"
+    },
+    {
+      "group": "要求明细",
+      "code": "NOTIFIES",
+      "name": "向谁报送",
+      "from": "Requirement",
+      "to": [
+        "Actor"
+      ],
+      "rule": "接收方按直报、主报或抄报区分，信息系统记录为渠道。",
+      "origin": "extracted"
+    },
+    {
+      "group": "要求明细",
+      "code": "REQUIRES_CONDITION",
+      "name": "在何条件下适用",
+      "from": "Requirement",
+      "to": [
+        "Condition"
+      ],
+      "rule": "记录前提或触发条件，保留并且、或者的组合。",
+      "origin": "extracted"
+    },
+    {
+      "group": "要求明细",
+      "code": "EXCEPT_WHEN",
+      "name": "在何条件下除外",
+      "from": "Requirement",
+      "to": [
+        "Condition"
+      ],
+      "rule": "明确例外只约束对应要求，不能扩展到整条或整份文件。",
+      "origin": "extracted"
+    },
+    {
+      "group": "要求明细",
+      "code": "REGULATES_OBJECT",
+      "name": "约束对象",
+      "from": "Requirement",
+      "to": [
+        "RegulatedObject"
+      ],
+      "rule": "连接约束所针对的设备、设施或其他对象，如座椅。",
+      "origin": "extracted"
+    },
+    {
+      "group": "要求明细",
+      "code": "CONCERNS_ACTIVITY",
+      "name": "涉及业务活动",
+      "from": "Requirement",
+      "to": [
+        "Activity"
+      ],
+      "rule": "连接可独立查询的活动，如技能考核。上传、归档等动作放在要求属性中。",
+      "origin": "extracted"
+    },
+    {
+      "group": "要求明细",
+      "code": "CONCERNS_EVENT",
+      "name": "涉及事件类型",
+      "from": "Requirement",
+      "to": [
+        "EventType"
+      ],
+      "rule": "指向所规范的事件类别。确认发生、达到报告标准等判断另记为条件。",
+      "origin": "extracted"
+    },
+    {
+      "group": "要求明细",
+      "code": "USES_MATERIAL",
+      "name": "涉及材料",
+      "from": "Requirement",
+      "to": [
+        "Material"
+      ],
+      "rule": "在边上区分依据、填写、提交、上传、颁发、保存等材料用途。",
+      "origin": "extracted"
+    },
+    {
+      "group": "跨条款检索",
+      "code": "REFINES_PROCEDURE",
+      "name": "查找细化流程",
+      "from": "ClauseVersion",
+      "to": [
+        "ClauseVersion"
+      ],
+      "rule": "从概括要求所在条款指向说明具体步骤或材料的条款。",
+      "origin": "curated"
+    },
+    {
+      "group": "跨条款检索",
+      "code": "SPECIFIES_DEADLINE",
+      "name": "查找具体时限",
+      "from": "ClauseVersion",
+      "to": [
+        "ClauseVersion"
+      ],
+      "rule": "从待核实期限的条款指向给出期限的条款，保留适用分支。",
+      "origin": "curated"
+    }
+  ]
+}
