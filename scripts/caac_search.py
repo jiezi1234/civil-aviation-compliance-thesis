@@ -15,8 +15,16 @@ def main():
     ap.add_argument('--limit',type=int,default=5)
     ap.add_argument('--full',action='store_true',help='输出完整单元')
     ap.add_argument('--ocr',action='store_true',help='单独检索未经人工校对的扫描识别页')
+    ap.add_argument('--articles',action='store_true',help='检索复核后的条文集 v1，默认仍检索原库')
     args=ap.parse_args()
-    db=sqlite3.connect((BASE/'corpus.sqlite3').as_uri()+'?mode=ro',uri=True)
+    database=BASE/'corpus.sqlite3'
+    if args.articles:
+        if args.ocr or args.kind not in (None,'article'):
+            ap.error('--articles 只包含条文，不能与 --ocr 或其他单元类型同时使用。')
+        database=BASE.parent/'articles-v1-2026-12-15'/'corpus.sqlite3'
+        if not database.is_file():
+            ap.error('未找到条文集 v1，请在项目中运行 scripts/caac_articles.py。')
+    db=sqlite3.connect(database.as_uri()+'?mode=ro',uri=True)
     db.row_factory=sqlite3.Row
     filters=[];values=[]
     if args.id:
