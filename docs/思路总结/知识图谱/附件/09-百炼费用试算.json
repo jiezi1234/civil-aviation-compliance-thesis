@@ -1,0 +1,271 @@
+{
+  "date": "2026-12-16",
+  "model": "qwen-plus",
+  "region": "北京",
+  "enable_thinking": false,
+  "prices_yuan_per_million": {
+    "input": "0.8",
+    "output": "2"
+  },
+  "price_source": "https://help.aliyun.com/zh/model-studio/qwen-plus",
+  "scope": "仅第一阶段可发单元。未扣缓存，无网络重试、补跑和跨条推理费用。每个步骤只取一次历史观测。",
+  "job_id_collisions": 34,
+  "plans": {
+    "development": {
+      "articles": 30,
+      "windows": 34,
+      "direct": 5,
+      "split": 29,
+      "hold": 0,
+      "partial_articles": 0,
+      "held_articles": 0,
+      "ready_windows": 34,
+      "fully_ready_articles": 30,
+      "normal_calls": 63,
+      "max_content_calls": 97
+    },
+    "corpus": {
+      "articles": 18222,
+      "windows": 18043,
+      "direct": 5247,
+      "split": 12107,
+      "hold": 689,
+      "partial_articles": 25,
+      "held_articles": 484,
+      "ready_windows": 17354,
+      "fully_ready_articles": 17738,
+      "normal_calls": 29461,
+      "max_content_calls": 46815
+    }
+  },
+  "observations": {
+    "direct": {
+      "source": "D32.json",
+      "sha256": "c0564f74bf95169b5746cead50e4e1782b8d12a8060077937324fdd355422260",
+      "seconds": 4.44,
+      "input": 578,
+      "output": 130,
+      "finish": "stop"
+    },
+    "split": {
+      "source": "D21-v0.2.json",
+      "sha256": "fdf09ee25b8d6f30c85c88d78b6c961bf08bba2cc112f88e601f0e5f8019a3f8",
+      "seconds": 5.94,
+      "input": 669,
+      "output": 219,
+      "finish": "stop"
+    },
+    "enrich": {
+      "source": "D21-v0.2.json",
+      "sha256": "fdf09ee25b8d6f30c85c88d78b6c961bf08bba2cc112f88e601f0e5f8019a3f8",
+      "seconds": 11.86,
+      "input": 1085,
+      "output": 526,
+      "finish": "stop"
+    },
+    "review": {
+      "source": "D21-v0.2.json",
+      "sha256": "fdf09ee25b8d6f30c85c88d78b6c961bf08bba2cc112f88e601f0e5f8019a3f8",
+      "seconds": 9.75,
+      "input": 1444,
+      "output": 429,
+      "finish": "stop"
+    }
+  },
+  "estimates": {
+    "development": {
+      "no_review": {
+        "review_pct": "0",
+        "usage_factor": "1",
+        "calls": 63,
+        "by_step": {
+          "direct": 5,
+          "split": 29,
+          "enrich": 29,
+          "review": 0
+        },
+        "tokens": {
+          "input": 53756,
+          "output": 22255
+        },
+        "estimated_yuan": "0.0875148",
+        "workers": 4,
+        "assumed_utilization": "0.8",
+        "hours_at_sample_latency": "0.047"
+      },
+      "example": {
+        "review_pct": "20",
+        "usage_factor": "1",
+        "calls": 70,
+        "by_step": {
+          "direct": 5,
+          "split": 29,
+          "enrich": 29,
+          "review": 7
+        },
+        "tokens": {
+          "input": 63864,
+          "output": 25258
+        },
+        "estimated_yuan": "0.1016072",
+        "workers": 4,
+        "assumed_utilization": "0.8",
+        "hours_at_sample_latency": "0.053"
+      },
+      "higher_usage": {
+        "review_pct": "40",
+        "usage_factor": "1.5",
+        "calls": 77,
+        "by_step": {
+          "direct": 5,
+          "split": 29,
+          "enrich": 29,
+          "review": 14
+        },
+        "tokens": {
+          "input": 110958,
+          "output": 42392
+        },
+        "estimated_yuan": "0.1735504",
+        "workers": 4,
+        "assumed_utilization": "0.8",
+        "hours_at_sample_latency": "0.059"
+      },
+      "review_all": {
+        "review_pct": "100",
+        "usage_factor": "1",
+        "calls": 97,
+        "by_step": {
+          "direct": 5,
+          "split": 29,
+          "enrich": 29,
+          "review": 34
+        },
+        "tokens": {
+          "input": 102852,
+          "output": 36841
+        },
+        "estimated_yuan": "0.1559636",
+        "workers": 4,
+        "assumed_utilization": "0.8",
+        "hours_at_sample_latency": "0.076"
+      },
+      "custom": {
+        "review_pct": "20",
+        "usage_factor": "1",
+        "calls": 70,
+        "by_step": {
+          "direct": 5,
+          "split": 29,
+          "enrich": 29,
+          "review": 7
+        },
+        "tokens": {
+          "input": 63864,
+          "output": 25258
+        },
+        "estimated_yuan": "0.1016072",
+        "workers": 8,
+        "assumed_utilization": "0.8",
+        "hours_at_sample_latency": "0.026"
+      }
+    },
+    "corpus": {
+      "no_review": {
+        "review_pct": "0",
+        "usage_factor": "1",
+        "calls": 29461,
+        "by_step": {
+          "direct": 5247,
+          "split": 12107,
+          "enrich": 12107,
+          "review": 0
+        },
+        "tokens": {
+          "input": 24268444,
+          "output": 9701825
+        },
+        "estimated_yuan": "38.8184052",
+        "workers": 4,
+        "assumed_utilization": "0.8",
+        "hours_at_sample_latency": "20.729"
+      },
+      "example": {
+        "review_pct": "20",
+        "usage_factor": "1",
+        "calls": 32932,
+        "by_step": {
+          "direct": 5247,
+          "split": 12107,
+          "enrich": 12107,
+          "review": 3471
+        },
+        "tokens": {
+          "input": 29280568,
+          "output": 11190884
+        },
+        "estimated_yuan": "45.8062224",
+        "workers": 4,
+        "assumed_utilization": "0.8",
+        "hours_at_sample_latency": "23.667"
+      },
+      "higher_usage": {
+        "review_pct": "40",
+        "usage_factor": "1.5",
+        "calls": 36403,
+        "by_step": {
+          "direct": 5247,
+          "split": 12107,
+          "enrich": 12107,
+          "review": 6942
+        },
+        "tokens": {
+          "input": 51439038,
+          "output": 19019915
+        },
+        "estimated_yuan": "79.1910604",
+        "workers": 4,
+        "assumed_utilization": "0.8",
+        "hours_at_sample_latency": "26.605"
+      },
+      "review_all": {
+        "review_pct": "100",
+        "usage_factor": "1",
+        "calls": 46815,
+        "by_step": {
+          "direct": 5247,
+          "split": 12107,
+          "enrich": 12107,
+          "review": 17354
+        },
+        "tokens": {
+          "input": 49327620,
+          "output": 17146691
+        },
+        "estimated_yuan": "73.755478",
+        "workers": 4,
+        "assumed_utilization": "0.8",
+        "hours_at_sample_latency": "35.417"
+      },
+      "custom": {
+        "review_pct": "20",
+        "usage_factor": "1",
+        "calls": 32932,
+        "by_step": {
+          "direct": 5247,
+          "split": 12107,
+          "enrich": 12107,
+          "review": 3471
+        },
+        "tokens": {
+          "input": 29280568,
+          "output": 11190884
+        },
+        "estimated_yuan": "45.8062224",
+        "workers": 8,
+        "assumed_utilization": "0.8",
+        "hours_at_sample_latency": "11.833"
+      }
+    }
+  }
+}

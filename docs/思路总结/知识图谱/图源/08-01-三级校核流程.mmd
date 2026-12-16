@@ -1,0 +1,22 @@
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"Microsoft YaHei, sans-serif","fontSize":"16px","lineColor":"#546E87","edgeLabelBackground":"#ffffff"},"flowchart":{"htmlLabels":true,"curve":"linear","nodeSpacing":34,"rankSpacing":43,"padding":13,"useMaxWidth":false}}}%%
+flowchart TB
+    A["一级 · 程序校验<br/>核对证据和关系"]:::auto
+    H["暂停转换<br/>核查输入和原件"]:::hold
+    B["二级 · 模型复核<br/>每个任务限一次"]:::auto
+    R["程序重新校验<br/>比对修订内容"]:::auto
+    C["候选抽检池<br/>保留待核状态"]:::neutral
+    D["三级 · 人工校核<br/>逐项核对原文"]:::human
+    E["保存校核结论<br/>记录理由与依据"]:::human
+    A -->|来源或证据不符| H
+    A -->|本条可核且未复核| B
+    A -->|未发现疑点| C
+    B --> R
+    R -->|通过检查| C
+    R -->|仍有语义疑点| D
+    A -->|涉及跨条判断<br/>或复核后仍存疑| D
+    C -->|按风险和类别抽样| D
+    D --> E
+    classDef auto fill:#EAF3FF,stroke:#4476AE,color:#143A65,stroke-width:1.5px
+    classDef hold fill:#FFF0ED,stroke:#CA7060,color:#853A30
+    classDef neutral fill:#F2F6FA,stroke:#8EA8BA,color:#163B52
+    classDef human fill:#E0F5EE,stroke:#22836A,color:#075C4B,stroke-width:1.5px

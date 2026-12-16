@@ -1,0 +1,122 @@
+{
+  "$defs": {
+    "Fact": {
+      "additionalProperties": false,
+      "properties": {
+        "actors": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Actors",
+          "type": "array"
+        },
+        "conditions": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Conditions",
+          "type": "array"
+        },
+        "exceptions": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Exceptions",
+          "type": "array"
+        },
+        "focus": {
+          "minLength": 1,
+          "title": "Focus",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "要求",
+            "后果",
+            "定义",
+            "范围",
+            "引用",
+            "版本",
+            "其他"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "materials": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Materials",
+          "type": "array"
+        },
+        "qualifiers": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Qualifiers",
+          "type": "array"
+        },
+        "quote": {
+          "minLength": 1,
+          "title": "Quote",
+          "type": "string"
+        },
+        "recipients": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Recipients",
+          "type": "array"
+        },
+        "target": {
+          "title": "Target",
+          "type": "string"
+        },
+        "times": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Times",
+          "type": "array"
+        },
+        "uncertain": {
+          "title": "Uncertain",
+          "type": "string"
+        }
+      },
+      "required": [
+        "target",
+        "kind",
+        "focus",
+        "quote",
+        "actors",
+        "recipients",
+        "materials",
+        "conditions",
+        "exceptions",
+        "times",
+        "qualifiers",
+        "uncertain"
+      ],
+      "title": "Fact",
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "仅描述模型的最终业务事实输出。正式 ID、偏移和证据由程序产生。",
+  "properties": {
+    "facts": {
+      "items": {
+        "$ref": "#/$defs/Fact"
+      },
+      "title": "Facts",
+      "type": "array"
+    }
+  },
+  "required": [
+    "facts"
+  ],
+  "title": "Facts",
+  "type": "object"
+}

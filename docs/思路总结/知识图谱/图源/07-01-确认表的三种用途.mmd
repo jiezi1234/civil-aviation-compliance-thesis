@@ -1,0 +1,23 @@
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"Microsoft YaHei, sans-serif","fontSize":"16px","lineColor":"#476984","edgeLabelBackground":"#fff"},"flowchart":{"htmlLabels":true,"curve":"basis","nodeSpacing":25,"rankSpacing":55,"padding":12,"useMaxWidth":false}}}%%
+flowchart LR
+    C["第二十八条<br/>原件第 12 页"]:::source
+    A["报送"]:::req
+    B["上传"]:::req
+    D["填写"]:::req
+    E["说明"]:::req
+    M["《确认表》"]:::mat
+    X["未上传《确认表》"]:::cond
+    Y["《确认表》<br/>填写不完整"]:::cond
+    C -->|规定| A
+    C -->|规定| B
+    C -->|规定| D
+    C -->|规定| E
+    A -->|依据| M
+    B -->|上传 · 签字| M
+    D -->|填写 · 逐项完整| M
+    E -->|任一条件| X
+    E -->|任一条件| Y
+    classDef req fill:#ddf5ee,stroke:#22836a,color:#075c4b,stroke-width:1.5px
+    classDef source fill:#e9f0ff,stroke:#537bb5,color:#143867,stroke-width:1.5px
+    classDef mat fill:#fff4df,stroke:#c88b30,color:#76470b
+    classDef cond fill:#f3f7fa,stroke:#8da5b8,color:#153950

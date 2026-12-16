@@ -1,0 +1,22 @@
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"Microsoft YaHei, sans-serif","fontSize":"16px","lineColor":"#486780","edgeLabelBackground":"#fff"},"flowchart":{"htmlLabels":true,"curve":"basis","nodeSpacing":26,"rankSpacing":48,"padding":10,"useMaxWidth":false}}}%%
+flowchart TB
+    A["读取当前步骤<br/>核对输入与版本"]:::main
+    B["复用已保存响应<br/>跳过模型调用"]:::done
+    C["核对限流与预算<br/>登记并预留费用"]:::main
+    D["请求百炼模型"]:::main
+    E["保存响应和用量<br/>结算预留费用"]:::done
+    F["校验抽取结果<br/>继续或转待核"]:::done
+    G["暂不释放预算<br/>核实后再决定"]:::check
+    H["暂停发出新请求<br/>保留进度"]:::check
+    A -->|有匹配响应| B
+    A -->|未发送| C
+    A -->|已发送但结果未知| G
+    B --> F
+    C -->|通过检查| D
+    C -->|预算不足| H
+    D -->|成功| E
+    D -->|响应丢失| G
+    E --> F
+    classDef main fill:#eaf2ff,stroke:#4877aa,color:#16365b,stroke-width:1.5px
+    classDef done fill:#def5eb,stroke:#27866a,color:#075c4b,stroke-width:1.5px
+    classDef check fill:#fff3de,stroke:#be8a32,color:#74460f,stroke-width:1.5px
