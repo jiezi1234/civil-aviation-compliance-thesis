@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="694" viewBox="0 0 1150 694">
+<title>方案 A 的参考关系覆盖与漏项定位</title>
+<rect width="1150" height="694" fill="white"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="42" y="50" font-size="30" font-weight="700" fill="#142F45" text-anchor="start">方案 A 的正确关系保留了多少</text>
+<text x="43" y="85" font-size="18" font-weight="400" fill="#465F73" text-anchor="start">第四轮 24 条样本　/　按同一组 228 条参考关系核对，横条表示召回率</text>
+<text x="44" y="142" font-size="19" font-weight="600" fill="#142F45" text-anchor="start">参考预标注</text>
+<rect x="262" y="125" width="570.00" height="21" rx="3" fill="#E3EAF0"/>
+<rect x="262" y="125" width="570.00" height="21" rx="3" fill="#465F73"/>
+<text x="888" y="143" font-size="21" font-weight="700" fill="#142F45" text-anchor="end">228</text>
+<text x="985" y="143" font-size="18" font-weight="600" fill="#142F45" text-anchor="end">100.0%</text>
+<text x="1102" y="142" font-size="16" font-weight="500" fill="#465F73" text-anchor="end">完整分母</text>
+<text x="44" y="197" font-size="19" font-weight="600" fill="#142F45" text-anchor="start">全候选命中</text>
+<rect x="262" y="180" width="570.00" height="21" rx="3" fill="#E3EAF0"/>
+<rect x="262" y="180" width="270.00" height="21" rx="3" fill="#2F5A82"/>
+<text x="888" y="198" font-size="21" font-weight="700" fill="#142F45" text-anchor="end">108</text>
+<text x="985" y="198" font-size="18" font-weight="600" fill="#142F45" text-anchor="end">47.4%</text>
+<text x="1102" y="197" font-size="16" font-weight="500" fill="#AA501C" text-anchor="end">缺少 120 条</text>
+<text x="44" y="252" font-size="19" font-weight="600" fill="#142F45" text-anchor="start">入选动作的字段命中</text>
+<rect x="262" y="235" width="570.00" height="21" rx="3" fill="#E3EAF0"/>
+<rect x="262" y="235" width="195.00" height="21" rx="3" fill="#277887"/>
+<text x="888" y="253" font-size="21" font-weight="700" fill="#142F45" text-anchor="end">78</text>
+<text x="985" y="253" font-size="18" font-weight="600" fill="#142F45" text-anchor="end">34.2%</text>
+<text x="1102" y="252" font-size="16" font-weight="500" fill="#AA501C" text-anchor="end">再少 30 条</text>
+<text x="44" y="307" font-size="19" font-weight="600" fill="#142F45" text-anchor="start">图中可查命中</text>
+<rect x="262" y="290" width="570.00" height="21" rx="3" fill="#E3EAF0"/>
+<rect x="262" y="290" width="192.50" height="21" rx="3" fill="#007A6A"/>
+<text x="888" y="308" font-size="21" font-weight="700" fill="#142F45" text-anchor="end">77</text>
+<text x="985" y="308" font-size="18" font-weight="600" fill="#142F45" text-anchor="end">33.8%</text>
+<text x="1102" y="307" font-size="16" font-weight="500" fill="#AA501C" text-anchor="end">再少 1 条</text>
+<rect x="40" y="345" width="1065.00" height="1" rx="0" fill="#E3EAF0"/>
+<text x="42" y="390" font-size="23" font-weight="700" fill="#142F45" text-anchor="start">全候选漏掉的 120 条，分别卡在哪一步</text>
+<text x="44" y="434" font-size="17" font-weight="400" fill="#142F45" text-anchor="start">最终动作未对齐</text>
+<rect x="385" y="420" width="560.00" height="16" rx="3" fill="#F3EDE8"/>
+<rect x="385" y="420" width="462.00" height="16" rx="3" fill="#AA501C"/>
+<text x="1000" y="435" font-size="20" font-weight="700" fill="#142F45" text-anchor="end">33</text>
+<text x="1103" y="435" font-size="17" font-weight="500" fill="#465F73" text-anchor="end">27.5%</text>
+<text x="44" y="476" font-size="17" font-weight="400" fill="#142F45" text-anchor="start">动作后来才改对或未送入角色轮</text>
+<rect x="385" y="462" width="560.00" height="16" rx="3" fill="#F3EDE8"/>
+<rect x="385" y="462" width="238.00" height="16" rx="3" fill="#AA501C"/>
+<text x="1000" y="477" font-size="20" font-weight="700" fill="#142F45" text-anchor="end">17</text>
+<text x="1103" y="477" font-size="17" font-weight="500" fill="#465F73" text-anchor="end">14.2%</text>
+<text x="44" y="518" font-size="17" font-weight="400" fill="#142F45" text-anchor="start">角色模型没选到，且原文词项未列出</text>
+<rect x="385" y="504" width="560.00" height="16" rx="3" fill="#F3EDE8"/>
+<rect x="385" y="504" width="518.00" height="16" rx="3" fill="#AA501C"/>
+<text x="1000" y="519" font-size="20" font-weight="700" fill="#142F45" text-anchor="end">37</text>
+<text x="1103" y="519" font-size="17" font-weight="500" fill="#465F73" text-anchor="end">30.8%</text>
+<text x="44" y="560" font-size="17" font-weight="400" fill="#142F45" text-anchor="start">动作和词项都有，未选对关联</text>
+<rect x="385" y="546" width="560.00" height="16" rx="3" fill="#F3EDE8"/>
+<rect x="385" y="546" width="224.00" height="16" rx="3" fill="#AA501C"/>
+<text x="1000" y="561" font-size="20" font-weight="700" fill="#142F45" text-anchor="end">16</text>
+<text x="1103" y="561" font-size="17" font-weight="500" fill="#465F73" text-anchor="end">13.3%</text>
+<text x="44" y="602" font-size="17" font-weight="400" fill="#142F45" text-anchor="start">已选对，后处理改变或暂缓</text>
+<rect x="385" y="588" width="560.00" height="16" rx="3" fill="#F3EDE8"/>
+<rect x="385" y="588" width="238.00" height="16" rx="3" fill="#AA501C"/>
+<text x="1000" y="603" font-size="20" font-weight="700" fill="#142F45" text-anchor="end">17</text>
+<text x="1103" y="603" font-size="17" font-weight="500" fill="#465F73" text-anchor="end">14.2%</text>
+<text x="42" y="661" font-size="16" font-weight="400" fill="#465F73" text-anchor="start">下方各项按处理记录互斥计数，最长刻度为 40 条。原文边界差异也会导致严格匹配失败。</text>
+</g></svg>

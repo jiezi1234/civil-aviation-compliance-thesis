@@ -1,0 +1,14 @@
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"Microsoft YaHei, sans-serif","fontSize":"16px","lineColor":"#648097","primaryTextColor":"#153650","edgeLabelBackground":"#ffffff"},"flowchart":{"htmlLabels":true,"curve":"basis","nodeSpacing":18,"rankSpacing":38,"padding":16,"useMaxWidth":false,"wrappingWidth":290}}}%%
+flowchart LR
+ A["额外命中 21 条角色关系<br/>恢复原有 17 条，另增 4 条"] --> B["所属动作已通过原证据校核<br/>8 条关系进入候选图"]
+ A --> C["所属动作仍需复核<br/>13 条关系只保留在明细"]
+ B --> D["候选图仍为 45 个动作<br/>关系命中 72 → 80<br/>误报保持 24 条"]
+ C --> E["保留原暂缓原因<br/>不连带放行同一动作的其他字段"]
+ classDef source fill:#163e58,stroke:#163e58,color:#ffffff,stroke-width:2px
+ classDef pending fill:#fff3df,stroke:#bc8337,color:#734713,stroke-width:1.5px
+ classDef passed fill:#dff4ee,stroke:#358577,color:#124f44,stroke-width:1.5px
+ classDef detail fill:#f1f6fa,stroke:#7695ac,color:#183f5a,stroke-width:1px
+ class A source
+ class B passed
+ class C pending
+ class D,E detail

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="716" viewBox="0 0 1120 716">
+<rect width="1120" height="716" fill="#ffffff"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#163850">
+<text x="40" y="52" font-size="27" font-weight="700" fill="#163850" text-anchor="start">第三轮独立验证    |    各阶段严格匹配 F1</text>
+<text x="40" y="86" font-size="17" font-weight="400" fill="#536b7b" text-anchor="start">24 份新文件    ·    79 个参考动作    ·    197 条参考角色关系</text>
+<rect x="660" y="40" width="17" height="17" fill="#284e79" rx="3"/>
+<text x="686" y="55" font-size="16" font-weight="600" fill="#163850" text-anchor="start">动作</text>
+<rect x="795" y="40" width="17" height="17" fill="#138578" rx="3"/>
+<text x="821" y="55" font-size="16" font-weight="600" fill="#163850" text-anchor="start">角色关系</text>
+<rect x="930" y="40" width="17" height="17" fill="#c27131" rx="3"/>
+<text x="956" y="55" font-size="16" font-weight="600" fill="#163850" text-anchor="start">完整事件</text>
+<line x1="90" y1="560" x2="1080" y2="560" stroke="#d5e1e9" stroke-width="1"/>
+<text x="76" y="565" font-size="15" font-weight="400" fill="#576e7d" text-anchor="end">0%</text>
+<line x1="90" y1="476" x2="1080" y2="476" stroke="#d5e1e9" stroke-width="1"/>
+<text x="76" y="481" font-size="15" font-weight="400" fill="#576e7d" text-anchor="end">20%</text>
+<line x1="90" y1="392" x2="1080" y2="392" stroke="#d5e1e9" stroke-width="1"/>
+<text x="76" y="397" font-size="15" font-weight="400" fill="#576e7d" text-anchor="end">40%</text>
+<line x1="90" y1="308" x2="1080" y2="308" stroke="#d5e1e9" stroke-width="1"/>
+<text x="76" y="313" font-size="15" font-weight="400" fill="#576e7d" text-anchor="end">60%</text>
+<line x1="90" y1="224" x2="1080" y2="224" stroke="#d5e1e9" stroke-width="1"/>
+<text x="76" y="229" font-size="15" font-weight="400" fill="#576e7d" text-anchor="end">80%</text>
+<line x1="90" y1="140" x2="1080" y2="140" stroke="#d5e1e9" stroke-width="1"/>
+<text x="76" y="145" font-size="15" font-weight="400" fill="#576e7d" text-anchor="end">100%</text>
+<rect x="110" y="280.000" width="32" height="280.000" fill="#284e79" rx="3"/>
+<text x="126" y="270.0" font-size="15" font-weight="600" fill="#284e79" text-anchor="middle">66.7</text>
+<rect x="156" y="441.020" width="32" height="118.980" fill="#138578" rx="3"/>
+<text x="172" y="431.02" font-size="15" font-weight="600" fill="#138578" text-anchor="middle">28.3</text>
+<rect x="202" y="506.154" width="32" height="53.846" fill="#c27131" rx="3"/>
+<text x="218" y="496.154" font-size="15" font-weight="600" fill="#c27131" text-anchor="middle">12.8</text>
+<text x="172" y="593" font-size="18" font-weight="600" fill="#163850" text-anchor="middle">初始动作</text>
+<rect x="275" y="280.000" width="32" height="280.000" fill="#284e79" rx="3"/>
+<text x="291" y="270.0" font-size="15" font-weight="600" fill="#284e79" text-anchor="middle">66.7</text>
+<rect x="321" y="421.284" width="32" height="138.715" fill="#138578" rx="3"/>
+<text x="337" y="411.284" font-size="15" font-weight="600" fill="#138578" text-anchor="middle">33.0</text>
+<rect x="367" y="495.385" width="32" height="64.615" fill="#c27131" rx="3"/>
+<text x="383" y="485.385" font-size="15" font-weight="600" fill="#c27131" text-anchor="middle">15.4</text>
+<text x="337" y="593" font-size="18" font-weight="600" fill="#163850" text-anchor="middle">旧版角色</text>
+<rect x="440" y="280.000" width="32" height="280.000" fill="#284e79" rx="3"/>
+<text x="456" y="270.0" font-size="15" font-weight="600" fill="#284e79" text-anchor="middle">66.7</text>
+<rect x="486" y="419.574" width="32" height="140.426" fill="#138578" rx="3"/>
+<text x="502" y="409.574" font-size="15" font-weight="600" fill="#138578" text-anchor="middle">33.4</text>
+<rect x="532" y="495.385" width="32" height="64.615" fill="#c27131" rx="3"/>
+<text x="548" y="485.385" font-size="15" font-weight="600" fill="#c27131" text-anchor="middle">15.4</text>
+<text x="502" y="593" font-size="18" font-weight="600" fill="#163850" text-anchor="middle">角色复核</text>
+<rect x="605" y="280.000" width="32" height="280.000" fill="#284e79" rx="3"/>
+<text x="621" y="270.0" font-size="15" font-weight="600" fill="#284e79" text-anchor="middle">66.7</text>
+<rect x="651" y="419.574" width="32" height="140.426" fill="#138578" rx="3"/>
+<text x="667" y="409.574" font-size="15" font-weight="600" fill="#138578" text-anchor="middle">33.4</text>
+<rect x="697" y="495.385" width="32" height="64.615" fill="#c27131" rx="3"/>
+<text x="713" y="485.385" font-size="15" font-weight="600" fill="#c27131" text-anchor="middle">15.4</text>
+<text x="667" y="593" font-size="18" font-weight="600" fill="#163850" text-anchor="middle">事件规范化</text>
+<rect x="770" y="280.000" width="32" height="280.000" fill="#284e79" rx="3"/>
+<text x="786" y="270.0" font-size="15" font-weight="600" fill="#284e79" text-anchor="middle">66.7</text>
+<rect x="816" y="401.081" width="32" height="158.919" fill="#138578" rx="3"/>
+<text x="832" y="391.081" font-size="15" font-weight="600" fill="#138578" text-anchor="middle">37.8</text>
+<rect x="862" y="484.615" width="32" height="75.385" fill="#c27131" rx="3"/>
+<text x="878" y="474.615" font-size="15" font-weight="600" fill="#c27131" text-anchor="middle">17.9</text>
+<text x="832" y="593" font-size="18" font-weight="600" fill="#163850" text-anchor="middle">作用范围</text>
+<rect x="935" y="346.557" width="32" height="213.443" fill="#284e79" rx="3"/>
+<text x="951" y="336.557" font-size="15" font-weight="600" fill="#284e79" text-anchor="middle">50.8</text>
+<rect x="981" y="441.778" width="32" height="118.222" fill="#138578" rx="3"/>
+<text x="997" y="431.778" font-size="15" font-weight="600" fill="#138578" text-anchor="middle">28.1</text>
+<rect x="1027" y="504.918" width="32" height="55.082" fill="#c27131" rx="3"/>
+<text x="1043" y="494.918" font-size="15" font-weight="600" fill="#c27131" text-anchor="middle">13.1</text>
+<text x="997" y="593" font-size="18" font-weight="600" fill="#163850" text-anchor="middle">入图动作</text>
+<line x1="915" y1="112" x2="915" y2="615" stroke="#889ba8" stroke-dasharray="6 5"/>
+<text x="40" y="651" font-size="17" font-weight="400" fill="#163850" text-anchor="start">前五列包含暂缓项。虚线右侧仅保留获准进入候选图的动作，仍以全部参考项为分母。</text>
+<text x="40" y="683" font-size="15" font-weight="400" fill="#536b7b" text-anchor="start">数据来源    第三轮冻结参考预标注与离线回放    ·    数值单位为百分比，保留一位小数。</text>
+</g></svg>

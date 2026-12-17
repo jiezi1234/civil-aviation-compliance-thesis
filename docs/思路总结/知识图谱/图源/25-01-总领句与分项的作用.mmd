@@ -1,0 +1,18 @@
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"Microsoft YaHei, sans-serif","fontSize":"16px","lineColor":"#648097","primaryTextColor":"#153650","edgeLabelBackground":"#ffffff"},"flowchart":{"htmlLabels":true,"curve":"basis","nodeSpacing":18,"rankSpacing":38,"padding":16,"useMaxWidth":false,"wrappingWidth":290}}}%%
+flowchart LR
+ S["有编号的条文<br/>先判断总领句和分项的关系"]
+ S --> A["触发条件<br/>满足下列条件，或有下列情形之一"]
+ S --> B["职责与措施<br/>可以采取下列措施"]
+ S --> C["文件内容<br/>至少包括以下内容"]
+ A --> A1["N03 · 同时满足六项<br/>从轻、减轻或免于处罚<br/>末项“提交报告”留在条件内"]
+ A --> A2["N10 · 两项至少满足一项<br/>警告和罚款共享条件<br/>仅罚款另需“情节严重”"]
+ B --> B1["N19 · 分项可含主动作<br/>进入、检查等各自定位<br/>缺少可靠位置的候选暂缓"]
+ C --> C1["N20 · 保留“制定”和“包括”<br/>申请程序、培训内容等<br/>不单独生成履职动作"]
+ classDef source fill:#163e58,stroke:#163e58,color:#ffffff,stroke-width:2px
+ classDef cond fill:#f1f6fa,stroke:#7695ac,color:#183f5a,stroke-width:1px
+ classDef fine fill:#fff3df,stroke:#bc8337,color:#734713,stroke-width:1.5px
+ classDef order fill:#dff4ee,stroke:#358577,color:#124f44,stroke-width:1.5px
+ class S source
+ class A,B,C cond
+ class A1,A2,C1 order
+ class B1 fine

@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="694" viewBox="0 0 1150 694">
+<title>第四轮独立样本的严格微平均 F1</title>
+<rect width="1150" height="694" fill="white"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#153551">
+<text x="38" y="53" fill="#153551" text-anchor="start" font-size="27" font-weight="700">第四轮独立验证    /    不同处理阶段的严格匹配 F1</text>
+<text x="40" y="88" fill="#506b80" text-anchor="start" font-size="17" font-weight="400">24 份新文件    ·    87 个参考动作    ·    228 条参考角色关系</text>
+<text x="40" y="143" fill="#153551" text-anchor="start" font-size="18" font-weight="600">评估范围</text>
+<text x="242" y="143" fill="#355b85" text-anchor="start" font-size="18" font-weight="700">动作  F1</text>
+<text x="544" y="143" fill="#07816d" text-anchor="start" font-size="18" font-weight="700">角色关系  F1</text>
+<text x="846" y="143" fill="#ae6026" text-anchor="start" font-size="18" font-weight="700">完整事件  F1</text>
+<line x1="30" x2="1120" y1="157" y2="157" stroke="#c9d9df"/>
+<text x="41" y="192" fill="#153551" text-anchor="start" font-size="17" font-weight="400">初始动作</text>
+<rect x="242" y="177" width="182" height="16" rx="3" fill="#e2eaf0"/>
+<rect x="242" y="177" width="144.723" height="16" rx="3" fill="#355b85"/>
+<text x="501" y="192" fill="#355b85" text-anchor="end" font-size="17" font-weight="600">79.52%</text>
+<rect x="544" y="177" width="182" height="16" rx="3" fill="#e2eaf0"/>
+<rect x="544" y="177" width="81.085" height="16" rx="3" fill="#07816d"/>
+<text x="803" y="192" fill="#07816d" text-anchor="end" font-size="17" font-weight="600">44.55%</text>
+<rect x="846" y="177" width="182" height="16" rx="3" fill="#e2eaf0"/>
+<rect x="846" y="177" width="50.434" height="16" rx="3" fill="#ae6026"/>
+<text x="1105" y="192" fill="#ae6026" text-anchor="end" font-size="17" font-weight="600">27.71%</text>
+<text x="41" y="245" fill="#153551" text-anchor="start" font-size="17" font-weight="400">结构处理 v10</text>
+<rect x="242" y="230" width="182" height="16" rx="3" fill="#e2eaf0"/>
+<rect x="242" y="230" width="152.575" height="16" rx="3" fill="#355b85"/>
+<text x="501" y="245" fill="#355b85" text-anchor="end" font-size="17" font-weight="600">83.83%</text>
+<rect x="544" y="230" width="182" height="16" rx="3" fill="#e2eaf0"/>
+<rect x="544" y="230" width="97.614" height="16" rx="3" fill="#07816d"/>
+<text x="803" y="245" fill="#07816d" text-anchor="end" font-size="17" font-weight="600">53.63%</text>
+<rect x="846" y="230" width="182" height="16" rx="3" fill="#e2eaf0"/>
+<rect x="846" y="230" width="56.671" height="16" rx="3" fill="#ae6026"/>
+<text x="1105" y="245" fill="#ae6026" text-anchor="end" font-size="17" font-weight="600">31.14%</text>
+<line x1="30" x2="1120" y1="274" y2="274" stroke="#c9d9df"/>
+<text x="41" y="309" fill="#153551" text-anchor="start" font-size="17" font-weight="400">全候选 v11</text>
+<rect x="242" y="294" width="182" height="16" rx="3" fill="#e2eaf0"/>
+<rect x="242" y="294" width="152.575" height="16" rx="3" fill="#355b85"/>
+<text x="501" y="309" fill="#355b85" text-anchor="end" font-size="17" font-weight="600">83.83%</text>
+<rect x="544" y="294" width="182" height="16" rx="3" fill="#e2eaf0"/>
+<rect x="544" y="294" width="97.614" height="16" rx="3" fill="#07816d"/>
+<text x="803" y="309" fill="#07816d" text-anchor="end" font-size="17" font-weight="600">53.63%</text>
+<rect x="846" y="294" width="182" height="16" rx="3" fill="#e2eaf0"/>
+<rect x="846" y="294" width="56.671" height="16" rx="3" fill="#ae6026"/>
+<text x="1105" y="309" fill="#ae6026" text-anchor="end" font-size="17" font-weight="600">31.14%</text>
+<rect x="28" y="333" width="1094" height="46" fill="#eff7f6" rx="5"/>
+<text x="41" y="362" fill="#153551" text-anchor="start" font-size="17" font-weight="600">全候选 v12</text>
+<rect x="242" y="347" width="182" height="16" rx="3" fill="#e2eaf0"/>
+<rect x="242" y="347" width="152.575" height="16" rx="3" fill="#355b85"/>
+<text x="501" y="362" fill="#355b85" text-anchor="end" font-size="17" font-weight="600">83.83%</text>
+<rect x="544" y="347" width="182" height="16" rx="3" fill="#e2eaf0"/>
+<rect x="544" y="347" width="98.526" height="16" rx="3" fill="#07816d"/>
+<text x="803" y="362" fill="#07816d" text-anchor="end" font-size="17" font-weight="600">54.14%</text>
+<rect x="846" y="347" width="182" height="16" rx="3" fill="#e2eaf0"/>
+<rect x="846" y="347" width="56.671" height="16" rx="3" fill="#ae6026"/>
+<text x="1105" y="362" fill="#ae6026" text-anchor="end" font-size="17" font-weight="600">31.14%</text>
+<line x1="30" x2="1120" y1="391" y2="391" stroke="#c9d9df"/>
+<text x="41" y="426" fill="#153551" text-anchor="start" font-size="17" font-weight="400">已定位 v11</text>
+<rect x="242" y="411" width="182" height="16" rx="3" fill="#e2eaf0"/>
+<rect x="242" y="411" width="151.094" height="16" rx="3" fill="#355b85"/>
+<text x="501" y="426" fill="#355b85" text-anchor="end" font-size="17" font-weight="600">83.02%</text>
+<rect x="544" y="411" width="182" height="16" rx="3" fill="#e2eaf0"/>
+<rect x="544" y="411" width="100.844" height="16" rx="3" fill="#07816d"/>
+<text x="803" y="426" fill="#07816d" text-anchor="end" font-size="17" font-weight="600">55.41%</text>
+<rect x="846" y="411" width="182" height="16" rx="3" fill="#e2eaf0"/>
+<rect x="846" y="411" width="59.522" height="16" rx="3" fill="#ae6026"/>
+<text x="1105" y="426" fill="#ae6026" text-anchor="end" font-size="17" font-weight="600">32.70%</text>
+<rect x="28" y="450" width="1094" height="46" fill="#eff7f6" rx="5"/>
+<text x="41" y="479" fill="#153551" text-anchor="start" font-size="17" font-weight="600">已定位 v12</text>
+<rect x="242" y="464" width="182" height="16" rx="3" fill="#e2eaf0"/>
+<rect x="242" y="464" width="151.094" height="16" rx="3" fill="#355b85"/>
+<text x="501" y="479" fill="#355b85" text-anchor="end" font-size="17" font-weight="600">83.02%</text>
+<rect x="544" y="464" width="182" height="16" rx="3" fill="#e2eaf0"/>
+<rect x="544" y="464" width="101.805" height="16" rx="3" fill="#07816d"/>
+<text x="803" y="479" fill="#07816d" text-anchor="end" font-size="17" font-weight="600">55.94%</text>
+<rect x="846" y="464" width="182" height="16" rx="3" fill="#e2eaf0"/>
+<rect x="846" y="464" width="59.522" height="16" rx="3" fill="#ae6026"/>
+<text x="1105" y="479" fill="#ae6026" text-anchor="end" font-size="17" font-weight="600">32.70%</text>
+<line x1="30" x2="1120" y1="508" y2="508" stroke="#c9d9df"/>
+<text x="41" y="543" fill="#153551" text-anchor="start" font-size="17" font-weight="400">候选图 v11</text>
+<rect x="242" y="528" width="182" height="16" rx="3" fill="#e2eaf0"/>
+<rect x="242" y="528" width="121.333" height="16" rx="3" fill="#355b85"/>
+<text x="501" y="543" fill="#355b85" text-anchor="end" font-size="17" font-weight="600">66.67%</text>
+<rect x="544" y="528" width="182" height="16" rx="3" fill="#e2eaf0"/>
+<rect x="544" y="528" width="84.933" height="16" rx="3" fill="#07816d"/>
+<text x="803" y="543" fill="#07816d" text-anchor="end" font-size="17" font-weight="600">46.67%</text>
+<rect x="846" y="528" width="182" height="16" rx="3" fill="#e2eaf0"/>
+<rect x="846" y="528" width="53.926" height="16" rx="3" fill="#ae6026"/>
+<text x="1105" y="543" fill="#ae6026" text-anchor="end" font-size="17" font-weight="600">29.63%</text>
+<rect x="28" y="567" width="1094" height="46" fill="#eff7f6" rx="5"/>
+<text x="41" y="596" fill="#153551" text-anchor="start" font-size="17" font-weight="600">候选图 v12</text>
+<rect x="242" y="581" width="182" height="16" rx="3" fill="#e2eaf0"/>
+<rect x="242" y="581" width="121.333" height="16" rx="3" fill="#355b85"/>
+<text x="501" y="596" fill="#355b85" text-anchor="end" font-size="17" font-weight="600">66.67%</text>
+<rect x="544" y="581" width="182" height="16" rx="3" fill="#e2eaf0"/>
+<rect x="544" y="581" width="86.036" height="16" rx="3" fill="#07816d"/>
+<text x="803" y="596" fill="#07816d" text-anchor="end" font-size="17" font-weight="600">47.27%</text>
+<rect x="846" y="581" width="182" height="16" rx="3" fill="#e2eaf0"/>
+<rect x="846" y="581" width="53.926" height="16" rx="3" fill="#ae6026"/>
+<text x="1105" y="596" fill="#ae6026" text-anchor="end" font-size="17" font-weight="600">29.63%</text>
+<text x="40" y="644" fill="#153551" text-anchor="start" font-size="16" font-weight="400">各列横条从 0 到 100%。所有范围均保留完整参考分母，浅绿色标出本轮 v12 的三种统计范围。</text>
+<text x="40" y="673" fill="#526f85" text-anchor="start" font-size="15" font-weight="400">同一批模型回复离线回放。全候选含暂缓项，候选图按已获准动作的角色字段核对。</text>
+</g></svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="694" viewBox="0 0 1150 694">
+<title>同一批条文下三种抽取方案的 F1 和模型费用</title>
+<rect width="1150" height="694" fill="white"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="42" y="53" font-size="30" font-weight="700" fill="#152F48" text-anchor="start">同一批条文下，三种抽取方案的表现</text>
+<text x="43" y="91" font-size="18" font-weight="400" fill="#45637B" text-anchor="start">24 份文件   /   87 个参考动作   /   228 条参考角色关系   /   严格匹配微平均 F1</text>
+<rect x="46" y="122" width="17.00" height="17" rx="3" fill="#285686"/>
+<text x="73" y="138" font-size="18" font-weight="600" fill="#285686" text-anchor="start">A　现有混合方案</text>
+<rect x="369" y="122" width="17.00" height="17" rx="3" fill="#926035"/>
+<text x="396" y="138" font-size="18" font-weight="600" fill="#926035" text-anchor="start">B　模型直接抽取</text>
+<rect x="692" y="122" width="17.00" height="17" rx="3" fill="#007B72"/>
+<text x="719" y="138" font-size="18" font-weight="600" fill="#007B72" text-anchor="start">C　直接抽取后逐条复核</text>
+<text x="220.0" y="185" font-size="15" font-weight="400" fill="#45637B" text-anchor="middle">0%</text>
+<rect x="220.0" y="200" width="1.00" height="314" rx="0" fill="#DFE8EF"/>
+<text x="392.0" y="185" font-size="15" font-weight="400" fill="#45637B" text-anchor="middle">20%</text>
+<rect x="392.0" y="200" width="1.00" height="314" rx="0" fill="#DFE8EF"/>
+<text x="564.0" y="185" font-size="15" font-weight="400" fill="#45637B" text-anchor="middle">40%</text>
+<rect x="564.0" y="200" width="1.00" height="314" rx="0" fill="#DFE8EF"/>
+<text x="736.0" y="185" font-size="15" font-weight="400" fill="#45637B" text-anchor="middle">60%</text>
+<rect x="736.0" y="200" width="1.00" height="314" rx="0" fill="#DFE8EF"/>
+<text x="908.0" y="185" font-size="15" font-weight="400" fill="#45637B" text-anchor="middle">80%</text>
+<rect x="908.0" y="200" width="1.00" height="314" rx="0" fill="#DFE8EF"/>
+<text x="1080.0" y="185" font-size="15" font-weight="400" fill="#45637B" text-anchor="middle">100%</text>
+<rect x="1080.0" y="200" width="1.00" height="314" rx="0" fill="#DFE8EF"/>
+<text x="45" y="254" font-size="21" font-weight="700" fill="#152F48" text-anchor="start">动作</text>
+<rect x="220" y="205" width="720.96" height="18" rx="3" fill="#285686"/>
+<text x="951.9577800000001" y="220" font-size="16" font-weight="700" fill="#285686" text-anchor="start">83.83%</text>
+<rect x="220" y="233" width="401.68" height="18" rx="3" fill="#926035"/>
+<text x="632.6767600000001" y="248" font-size="16" font-weight="700" fill="#926035" text-anchor="start">46.71%</text>
+<rect x="220" y="261" width="559.52" height="18" rx="3" fill="#007B72"/>
+<text x="790.51772" y="276" font-size="16" font-weight="700" fill="#007B72" text-anchor="start">65.06%</text>
+<text x="45" y="366" font-size="21" font-weight="700" fill="#152F48" text-anchor="start">角色关系</text>
+<rect x="220" y="317" width="465.56" height="18" rx="3" fill="#285686"/>
+<text x="696.56358" y="332" font-size="16" font-weight="700" fill="#285686" text-anchor="start">54.14%</text>
+<rect x="220" y="345" width="183.69" height="18" rx="3" fill="#926035"/>
+<text x="414.68912" y="360" font-size="16" font-weight="700" fill="#926035" text-anchor="start">21.36%</text>
+<rect x="220" y="373" width="327.29" height="18" rx="3" fill="#007B72"/>
+<text x="558.2876200000001" y="388" font-size="16" font-weight="700" fill="#007B72" text-anchor="start">38.06%</text>
+<text x="45" y="478" font-size="21" font-weight="700" fill="#152F48" text-anchor="start">完整事件</text>
+<rect x="220" y="429" width="267.78" height="18" rx="3" fill="#285686"/>
+<text x="498.78422" y="444" font-size="16" font-weight="700" fill="#285686" text-anchor="start">31.14%</text>
+<rect x="220" y="457" width="10.30" height="18" rx="3" fill="#926035"/>
+<text x="241.29936" y="472" font-size="16" font-weight="700" fill="#926035" text-anchor="start">1.20%</text>
+<rect x="220" y="485" width="72.53" height="18" rx="3" fill="#007B72"/>
+<text x="303.52982" y="500" font-size="16" font-weight="700" fill="#007B72" text-anchor="start">8.43%</text>
+<rect x="35" y="537" width="1080.00" height="85" rx="9" fill="#F0F5F8"/>
+<text x="54" y="570" font-size="17" font-weight="600" fill="#285686" text-anchor="start">A   80 次调用</text>
+<text x="54" y="600" font-size="20" font-weight="700" fill="#152F48" text-anchor="start">估算 0.2082 元</text>
+<text x="410" y="570" font-size="17" font-weight="600" fill="#926035" text-anchor="start">B   24 次调用</text>
+<text x="410" y="600" font-size="20" font-weight="700" fill="#152F48" text-anchor="start">估算 0.0401 元</text>
+<text x="766" y="570" font-size="17" font-weight="600" fill="#007B72" text-anchor="start">C   48 次调用</text>
+<text x="766" y="600" font-size="20" font-weight="700" fill="#152F48" text-anchor="start">估算 0.0989 元</text>
+<text x="42" y="659" font-size="16" font-weight="400" fill="#45637B" text-anchor="start">C 的成本含复用的 B 初稿。图中保留未通过证据核验的预测，不含事后补充的编号还原。</text>
+</g></svg>

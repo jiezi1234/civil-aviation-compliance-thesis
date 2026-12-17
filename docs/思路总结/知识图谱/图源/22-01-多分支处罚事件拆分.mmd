@@ -1,0 +1,15 @@
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"Microsoft YaHei, sans-serif","fontSize":"16px","lineColor":"#648097","primaryTextColor":"#153650","edgeLabelBackground":"#ffffff"},"flowchart":{"htmlLabels":true,"curve":"basis","nodeSpacing":18,"rankSpacing":38,"padding":16,"useMaxWidth":false,"wrappingWidth":290}}}%%
+flowchart LR
+ A["G10 · 共同违法前提<br/>设备出厂时未随附相关技术资料和文件<br/>执法机关为民航行政机关<br/>被处理方为制造商"] --> B["01　责令<br/>命令内容为限期改正"]
+ A --> C["逾期未改正"] --> C1["02　责令<br/>命令内容为停止制造、销售"]
+ A --> D["尚未造成危害后果"] --> D1["03　处<br/>2 万元以上 10 万元以下罚款"]
+ A --> E["已造成危害后果"] --> E1["04　处<br/>10 万元以上 20 万元以下罚款"]
+ A --> F["有违法所得"] --> F1["05　没收<br/>处置对象为违法所得"]
+ classDef source fill:#163e58,stroke:#163e58,color:#ffffff,stroke-width:2px
+ classDef cond fill:#f1f6fa,stroke:#7695ac,color:#183f5a,stroke-width:1px
+ classDef fine fill:#fff3df,stroke:#bc8337,color:#734713,stroke-width:1.5px
+ classDef order fill:#dff4ee,stroke:#358577,color:#124f44,stroke-width:1.5px
+ class A source
+ class C,D,E,F cond
+ class B,C1,F1 order
+ class D1,E1 fine

@@ -1,0 +1,18 @@
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"Microsoft YaHei, sans-serif","fontSize":"16px","lineColor":"#648097","primaryTextColor":"#153650","edgeLabelBackground":"#ffffff"},"flowchart":{"htmlLabels":true,"curve":"basis","nodeSpacing":18,"rankSpacing":38,"padding":16,"useMaxWidth":false,"wrappingWidth":290}}}%%
+flowchart LR
+ A["共同前提<br/>违反本规则第一百二十九条规定"] --> C["同时成立<br/>共同前提 ＋ 任一违规情形"]
+ B1["不接受、不配合民航局、<br/>民航地区管理局监督检查"] --> B["至少一项成立"]
+ B2["不提供有关记录档案"] --> B
+ B --> C
+ C --> W["警告<br/>进入候选图"]
+ C --> D["同时成立"]
+ S["局部条件<br/>情节严重"] --> D
+ D --> F["处以罚款<br/>保留证据，暂缓入图"]
+ classDef source fill:#163e58,stroke:#163e58,color:#ffffff,stroke-width:2px
+ classDef cond fill:#f1f6fa,stroke:#7695ac,color:#183f5a,stroke-width:1px
+ classDef fine fill:#fff3df,stroke:#bc8337,color:#734713,stroke-width:1.5px
+ classDef order fill:#dff4ee,stroke:#358577,color:#124f44,stroke-width:1.5px
+ class C source
+ class B1,B2,A,S cond
+ class W,B order
+ class D,F fine

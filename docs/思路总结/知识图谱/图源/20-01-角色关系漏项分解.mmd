@@ -1,0 +1,16 @@
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"Microsoft YaHei, sans-serif","fontSize":"16px","lineColor":"#648097","primaryTextColor":"#153650","edgeLabelBackground":"#ffffff"},"flowchart":{"htmlLabels":true,"curve":"basis","nodeSpacing":18,"rankSpacing":38,"padding":16,"useMaxWidth":false,"wrappingWidth":290}}}%%
+flowchart LR
+ A["角色关系漏项<br/>共 78 条"] --> B["动作未对齐 · 25 条<br/>动作缺失、类别或区间不同"]
+ A --> C["动作已对齐 · 53 条<br/>占全部漏项的 67.9%"]
+ C --> D["同文异位 · 3 条<br/>同一称谓取到了标题位置"]
+ C --> E["区间重叠 · 13 条<br/>例如免检例外多带了转折词"]
+ C --> F["其他动作有同一角色 · 16 条<br/>需核对主体、条件与接收方的共享范围"]
+ C --> G["其余缺口 · 21 条<br/>需核对候选覆盖、角色分类与暂缓原因"]
+ classDef source fill:#163e58,stroke:#163e58,color:#ffffff,stroke-width:2px
+ classDef upstream fill:#fff3df,stroke:#bc8337,color:#734713,stroke-width:1.5px
+ classDef aligned fill:#dff4ee,stroke:#358577,color:#124f44,stroke-width:1.5px
+ classDef detail fill:#f1f6fa,stroke:#7695ac,color:#183f5a,stroke-width:1px
+ class A source
+ class B upstream
+ class C aligned
+ class D,E,F,G detail

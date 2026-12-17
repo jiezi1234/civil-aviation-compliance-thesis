@@ -1,0 +1,2204 @@
+{
+  "panel_sha256": "58f9ba5988c02a43c05be6369e96bb2d62b419f22fd0490caa76e535cde8aca7",
+  "probes": [
+    {
+      "desc": "免检例外只挂首个接受动作",
+      "sample": "G01",
+      "test": "exceptions"
+    },
+    {
+      "desc": "另有规定的例外只约束送达与协商",
+      "sample": "G02",
+      "test": "exceptions"
+    },
+    {
+      "desc": "除非另有协议限定协调",
+      "sample": "G03",
+      "test": "exceptions"
+    },
+    {
+      "desc": "应急检查除外只关联首处停止，未细评谓词内部作用域",
+      "sample": "G04",
+      "test": "exceptions"
+    },
+    {
+      "desc": "财政部属于制定的协作方，不作独立执行主体或接收方",
+      "focus": "制定",
+      "sample": "G05",
+      "term": "财政部",
+      "test": "collab"
+    },
+    {
+      "desc": "不配合是触发情形，不据此产生活动协作方或独立配合动作",
+      "focus": "警告",
+      "sample": "G06",
+      "test": "negative"
+    },
+    {
+      "desc": "协同共享是原则内容，不生成协作方或独立共享动作",
+      "focus": "遵循",
+      "sample": "G08",
+      "test": "negative"
+    },
+    {
+      "desc": "两次每30分钟各自定位到对应通告",
+      "sample": "G12",
+      "test": "times"
+    },
+    {
+      "desc": "及时关联告知、解释和另一个分支的提供",
+      "sample": "G13",
+      "test": "times"
+    },
+    {
+      "desc": "五个触发条件指向同一修改动作，保留任选其一",
+      "sample": "G15",
+      "test": "alternatives"
+    },
+    {
+      "desc": "最迟期限只限定最后确定中标人的义务",
+      "sample": "G18",
+      "test": "times"
+    }
+  ],
+  "protocol": [
+    "主指标按第13篇严格口径微平均：动作类别、词、字符区间，角色关系另需对应字段、对象文本与区间完全一致。",
+    "每条先按原动作抽取，再按同一批动作进行角色校核；保留空输出、失败任务及暂缓候选，另报证据校核通过的子集。",
+    "不调整采样、不根据预测修订参考；不推断未明示的主体。协作、渠道与一般对象不强行当作收件人。并列主体和材料保留各自原文区间。",
+    "完整事件只评六类旧字段。数值限定与指代未作穷尽标注，不统计这两个指标。另核对指定的协作、例外、共享时间和条件组。",
+    "抽样按六组定额，并非全库分布。按整条样本配对重抽5000次，种子20261217，报告角色F1变化百分位区间，作为本组稳定性诊断。"
+  ],
+  "samples": [
+    {
+      "body_sha256": "3336be7da658c340805db6b34c9e81ad7a5e8a4a7c0daf843f6c1ef7bbf71efa",
+      "coreference": [],
+      "limits": [],
+      "note": "首句只将人员记为执行者，行李是对象。免检例外只修饰首句。后句省略主体，拒检触发登机限制及损失承担。",
+      "reference": [
+        {
+          "actors": [
+            [
+              6,
+              16,
+              "乘坐民用航空器的旅客"
+            ],
+            [
+              17,
+              21,
+              "其他人员"
+            ]
+          ],
+          "conditions": [],
+          "exceptions": [
+            [
+              43,
+              53,
+              "国务院规定免检的除外"
+            ]
+          ],
+          "focus": [
+            33,
+            35,
+            "接受"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [],
+          "conditions": [
+            [
+              55,
+              64,
+              "拒绝接受安全检查的"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            67,
+            69,
+            "登机"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [],
+          "conditions": [
+            [
+              55,
+              64,
+              "拒绝接受安全检查的"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            74,
+            76,
+            "承担"
+          ],
+          "kind": "后果",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        }
+      ],
+      "sample_id": "G01",
+      "unit_id": "caac-flfg-20151029_2791:F000:e83315350a3a:U00026"
+    },
+    {
+      "body_sha256": "ce81253a2711976b4bfafac46767fccfafcecca17f23b5ae80cd69f53600680c",
+      "coreference": [],
+      "limits": [],
+      "note": "通知与领取分开，领取为通知内容。另有规定仅限制后两项备选行为。协商的相对方不记为通知接收方。",
+      "reference": [
+        {
+          "actors": [
+            [
+              18,
+              21,
+              "承运人"
+            ]
+          ],
+          "conditions": [
+            [
+              5,
+              17,
+              "旅客的托运行李延误到达的"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            25,
+            27,
+            "通知"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [
+            [
+              27,
+              29,
+              "旅客"
+            ]
+          ],
+          "times": [
+            [
+              23,
+              25,
+              "及时"
+            ]
+          ]
+        },
+        {
+          "actors": [
+            [
+              70,
+              73,
+              "承运人"
+            ]
+          ],
+          "conditions": [
+            [
+              42,
+              59,
+              "由于非旅客原因导致托运行李延误到达"
+            ],
+            [
+              60,
+              69,
+              "旅客要求直接送达的"
+            ]
+          ],
+          "exceptions": [
+            [
+              33,
+              41,
+              "除国家另有规定外"
+            ]
+          ],
+          "focus": [
+            84,
+            86,
+            "送达"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [
+            [
+              86,
+              88,
+              "旅客"
+            ]
+          ],
+          "times": []
+        },
+        {
+          "actors": [
+            [
+              70,
+              73,
+              "承运人"
+            ]
+          ],
+          "conditions": [
+            [
+              42,
+              59,
+              "由于非旅客原因导致托运行李延误到达"
+            ],
+            [
+              60,
+              69,
+              "旅客要求直接送达的"
+            ]
+          ],
+          "exceptions": [
+            [
+              33,
+              41,
+              "除国家另有规定外"
+            ]
+          ],
+          "focus": [
+            93,
+            95,
+            "协商"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        }
+      ],
+      "sample_id": "G02",
+      "unit_id": "caac-mhgz-20210315_206814:F001:e0fa323de85f:U00041"
+    },
+    {
+      "body_sha256": "8301aa97aa10b68413e4890e52297fbb424ef4f7382cee886088d5ed0c8a2c79",
+      "coreference": [],
+      "limits": [],
+      "note": "移交是触发事件。与接受单位协调，协作角色单独查，时间保留原词。",
+      "reference": [
+        {
+          "actors": [
+            [
+              52,
+              56,
+              "移交单位"
+            ]
+          ],
+          "conditions": [
+            [
+              5,
+              44,
+              "当管制单位将未获准RVSM 运行的航空器移交给下一个RVSM 空域的管制单位时"
+            ]
+          ],
+          "exceptions": [
+            [
+              45,
+              51,
+              "除非另有协议"
+            ]
+          ],
+          "focus": [
+            69,
+            71,
+            "协调"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": [
+            [
+              58,
+              62,
+              "尽早提前"
+            ]
+          ]
+        }
+      ],
+      "sample_id": "G03",
+      "unit_id": "caac-gfxwj-20151102_8089:F001:c0ad357e9e97:U00047"
+    },
+    {
+      "body_sha256": "5fedd43a89533fc1feea833450aeffc97ce2891d150eb3019e8d35119493140e",
+      "coreference": [],
+      "limits": [],
+      "note": "首处停止为一个谓词带两个对象，应急检查例外仅针对巡视检查。第二句同时承接低能见度条件。内层停止是通知内容。",
+      "reference": [
+        {
+          "actors": [
+            [
+              17,
+              23,
+              "机场管理机构"
+            ]
+          ],
+          "conditions": [
+            [
+              5,
+              16,
+              "机场实施低能见度运行时"
+            ]
+          ],
+          "exceptions": [
+            [
+              50,
+              56,
+              "应急检查除外"
+            ]
+          ],
+          "focus": [
+            25,
+            27,
+            "停止"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [
+            [
+              64,
+              70,
+              "机场管理机构"
+            ]
+          ],
+          "conditions": [
+            [
+              5,
+              16,
+              "机场实施低能见度运行时"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            72,
+            74,
+            "加强"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [
+            [
+              64,
+              70,
+              "机场管理机构"
+            ]
+          ],
+          "conditions": [
+            [
+              5,
+              16,
+              "机场实施低能见度运行时"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            91,
+            93,
+            "停止"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [
+            [
+              64,
+              70,
+              "机场管理机构"
+            ]
+          ],
+          "conditions": [
+            [
+              5,
+              16,
+              "机场实施低能见度运行时"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            113,
+            115,
+            "通知"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [
+            [
+              115,
+              121,
+              "上级供电单位"
+            ]
+          ],
+          "times": []
+        }
+      ],
+      "sample_id": "G04",
+      "unit_id": "caac-gfxwj-20230309_217498:F001:c3c3deecee27:U00017"
+    },
+    {
+      "body_sha256": "9112548d0f40ddf82d05a52ddad4ee689a2f4f08d5be9b73a6ddf6f95da9dea1",
+      "coreference": [],
+      "limits": [],
+      "note": "适航审查是活动。收取主体未明，收费办法是制定的文件，财政部为会同方。",
+      "reference": [
+        {
+          "actors": [],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            17,
+            19,
+            "收取"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [
+            [
+              27,
+              30,
+              "民航局"
+            ]
+          ],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            35,
+            37,
+            "制定"
+          ],
+          "kind": "要求",
+          "materials": [
+            [
+              22,
+              26,
+              "收费办法"
+            ]
+          ],
+          "recipients": [],
+          "times": []
+        }
+      ],
+      "sample_id": "G05",
+      "unit_id": "caac-flfg-20151029_2788:F000:6bd19b74903a:U00018"
+    },
+    {
+      "body_sha256": "b738abd501d4df592b5c10dcd60d5f637457b7463febc5a9768ff6e771a6ff06",
+      "coreference": [],
+      "limits": [],
+      "note": "处罚机关未明示。受处理主体按两个并列单位分别记录。不配合是违法情形，情节严重仅限制罚款。",
+      "reference": [
+        {
+          "actors": [],
+          "conditions": [
+            [
+              8,
+              22,
+              "违反本规则第一百二十九条规定"
+            ],
+            [
+              36,
+              59,
+              "不接受、不配合民航局、民航地区管理局监督检查的"
+            ],
+            [
+              61,
+              71,
+              "不提供有关记录档案的"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            74,
+            76,
+            "警告"
+          ],
+          "kind": "后果",
+          "materials": [],
+          "recipients": [
+            [
+              23,
+              29,
+              "机场管理机构"
+            ],
+            [
+              30,
+              36,
+              "驻场民航单位"
+            ]
+          ],
+          "times": []
+        },
+        {
+          "actors": [],
+          "conditions": [
+            [
+              8,
+              22,
+              "违反本规则第一百二十九条规定"
+            ],
+            [
+              36,
+              59,
+              "不接受、不配合民航局、民航地区管理局监督检查的"
+            ],
+            [
+              61,
+              71,
+              "不提供有关记录档案的"
+            ],
+            [
+              77,
+              82,
+              "情节严重的"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            83,
+            85,
+            "处以"
+          ],
+          "kind": "后果",
+          "materials": [],
+          "recipients": [
+            [
+              23,
+              29,
+              "机场管理机构"
+            ],
+            [
+              30,
+              36,
+              "驻场民航单位"
+            ]
+          ],
+          "times": []
+        }
+      ],
+      "sample_id": "G06",
+      "unit_id": "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00156"
+    },
+    {
+      "body_sha256": "86ad74b02ee6b206a6570e0362d4ed76339071357b5bd0fa4dbdf2db39f31f1c",
+      "coreference": [],
+      "limits": [],
+      "note": "三个字母列举项共用引导句主体。确保的内容不另列。",
+      "reference": [
+        {
+          "actors": [
+            [
+              17,
+              21,
+              "委任代表"
+            ]
+          ],
+          "conditions": [
+            [
+              28,
+              36,
+              "在委派权限范围内"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            36,
+            38,
+            "行使"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [
+            [
+              17,
+              21,
+              "委任代表"
+            ]
+          ],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            49,
+            51,
+            "确保"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [
+            [
+              17,
+              21,
+              "委任代表"
+            ]
+          ],
+          "conditions": [
+            [
+              85,
+              99,
+              "在民航行政机关对其进行监管时"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            101,
+            103,
+            "配合"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        }
+      ],
+      "sample_id": "G07",
+      "unit_id": "caac-mhgz-20171116_47594:F000:f6284d3ad7c3:U00008"
+    },
+    {
+      "body_sha256": "0c1cb22c4e9c739cd2fb5ce36aac508b3d83391cf7aee4ef3ab2a6d3ef5405f9",
+      "coreference": [],
+      "limits": [],
+      "note": "民航数据管理是活动，协同共享为原则内容，无明示执行人或协作方。",
+      "reference": [
+        {
+          "actors": [],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            11,
+            13,
+            "遵循"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        }
+      ],
+      "sample_id": "G08",
+      "unit_id": "caac-gfxwj-20250331_227078:F001:596214d8f1c3:U00006"
+    },
+    {
+      "body_sha256": "fc574ff03eb5b0b11327db2d7a6c1a175d9654dd055665e1cf77cf5e0dedd176",
+      "coreference": [],
+      "limits": [],
+      "note": "责令改正和停止其飞行暂按两个备选处置；亦存在并列命令内容的解释。航空器为对象，不是被处罚的主体。",
+      "reference": [
+        {
+          "actors": [
+            [
+              5,
+              11,
+              "飞行管制部门"
+            ]
+          ],
+          "conditions": [
+            [
+              11,
+              24,
+              "对违反飞行管制规定的航空器"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            31,
+            33,
+            "责令"
+          ],
+          "kind": "后果",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [
+            [
+              5,
+              11,
+              "飞行管制部门"
+            ]
+          ],
+          "conditions": [
+            [
+              11,
+              24,
+              "对违反飞行管制规定的航空器"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            37,
+            39,
+            "停止"
+          ],
+          "kind": "后果",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        }
+      ],
+      "sample_id": "G09",
+      "unit_id": "caac-flfg-20151029_2794:F000:1512bb6890dc:U00019"
+    },
+    {
+      "body_sha256": "4467f4ed0e592190411a74a3fc7195b12da1b6682aa228ac3e1e76eeb302ddc1",
+      "coreference": [],
+      "limits": [],
+      "note": "五项处置共享违法前提、实施机关及受处理方。限期指向改正，制造和销售为停止的内容，罚额及所得不算材料。",
+      "reference": [
+        {
+          "actors": [
+            [
+              41,
+              47,
+              "民航行政机关"
+            ]
+          ],
+          "conditions": [
+            [
+              6,
+              39,
+              "制造商违反本规定第十三条，机场设备出厂时未随附相关技术资料和文件的"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            47,
+            49,
+            "责令"
+          ],
+          "kind": "后果",
+          "materials": [],
+          "recipients": [
+            [
+              6,
+              9,
+              "制造商"
+            ]
+          ],
+          "times": []
+        },
+        {
+          "actors": [
+            [
+              41,
+              47,
+              "民航行政机关"
+            ]
+          ],
+          "conditions": [
+            [
+              6,
+              39,
+              "制造商违反本规定第十三条，机场设备出厂时未随附相关技术资料和文件的"
+            ],
+            [
+              54,
+              60,
+              "逾期未改正的"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            61,
+            63,
+            "责令"
+          ],
+          "kind": "后果",
+          "materials": [],
+          "recipients": [
+            [
+              6,
+              9,
+              "制造商"
+            ]
+          ],
+          "times": []
+        },
+        {
+          "actors": [
+            [
+              41,
+              47,
+              "民航行政机关"
+            ]
+          ],
+          "conditions": [
+            [
+              6,
+              39,
+              "制造商违反本规定第十三条，机场设备出厂时未随附相关技术资料和文件的"
+            ],
+            [
+              71,
+              80,
+              "尚未造成危害后果的"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            81,
+            82,
+            "处"
+          ],
+          "kind": "后果",
+          "materials": [],
+          "recipients": [
+            [
+              6,
+              9,
+              "制造商"
+            ]
+          ],
+          "times": []
+        },
+        {
+          "actors": [
+            [
+              41,
+              47,
+              "民航行政机关"
+            ]
+          ],
+          "conditions": [
+            [
+              6,
+              39,
+              "制造商违反本规定第十三条，机场设备出厂时未随附相关技术资料和文件的"
+            ],
+            [
+              96,
+              104,
+              "已造成危害后果的"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            105,
+            106,
+            "处"
+          ],
+          "kind": "后果",
+          "materials": [],
+          "recipients": [
+            [
+              6,
+              9,
+              "制造商"
+            ]
+          ],
+          "times": []
+        },
+        {
+          "actors": [
+            [
+              41,
+              47,
+              "民航行政机关"
+            ]
+          ],
+          "conditions": [
+            [
+              6,
+              39,
+              "制造商违反本规定第十三条，机场设备出厂时未随附相关技术资料和文件的"
+            ],
+            [
+              121,
+              127,
+              "有违法所得的"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            128,
+            130,
+            "没收"
+          ],
+          "kind": "后果",
+          "materials": [],
+          "recipients": [
+            [
+              6,
+              9,
+              "制造商"
+            ]
+          ],
+          "times": []
+        }
+      ],
+      "sample_id": "G10",
+      "unit_id": "caac-mhgz-20240827_225172:F001:b7826b4af286:U00077"
+    },
+    {
+      "body_sha256": "23e99ecf4beec3deba1ecdcbf9225216d0f0dbb9ad9f1a1e752d41e4ae63083e",
+      "coreference": [],
+      "limits": [],
+      "note": "遵守下列要求为总领。两处符合为独立要求，承担组织责任的培训机构承接总领，培训大纲和教员属受约束对象。最后一句主体另有明示。",
+      "reference": [
+        {
+          "actors": [
+            [
+              6,
+              13,
+              "危险品培训机构"
+            ]
+          ],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            34,
+            36,
+            "开展"
+          ],
+          "kind": "要求",
+          "materials": [
+            [
+              20,
+              27,
+              "危险品培训大纲"
+            ],
+            [
+              28,
+              34,
+              "培训管理制度"
+            ]
+          ],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [
+            [
+              6,
+              13,
+              "危险品培训机构"
+            ]
+          ],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            53,
+            55,
+            "开展"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": [
+            [
+              51,
+              53,
+              "定期"
+            ]
+          ]
+        },
+        {
+          "actors": [
+            [
+              6,
+              13,
+              "危险品培训机构"
+            ]
+          ],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            58,
+            60,
+            "确保"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [
+            [
+              6,
+              13,
+              "危险品培训机构"
+            ]
+          ],
+          "conditions": [
+            [
+              85,
+              90,
+              "实施培训时"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            103,
+            105,
+            "符合"
+          ],
+          "kind": "要求",
+          "materials": [
+            [
+              93,
+              100,
+              "危险品培训大纲"
+            ]
+          ],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [
+            [
+              6,
+              13,
+              "危险品培训机构"
+            ]
+          ],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            121,
+            123,
+            "符合"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [
+            [
+              6,
+              13,
+              "危险品培训机构"
+            ]
+          ],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            134,
+            136,
+            "建立"
+          ],
+          "kind": "要求",
+          "materials": [
+            [
+              139,
+              147,
+              "培训效果评估制度"
+            ]
+          ],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [
+            [
+              6,
+              13,
+              "危险品培训机构"
+            ]
+          ],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            137,
+            139,
+            "实施"
+          ],
+          "kind": "要求",
+          "materials": [
+            [
+              139,
+              147,
+              "培训效果评估制度"
+            ]
+          ],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [
+            [
+              6,
+              13,
+              "危险品培训机构"
+            ]
+          ],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            150,
+            152,
+            "组织"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": [
+            [
+              148,
+              150,
+              "定期"
+            ]
+          ]
+        },
+        {
+          "actors": [
+            [
+              167,
+              174,
+              "危险品培训机构"
+            ]
+          ],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            176,
+            178,
+            "接受"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        }
+      ],
+      "sample_id": "G11",
+      "unit_id": "caac-mhgz-20240205_222909:F001:c41de0752b87:U00068"
+    },
+    {
+      "body_sha256": "8c51d0f0b7f84a5b25549e9b957f5508516c3e976696bf6aa89c936fdb8caeae",
+      "coreference": [],
+      "limits": [],
+      "note": "两种延误情形的报告主体、接收方、时间均就地定位。预计延误时间为通告内容。",
+      "reference": [
+        {
+          "actors": [
+            [
+              14,
+              17,
+              "承运人"
+            ]
+          ],
+          "conditions": [
+            [
+              6,
+              13,
+              "发生机上延误后"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            27,
+            29,
+            "通告"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [
+            [
+              25,
+              27,
+              "旅客"
+            ]
+          ],
+          "times": [
+            [
+              19,
+              24,
+              "每30分钟"
+            ]
+          ]
+        },
+        {
+          "actors": [
+            [
+              71,
+              75,
+              "空管部门"
+            ]
+          ],
+          "conditions": [
+            [
+              49,
+              70,
+              "由于流量控制、军事活动等原因造成机上延误的"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            86,
+            88,
+            "通告"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [
+            [
+              83,
+              86,
+              "承运人"
+            ]
+          ],
+          "times": [
+            [
+              77,
+              82,
+              "每30分钟"
+            ]
+          ]
+        }
+      ],
+      "sample_id": "G12",
+      "unit_id": "caac-mhgz-20170621_44917:F000:cc7ea6138897:U00033"
+    },
+    {
+      "body_sha256": "fbae8569bc234b2299017788e2f33c8214c1ce3485da14c2bdad8afd321a02d6",
+      "coreference": [],
+      "limits": [],
+      "note": "告知和解释共用通知对象与时间。提供为另一个条件下的动作，提供的材料和接收者从请求中定位，两个主体为备选。",
+      "reference": [
+        {
+          "actors": [
+            [
+              17,
+              23,
+              "短途运输企业"
+            ]
+          ],
+          "conditions": [
+            [
+              6,
+              16,
+              "发生航班延误、取消后"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            37,
+            39,
+            "告知"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [
+            [
+              35,
+              37,
+              "旅客"
+            ]
+          ],
+          "times": [
+            [
+              25,
+              27,
+              "及时"
+            ]
+          ]
+        },
+        {
+          "actors": [
+            [
+              17,
+              23,
+              "短途运输企业"
+            ]
+          ],
+          "conditions": [
+            [
+              6,
+              16,
+              "发生航班延误、取消后"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            40,
+            42,
+            "解释"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [
+            [
+              35,
+              37,
+              "旅客"
+            ]
+          ],
+          "times": [
+            [
+              25,
+              27,
+              "及时"
+            ]
+          ]
+        },
+        {
+          "actors": [
+            [
+              71,
+              77,
+              "短途运输企业"
+            ],
+            [
+              78,
+              87,
+              "其地面服务代理企业"
+            ]
+          ],
+          "conditions": [
+            [
+              54,
+              70,
+              "旅客要求出具航班延误或取消证明的"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            91,
+            93,
+            "提供"
+          ],
+          "kind": "要求",
+          "materials": [
+            [
+              60,
+              69,
+              "航班延误或取消证明"
+            ]
+          ],
+          "recipients": [
+            [
+              54,
+              56,
+              "旅客"
+            ]
+          ],
+          "times": [
+            [
+              89,
+              91,
+              "及时"
+            ]
+          ]
+        }
+      ],
+      "sample_id": "G13",
+      "unit_id": "caac-gfxwj-20231221_222394:F001:95018994d122:U00045"
+    },
+    {
+      "body_sha256": "4780936a6b94d79d835836d5e9d85641f065f706210d3ae23899b53e5ca2f8a8",
+      "coreference": [],
+      "limits": [],
+      "note": "频率按每季度定位，至少一次为次数限定。四个月为间隔上限。未明示执行者。",
+      "reference": [
+        {
+          "actors": [],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            30,
+            32,
+            "开展"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": [
+            [
+              25,
+              28,
+              "每季度"
+            ]
+          ]
+        },
+        {
+          "actors": [],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            41,
+            43,
+            "超过"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": [
+            [
+              43,
+              46,
+              "四个月"
+            ]
+          ]
+        },
+        {
+          "actors": [],
+          "conditions": [
+            [
+              47,
+              62,
+              "当道面破损处较多或者破损加剧时"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            67,
+            69,
+            "增加"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        }
+      ],
+      "sample_id": "G14",
+      "unit_id": "caac-gfxwj-20240126_222790:F001:0eb1f86ca7b8:U00021"
+    },
+    {
+      "body_sha256": "c3d75b5a49c35be7b114ec32c6ba50c0a4242dc8e5b7d7bca25a84f813e62d46",
+      "coreference": [],
+      "limits": [],
+      "note": "组织修改是一个复合动作。五项条件保留原文，任选其一；最后一项关于修改的要求属于触发条件。",
+      "reference": [
+        {
+          "actors": [
+            [
+              14,
+              20,
+              "机场管理机构"
+            ]
+          ],
+          "conditions": [
+            [
+              35,
+              61,
+              "手册不符合有关法律法规、涉及民航管理的规章、标准等的"
+            ],
+            [
+              66,
+              93,
+              "机场组织机构、管理制度、基础设施、保障设备等发生变化的"
+            ],
+            [
+              98,
+              139,
+              "手册执行过程中，发现规定内容难以客观反映运行安全管理要求，不利于保障机场安全运行的"
+            ],
+            [
+              144,
+              158,
+              "手册年度评估中发现存在问题的"
+            ],
+            [
+              163,
+              180,
+              "民航局或者民航地区管理局要求修改的"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            24,
+            28,
+            "组织修改"
+          ],
+          "kind": "要求",
+          "materials": [
+            [
+              28,
+              30,
+              "手册"
+            ]
+          ],
+          "recipients": [],
+          "times": [
+            [
+              22,
+              24,
+              "及时"
+            ]
+          ]
+        }
+      ],
+      "sample_id": "G15",
+      "unit_id": "caac-mhgz-20220708_214046:F000:5087c115e30d:U00032"
+    },
+    {
+      "body_sha256": "b21da5281a37c957e85a67bb23afa739fc49533792e4595726afa5a17ce02d3d",
+      "coreference": [],
+      "limits": [],
+      "note": "执法、推诿和报告分开，后两个动作各有前提。所在部门和单位按备选接收方记录。",
+      "reference": [
+        {
+          "actors": [
+            [
+              5,
+              8,
+              "监察员"
+            ]
+          ],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            16,
+            18,
+            "执法"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [
+            [
+              5,
+              8,
+              "监察员"
+            ]
+          ],
+          "conditions": [
+            [
+              19,
+              27,
+              "属于职权范围内的"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            30,
+            32,
+            "推诿"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [
+            [
+              33,
+              36,
+              "监察员"
+            ]
+          ],
+          "conditions": [
+            [
+              33,
+              51,
+              "监察员发现行政执法事项超出职权范围的"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            65,
+            67,
+            "报告"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [
+            [
+              57,
+              61,
+              "所在部门"
+            ],
+            [
+              63,
+              65,
+              "单位"
+            ]
+          ],
+          "times": [
+            [
+              54,
+              56,
+              "及时"
+            ]
+          ]
+        }
+      ],
+      "sample_id": "G16",
+      "unit_id": "caac-mhgz-20200410_201976:F001:3fc172d2e519:U00012"
+    },
+    {
+      "body_sha256": "dc0cedf5056df65caebb7a6b5a19b6899d16f1f21ac56b65363515c1a8c3ee20",
+      "coreference": [],
+      "limits": [],
+      "note": "结合各项因素为评估依据，评估、确定和采取是三个行为。历史记录作为评估所用材料。",
+      "reference": [
+        {
+          "actors": [
+            [
+              4,
+              10,
+              "机场管理机构"
+            ]
+          ],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            59,
+            61,
+            "评估"
+          ],
+          "kind": "要求",
+          "materials": [
+            [
+              35,
+              53,
+              "历史鸟击记录（含鸟击残留物鉴定结果）"
+            ]
+          ],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [
+            [
+              4,
+              10,
+              "机场管理机构"
+            ]
+          ],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            78,
+            80,
+            "确定"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [
+            [
+              4,
+              10,
+              "机场管理机构"
+            ]
+          ],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            90,
+            92,
+            "采取"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        }
+      ],
+      "sample_id": "G17",
+      "unit_id": "caac-gfxwj-20220523_213368:F001:b41c013b3313:U00007"
+    },
+    {
+      "body_sha256": "942ea999166b95557abfbe1e2c40d7da3650a66a06872a35debf719115d94b61",
+      "coreference": [],
+      "limits": [],
+      "note": "推荐的主体未必是限定和标明的唯一执行者，前两项不推断主体。括号为确定中标人的截止限定，同一义务只计一次。",
+      "reference": [
+        {
+          "actors": [],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            21,
+            23,
+            "限定"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            30,
+            32,
+            "标明"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [
+            [
+              37,
+              40,
+              "招标人"
+            ]
+          ],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            42,
+            44,
+            "接受"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [
+            [
+              37,
+              40,
+              "招标人"
+            ]
+          ],
+          "conditions": [
+            [
+              60,
+              76,
+              "在评标委员会推荐的中标候选人之外"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            76,
+            78,
+            "确定"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [
+            [
+              98,
+              101,
+              "招标人"
+            ]
+          ],
+          "conditions": [
+            [
+              83,
+              97,
+              "评标委员会提出书面评标报告后"
+            ],
+            [
+              103,
+              111,
+              "在评标结果公示后"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            111,
+            113,
+            "确定"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": [
+            [
+              121,
+              137,
+              "在投标有效期结束日三十个工作日前"
+            ]
+          ]
+        }
+      ],
+      "sample_id": "G18",
+      "unit_id": "caac-gfxwj-20151102_8073:F001:9ebe5dbd36e3:U00042"
+    },
+    {
+      "body_sha256": "a10509a1f4f653f16241fa46a4fac1c62f54ee5aab6a2bacd3468e73ddab3bd1",
+      "coreference": [],
+      "limits": [],
+      "note": "外国民用航空器作为被约束对象，操作者未明示。偏离承接地域限制。航路宽度为技术描述，未单独标为行为。",
+      "reference": [
+        {
+          "actors": [],
+          "conditions": [
+            [
+              13,
+              23,
+              "在中华人民共和国境内"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            31,
+            33,
+            "飞行"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [],
+          "conditions": [
+            [
+              13,
+              23,
+              "在中华人民共和国境内"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            36,
+            38,
+            "偏离"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        }
+      ],
+      "sample_id": "G19",
+      "unit_id": "caac-flfg-20151029_2793:F001:034bd9de0af1:U00022"
+    },
+    {
+      "body_sha256": "4789e98e3c60e047d460010b69af8ebd75795c17ac8bc1b92200e3477db6090d",
+      "coreference": [],
+      "limits": [],
+      "note": "标题中的运行与规范行为区分。未经批准为禁止条件。",
+      "reference": [
+        {
+          "actors": [
+            [
+              31,
+              34,
+              "任何人"
+            ]
+          ],
+          "conditions": [
+            [
+              18,
+              30,
+              "未经空中交通管制事先批准"
+            ],
+            [
+              36,
+              42,
+              "在管制空域内"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            42,
+            44,
+            "运行"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        }
+      ],
+      "sample_id": "G20",
+      "unit_id": "caac-mhgz-20220209_211633:F001:9106430edf5a:U00118"
+    },
+    {
+      "body_sha256": "bed5657d0c9222aa1baecd501742daf9fa5ed0aa3a7db363de594219e123d0a7",
+      "coreference": [],
+      "limits": [],
+      "note": "首句定义。可以划设与飞行、接受分开，航空器属于适用对象。",
+      "reference": [
+        {
+          "actors": [],
+          "conditions": [
+            [
+              18,
+              41,
+              "在我国境内标准大气压高度6000 米以上的空间"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            44,
+            46,
+            "划设"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [],
+          "conditions": [
+            [
+              53,
+              64,
+              "在此空域内飞行的航空器"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            74,
+            76,
+            "飞行"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [],
+          "conditions": [
+            [
+              53,
+              64,
+              "在此空域内飞行的航空器"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            78,
+            80,
+            "接受"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        }
+      ],
+      "sample_id": "G21",
+      "unit_id": "caac-mhgz-20171116_47595:F001:e4e65614bd19:U00018"
+    },
+    {
+      "body_sha256": "311984fcc9c9806d32cd758aea0ae437988cd452e37606c4e1f551b2f5fcc591",
+      "coreference": [],
+      "limits": [],
+      "note": "合并是许可，其目的不另计动作。使用为后续要求，沿用管制单位；最高的最低监视引导高度为技术对象。",
+      "reference": [
+        {
+          "actors": [
+            [
+              3,
+              7,
+              "管制单位"
+            ]
+          ],
+          "conditions": [
+            [
+              11,
+              21,
+              "引导航空器飞行的需要"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            35,
+            37,
+            "合并"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [
+            [
+              3,
+              7,
+              "管制单位"
+            ]
+          ],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            53,
+            55,
+            "使用"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        }
+      ],
+      "sample_id": "G22",
+      "unit_id": "caac-gfxwj-20240513_224149:F001:a458449474fc:U00027"
+    },
+    {
+      "body_sha256": "fdd38cc64c3b14039180fe0720704a2b3c94654085bd427b856a902e94f9c01f",
+      "coreference": [],
+      "limits": [],
+      "note": "指导与编制分开，适合本专业特点为材料限定，根据需要仅约束编制。",
+      "reference": [
+        {
+          "actors": [
+            [
+              6,
+              12,
+              "民航行政机关"
+            ]
+          ],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            14,
+            16,
+            "加强"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [
+            [
+              6,
+              12,
+              "民航行政机关"
+            ]
+          ],
+          "conditions": [
+            [
+              35,
+              39,
+              "根据需要"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            39,
+            41,
+            "编制"
+          ],
+          "kind": "要求",
+          "materials": [
+            [
+              41,
+              56,
+              "适合本专业特点的演练指导性文件"
+            ]
+          ],
+          "recipients": [],
+          "times": []
+        }
+      ],
+      "sample_id": "G23",
+      "unit_id": "caac-gfxwj-20250702_227841:F001:c1e80bff162a:U00028"
+    },
+    {
+      "body_sha256": "f546e109c6ff1cceaa3ee7e589d2d4c8694c2a68dd79d4e023e1d3ab9e7f0509",
+      "coreference": [],
+      "limits": [],
+      "note": "进行分析取分析为核心，查找和提升分别定位，持续为延续性修饰。",
+      "reference": [
+        {
+          "actors": [
+            [
+              6,
+              12,
+              "空管运行单位"
+            ]
+          ],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            23,
+            25,
+            "分析"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [
+            [
+              6,
+              12,
+              "空管运行单位"
+            ]
+          ],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            26,
+            28,
+            "查找"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [
+            [
+              6,
+              12,
+              "空管运行单位"
+            ]
+          ],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            38,
+            40,
+            "提升"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        }
+      ],
+      "sample_id": "G24",
+      "unit_id": "caac-gfxwj-20221011_215573:F001:8d6425c73fe3:U00027"
+    }
+  ],
+  "status": "AI预标注，预测前按原文人工式逐条定位，未由另一位专家复标",
+  "version": "generalization-v1"
+}
