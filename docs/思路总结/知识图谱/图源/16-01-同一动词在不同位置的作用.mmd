@@ -1,0 +1,18 @@
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"Microsoft YaHei, sans-serif","fontSize":"16px","lineColor":"#55768b","primaryTextColor":"#153650","edgeLabelBackground":"#ffffff"},"flowchart":{"htmlLabels":true,"curve":"basis","nodeSpacing":22,"rankSpacing":45,"padding":14,"useMaxWidth":false}}}%%
+flowchart LR
+    A["第一处<br/>检查和清理<br/>本地区内的<br/>重要点"] -->|并列动作一| B["检查<br/>［27, 29）"]
+    A -->|并列动作二| C["清理<br/>［30, 32）"]
+    B --> D["分别记录<br/>共用同一对象"]
+    C --> D
+    E["第二处<br/>并将检查和清理<br/>情况上报…"] -->|执行的动作| F["上报<br/>［50, 52）"]
+    E -->|上报的内容| G["检查和清理情况<br/>［43, 50）"]
+    F --> H["只记一次上报<br/>其余作宾语"]
+    G --> H
+    classDef source fill:#163e58,stroke:#163e58,color:#ffffff
+    classDef action fill:#e5f5ef,stroke:#307960,color:#14543f
+    classDef object fill:#fff2da,stroke:#b17827,color:#6c430f
+    classDef result fill:#eaf2fb,stroke:#5b7e9d,color:#194565
+    class A,E source
+    class B,C,F action
+    class G object
+    class D,H result

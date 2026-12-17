@@ -1,0 +1,20 @@
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"Microsoft YaHei, sans-serif","fontSize":"16px","lineColor":"#698196","primaryTextColor":"#153650"},"flowchart":{"htmlLabels":true,"curve":"basis","nodeSpacing":14,"rankSpacing":55,"padding":13,"useMaxWidth":false}}}%%
+flowchart LR
+    A["参考动作<br/>82 项"] --> B["严格命中 51 项"]
+    A --> C["未命中 31 项"]
+    B --> D["角色全部匹配<br/>12 项"]
+    B --> E["角色存在差异<br/>39 项"]
+    C --> F["锚点边界不同<br/>8 项"]
+    C --> G["动作类别不同<br/>7 项"]
+    C --> H["多项合并<br/>6 项"]
+    C --> I["未独立抽出<br/>5 项"]
+    C --> J["动作选择不同<br/>3 项"]
+    C --> K["位置有歧义<br/>或不连续 2 项"]
+    classDef root fill:#153c56,stroke:#153c56,color:#fff
+    classDef hit fill:#e5f5ef,stroke:#307960,color:#14543f
+    classDef gap fill:#ffefd9,stroke:#b17827,color:#6c430f
+    classDef partial fill:#edf4fc,stroke:#5b7e9d,color:#194565
+    class A root
+    class B,D hit
+    class C,H,I,J gap
+    class E,F,G,K partial

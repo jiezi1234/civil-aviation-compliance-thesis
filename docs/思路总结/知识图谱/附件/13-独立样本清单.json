@@ -1,0 +1,851 @@
+{
+  "dataset": "articles-v1-2026-12-15",
+  "dev_documents": 24,
+  "eligible_before_quota": 8228,
+  "excluded_sources": 24,
+  "prior_audit_units": 35,
+  "samples": [
+    {
+      "file_sha256": "5ce5140fa23acc1e8a32d03018574fbbc4315056b2890c465b6563f4e168e2f7",
+      "group": "技术数值",
+      "job": {
+        "context_only": [],
+        "job_id": "V01",
+        "mode": "single",
+        "review": [],
+        "stage2_hints": [],
+        "targets": [
+          {
+            "body_sha256": "7288e2c96b518cf4d1d84dc458d4c0bfe2959c57e5689c5367faf14840ffd8e6",
+            "doc_version_id": "caac-mhgz-20171221_48126:F001:5ce5140fa23a",
+            "end": 95,
+            "label": "第二百一十八条",
+            "role": "target",
+            "start": 0,
+            "text": "第二百一十八条　机场等待空域的飞行高度层配备,从６００米开始,每隔３００米为一个高度层.最低等待高度层距离地面最高障碍物的真实高度不得小于６００米,距离仪表进近程序起始高度不得小于３００米.",
+            "title": "民用航空空中交通管理规则",
+            "unit_id": "caac-mhgz-20171221_48126:F001:5ce5140fa23a:U00324"
+          }
+        ]
+      },
+      "page_end": 73,
+      "page_start": 73,
+      "path": "raw/caac-mhgz-20171221_48126/001.pdf",
+      "route": "direct",
+      "sample_id": "H01",
+      "section": "MHGZ",
+      "source_id": "caac-mhgz-20171221_48126",
+      "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201712/P020171221370496163543.pdf"
+    },
+    {
+      "file_sha256": "78dd3be2ad46824594a7757a7a86fe6219e3b6948a22447aa9572703bd2910a4",
+      "group": "技术数值",
+      "job": {
+        "context_only": [
+          {
+            "end": 296,
+            "role": "cited_article",
+            "start": 0,
+            "text": "第29.79 条着陆：A 类(a）对于A 类旋翼航空器\n(1）着陆性能必须这样确定和编排，假如临界发动机在进场航迹的任何位置上失效，旋翼航空器能安全着陆并停止，或者离场爬升达到能够符合本规定第29.67 条(a)款(2)项爬升要求的旋翼航空器形态及速度；\n(2）进场和着陆航迹必须在临界发动机不工作的情况下制定，并使每个阶段之间的过渡是平滑、安全的；\n(3）进场和着陆速度必须由申请人选定，并必须适合于该型旋翼航空器；\n(4）制定进场和着陆的航迹必须避开按照本规定第29.87条制定的极限高度–速度包线的回避区。\n(b）正常巡航期间，如果发生全部动力失效，必须能在修整过的场地上进行安全着陆。",
+            "unit_id": "caac-mhgz-20251217_229435:F001:78dd3be2ad46:U00076"
+          }
+        ],
+        "job_id": "V02",
+        "mode": "context",
+        "review": [],
+        "stage2_hints": [
+          {
+            "candidates": [
+              "caac-mhgz-20251217_229435:F001:78dd3be2ad46:U00076"
+            ],
+            "kind": "same_version",
+            "label": "第29.79 条",
+            "mention": "本规定第29.79 条",
+            "start": 19
+          }
+        ],
+        "targets": [
+          {
+            "body_sha256": "089e3895a96eccdf33a3e0e043673efba0a7095e51d4196df1cf0dca298a35e9",
+            "doc_version_id": "caac-mhgz-20251217_229435:F001:78dd3be2ad46",
+            "end": 102,
+            "label": "第29.81条",
+            "role": "target",
+            "start": 0,
+            "text": "第29.81 条着陆距离：A 类必须在本规定第29.79 条制定的进场与着陆航迹上，确定从高于着陆场地15 米（50 英尺）的高度着陆至完全停止（水面着陆为约5.5 千米/小时（3 节））所需的水平距离。",
+            "title": "运输类旋翼航空器适航规定",
+            "unit_id": "caac-mhgz-20251217_229435:F001:78dd3be2ad46:U00077"
+          }
+        ]
+      },
+      "page_end": 23,
+      "page_start": 22,
+      "path": "raw/caac-mhgz-20251217_229435/001.pdf",
+      "route": "split",
+      "sample_id": "H02",
+      "section": "MHGZ",
+      "source_id": "caac-mhgz-20251217_229435",
+      "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202512/P020260109540448543665.pdf"
+    },
+    {
+      "file_sha256": "4559a8f75919324add76379a150211f2a62888c100ce1d2feaa23ae57b27cfaf",
+      "group": "指代",
+      "job": {
+        "context_only": [],
+        "job_id": "V03",
+        "mode": "single",
+        "review": [],
+        "stage2_hints": [],
+        "targets": [
+          {
+            "body_sha256": "6fd1961c53306b4749b89215cc319e649a14db2b8655aa301e7ce863ac61c00c",
+            "doc_version_id": "caac-flfg-20151029_2787:F001:4559a8f75919",
+            "end": 210,
+            "label": "第二十条",
+            "role": "target",
+            "start": 0,
+            "text": "第二十条　对告警阶段的民用航空器，地区管理局搜寻援救协调中心应当：\n（一）立即向有关单位发出告警通知；\n（二）要求担任搜寻援救任务的航空器、船舶立即进入待命执行任务状态；\n（三）督促检查各种电子设施，对情况不明的民用航空器继续进行联络和搜寻；\n（四）根据该民用航空器飞行能力受损情况和机长的意见，组织引导其在就近机场降落；\n（五）会同接受降落的机场，迅速查明预计降落时间后五分钟内还没有降落的民用航空器的情况并进行处理。",
+            "title": "中华人民共和国搜寻援救民用航空器规定",
+            "unit_id": "caac-flfg-20151029_2787:F001:4559a8f75919:U00021"
+          }
+        ]
+      },
+      "page_end": 3,
+      "page_start": 3,
+      "path": "raw/caac-flfg-20151029_2787/001.pdf",
+      "route": "split",
+      "sample_id": "H03",
+      "section": "FLFG",
+      "source_id": "caac-flfg-20151029_2787",
+      "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/FLFG/201510/P020151030499206292960.pdf"
+    },
+    {
+      "file_sha256": "95b50fbf32b737158ed89b0f5084528e89c34d203991a385c56460f36973cb77",
+      "group": "指代",
+      "job": {
+        "context_only": [],
+        "job_id": "V04",
+        "mode": "single",
+        "review": [],
+        "stage2_hints": [
+          {
+            "candidate_document_versions": [],
+            "kind": "title_or_material",
+            "labels": [],
+            "mention": "《中华人民共和国行政处罚法》",
+            "start": 23,
+            "status": "unresolved_title_or_material"
+          },
+          {
+            "candidate_document_versions": [
+              "caac-flfg-20151029_2777:F001:81e3a25cb7a6",
+              "caac-flfg-20251227_229597:F000:a9e95890633a"
+            ],
+            "kind": "title_or_material",
+            "labels": [],
+            "mention": "《中华人民共和国民用航空法》",
+            "start": 37,
+            "status": "verify_version"
+          }
+        ],
+        "targets": [
+          {
+            "body_sha256": "b4128d51bbf3c4e53583dac2dd8e4cb767f1b4c833cb4ab13576b30c493be916",
+            "doc_version_id": "caac-mhgz-20250117_226454:F000:95b50fbf32b7",
+            "end": 140,
+            "label": "第二条",
+            "role": "target",
+            "start": 0,
+            "text": "第二条　民用航空行政处罚的设定和实施，应当遵守《中华人民共和国行政处罚法》《中华人民共和国民用航空法》以及其他有关法律、行政法规、规章和本办法的规定。\n本办法所称民航行政机关，包括中国民用航空局（以下简称中国民航局）和中国民用航空地区管理局（以下简称民航地区管理局）及其派出机构。",
+            "title": "民用航空行政处罚实施办法",
+            "unit_id": "caac-mhgz-20250117_226454:F000:95b50fbf32b7:U00003"
+          }
+        ]
+      },
+      "page_end": null,
+      "page_start": null,
+      "path": "raw/caac-mhgz-20250117_226454/publication.html",
+      "route": "split",
+      "sample_id": "H04",
+      "section": "MHGZ",
+      "source_id": "caac-mhgz-20250117_226454",
+      "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202501/t20250117_226454.html"
+    },
+    {
+      "file_sha256": "0a2384e4c957fe809e8723ba24f7df233c8bec3652d56efa7304bd214b8cc68f",
+      "group": "指代",
+      "job": {
+        "context_only": [],
+        "job_id": "V05",
+        "mode": "single",
+        "review": [],
+        "stage2_hints": [],
+        "targets": [
+          {
+            "body_sha256": "7bc4f1f1679b9ee63c6f980e62cb0e89e75d49fc69ede92f54e47b3cc06fe453",
+            "doc_version_id": "caac-mhgz-20220209_211634:F001:0a2384e4c957",
+            "end": 90,
+            "label": "第135.333条",
+            "role": "target",
+            "start": 0,
+            "text": "第135.333 条最低飞行高度(a)合格证持有人应当根据已公布的航线最低航路高度，确定不低于该高度的最低飞行高度。\n(b)合格证持有人应当在运行手册中建立确定最低飞行高度的方法。",
+            "title": "小型商业运输和空中游览运营人运行合格审定规则",
+            "unit_id": "caac-mhgz-20220209_211634:F001:0a2384e4c957:U00158"
+          }
+        ]
+      },
+      "page_end": 130,
+      "page_start": 130,
+      "path": "raw/caac-mhgz-20220209_211634/001.pdf",
+      "route": "direct",
+      "sample_id": "H05",
+      "section": "MHGZ",
+      "source_id": "caac-mhgz-20220209_211634",
+      "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202202/P020220209520305332225.pdf"
+    },
+    {
+      "file_sha256": "ecc0c02e30c86da8ed7e9e5ec39df3b28aaf7beb8e3f9c2aa1a88b5945c99ece",
+      "group": "指代",
+      "job": {
+        "context_only": [],
+        "job_id": "V06",
+        "mode": "single",
+        "review": [],
+        "stage2_hints": [],
+        "targets": [
+          {
+            "body_sha256": "710530cc747b0bdf5139df4600a9182ce007186c0e0dc9a1c4d25a717e1b8e02",
+            "doc_version_id": "caac-gfxwj-20151102_8300:F001:ecc0c02e30c8",
+            "end": 38,
+            "label": "第二十四条",
+            "role": "target",
+            "start": 0,
+            "text": "第二十四条　执照申请可以由申请人本人提出，也可以由申请人通过其所在单位提出。",
+            "title": "民用航空气象人员执照管理办法",
+            "unit_id": "caac-gfxwj-20151102_8300:F001:ecc0c02e30c8:U00025"
+          }
+        ]
+      },
+      "page_end": 6,
+      "page_start": 6,
+      "path": "raw/caac-gfxwj-20151102_8300/001.pdf",
+      "route": "direct",
+      "sample_id": "H06",
+      "section": "GFXWJ",
+      "source_id": "caac-gfxwj-20151102_8300",
+      "url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103347466713221.pdf"
+    },
+    {
+      "file_sha256": "277d8849cb11221642df0cc47b1f3c06ee12cd1e1d38443a1b7444617746fe56",
+      "group": "指代",
+      "job": {
+        "context_only": [],
+        "job_id": "V07",
+        "mode": "single",
+        "review": [],
+        "stage2_hints": [],
+        "targets": [
+          {
+            "body_sha256": "0d359a620a472bf0aa17b042e58ec05b85450e25d2b4703a749c42d3b604d2e1",
+            "doc_version_id": "caac-gfxwj-20211231_210719:F001:277d8849cb11",
+            "end": 127,
+            "label": "第二百零三条",
+            "role": "target",
+            "start": 0,
+            "text": "第二百零三条　由于新建、撤消等原因，导致一年中各项目的记录不足半年时，该年不编制年总簿；有半年或以上但不足一年记录时，仍应当编制年总簿，但各项目不作年统计（包括合计和平均）；若只有个别项目的观测记录不足半年，此项记录仍应当录入年总簿，但此项目不做年统计。",
+            "title": "民用航空气象地面观测规范",
+            "unit_id": "caac-gfxwj-20211231_210719:F001:277d8849cb11:U00204"
+          }
+        ]
+      },
+      "page_end": 74,
+      "page_start": 74,
+      "path": "raw/caac-gfxwj-20211231_210719/001.pdf",
+      "route": "split",
+      "sample_id": "H07",
+      "section": "GFXWJ",
+      "source_id": "caac-gfxwj-20211231_210719",
+      "url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202112/P020220209588831109510.pdf"
+    },
+    {
+      "file_sha256": "3b5eb524abb73b73dcf72d9b4038060323413397f3e868c331c6d752d06c5402",
+      "group": "处罚",
+      "job": {
+        "context_only": [],
+        "job_id": "V08",
+        "mode": "single",
+        "review": [],
+        "stage2_hints": [],
+        "targets": [
+          {
+            "body_sha256": "3880e0b2e9c9340c58bcbad0fd114f7e233d28e7050c08802ee359b788cfbd82",
+            "doc_version_id": "caac-flfg-20240115_222642:F000:3b5eb524abb7",
+            "end": 126,
+            "label": "第四十四条",
+            "role": "target",
+            "start": 0,
+            "text": "第四十四条　违反本条例规定，从事中型、大型民用无人驾驶航空器系统的设计、生产、进口、飞行和维修活动，未依法取得适航许可的，由民用航空管理部门责令停止有关活动，没收违法所得，并处无人驾驶航空器系统货值金额1倍以上5倍以下的罚款；情节严重的，责令停业整顿。",
+            "title": "无人驾驶航空器飞行管理暂行条例",
+            "unit_id": "caac-flfg-20240115_222642:F000:3b5eb524abb7:U00044"
+          }
+        ]
+      },
+      "page_end": null,
+      "page_start": null,
+      "path": "raw/caac-flfg-20240115_222642/publication.html",
+      "route": "split",
+      "sample_id": "H08",
+      "section": "FLFG",
+      "source_id": "caac-flfg-20240115_222642",
+      "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/FLFG/202401/t20240115_222642.html"
+    },
+    {
+      "file_sha256": "5dbbbec76628fc8b49556ae1e0b0194eeb6ce70ad2af00a8dd13d85efd16b859",
+      "group": "处罚",
+      "job": {
+        "context_only": [],
+        "job_id": "V09",
+        "mode": "single",
+        "review": [],
+        "stage2_hints": [],
+        "targets": [
+          {
+            "body_sha256": "2ccb870f185ecd7ab51402f6ba976bf7860ed9883327687314d3e39e0f2fa031",
+            "doc_version_id": "caac-mhgz-20160530_37631:F000:5dbbbec76628",
+            "end": 108,
+            "label": "第二百一十九条",
+            "role": "target",
+            "start": 0,
+            "text": "第二百一十九条　机场气象台、机场气象站的气象观测人员违反第五十一条规定发布机场天气报告的，地区管理局应当责令其所在的单位限期改正，错或漏发布机场天气报告并造成不良后果的，对气象台、气象站所在的单位处以3万元以下罚款。",
+            "title": "中国民用航空气象工作规则",
+            "unit_id": "caac-mhgz-20160530_37631:F000:5dbbbec76628:U00219"
+          }
+        ]
+      },
+      "page_end": null,
+      "page_start": null,
+      "path": "raw/caac-mhgz-20160530_37631/publication.html",
+      "route": "split",
+      "sample_id": "H09",
+      "section": "MHGZ",
+      "source_id": "caac-mhgz-20160530_37631",
+      "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201605/t20160530_37631.html"
+    },
+    {
+      "file_sha256": "67d8ce7628ee00ce994f39d72c1ef86c90082f7341e0093fbd8409d91e11abd1",
+      "group": "期限",
+      "job": {
+        "context_only": [],
+        "job_id": "V10",
+        "mode": "single",
+        "review": [],
+        "stage2_hints": [],
+        "targets": [
+          {
+            "body_sha256": "f0e41238ea67868d02d7685ba0a51f97c0f9811be27d9ad45ce5010212244838",
+            "doc_version_id": "caac-flfg-20240322_223290:F001:67d8ce7628ee",
+            "end": 97,
+            "label": "第八条",
+            "role": "target",
+            "start": 0,
+            "text": "第八条国务院民用航空主管部门应当自收到民用航空器国籍登记申请之日起7 个工作日内，对申请书及有关证明文件进行审查；经审查，符合本条例规定的，应当向申请人颁发中华人民共和国民用航空器国籍登记证书。",
+            "title": "中华人民共和国民用航空器国籍登记条例（2020年修订版）",
+            "unit_id": "caac-flfg-20240322_223290:F001:67d8ce7628ee:U00011"
+          }
+        ]
+      },
+      "page_end": 3,
+      "page_start": 3,
+      "path": "raw/caac-flfg-20240322_223290/001.pdf",
+      "route": "split",
+      "sample_id": "H10",
+      "section": "FLFG",
+      "source_id": "caac-flfg-20240322_223290",
+      "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/FLFG/202403/P020240322354438155646.pdf"
+    },
+    {
+      "file_sha256": "78981cfbdaeca7f48b1ba7d432004c0f047fd05a7d9a09c97af7c8385cc1e856",
+      "group": "期限",
+      "job": {
+        "context_only": [],
+        "job_id": "V11",
+        "mode": "single",
+        "review": [],
+        "stage2_hints": [],
+        "targets": [
+          {
+            "body_sha256": "4bbad8b32b0fc099a3c0e15bf72b826721911e0fe6c97205bfcfb814aca4dad8",
+            "doc_version_id": "caac-mhgz-20181219_193575:F000:78981cfbdaec",
+            "end": 106,
+            "label": "第九十八条",
+            "role": "target",
+            "start": 0,
+            "text": "第九十八条　民航管理部门验收空管工程应当履行以下程序：\n（一）由项目法人向民航管理部门提出验收申请；\n（二）对于具备验收条件的空管工程，民航管理部门在收到项目法人的申请后20日内组织完成验收工作，并出具验收意见。",
+            "title": "交通运输部关于修改《民用机场建设管理规定》的决定",
+            "unit_id": "caac-mhgz-20181219_193575:F000:78981cfbdaec:U00099"
+          }
+        ]
+      },
+      "page_end": null,
+      "page_start": null,
+      "path": "raw/caac-mhgz-20181219_193575/publication.html",
+      "route": "split",
+      "sample_id": "H11",
+      "section": "MHGZ",
+      "source_id": "caac-mhgz-20181219_193575",
+      "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201812/t20181219_193575.html"
+    },
+    {
+      "file_sha256": "4536e8ac383f6d51e3aac6dbb35b1c6fce6ae93e4691bc08b6e05dd0b209be9c",
+      "group": "期限",
+      "job": {
+        "context_only": [
+          {
+            "end": 244,
+            "role": "cited_article",
+            "start": 0,
+            "text": "第十三条　申请临时使用许可证的通信导航监视设备生产厂家，应当具备以下基本条件：\n（一）其设备的技术指标符合中华人民共和国相关国家法律法规和标准、中国民用航空相关行业规章和标准、国际民用航空组织相关技术标准；\n（二）具有所在国家或者地区的通信导航监视领域的法人资格，同时通过ISO9001 质量管理体系的认证；\n（三）生产经营状况良好，具有良好的技术支持能力及良好的商业信誉；\n（四）其设备属于无线电发射设备的，还应当取得中华人民共和国无线电业务主管部门颁发的《无线电发射设备型号核准证》。",
+            "unit_id": "caac-gfxwj-20151102_8051:F001:4536e8ac383f:U00014"
+          }
+        ],
+        "job_id": "V12",
+        "mode": "context",
+        "review": [],
+        "stage2_hints": [
+          {
+            "candidates": [
+              "caac-gfxwj-20151102_8051:F001:4536e8ac383f:U00014"
+            ],
+            "kind": "same_version",
+            "label": "第十三条",
+            "mention": "本细则第十三条",
+            "start": 75
+          },
+          {
+            "candidate_document_versions": [],
+            "kind": "title_or_material",
+            "labels": [],
+            "mention": "《民用航空空中交通通信导航监视设备许可证申请表》",
+            "start": 46,
+            "status": "unresolved_title_or_material"
+          }
+        ],
+        "targets": [
+          {
+            "body_sha256": "526d12e5869f352deadfeae64d9e2fe00ce6ba22a249a360cf72545ef98cd4ae",
+            "doc_version_id": "caac-gfxwj-20151102_8051:F001:4536e8ac383f",
+            "end": 158,
+            "label": "第三十五条",
+            "role": "target",
+            "start": 0,
+            "text": "第三十五条　申请换发许可证的，设备生产厂家应当向民航局提出书面申请，并提交下列材料：\n（一）《民用航空空中交通通信导航监视设备许可证申请表》；\n（二）本细则第十三条第（二）至（四）项规定内容变更的证明材料或未变更的声明书。\n（三）同一型号设备的使用许可证；\n（四）用户关于近6 个月厂家技术支持和售后服务情况的报告；",
+            "title": "民用航空空中交通通信导航监视设备使用许可工作管理细则",
+            "unit_id": "caac-gfxwj-20151102_8051:F001:4536e8ac383f:U00036"
+          }
+        ]
+      },
+      "page_end": 11,
+      "page_start": 11,
+      "path": "raw/caac-gfxwj-20151102_8051/001.pdf",
+      "route": "split",
+      "sample_id": "H12",
+      "section": "GFXWJ",
+      "source_id": "caac-gfxwj-20151102_8051",
+      "url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103346860134070.pdf"
+    },
+    {
+      "file_sha256": "7f6b3ce7ac25015776e26002c5dfa3131b4b7686727a9c739be48f99d191bec0",
+      "group": "期限",
+      "job": {
+        "context_only": [],
+        "job_id": "V13",
+        "mode": "single",
+        "review": [],
+        "stage2_hints": [
+          {
+            "candidate_document_versions": [],
+            "kind": "title_or_material",
+            "labels": [],
+            "mention": "《ＸＸ机场总体规划（ＸＸ年版）》",
+            "start": 86,
+            "status": "unresolved_title_or_material"
+          }
+        ],
+        "targets": [
+          {
+            "body_sha256": "875115f97e4b81f2af79b33a8fc7d36eeaf624445f8c11ad5d1301c36b24e312",
+            "doc_version_id": "caac-gfxwj-20210712_208378:F001:7f6b3ce7ac25",
+            "end": 181,
+            "label": "第十九条",
+            "role": "target",
+            "start": 0,
+            "text": "第十九条技术服务机构在机场总体规划（报批版）复核合格后或终审通过后１５个工作日内向民航管理部门出具评审报告，并抄送相关单位，同时向民航管理部门报送加盖技术服务机构公——章的《ＸＸ机场总体规划（ＸＸ年版）》（年份为机场总体规划拟批准年份）。\n受重大事项影响，无法按时完成评审报告的，技术服务机构应当将相关情况书面上报民航管理部门，民航管理部门视情延长审查工作时限。",
+            "title": "运输机场总体规划审查办法",
+            "unit_id": "caac-gfxwj-20210712_208378:F001:7f6b3ce7ac25:U00028"
+          }
+        ]
+      },
+      "page_end": 8,
+      "page_start": 7,
+      "path": "raw/caac-gfxwj-20210712_208378/001.pdf",
+      "route": "split",
+      "sample_id": "H13",
+      "section": "GFXWJ",
+      "source_id": "caac-gfxwj-20210712_208378",
+      "url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202107/P020210712325503037957.pdf"
+    },
+    {
+      "file_sha256": "b658ec2858ca8f35aa70d9b794d060469766c03940a36c5c9acd1d885062ceca",
+      "group": "例外或条件",
+      "job": {
+        "context_only": [],
+        "job_id": "V14",
+        "mode": "single",
+        "review": [],
+        "stage2_hints": [],
+        "targets": [
+          {
+            "body_sha256": "c1dfb69121228ba49af0ffb38d0e91469d43ec5271c3b009ada4ebce65dd8aa1",
+            "doc_version_id": "caac-flfg-20151029_2785:F000:b658ec2858ca",
+            "end": 184,
+            "label": "第二十一条",
+            "role": "target",
+            "start": 0,
+            "text": "第二十一条　机场管理机构应当按照运输机场使用许可证规定的范围开放使用运输机场，不得擅自关闭。\n运输机场因故不能保障民用航空器运行安全，需要临时关闭的，机场管理机构应当及时通知有关空中交通管理部门并及时向社会公告。空中交通管理部门应当按照相关规定发布航行通告。\n机场管理机构拟关闭运输机场的，应当提前45日报颁发运输机场使用许可证的机关，经批准后方可关闭，并向社会公告。",
+            "title": "民用机场管理条例",
+            "unit_id": "caac-flfg-20151029_2785:F000:b658ec2858ca:U00022"
+          }
+        ]
+      },
+      "page_end": null,
+      "page_start": null,
+      "path": "raw/caac-flfg-20151029_2785/publication.html",
+      "route": "split",
+      "sample_id": "H14",
+      "section": "FLFG",
+      "source_id": "caac-flfg-20151029_2785",
+      "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/FLFG/201510/t20151029_2785.html"
+    },
+    {
+      "file_sha256": "47b8eb938a907b32749dac2fd5dfa85521a932bbf02d5ef750d7e0b0c8f4dc9f",
+      "group": "例外或条件",
+      "job": {
+        "context_only": [],
+        "job_id": "V15",
+        "mode": "single",
+        "review": [],
+        "stage2_hints": [],
+        "targets": [
+          {
+            "body_sha256": "8daa343bbe9569496db7f35dadc5fc133efb62e0945310dc684e07aec917f671",
+            "doc_version_id": "caac-mhgz-20161028_40361:F000:47b8eb938a90",
+            "end": 96,
+            "label": "第六十五条",
+            "role": "target",
+            "start": 0,
+            "text": "第六十五条　有下列情形之一的，民航安检机构应当报告有关部门处理：\n（一）发现涉嫌走私人员或者物品的；\n（二）发现违规运输航空货物的；\n（三）发现不属于公安机关管理的危险品、违禁品、管制物品的。",
+            "title": "民用航空安全检查规则",
+            "unit_id": "caac-mhgz-20161028_40361:F000:47b8eb938a90:U00065"
+          }
+        ]
+      },
+      "page_end": null,
+      "page_start": null,
+      "path": "raw/caac-mhgz-20161028_40361/publication.html",
+      "route": "split",
+      "sample_id": "H15",
+      "section": "MHGZ",
+      "source_id": "caac-mhgz-20161028_40361",
+      "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201610/t20161028_40361.html"
+    },
+    {
+      "file_sha256": "54286da785d8059b546178a0e3d910684e659793393b2140f2091d575acc4d41",
+      "group": "例外或条件",
+      "job": {
+        "context_only": [],
+        "job_id": "V16",
+        "mode": "single",
+        "review": [],
+        "stage2_hints": [],
+        "targets": [
+          {
+            "body_sha256": "e199e194831542f88f33f74d6aeda153f7ce00a341e348568fecca81abd1286f",
+            "doc_version_id": "caac-gfxwj-20151102_8126:F001:54286da785d8",
+            "end": 95,
+            "label": "第八十四条",
+            "role": "target",
+            "start": 0,
+            "text": "第八十四条　民航地区空中交通管理局应当于每年7月1日前检查和清理本地区内的重要点，并将检查和清理情况上报民航总局空中交通管理局。需要设立、变更或者撤销重要点的，按照本程序第八十二条规定办理。",
+            "title": "民用航空使用空域工作程序",
+            "unit_id": "caac-gfxwj-20151102_8126:F001:54286da785d8:U00092"
+          }
+        ]
+      },
+      "page_end": 18,
+      "page_start": 18,
+      "path": "raw/caac-gfxwj-20151102_8126/001.pdf",
+      "route": "split",
+      "sample_id": "H16",
+      "section": "GFXWJ",
+      "source_id": "caac-gfxwj-20151102_8126",
+      "url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103347018113133.pdf"
+    },
+    {
+      "file_sha256": "a0e759204e620374df09bbd21716749f114ba5ee919b2baa2e49273c004c1e7f",
+      "group": "多动作",
+      "job": {
+        "context_only": [],
+        "job_id": "V17",
+        "mode": "single",
+        "review": [],
+        "stage2_hints": [],
+        "targets": [
+          {
+            "body_sha256": "42ec66580682fba3723fe58f4f8f66d83183c2bda1c0575b107423c0e29a9698",
+            "doc_version_id": "caac-flfg-20151029_2792:F001:a0e759204e62",
+            "end": 174,
+            "label": "第九十四条",
+            "role": "target",
+            "start": 0,
+            "text": "第九十四条　执行不同任务的航空器或者不同型别的航空器，在同一机场同时飞行的，应当根据具体情况安排优先起飞和降落的顺序。\n对执行紧急或者重要任务的航空器，班期飞行或者转场飞行的航空器，速度大的航空器，应当允许优先起飞；对有故障的航空器，剩余油量少的航空器，执行紧急或者重要任务的航空器，班期飞行和航路、航线飞行或者转场飞行的航空器，应当允许优先降落。",
+            "title": "中华人民共和国飞行基本规则",
+            "unit_id": "caac-flfg-20151029_2792:F001:a0e759204e62:U00095"
+          }
+        ]
+      },
+      "page_end": 13,
+      "page_start": 13,
+      "path": "raw/caac-flfg-20151029_2792/001.pdf",
+      "route": "split",
+      "sample_id": "H17",
+      "section": "FLFG",
+      "source_id": "caac-flfg-20151029_2792",
+      "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/FLFG/201510/P020151030499219255126.pdf"
+    },
+    {
+      "file_sha256": "789d6c54f8ff8f7642ec48a8c87e48d2416e4296a639fc6d3e598a394627786f",
+      "group": "多动作",
+      "job": {
+        "context_only": [],
+        "job_id": "V18",
+        "mode": "single",
+        "review": [],
+        "stage2_hints": [],
+        "targets": [
+          {
+            "body_sha256": "53d712d6213cabd73f3121e159e427f89dea520a1d95e52fe77f6060f4025b71",
+            "doc_version_id": "caac-mhgz-20240709_224699:F002:789d6c54f8ff",
+            "end": 163,
+            "label": "第八条",
+            "role": "target",
+            "start": 0,
+            "text": "第八条　任何单位和个人不得托运、收运或者载运国家规定禁止通过民用航空运输的物品。\n国家规定限制通过民用航空运输的物品，托运人应当按照规定提供真实完整有效的证明文件。\n运输动物和动物产品、野生动物及其制品的，应当依照国家法律法规的规定办理。托运人应当按照规定提供相关证明文件。\n承运人应当查验证明文件，对不符合规定的，不得承运。",
+            "title": "民用航空货物运输管理规定",
+            "unit_id": "caac-mhgz-20240709_224699:F002:789d6c54f8ff:U00009"
+          }
+        ]
+      },
+      "page_end": 3,
+      "page_start": 3,
+      "path": "raw/caac-mhgz-20240709_224699/002.pdf",
+      "route": "split",
+      "sample_id": "H18",
+      "section": "MHGZ",
+      "source_id": "caac-mhgz-20240709_224699",
+      "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202407/P020240709401562799484.pdf"
+    },
+    {
+      "file_sha256": "302dfc893fb4adc80ec3b4c3790fff0c64eadd4e69525154dbdb68bb7f476c7b",
+      "group": "多动作",
+      "job": {
+        "context_only": [],
+        "job_id": "V19",
+        "mode": "single",
+        "review": [],
+        "stage2_hints": [],
+        "targets": [
+          {
+            "body_sha256": "bb6bd99378c0abda86163959d1c29021cea90d9db25c2428137b9c61b1e1b1ee",
+            "doc_version_id": "caac-gfxwj-20160719_39010:F001:302dfc893fb4",
+            "end": 114,
+            "label": "第十二条",
+            "role": "target",
+            "start": 0,
+            "text": "第十二条　飞行服务站无法按照设定的服务范围和功能继续正常提供服务的，应当立即向所在地区管理局报告或者提出撤销飞行服务站的申请。\n地区管理局可以根据飞行服务站无法正常提供服务的情况限制服务范围或者功能、撤销或者同意撤销飞行服务站。",
+            "title": "通用航空飞行服务站系统建设和管理指导意见（试行）",
+            "unit_id": "caac-gfxwj-20160719_39010:F001:302dfc893fb4:U00015"
+          }
+        ]
+      },
+      "page_end": 5,
+      "page_start": 5,
+      "path": "raw/caac-gfxwj-20160719_39010/001.pdf",
+      "route": "split",
+      "sample_id": "H19",
+      "section": "GFXWJ",
+      "source_id": "caac-gfxwj-20160719_39010",
+      "url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201607/P020160719567975620404.pdf"
+    },
+    {
+      "file_sha256": "b9fb7f25502f6a1b4df85b8ff216f46548739eff144fb9ab7eb808d974561474",
+      "group": "多动作",
+      "job": {
+        "context_only": [],
+        "job_id": "V20",
+        "mode": "single",
+        "review": [],
+        "stage2_hints": [],
+        "targets": [
+          {
+            "body_sha256": "2402d5d9619867e10da9c6e0c15172d86a732255eaf2d6e4d9a306b9c5a183b9",
+            "doc_version_id": "caac-gfxwj-20251022_228922:F001:b9fb7f25502f",
+            "end": 92,
+            "label": "第二十五条",
+            "role": "target",
+            "start": 0,
+            "text": "第二十五条原因分析Analysis\n（一）涉及责任原因的事件，应当填写深入详细的原因分析。\n（二）如有调查报告，应当保持与调查报告中的原因分析一致。\n（三）原因分析中应当去除识别信息。",
+            "title": "事件信息填报和处理规范",
+            "unit_id": "caac-gfxwj-20251022_228922:F001:b9fb7f25502f:U00026"
+          }
+        ]
+      },
+      "page_end": 20,
+      "page_start": 20,
+      "path": "raw/caac-gfxwj-20251022_228922/001.pdf",
+      "route": "split",
+      "sample_id": "H20",
+      "section": "GFXWJ",
+      "source_id": "caac-gfxwj-20251022_228922",
+      "url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202510/P020251022619040780703.pdf"
+    },
+    {
+      "file_sha256": "e712790f5e3fe97194961b17cdc2db2035e2c849ef8896cd4e31901942a51b8b",
+      "group": "普通要求",
+      "job": {
+        "context_only": [],
+        "job_id": "V21",
+        "mode": "single",
+        "review": [],
+        "stage2_hints": [],
+        "targets": [
+          {
+            "body_sha256": "c83a5f090ef68a7cf46bc63670cc0637fcade2a0e105c05d94b3bae400b8e338",
+            "doc_version_id": "caac-flfg-20151029_2799:F000:e712790f5e3f",
+            "end": 56,
+            "label": "第七条",
+            "role": "target",
+            "start": 0,
+            "text": "第七条　从事通用航空飞行的单位或个人，经营通用航空业务的企业，都应当向中国人民保险公司投保机身险和第三者责任险。",
+            "title": "国务院关于通用航空管理的暂行规定",
+            "unit_id": "caac-flfg-20151029_2799:F000:e712790f5e3f:U00007"
+          }
+        ]
+      },
+      "page_end": null,
+      "page_start": null,
+      "path": "raw/caac-flfg-20151029_2799/publication.html",
+      "route": "direct",
+      "sample_id": "H21",
+      "section": "FLFG",
+      "source_id": "caac-flfg-20151029_2799",
+      "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/FLFG/201510/t20151029_2799.html"
+    },
+    {
+      "file_sha256": "b73057c6cf9ed5f98ac6412a06a4fc0495ee940824c27b3188121dbd451f8813",
+      "group": "普通要求",
+      "job": {
+        "context_only": [],
+        "job_id": "V22",
+        "mode": "single",
+        "review": [],
+        "stage2_hints": [],
+        "targets": [
+          {
+            "body_sha256": "3a76ff70eec48dd33b4615b8f0f2a033a77a8ce586cd4330b5d69e0f7d022bd5",
+            "doc_version_id": "caac-mhgz-20220117_211018:F001:b73057c6cf9e",
+            "end": 109,
+            "label": "第七十五条",
+            "role": "target",
+            "start": 0,
+            "text": "第七十五条　施工单位应当建立安全风险分级管控制度，定期进行安全风险分析，完善施工组织设计和专项施工方案，落实安全风险分级管控措施，加强安全生产教育和技能培训，按照工程需要设置安全风险警示标志，强化重大风险源监测和预警。",
+            "title": "运输机场专业工程建设质量和安全生产监督管理规定",
+            "unit_id": "caac-mhgz-20220117_211018:F001:b73057c6cf9e:U00076"
+          }
+        ]
+      },
+      "page_end": 15,
+      "page_start": 14,
+      "path": "raw/caac-mhgz-20220117_211018/001.pdf",
+      "route": "direct",
+      "sample_id": "H22",
+      "section": "MHGZ",
+      "source_id": "caac-mhgz-20220117_211018",
+      "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202201/P020220117520693380201.pdf"
+    },
+    {
+      "file_sha256": "ce1d1d74a3c5da653094cf4f0867033481fc22d202f6b743e6ed023a98f6f45c",
+      "group": "普通要求",
+      "job": {
+        "context_only": [],
+        "job_id": "V23",
+        "mode": "single",
+        "review": [],
+        "stage2_hints": [],
+        "targets": [
+          {
+            "body_sha256": "da640a0c95640539099924049e5c05c5b8b127650b601547abc9b6120b60e526",
+            "doc_version_id": "caac-gfxwj-20151102_8129:F001:ce1d1d74a3c5",
+            "end": 73,
+            "label": "第二条",
+            "role": "target",
+            "start": 0,
+            "text": "第二条　本规定适用于中国民航各航行情报机构（航空公司的航行情报机构不作强制性要求），从事航行情报工作的所有人员，都应当建立规范统一的人员技术档案。",
+            "title": "关于下发《航行情报人员技术档案管理暂行规定》",
+            "unit_id": "caac-gfxwj-20151102_8129:F001:ce1d1d74a3c5:U00003"
+          }
+        ]
+      },
+      "page_end": 2,
+      "page_start": 2,
+      "path": "raw/caac-gfxwj-20151102_8129/001.pdf",
+      "route": "direct",
+      "sample_id": "H23",
+      "section": "GFXWJ",
+      "source_id": "caac-gfxwj-20151102_8129",
+      "url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103347022996396.pdf"
+    },
+    {
+      "file_sha256": "0cacc7984ce1aa2e1b050d054dd539eb8565124174a48f950985d14118722f0a",
+      "group": "普通要求",
+      "job": {
+        "context_only": [],
+        "job_id": "V24",
+        "mode": "single",
+        "review": [],
+        "stage2_hints": [],
+        "targets": [
+          {
+            "body_sha256": "355bb677692b859d98a13d729661ad14e39e810da3ccbb41b4eca15d0969ccf5",
+            "doc_version_id": "caac-gfxwj-20250124_226542:F001:0cacc7984ce1",
+            "end": 94,
+            "label": "第十五条",
+            "role": "target",
+            "start": 0,
+            "text": "第十五条实施EoR 运行，进近管制服务单位应当配置具备频率超控能力的设施设备，以确保专职监视管制员或进近管制员在有航空器侵入NTZ 或偏离程序航径时，对偏航航空器和受影响的航空器进行处置。",
+            "title": "平行仪表跑道EoR运行规程（暂行）",
+            "unit_id": "caac-gfxwj-20250124_226542:F001:0cacc7984ce1:U00016"
+          }
+        ]
+      },
+      "page_end": 7,
+      "page_start": 7,
+      "path": "raw/caac-gfxwj-20250124_226542/001.pdf",
+      "route": "direct",
+      "sample_id": "H24",
+      "section": "GFXWJ",
+      "source_id": "caac-gfxwj-20250124_226542",
+      "url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202501/P020250124487916245626.pdf"
+    }
+  ],
+  "seed": "caac-v1-independent-01"
+}

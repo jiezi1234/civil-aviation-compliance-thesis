@@ -1,0 +1,26 @@
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"Microsoft YaHei, sans-serif","fontSize":"16px","lineColor":"#58728a","primaryTextColor":"#14334d","edgeLabelBackground":"#ffffff","clusterBkg":"#f8fafc","clusterBorder":"#cbd8e3"},"flowchart":{"htmlLabels":true,"curve":"basis","nodeSpacing":23,"rankSpacing":46,"padding":14,"useMaxWidth":false}}}%%
+flowchart LR
+    subgraph A["H03　总领句给出执行者"]
+        direction LR
+        A1["协调中心应当…"] -->|第一项| A2["立即向有关单位<br/>发出告警通知"]
+        A2 --> A3["协调中心发出<br/>有关单位接收"]
+        A1 -->|第五项| A4["会同接受降落的<br/>机场，迅速查明"]
+        A4 --> A5["保留协调中心<br/>另标机场参与"]
+    end
+    subgraph B["H11　总领句引出办理程序"]
+        direction LR
+        B1["民航管理部门<br/>应当履行<br/>以下程序"] -->|第一项| B2["由项目法人向<br/>民航管理部门<br/>提出验收申请"]
+        B2 --> B3["项目法人提出<br/>管理部门接收"]
+        B1 -->|第二项| B4["民航管理部门<br/>组织完成验收<br/>并出具验收意见"]
+        B4 --> B5["管理部门组织<br/>并出具意见"]
+    end
+    classDef head fill:#1a405f,stroke:#1a405f,color:#fff
+    classDef detail fill:#ebf3ff,stroke:#6491b2,color:#163952
+    classDef known fill:#e1f3ea,stroke:#338263,color:#114830
+    classDef change fill:#fff1db,stroke:#ba792b,color:#75420c
+    class A1,B1 head
+    class A2,B4 detail
+    class A3,B5 known
+    class A4,A5,B2,B3 change
+    style A fill:#f6f9fc,stroke:#bfd1df,stroke-width:1px
+    style B fill:#f6f9fc,stroke:#bfd1df,stroke-width:1px

@@ -1,0 +1,15 @@
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"Microsoft YaHei, sans-serif","fontSize":"16px","lineColor":"#48627a","edgeLabelBackground":"#ffffff","primaryTextColor":"#16334a"},"flowchart":{"nodeSpacing":32,"rankSpacing":58,"curve":"basis","padding":14,"htmlLabels":true,"useMaxWidth":false}}}%%
+flowchart LR
+    A["民用航空安全<br/>信息报告表<br/>［5, 16）"] -->|沿用报送材料| C["补报<br/>［73, 75）"]
+    B["中国民用航空<br/>安全信息系统<br/>［20, 32）"] -->|指代消解| D["该系统<br/>［70, 73）"]
+    C --> F["系统恢复后<br/>3日内应当使用<br/>该系统补报"]
+    D --> F
+    E["3日内<br/>［62, 65）"] -->|本句期限| F
+    classDef prior fill:#e8f1fc,stroke:#577fa8,stroke-width:1.4px,color:#163555
+    classDef active fill:#e6f5ef,stroke:#38836c,stroke-width:1.4px,color:#154d40
+    classDef time fill:#fff4dd,stroke:#bc862f,stroke-width:1.4px,color:#734b08
+    classDef outcome fill:#183d58,stroke:#183d58,color:#ffffff,stroke-width:1.5px
+    class A,B prior
+    class C,D active
+    class E time
+    class F outcome

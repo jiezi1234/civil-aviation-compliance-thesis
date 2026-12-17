@@ -1,0 +1,9 @@
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"Microsoft YaHei, sans-serif","fontSize":"16px","lineColor":"#55768b","primaryTextColor":"#153650","edgeLabelBackground":"#ffffff"},"flowchart":{"htmlLabels":true,"curve":"basis","nodeSpacing":25,"rankSpacing":32,"padding":14,"useMaxWidth":false}}}%%
+flowchart LR
+    A["第 17 篇原结果<br/>角色 F1　70.8%<br/>────────<br/>138 条命中<br/>57 条多项<br/>57 条漏项<br/>完整事件 32 个"] --> B["Flash 角色判断<br/>角色 F1　79.7%<br/>────────<br/>177 条命中<br/>72 条多项<br/>18 条漏项<br/>完整事件 26 个"] --> C["程序校核后<br/>角色 F1　95.6%<br/>────────<br/>184 条命中<br/>6 条多项<br/>11 条漏项<br/>完整事件 70 个"]
+    classDef source fill:#163e58,stroke:#163e58,color:#ffffff
+    classDef checked fill:#e5f5ef,stroke:#307960,color:#14543f
+    classDef model fill:#fff2da,stroke:#b17827,color:#6c430f
+    class A source
+    class B model
+    class C checked

@@ -1,0 +1,14 @@
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"Microsoft YaHei, sans-serif","fontSize":"16px","lineColor":"#55768b","primaryTextColor":"#153650","edgeLabelBackground":"#ffffff"},"flowchart":{"htmlLabels":true,"curve":"basis","nodeSpacing":22,"rankSpacing":58,"padding":14,"useMaxWidth":false}}}%%
+flowchart LR
+    A["立即"] -->|第（一）项| B["发出告警通知"] --> C["约束中心<br/>发出通知的时间"]
+    D["立即"] -->|第（二）项| E["进入待命执行<br/>任务状态"] --> F["航空器、船舶<br/>须立即待命"]
+    H["预计降落时间后<br/>五分钟内"] -->|第（五）项| I["还没有降落的<br/>民用航空器"] --> J["限定需要查明和<br/>处理的情况"]
+    K["迅速"] -->|第（五）项| L["查明"] --> M["要求迅速查明<br/>未给出具体时长"]
+    classDef source fill:#163e58,stroke:#163e58,color:#ffffff
+    classDef action fill:#e5f5ef,stroke:#307960,color:#14543f
+    classDef object fill:#fff2da,stroke:#b17827,color:#6c430f
+    classDef result fill:#eaf2fb,stroke:#5b7e9d,color:#194565
+    class A,D,H,K source
+    class B,L action
+    class E,I object
+    class C,F,J,M result
