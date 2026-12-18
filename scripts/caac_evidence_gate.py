@@ -21,6 +21,14 @@ MODALS = {"应当": "must", "应": "must", "必须": "must", "不得": "must_not
 ROLES = (*ox.FIELDS, "focus", "modal", "logic", "threshold", "scope", "version", "source", "qualifiers")
 NUMBER = re.compile(r"(?:不少于|不超过|至多|至少|不低于|不高于|不得超过)\s*[\d一二三四五六七八九十百千]+")
 COMPARE = {"LT":"lt", "GT":"gt", "LE":"lte", "GE":"gte"}
+CHOICE = re.compile(r"或者|任选|二者之一|任一项")
+QUALIFIED = re.compile(r"至少|至多|通常|方可|原则上")
+
+
+def qualifier_limits(qualifiers):
+    # This evaluator supports Boolean conditions, not alternatives between actions, objects or parties.
+    checks = (("unmodeled_choice", CHOICE), ("qualified_scope", QUALIFIED))
+    return {name for name, rule in checks if any(rule.search(q) for q in qualifiers)}
 
 
 def fingerprint(value):
@@ -45,6 +53,7 @@ def constraints(n, event):
         issues.add("exception_scope_review")
     if n["qualifiers"]:
         issues.add("check_qualifiers")
+        issues.update(qualifier_limits(n["qualifiers"]))
     threshold = n["threshold"]
     if threshold:
         if n["action_code"] in COMPARE and COMPARE[n["action_code"]] != threshold.get("operator"):
@@ -174,6 +183,7 @@ def can_consider(card, decision, on):
     ensure(e["kind"]=="要求" and e["modality"] in ("must","must_not","may") and e["actors"]
            and e["modal"] and MODALS.get(e["modal"][2])==e["modality"], "unsupported_rule")
     ensure(not card["threshold"] and not any(NUMBER.search(q) for q in card["qualifiers"]), "unsupported_quantity")
+    ensure(not qualifier_limits(card["qualifiers"]), "unsupported_qualifier_scope")
     for field, state in decision["fields"].items():
         if field in ox.FIELDS:
             has_value = bool(e[field])
@@ -231,9 +241,12 @@ def decide(card, reviews, trusted, on, facts):
         return "verification_failed"
 
 
-def answer(view, uid, kind, focus, field, *, on=None, facts=None):
+def answer(view, uid, kind, focus, field, *, on=None, facts=None, semantic_case=None):
     """Only the deployment's approved review set can open this channel. Never serve a candidate value."""
     ensure(field in ox.FIELDS, "Unsupported field")
+    if semantic_case is not None:
+        from caac_rule_policy import Protected
+        return Protected().answer(uid,kind,focus,field,on=on,case=semantic_case)
     row = view.source.get(uid)
     if row is None:
         return dict(status="missing", values=None, reason="unknown_source")
@@ -243,9 +256,8 @@ def answer(view, uid, kind, focus, field, *, on=None, facts=None):
     reason = decide(card, ISSUED_REVIEWS, TRUSTED_REVIEWS, on, {} if facts is None else facts)
     if reason != "supported":
         return dict(status="source_only", values=None, reason=reason, citation=sg.cite(row))
-    return dict(status="supported", values=card["event"][field], reason=reason, citation=sg.cite(row),
-                modality=card["event"]["modality"], qualifiers=card["qualifiers"], event=card["event"],
-                path=card["evidence"][field])
+    # A legacy field-level review cannot attest newer alternatives, local exclusions or units.
+    return dict(status="source_only", values=None, reason="semantic_review_required", citation=sg.cite(row))
 
 
 def load(db):

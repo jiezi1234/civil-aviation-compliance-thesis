@@ -1,0 +1,69 @@
+{
+  "desired": 6,
+  "entries": [
+    {
+      "body_sha256": "712fbf173131b21fe805d55de0f5148f3b7528c9fabb64ca90936e82cf91c8fb",
+      "doc_version_id": "caac-gfxwj-20151102_8230:F001:664de8502c7c",
+      "family": "c687a867a86e6c1472d40f499f6bda3c287caf4a84808cce6502520bd1ca3582",
+      "file_sha256": "664de8502c7c2bb3e2bdb8840eeb8eb7282aaf78988536cde431aa5ccf4468ed",
+      "id": "W01",
+      "length": 839,
+      "source_id": "caac-gfxwj-20151102_8230",
+      "unit_id": "caac-gfxwj-20151102_8230:F001:664de8502c7c:U00014"
+    },
+    {
+      "body_sha256": "8af781cee145be066ced8f0d9a2426207270645f3a5637af65ebc1a244089758",
+      "doc_version_id": "caac-gfxwj-20170531_44339:F001:45ba9f965c2d",
+      "family": "fd9b3dd04d17591aa4125ecdf2e933e9930d207f5b9767c29daedf224ed65a07",
+      "file_sha256": "45ba9f965c2d879dff22bbdafa03bc5cb578d8fa022e847792d78c62e49b19cc",
+      "id": "W02",
+      "length": 351,
+      "source_id": "caac-gfxwj-20170531_44339",
+      "unit_id": "caac-gfxwj-20170531_44339:F001:45ba9f965c2d:U00173"
+    },
+    {
+      "body_sha256": "b758db3a03885447047e10ea218799fd64518796a77ce40597d904e6b2180775",
+      "doc_version_id": "caac-gfxwj-20251223_229546:F001:f07604fdeef0",
+      "family": "ad6369b8374aae41bdd7798446876da059f17e7f9b6480fe1f034f41633066ad",
+      "file_sha256": "f07604fdeef0a24478952897f40333e5b700addb0e6dd4a805a7840413bdbf55",
+      "id": "W03",
+      "length": 419,
+      "source_id": "caac-gfxwj-20251223_229546",
+      "unit_id": "caac-gfxwj-20251223_229546:F001:f07604fdeef0:U00009"
+    },
+    {
+      "body_sha256": "653ce95130688a74e8c26ff68691b81f7f8bfbb7b51489c1ed3ea01ee633dfde",
+      "doc_version_id": "caac-gfxwj-20250207_226616:F001:8bd1df88dd8a",
+      "family": "c73eca370c2d7a748e310c36532cc309c904ba0356491870c4a346bd048ad18b",
+      "file_sha256": "8bd1df88dd8a699ee41ad7a617aedaba0a5f528f2edbbad3fd517697fc3ec127",
+      "id": "W04",
+      "length": 99,
+      "source_id": "caac-gfxwj-20250207_226616",
+      "unit_id": "caac-gfxwj-20250207_226616:F001:8bd1df88dd8a:U00003"
+    },
+    {
+      "body_sha256": "d1ee4f6ef8874902c8a877556e5b749398815fa88b0bf96e6648ff1d4c6ae836",
+      "doc_version_id": "caac-gfxwj-20240110_222622:F001:29162907a633",
+      "family": "5932d62c35835ee6c1dd15dedf6ef83d32c17178e8544d8cabbee4543f870c4b",
+      "file_sha256": "29162907a633098d83c0b1c373a89fbb7f94bc2cb2e57677869c3b7028787ede",
+      "id": "W05",
+      "length": 135,
+      "source_id": "caac-gfxwj-20240110_222622",
+      "unit_id": "caac-gfxwj-20240110_222622:F001:29162907a633:U00402"
+    },
+    {
+      "body_sha256": "c9cd1bff212974ba2c8f9abb4a82a4da56ea370d288916ce8f6f025407a827dc",
+      "doc_version_id": "caac-gfxwj-20151102_8028:F001:54fc368ebc16",
+      "family": "e3f7e14064e34fd8a697cee757f9fd6f03a8652599dd908c17dee58c27469a15",
+      "file_sha256": "54fc368ebc16014971e8bf3644db929c92d9b3170952c1b787ca97baa4c21a95",
+      "id": "W06",
+      "length": 111,
+      "source_id": "caac-gfxwj-20151102_8028",
+      "unit_id": "caac-gfxwj-20151102_8028:F001:54fc368ebc16:U00003"
+    }
+  ],
+  "protected": 165,
+  "sample_cue": "应|须|不得|可以|负责|开展|执行|管理|处理|接受|采取|组织|遵守|报告|协调|实施|检查",
+  "seed": "caac-whole-transfer-v1-20261218",
+  "status": "development_transfer_no_reuse"
+}

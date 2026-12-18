@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="694" viewBox="0 0 1150 694">
+<title>模型能选到的关系，和实际选对的关系</title><desc>第四轮开发样本　·　24 份文件　·　87 个参考动作　·　228 条参考角色关系</desc>
+<defs><marker id="arr" orient="auto" markerWidth="12" markerHeight="12" refX="8" refY="6" markerUnits="userSpaceOnUse"><path d="M2,1 L8,6 L2,11" stroke="#698398" stroke-width="2" stroke-linejoin="round" fill="none"/></marker></defs>
+<rect width="1150" height="694" fill="#fff"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-variant-numeric="tabular-nums">
+<text x="45" y="59" font-size="31" fill="#152e46" font-weight="700" text-anchor="start">模型能选到的关系，和实际选对的关系</text>
+<text x="1104" y="54" font-size="18" fill="#485f74" font-weight="500" text-anchor="end">图 33-1</text>
+<text x="46" y="96" font-size="18" fill="#485f74" font-weight="400" text-anchor="start">第四轮开发样本　·　24 份文件　·　87 个参考动作　·　228 条参考角色关系</text>
+<line x1="46" x2="1104" y1="119" y2="119" stroke="#dbe4ec" stroke-width="1"/>
+<text x="46" y="161" font-size="21" fill="#152e46" font-weight="700" text-anchor="start">请求里两端都可选的参考关系</text>
+<text x="1102" y="161" font-size="17" fill="#485f74" font-weight="400" text-anchor="end">分母为 228 条参考关系</text>
+<text x="46" y="201" font-size="18" fill="#152e46" font-weight="400" text-anchor="start">旧清单</text>
+<rect x="245" y="185" width="649" height="17" rx="0" fill="#edf1f5"/>
+<rect x="245" y="185" width="367.2" height="17" rx="0" fill="#26639a"/>
+<text x="952" y="201" font-size="19" fill="#152e46" font-weight="600" text-anchor="end">129</text>
+<text x="1104" y="201" font-size="18" fill="#485f74" font-weight="500" text-anchor="end">56.6%</text>
+<text x="46" y="241" font-size="18" fill="#152e46" font-weight="400" text-anchor="start">扩展动作后</text>
+<rect x="245" y="225" width="649" height="17" rx="0" fill="#edf1f5"/>
+<rect x="245" y="225" width="441.21" height="17" rx="0" fill="#26639a"/>
+<text x="952" y="241" font-size="19" fill="#152e46" font-weight="600" text-anchor="end">155</text>
+<text x="1104" y="241" font-size="18" fill="#485f74" font-weight="500" text-anchor="end">68.0%</text>
+<text x="46" y="281" font-size="18" fill="#152e46" font-weight="400" text-anchor="start">再保留完整分项</text>
+<rect x="245" y="265" width="649" height="17" rx="0" fill="#edf1f5"/>
+<rect x="245" y="265" width="526.6" height="17" rx="0" fill="#26639a"/>
+<text x="952" y="281" font-size="19" fill="#152e46" font-weight="600" text-anchor="end">185</text>
+<text x="1104" y="281" font-size="18" fill="#485f74" font-weight="500" text-anchor="end">81.1%</text>
+<text x="46" y="321" font-size="18" fill="#152e46" font-weight="400" text-anchor="start">全部片段建议</text>
+<rect x="245" y="305" width="649" height="17" rx="0" fill="#edf1f5"/>
+<rect x="245" y="305" width="606.3" height="17" rx="0" fill="#087767"/>
+<text x="952" y="321" font-size="19" fill="#152e46" font-weight="600" text-anchor="end">213</text>
+<text x="1104" y="321" font-size="18" fill="#485f74" font-weight="500" text-anchor="end">93.4%</text>
+<line x1="46" x2="1104" y1="351" y2="351" stroke="#dbe4ec" stroke-width="1"/>
+<text x="46" y="393" font-size="21" fill="#152e46" font-weight="700" text-anchor="start">实际关系预测</text>
+<rect x="554" y="379" width="15" height="15" rx="2" fill="#087767"/>
+<text x="577" y="393" font-size="17" fill="#485f74" font-weight="400" text-anchor="start">命中</text>
+<rect x="684" y="379" width="15" height="15" rx="2" fill="#ad481d"/>
+<text x="707" y="393" font-size="17" fill="#485f74" font-weight="400" text-anchor="start">多报</text>
+<text x="1104" y="393" font-size="17" fill="#485f74" font-weight="400" text-anchor="end">角色关系 F1</text>
+<text x="46" y="454" font-size="18" fill="#152e46" font-weight="400" text-anchor="start">旧混合方案</text>
+<rect x="245" y="428" width="216" height="36" rx="0" fill="#087767"/>
+<text x="353.0" y="454" font-size="18" fill="white" font-weight="600" text-anchor="middle">108</text>
+<rect x="461" y="428" width="126" height="36" rx="0" fill="#ad481d"/>
+<text x="524.0" y="454" font-size="18" fill="white" font-weight="600" text-anchor="middle">63</text>
+<text x="1104" y="454" font-size="21" fill="#152e46" font-weight="600" text-anchor="end">54.14%</text>
+<text x="46" y="515" font-size="18" fill="#152e46" font-weight="400" text-anchor="start">分型重判</text>
+<rect x="245" y="489" width="274" height="36" rx="0" fill="#087767"/>
+<text x="382.0" y="515" font-size="18" fill="white" font-weight="600" text-anchor="middle">137</text>
+<rect x="519" y="489" width="370" height="36" rx="0" fill="#ad481d"/>
+<text x="704.0" y="515" font-size="18" fill="white" font-weight="600" text-anchor="middle">185</text>
+<text x="1104" y="515" font-size="21" fill="#152e46" font-weight="600" text-anchor="end">49.82%</text>
+<text x="46" y="576" font-size="18" fill="#152e46" font-weight="400" text-anchor="start">仅补充完整条件组</text>
+<rect x="245" y="550" width="252" height="36" rx="0" fill="#087767"/>
+<text x="371.0" y="576" font-size="18" fill="white" font-weight="600" text-anchor="middle">126</text>
+<rect x="497" y="550" width="116" height="36" rx="0" fill="#ad481d"/>
+<text x="555.0" y="576" font-size="18" fill="white" font-weight="600" text-anchor="middle">58</text>
+<text x="1104" y="576" font-size="21" fill="#152e46" font-weight="600" text-anchor="end">61.17%</text>
+<line x1="46" x2="1104" y1="628" y2="628" stroke="#dbe4ec" stroke-width="1"/>
+<text x="46" y="664" font-size="17" fill="#485f74" font-weight="400" text-anchor="start">上图统计可选位置，下图统计实际输出。仅补充条件组是事后开发实验，增益集中在两份文件。</text>
+</g>
+</svg>

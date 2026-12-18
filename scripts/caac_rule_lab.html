@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>规则证据与边界核验 · 民航知识图谱</title>
+<style>
+:root{color-scheme:light dark;--ink:#172f3e;--muted:#506476;--body:#f2f5f6;--paper:#fff;--line:#d7e1e6;--sea:#006856;--mint:#e3f3ed;--rust:#9a4119;--sand:#fdf0e3;--blue:#275c94;--tint:#e8f0fb;--mark:#fcebbd;--focus:#5a6fce}
+@media(prefers-color-scheme:dark){:root{--ink:#ecf3f6;--muted:#b2c2cd;--body:#101a21;--paper:#182630;--line:#354955;--sea:#88e7cb;--mint:#153c37;--rust:#fec598;--sand:#472b1f;--blue:#a6d4ff;--tint:#203858;--mark:#594620;--focus:#bec4ff}}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.65 "Microsoft YaHei","PingFang SC",system-ui,sans-serif;background:var(--body);color:var(--ink);overflow-wrap:anywhere}
+main{max-width:1060px;margin:auto;padding:30px 26px 46px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(1.55rem,3vw,2rem);font-weight:680;letter-spacing:.035em;line-height:1.32}
+h2{font-weight:650;font-size:1.05rem}
+h3{font-size:1rem}
+a{color:var(--blue);text-underline-offset:4px}
+button,select{font:inherit;color:inherit;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:8px 11px;max-width:100%;min-height:42px}
+select{width:100%;font-size:16px;cursor:pointer;text-overflow:ellipsis}
+button,summary{cursor:pointer}
+button:hover{border-color:var(--sea)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+section,.box{background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:21px 23px}
+.top,.row,.stamp{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.top{margin-bottom:18px}
+.kicker{font-size:.81rem;letter-spacing:.15em;color:var(--sea);font-weight:650;margin-bottom:6px}
+.stamp{font-size:13px;color:var(--rust);font-weight:600;border:1px solid var(--line);border-radius:8px;padding:5px 10px;gap:7px}
+.stamp:before{content:"";width:7px;height:7px;background:currentColor;border-radius:100%}
+.menu{display:grid;grid-template-columns: auto minmax(0,1fr) auto auto;gap:8px;align-items:center;margin:14px 0}
+.menu label{padding-right:9px;font-size:.9rem;color:var(--muted)}
+.grid{display:grid;grid-template-columns:1.2fr 1fr;gap:15px;align-items:start;margin-top:15px}
+aside{display:grid;gap:15px;min-width:0}
+.cardtitle{margin-bottom:14px}
+.headline{font-size:1.25rem;font-weight:650;line-height:1.45}
+.meta{font-size:13px;color:var(--muted)}
+.mark{color:var(--sea);background:var(--mint);font-weight:600;font-size:.83rem;padding:3px 8px;border-radius:6px}
+.material{font-size:1rem;line-height:1.96;white-space:pre-wrap;max-width:100%;margin-top:12px;text-wrap:pretty}
+mark{background:var(--mark);color:var(--ink);border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:2px 0}
+.rule{display:flex;gap:9px;align-items:baseline;margin:10px 0 0}
+.rule b{font-weight:620;color:var(--blue)}
+.flow{display:grid;gap:0}
+.prompt{display:flex;gap:9px;align-items:center;justify-content:space-between;flex-wrap:wrap;border-top:1px solid var(--line);padding:14px 0}
+.prompt:last-child{padding-bottom:3px}
+.prompt .name{flex:1 1 166px;font-weight:550}
+.choices{display:flex;gap:5px;flex-wrap:wrap}
+.choices button{font-size:14px;font-variant-numeric:tabular-nums;min-width:50px;min-height:38px;border-radius:7px;padding:6px 10px}
+.choices button[aria-pressed=true]{background:var(--tint);border-color:var(--blue);color:var(--blue);font-weight:630;box-shadow:inset 0 -2px var(--blue)}
+.outcome{border-radius:10px;padding:15px 17px;background:var(--tint);color:var(--blue);margin-top:1px}
+.outcome.y{background:var(--mint);color:var(--sea)}
+.outcome.n{background:var(--sand);color:var(--rust)}
+.outcome strong{display:block;font-size:1.15rem;font-weight:670;line-height:1.6}
+.outcome p{margin-top:6px;font-size:.9rem}
+.outcome+.outcome{margin-top:9px}
+#explain{margin-top:12px;font-size:.94rem;color:var(--muted)}
+#holds{padding-left:1.2em;font-size:.93rem;margin:12px 0 0}
+#holds li+li{margin-top:4px}
+#ref{display:inline-block;font-size:.86rem;margin-top:11px}
+#reading{min-width:0}
+details>summary{font-weight:600}
+footer{margin:20px 0 0;display:flex;gap:10px 18px;justify-content:space-between;flex-wrap:wrap}
+.hints{margin-top:12px;color:var(--muted);font-size:.92rem}
+.narrow{margin-top:10px;line-height:1.75}
+@media(max-width:770px){.grid{grid-template-columns:1fr}main{padding:20px 15px}.menu{grid-template-columns:minmax(0,1fr) auto auto}.menu label{grid-column:1/-1}.menu button{padding:6px 10px}section,.box{padding:16px}.prompt .name{flex-basis:45%}.top{gap:8px}.material{font-size:.95rem}.headline{font-size:1.12rem}}
+@media(max-width:450px){.menu{grid-template-columns:minmax(0,1fr) auto auto}.menu select{grid-column:1/-1;grid-row:2}.menu label{grid-column:1}.menu button{grid-row:1}.prompt .name{flex-basis:100%}.meta{font-size:12px}body{font-size:14px}.grid{gap:12px}main{padding:16px 12px}.top{align-items:start}}
+@media(pointer:coarse){.choices button,button,select{min-height:44px}}
+</style>
+</head>
+<body>
+<main>
+<header class="top"><div><p class="kicker">民航知识图谱　/　语义复核 37</p><h1>规则证据与边界核验</h1></div><div class="stamp">开发样本 · 未发布</div></header>
+<div class="menu">
+<label for="pick" id="index">选择场景</label><select id="pick" aria-label="选择条文和实验"></select>
+<button type="button" id="back">上一条</button><button type="button" id="next">下一条</button>
+</div>
+<section id="reading">
+<div class="row"><h2 id="origin"></h2><span class="meta" id="loc"></span></div>
+<p id="body" class="material"></p>
+<a id="ref" href="./34-业务候选证据核验台.html">查看原动作与六类角色 ↗</a>
+</section>
+<div class="grid">
+<section><div class="row cardtitle"><h2 id="title" class="headline"></h2><span class="mark" id="mode"></span></div>
+<p id="question" class="narrow"></p>
+<div id="entries" class="flow"></div></section>
+<aside>
+<section><h2 class="cardtitle">本次推演</h2><div id="answer" aria-live="polite" aria-atomic="true"></div><p id="explain"></p></section>
+<details class="box" open><summary id="risk">仍要核验的内容</summary><ul id="holds"></ul></details>
+</aside>
+</div>
+<footer class="meta"><span>所有选项均是假设。推演只检查指定片段，不能作为合规结论。</span><a href="./37-逐条语义核验记录.md">查看 80 个动作的核验记录</a></footer>
+</main>
+<script id="raw" type="application/json">@@RULES@@</script>
+<script>
+'use strict'
+const data=JSON.parse(document.getElementById('raw').textContent)
+const id=s=>document.getElementById(s), list=data.cases
+const node=(tag,txt,cls)=>{const el=document.createElement(tag);if(txt!==undefined)el.textContent=txt;if(cls)el.className=cls;return el}
+const full={actions:'“控制”和“减少”由“或者”连接。不能据此要求两个动作都完成。谁负责实施仍须另核。',objects:'只比较两个备选对象。随后“负责协调落实”的职责需另行核对。',
+actors:'同一短语在这个动作中充当主体候选，不能直接把两项责任分给两个主体。',conditions:'只检验列举条件。分项内部事实仍需完整核实。',
+contents:'七项全部列入才能覆盖这个最低清单。不能据此断言合同内容已经完备。'}
+let at=0,c,values=[]
+function choose(label,options,start){
+ const ix=values.length
+ values.push(start)
+ const row=node('div',undefined,'prompt'),p=node('span',label,'name')
+ const group=node('div',undefined,'choices')
+ group.setAttribute('role','group')
+ group.setAttribute('aria-label',label)
+ options.forEach((opt,k)=>{
+  const button=node('button',opt)
+  button.type='button'
+  button.setAttribute('aria-pressed',String(start===k))
+  button.addEventListener('click',()=>{
+   values[ix]=k
+   Array.from(group.children).forEach((b,j)=>b.setAttribute('aria-pressed',String(j===k)))
+   compute()
+  })
+  group.append(button)
+ })
+ row.append(p,group);id('entries').append(row)
+}
+function state(title,code,description){
+ const e=node('div',undefined,'outcome '+['y','n','u'][code])
+ e.append(node('strong',title))
+ if(description)e.append(node('p',description))
+ id('answer').append(e)
+}
+function compute(){
+ const v=values
+ id('answer').replaceChildren()
+ if(c.kind==='logic'){
+  const x=Number(c.out[v.reduce((k,value)=>3*k+value,0)])
+  const cond=c.axis==='conditions'
+  state([cond?'触发条件组成立':'这组条件已满足',cond?'触发条件组不成立':'这组条件未满足','信息不足'][x],x,
+    c.op==='any'?'只要有一项成立即可。只有全部不成立才能排除。':'有一项不成立就无法满足整组要求。所有成员都成立才能确认。')
+  id('explain').textContent=full[c.axis]||'仅核对原文中直接关联的成员。'
+ }else if(c.kind==='local'){
+  const r=c.out[v[0]*3+v[1]]
+  c.people.forEach((p,j)=>state(p+' · '+['纳入本次告知范围','本次不触发','信息不足'][r[j]],r[j]))
+  id('explain').textContent='括号中的例外只跟随持有人。所在单位、收回证件、办理注销各自核对。'
+ }else{
+  const m=c.trials[v[0]]
+  if(!c.trials.length){
+   const why=c.axis==='frequency'?'只写明每年组织，没有明示每年几次。':c.axis==='before_offset'?'只给出提前量，不能改写为上限或下限。':'原文没有给出可安全采用的起算点。'
+   state('暂不进行数值比较',2,why)
+  }else if(!m){state('缺少观测值',2,'未知数值不会默认取零。')}
+  else if(c.alternate&&v[1]===1){state('单位不一致',2,'需要 '+c.unit+'，当前选择了 '+c.alternate+'。不自动换算。')}
+  else if((c.period||c.anchor)&&v[v.length-1]===1){state('缺少时间依据',2,'需要同一统计周期或相同起算点。')}
+  else{state(m.met?'数值在边界内':'数值超出边界',m.met?0:1,m.value+' '+m.unit+'　与　'+c.label+' 比较')}
+  id('explain').textContent=c.axis==='interval'?'只试算金额端点。处罚前提和相应分支须另核。':c.axis==='frequency'?'重复周期、实际次数与适用期间分开判断。':c.target==='实习飞行'?'原动作码 LT 漏掉了“不”。完整比较为 GE，下限含 60。':'原文所指为“'+c.target+'”。仅测试数值表达，适用条件及效力仍待复核。'
+ }
+}
+function render(index){
+ at=index
+ c=list[index]
+ values=[]
+ const src=data.sources[c.sid]
+ id('pick').selectedIndex=index
+ id('index').textContent='场景 '+String(index+1).padStart(2,'0')+' / '+list.length
+ id('title').textContent=c.case
+ id('origin').textContent=src.title
+ id('loc').textContent=c.sid+'　'+src.label+(src.page?'　原件第 '+src.page+' 页':'')
+ id('ref').href='./34-业务候选证据核验台.html#'+c.sid+'-'+c.pos
+ const out=id('body'),text=Array.from(src.text)
+ out.replaceChildren()
+ let start=0
+ for(const [i,j,w] of [...c.highlights].sort((a,b)=>a[0]-b[0]||b[1]-a[1])){
+  if(i<start)continue
+  out.append(document.createTextNode(text.slice(start,i).join('')),node('mark',w))
+  start=j
+ }
+ out.append(document.createTextNode(text.slice(start).join('')))
+ id('entries').replaceChildren()
+ id('holds').replaceChildren(...c.holds.map(x=>node('li',x)),node('li','还需有效版本依据和两份独立审核记录'))
+ id('risk').textContent='仍要核验的内容'
+ if(c.kind==='numeric'){
+  id('mode').textContent='数值试算'
+  id('question').textContent='原文表达　'+c.label
+  if(c.trials.length){
+   choose('观测值',c.trials.map(t=>t.value).concat('未知'),1)
+   if(c.alternate)choose('计量单位',[c.unit,c.alternate],0)
+   if(c.period||c.anchor)choose(c.anchor?c.anchor[2]:'统计周期 '+c.period.value+c.period.unit,['已对齐','未知'],0)
+  }
+ }else{
+  id('mode').textContent=c.kind==='local'?'局部例外':c.op==='any'?'至少一项':'同时满足'
+  id('question').textContent=c.kind==='local'?'切换死亡例外，观察两类告知对象。':c.axis==='actions'?'如果只完成“控制”，这个选择组是否成立？':'切换各项事实，观察组合结果。'
+  c.options.forEach((p,j)=>choose(p,['是','否','未知'],c.kind==='local'?0:j===0?0:c.axis==='actions'?1:2))
+ }
+ compute()
+}
+function change(index){
+ const next=(index+list.length)%list.length
+ if(location.hash==='#'+list[next].name)render(next)
+ else location.hash=list[next].name
+}
+function hash(){
+ const n=list.findIndex(x=>x.name===location.hash.slice(1))
+ render(n===-1?0:n)
+}
+list.forEach(x=>id('pick').append(new Option(x.sid+'　'+x.verb+'　/　'+x.case,x.name)))
+id('pick').addEventListener('change',e=>change(e.target.selectedIndex))
+id('back').addEventListener('click',()=>change(at-1))
+id('next').addEventListener('click',()=>change(at+1))
+window.addEventListener('hashchange',hash)
+hash()
+</script>
+</body>
+</html>

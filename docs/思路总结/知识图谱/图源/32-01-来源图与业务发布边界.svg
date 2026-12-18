@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="694" viewBox="0 0 1150 694">
+<title>原文可以回查，业务判断另行审核</title><desc>条文集 v1　·　结构连接只确认数据来自哪里。业务主张与核验记录分别保存。</desc>
+<defs><marker id="arr" orient="auto" markerWidth="12" markerHeight="12" refX="8" refY="6" markerUnits="userSpaceOnUse"><path d="M2,1 L8,6 L2,11" stroke="#698398" stroke-width="2" stroke-linejoin="round" fill="none"/></marker></defs>
+<rect width="1150" height="694" fill="#fff"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-variant-numeric="tabular-nums">
+<text x="45" y="59" font-size="31" fill="#152e46" font-weight="700" text-anchor="start">原文可以回查，业务判断另行审核</text>
+<text x="1104" y="54" font-size="18" fill="#485f74" font-weight="500" text-anchor="end">图 32-1</text>
+<text x="46" y="96" font-size="18" fill="#485f74" font-weight="400" text-anchor="start">条文集 v1　·　结构连接只确认数据来自哪里。业务主张与核验记录分别保存。</text>
+<line x1="46" x2="1104" y1="119" y2="119" stroke="#dbe4ec" stroke-width="1"/>
+<text x="47" y="162" font-size="21" fill="#26639a" font-weight="700" text-anchor="start">全库来源</text>
+<rect x="47" y="186" width="234" height="142" rx="9" fill="#eef5fb"/>
+<text x="65" y="220" font-size="19" fill="#152e46" font-weight="600" text-anchor="start">发布记录</text>
+<text x="65" y="268" font-size="34" fill="#26639a" font-weight="700" text-anchor="start">368</text>
+<text x="65" y="303" font-size="17" fill="#485f74" font-weight="400" text-anchor="start">保留发布页</text>
+<line x1="289" x2="314" y1="258" y2="258" stroke="#698398" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="321" y="186" width="234" height="142" rx="9" fill="#eef5fb"/>
+<text x="339" y="220" font-size="19" fill="#152e46" font-weight="600" text-anchor="start">文件载体</text>
+<text x="339" y="268" font-size="34" fill="#26639a" font-weight="700" text-anchor="start">376</text>
+<text x="339" y="303" font-size="17" fill="#485f74" font-weight="400" text-anchor="start">逐份核对文件哈希</text>
+<line x1="563" x2="588" y1="258" y2="258" stroke="#698398" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="595" y="186" width="234" height="142" rx="9" fill="#eef5fb"/>
+<text x="613" y="220" font-size="19" fill="#152e46" font-weight="600" text-anchor="start">条文版本</text>
+<text x="613" y="268" font-size="34" fill="#26639a" font-weight="700" text-anchor="start">18,222</text>
+<text x="613" y="303" font-size="17" fill="#485f74" font-weight="400" text-anchor="start">保留版本与条号</text>
+<line x1="837" x2="862" y1="258" y2="258" stroke="#698398" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="869" y="186" width="234" height="142" rx="9" fill="#eef5fb"/>
+<text x="887" y="220" font-size="19" fill="#152e46" font-weight="600" text-anchor="start">证据片段</text>
+<text x="887" y="268" font-size="34" fill="#26639a" font-weight="700" text-anchor="start">28,982</text>
+<text x="887" y="303" font-size="17" fill="#485f74" font-weight="400" text-anchor="start">上下文与证据分开</text>
+<text x="47" y="368" font-size="18" fill="#485f74" font-weight="400" text-anchor="start">标题和条号同时相同的 670 组记录保留全部候选。目录状态不能单独确定适用日期。</text>
+<line x1="46" x2="1104" y1="396" y2="396" stroke="#dbe4ec" stroke-width="1"/>
+<text x="47" y="435" font-size="21" fill="#087767" font-weight="700" text-anchor="start">业务核验</text>
+<text x="187" y="435" font-size="17" fill="#485f74" font-weight="400" text-anchor="start">第四轮开发样本　·　与全库来源分开计数</text>
+<rect x="47" y="457" width="324" height="141" rx="9" fill="#eef5fb"/>
+<text x="64" y="490" font-size="18" fill="#26639a" font-weight="600" text-anchor="start">候选动作</text>
+<text x="64" y="535" font-size="24" fill="#152e46" font-weight="700" text-anchor="start">80 个待核</text>
+<text x="64" y="573" font-size="17" fill="#485f74" font-weight="400" text-anchor="start">主体、时限、例外逐项留证</text>
+<line x1="379" x2="405" y1="527" y2="527" stroke="#698398" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="413" y="457" width="324" height="141" rx="9" fill="#fdf3e9"/>
+<text x="430" y="490" font-size="18" fill="#ad481d" font-weight="600" text-anchor="start">核验条件</text>
+<text x="430" y="535" font-size="24" fill="#152e46" font-weight="700" text-anchor="start">按主张和版本确认</text>
+<text x="430" y="573" font-size="17" fill="#485f74" font-weight="400" text-anchor="start">缺字段、冲突或证据失效时暂缓</text>
+<line x1="745" x2="771" y1="527" y2="527" stroke="#698398" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="779" y="457" width="324" height="141" rx="9" fill="#e8f6f2"/>
+<text x="796" y="490" font-size="18" fill="#087767" font-weight="600" text-anchor="start">正式问答</text>
+<text x="796" y="535" font-size="24" fill="#152e46" font-weight="700" text-anchor="start">0 个获准使用</text>
+<text x="796" y="573" font-size="17" fill="#485f74" font-weight="400" text-anchor="start">当前仅给出原文和待核提示</text>
+<line x1="46" x2="1104" y1="628" y2="628" stroke="#dbe4ec" stroke-width="1"/>
+<text x="46" y="664" font-size="17" fill="#485f74" font-weight="400" text-anchor="start">文件载体与法定版本分开管理。一次核验只覆盖该条主张、对应字段、证据和适用范围。</text>
+</g>
+</svg>

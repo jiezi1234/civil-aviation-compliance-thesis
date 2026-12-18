@@ -1,0 +1,232 @@
+{
+  "desired": {
+    "coordination": 5,
+    "enumeration": 3,
+    "exception": 2,
+    "quantity": 6,
+    "time": 5
+  },
+  "entries": [
+    {
+      "body_sha256": "279e0bc59e698972d6f6bcf9fe56090d2b610e8dc52f0750332f2361f2762d7e",
+      "doc_version_id": "caac-gfxwj-20241219_226169:F001:4f89534727e3",
+      "family": "de5875e07c7d8dd186fd14b39e902e09c90d334340e048de2f1e2e0f23268fb7",
+      "file_sha256": "4f89534727e354e3d50c3553b5e57e405aa759ec8c55be75d2ccaac8d0e0bd84",
+      "id": "S01",
+      "source_id": "caac-gfxwj-20241219_226169",
+      "topic": "exception",
+      "unit_id": "caac-gfxwj-20241219_226169:F001:4f89534727e3:U00020"
+    },
+    {
+      "body_sha256": "e51f05ffdec85b59fe5e782f48ff19bf02168a133eb465871d567981309afc2b",
+      "doc_version_id": "caac-gfxwj-20210726_208600:F000:bcea9480c4c9",
+      "family": "758c72e00338a1c943a3efd5e972cf1e829d54cce666afa05801aa4587a76332",
+      "file_sha256": "bcea9480c4c99b12f0e42b1508cec637fe56fd1287ccbc065f3c39150a38e7b9",
+      "id": "S02",
+      "source_id": "caac-gfxwj-20210726_208600",
+      "topic": "exception",
+      "unit_id": "caac-gfxwj-20210726_208600:F000:bcea9480c4c9:U00014"
+    },
+    {
+      "body_sha256": "5b5895afaeb85ee40200946aaa4a6d618efe1d3f154abc735b7cb96d6c7958d4",
+      "doc_version_id": "caac-gfxwj-20240105_222574:F001:eab04fd13329",
+      "family": "98b6f058fdcda15d527c028b72ab737d123c0061162eb88e0fb786dfb8daec5a",
+      "file_sha256": "eab04fd1332900908fe0e93fa5ce878e53bb7f53aff597ccf3f9c32b1cb380ec",
+      "id": "S03",
+      "source_id": "caac-gfxwj-20240105_222574",
+      "topic": "enumeration",
+      "unit_id": "caac-gfxwj-20240105_222574:F001:eab04fd13329:U00017"
+    },
+    {
+      "body_sha256": "92b9b369b581446e933ec18dce2bc98f36f79a2e7075a6fe5441c1b8a3352c8a",
+      "doc_version_id": "caac-gfxwj-20240809_224990:F001:d34cc09ecc81",
+      "family": "f041c0b0617d50fbfb7d3f252e4f392b074790dce79c86b0f73d3c81ee718379",
+      "file_sha256": "d34cc09ecc8176b1d986bfad5800494b45e83dce6dde4ada4104dd496ca86e68",
+      "id": "S04",
+      "source_id": "caac-gfxwj-20240809_224990",
+      "topic": "enumeration",
+      "unit_id": "caac-gfxwj-20240809_224990:F001:d34cc09ecc81:U00026"
+    },
+    {
+      "body_sha256": "2b9913149293c67e6e7643f77041c00ea0d4d80e0888f6f455d9bc7f1121f093",
+      "doc_version_id": "caac-gfxwj-20151102_8365:F001:1e3f775c9d7f",
+      "family": "77f088367fec54f016a5fadb411f9b2d5aa41d9507e167ab72b31f7340e43d73",
+      "file_sha256": "1e3f775c9d7f18f6031c3fda68793b6508a81a582026b5ebfbb419a95e695aca",
+      "id": "S05",
+      "source_id": "caac-gfxwj-20151102_8365",
+      "topic": "enumeration",
+      "unit_id": "caac-gfxwj-20151102_8365:F001:1e3f775c9d7f:U00020"
+    },
+    {
+      "body_sha256": "61bbfe6aa603859f7fd05933b764331dd58c0a592291fe1873e2ee0c3d6beaa6",
+      "doc_version_id": "caac-gfxwj-20151102_8176:F001:b727872ab12c",
+      "family": "a70a8c7ac3d42e6952ebae68a95c10ff5ac72025c19eaee7d91173bc27f1e9e0",
+      "file_sha256": "b727872ab12cbb54df8c910bf04ed46fb0e809fe4d0ef021a5f1b24ff81569bc",
+      "id": "S06",
+      "source_id": "caac-gfxwj-20151102_8176",
+      "topic": "quantity",
+      "unit_id": "caac-gfxwj-20151102_8176:F001:b727872ab12c:U00049"
+    },
+    {
+      "body_sha256": "e75c84a80b806f4e267671724aa73e64b16a2e687414023702234a3d496f285f",
+      "doc_version_id": "caac-gfxwj-20250915_228608:F001:25e0208c510f",
+      "family": "720c7bf7e9702495ddae94f20e284c3ddc774b308454e6bae4b0dbf5dee64c3b",
+      "file_sha256": "25e0208c510f0677d9b478508872520ca97e4e97bffd7391df4c894cc74774ad",
+      "id": "S07",
+      "source_id": "caac-gfxwj-20250915_228608",
+      "topic": "quantity",
+      "unit_id": "caac-gfxwj-20250915_228608:F001:25e0208c510f:U00010"
+    },
+    {
+      "body_sha256": "a7e3073fdb6f5ba01f128f67c42fc3254df6308aed81f77694d51edcace1cb93",
+      "doc_version_id": "caac-gfxwj-20240126_222791:F001:d47bc5914d48",
+      "family": "c8ffa7ad947982013bb31cdd5c5d042c592744e0c6622ac3eb6d6ce43b702ef5",
+      "file_sha256": "d47bc5914d488d5e922505df55f1162b2402a0fbfb0881b5274245f4e6d9c9e9",
+      "id": "S08",
+      "source_id": "caac-gfxwj-20240126_222791",
+      "topic": "quantity",
+      "unit_id": "caac-gfxwj-20240126_222791:F001:d47bc5914d48:U00010"
+    },
+    {
+      "body_sha256": "2b99b72d4f46ce798440010dfb16c257546f8f93aac818da74360bb66082a9b0",
+      "doc_version_id": "caac-gfxwj-20220906_215234:F001:c952e91d5620",
+      "family": "56d8afda020a98c34dd930d136456a4a6626c82b3a6eeebf710e9e2dacdf3cf4",
+      "file_sha256": "c952e91d5620f616de1767592410fa83aa527b37d6495e28ec06c9213545daca",
+      "id": "S09",
+      "source_id": "caac-gfxwj-20220906_215234",
+      "topic": "quantity",
+      "unit_id": "caac-gfxwj-20220906_215234:F001:c952e91d5620:U00008"
+    },
+    {
+      "body_sha256": "3358197b52867affd98fd371882e522d41f98471e4c0ff3669cf7fe0fe6e09c7",
+      "doc_version_id": "caac-gfxwj-20240906_225304:F001:e46ccb92182e",
+      "family": "108c37104a4e57cec8fc144c3fb76f5ada2df8c4c3f3c0c3c476a346b4a95e56",
+      "file_sha256": "e46ccb92182ed10b104423aa270ddcd110ab85b1c1e82f643203e9a35446c58d",
+      "id": "S10",
+      "source_id": "caac-gfxwj-20240906_225304",
+      "topic": "quantity",
+      "unit_id": "caac-gfxwj-20240906_225304:F001:e46ccb92182e:U00010"
+    },
+    {
+      "body_sha256": "f581b2e3331d999befea69310c370f88b97b913e549e6f49291e288498bdd854",
+      "doc_version_id": "caac-gfxwj-20240517_224203:F001:5ab9bdf62741",
+      "family": "4b6a543cb275300b38f0fe112c4167f7eae487ed0c4ed5a3e2c1e8c8dee54d71",
+      "file_sha256": "5ab9bdf62741057d371d5bd74b8a06aae86929bb734062cc3b5789a4ddce44f6",
+      "id": "S11",
+      "source_id": "caac-gfxwj-20240517_224203",
+      "topic": "quantity",
+      "unit_id": "caac-gfxwj-20240517_224203:F001:5ab9bdf62741:U00020"
+    },
+    {
+      "body_sha256": "a00431e1b72762f8e4718a8756cf88bb2df3e2ba9d95883411ddffe8e6e99d6f",
+      "doc_version_id": "caac-gfxwj-20240809_224989:F001:57d11a80fdac",
+      "family": "efeccd24d0b618101f4bbf2ebfe127946eefb8929765a7700793b05c41fcc804",
+      "file_sha256": "57d11a80fdac69f96e52ccc55a8ccb65f1996680fcad76bc38875ee97a90260e",
+      "id": "S12",
+      "source_id": "caac-gfxwj-20240809_224989",
+      "topic": "time",
+      "unit_id": "caac-gfxwj-20240809_224989:F001:57d11a80fdac:U00016"
+    },
+    {
+      "body_sha256": "0ee6730c1b4c704f5fbfc4e79f98a232a5245339ba14c8cc9129449f177bf732",
+      "doc_version_id": "caac-gfxwj-20151102_8223:F000:ad41ff8be156",
+      "family": "77b152027cd941017ae92801b4844422807d87a277aba98c08fb2f5d70ddeddd",
+      "file_sha256": "ad41ff8be156df1fc1a649b08bdb30224fcd088c1db80e9391c42ed76b3964d6",
+      "id": "S13",
+      "source_id": "caac-gfxwj-20151102_8223",
+      "topic": "time",
+      "unit_id": "caac-gfxwj-20151102_8223:F000:ad41ff8be156:U00010"
+    },
+    {
+      "body_sha256": "08063cd4fdaed1d2603bffba969bd2e16457edfb7bfc21be1c9fe52a30010557",
+      "doc_version_id": "caac-gfxwj-20240115_222641:F001:bfa5283f8ac1",
+      "family": "e41630523aeecda701d127c1e411ecb4a3db57402450b727ec600869f9d0c14a",
+      "file_sha256": "bfa5283f8ac1b48abbeee41d629aeeff0f93326bd1ee544cd9b99cd84dbc5417",
+      "id": "S14",
+      "source_id": "caac-gfxwj-20240115_222641",
+      "topic": "time",
+      "unit_id": "caac-gfxwj-20240115_222641:F001:bfa5283f8ac1:U00025"
+    },
+    {
+      "body_sha256": "9469b5ab43b8c3fc93c55485d5e5f5350fd5d334c514f1304689fb113764896f",
+      "doc_version_id": "caac-gfxwj-20230202_217073:F001:18cce35d9383",
+      "family": "93a970d354a0427dbfcafe352bbd43ba5f1ee32c49f62d095b6f70d3430c180c",
+      "file_sha256": "18cce35d938352fb01a77973c22ef9514fd1f0dc79625f9020c966d201f36f6b",
+      "id": "S15",
+      "source_id": "caac-gfxwj-20230202_217073",
+      "topic": "time",
+      "unit_id": "caac-gfxwj-20230202_217073:F001:18cce35d9383:U00023"
+    },
+    {
+      "body_sha256": "30ee13e8004c3cc268aad7b2f7d4ee1171c5864288cf7afd600c41c5d8fc9162",
+      "doc_version_id": "caac-gfxwj-20211008_209535:F001:5bd20aaf37a4",
+      "family": "b8b4d59aeebdf01c6d2792aa9eda6ac293a2cfe7ae619a031599cb3102453723",
+      "file_sha256": "5bd20aaf37a4a045ebe2bb30800545ffd7b8cd5ec6872e1cf4f2a383f9fe6ad9",
+      "id": "S16",
+      "source_id": "caac-gfxwj-20211008_209535",
+      "topic": "time",
+      "unit_id": "caac-gfxwj-20211008_209535:F001:5bd20aaf37a4:U00012"
+    },
+    {
+      "body_sha256": "422e5a5c08f7b0be39fb5733dca86b55e18893bb8adebbf8524f21d9bcf1e00c",
+      "doc_version_id": "caac-gfxwj-20230913_221346:F001:6bc1334119fc",
+      "family": "488f2c352493de8e5731321f8c7e84575fc8df6992939968049e543aa3bca0ec",
+      "file_sha256": "6bc1334119fcb1b93140c0049c3bda3c7d0d71a46ebae62ca733ea3e72f0d537",
+      "id": "S17",
+      "source_id": "caac-gfxwj-20230913_221346",
+      "topic": "coordination",
+      "unit_id": "caac-gfxwj-20230913_221346:F001:6bc1334119fc:U00031"
+    },
+    {
+      "body_sha256": "da3ea6414d7c9e5e8dacb34a1be34e2e066262673edae888a6c931fcf6444e21",
+      "doc_version_id": "caac-gfxwj-20151102_8084:F001:c6dad3bc380c",
+      "family": "2fd5c5b9b272a6db8bce4b6d100c9bd499394d942dc1fa8620c0ae6dbb798f14",
+      "file_sha256": "c6dad3bc380cf5e81221aa98fd7dcfa2fc99b3b27ddc28748da438feef4fb22b",
+      "id": "S18",
+      "source_id": "caac-gfxwj-20151102_8084",
+      "topic": "coordination",
+      "unit_id": "caac-gfxwj-20151102_8084:F001:c6dad3bc380c:U00022"
+    },
+    {
+      "body_sha256": "fadf63b522535b40604e6ce0b41646661698d24f360d3fd0871009ebba708d0e",
+      "doc_version_id": "caac-gfxwj-20210903_209116:F001:5ea31628b6ab",
+      "family": "90c8472f6dd20a3b0dc75fbd5cb57fb96bdb3bd0dd4d0b64a661e1ebea9cb708",
+      "file_sha256": "5ea31628b6ab797e352b178a64cd3a2b6d493448b568556b0c05a01366e3245e",
+      "id": "S19",
+      "source_id": "caac-gfxwj-20210903_209116",
+      "topic": "coordination",
+      "unit_id": "caac-gfxwj-20210903_209116:F001:5ea31628b6ab:U00013"
+    },
+    {
+      "body_sha256": "8a0ea54339bef138a2e49220458ad510fddc68fde8cd3df84360322ca52d152d",
+      "doc_version_id": "caac-gfxwj-20241219_226167:F001:256e31894148",
+      "family": "7b02771f644e23659631caadbac15904b245b19582651835949d2da9590c55b4",
+      "file_sha256": "256e31894148f23b5973f4be1af7572b7eadaf4b1a358c568d2b925e67d77900",
+      "id": "S20",
+      "source_id": "caac-gfxwj-20241219_226167",
+      "topic": "coordination",
+      "unit_id": "caac-gfxwj-20241219_226167:F001:256e31894148:U00003"
+    },
+    {
+      "body_sha256": "fa4e22ceedbc33c24f18750ab47a6377a1753e80e3e8922afb24c8669ea47410",
+      "doc_version_id": "caac-gfxwj-20160812_39430:F001:6367097280aa",
+      "family": "b49d26331c7e37c59646acd2f2195c114c3fd4fb9cddd28ef482d13a3399c3cd",
+      "file_sha256": "6367097280aa1003ac178f635c12ecbccd4f8e82921c97ace12eee7dd516b525",
+      "id": "S21",
+      "source_id": "caac-gfxwj-20160812_39430",
+      "topic": "coordination",
+      "unit_id": "caac-gfxwj-20160812_39430:F001:6367097280aa:U00010"
+    }
+  ],
+  "observed": {
+    "coordination": 5,
+    "enumeration": 3,
+    "exception": 2,
+    "quantity": 6,
+    "time": 5
+  },
+  "qa_reserve_sha256": "027e598f273b5b3758a5f6d7ce5a0b4c2630661aea3a75821fe962ede7abddfc",
+  "seed": "caac-rule-dev-37-a",
+  "snapshot": "0ecf9b559eff0bf4f7c440a0506ead6506274be2b876f2e2de04750cc984bc10",
+  "status": "development_only"
+}

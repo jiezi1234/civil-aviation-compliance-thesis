@@ -1,0 +1,67 @@
+{
+  "desired": {
+    "coreference": 3,
+    "plain": 2,
+    "reference": 3
+  },
+  "entries": [
+    {
+      "body_sha256": "2a0d100676fcd471f291b09609330e7c66c0ec096d8b6b46f4ae50338c6bc9fb",
+      "doc_version_id": "caac-gfxwj-20230830_221195:F001:023f8342cd43",
+      "family": "2953cbe609a7595f56b896573d18f2ada3b17d2f6b62d062c2db5893c2484818",
+      "file_sha256": "023f8342cd436bd59b1cccfdd083137bbc122b731925dd5fc57aa694e8c39e59",
+      "id": "U01",
+      "source_id": "caac-gfxwj-20230830_221195",
+      "topic": "coreference",
+      "unit_id": "caac-gfxwj-20230830_221195:F001:023f8342cd43:U00006"
+    },
+    {
+      "body_sha256": "e5185f8e4a79acd7f09212c2e452974b5be17e6c3ec65e3cfa0afeb3360a7f88",
+      "doc_version_id": "caac-gfxwj-20170122_41885:F001:7c26260d657d",
+      "family": "92fc1495cec57dd673922fd6922ce60dbcb49c9172b6eb5f367279b3ba0daf92",
+      "file_sha256": "7c26260d657db23ccf709dfd8800d7aad54f35bc03906ca2c0c47f3fb9131799",
+      "id": "U02",
+      "source_id": "caac-gfxwj-20170122_41885",
+      "topic": "coreference",
+      "unit_id": "caac-gfxwj-20170122_41885:F001:7c26260d657d:U00009"
+    },
+    {
+      "body_sha256": "2526b5aa9e33cf94120d017746c5d2afafc12fc3a1a4b3de38f9136253bf7f5d",
+      "doc_version_id": "caac-gfxwj-20231204_222226:F001:29e50f60f00a",
+      "family": "4620698a5a6930eab3c5b53d093fdb33352bb0b8d1df8405c86a68683249c7db",
+      "file_sha256": "29e50f60f00abe3ff550b391f93cb98dcc8eca7afb50d73d43442e81de38fe41",
+      "id": "U03",
+      "source_id": "caac-gfxwj-20231204_222226",
+      "topic": "coreference",
+      "unit_id": "caac-gfxwj-20231204_222226:F001:29e50f60f00a:U00016"
+    },
+    {
+      "body_sha256": "53861a042799f7e1665154aef09afa29d4e634651dcdee9f88f363bde40f9d63",
+      "doc_version_id": "caac-gfxwj-20191028_199125:F001:34a124df2631",
+      "family": "ef94b49d4ee8a82f30bcc17af064a919cce003397b7f32630a401892dafc8dcb",
+      "file_sha256": "34a124df2631f7e89f5c3dbf1abde227f97a5433a031ba09f38a2e42ab491c6b",
+      "id": "U04",
+      "source_id": "caac-gfxwj-20191028_199125",
+      "topic": "plain",
+      "unit_id": "caac-gfxwj-20191028_199125:F001:34a124df2631:U00016"
+    },
+    {
+      "body_sha256": "cc1a285bc99275d276ae35af14b1cdd601bb82e82abc3424f85dc0268aaec99b",
+      "doc_version_id": "caac-gfxwj-20240126_222798:F001:98eeb9c5cf9c",
+      "family": "8ad998fb352f4a1293de48da351fb7259a668b61a748f34b97a98c42936fedc8",
+      "file_sha256": "98eeb9c5cf9c49faeb8a1f389f6ff386e087b113fa2c8736cec45d446b47ac21",
+      "id": "U05",
+      "source_id": "caac-gfxwj-20240126_222798",
+      "topic": "plain",
+      "unit_id": "caac-gfxwj-20240126_222798:F001:98eeb9c5cf9c:U00078"
+    }
+  ],
+  "excluded_prereserved": 151,
+  "section_counts": {
+    "coreference": 3,
+    "plain": 2
+  },
+  "seed": "whole-rule-38-v1-20261218",
+  "snapshot": "0ecf9b559eff0bf4f7c440a0506ead6506274be2b876f2e2de04750cc984bc10",
+  "status": "development_probe_not_final_qa"
+}

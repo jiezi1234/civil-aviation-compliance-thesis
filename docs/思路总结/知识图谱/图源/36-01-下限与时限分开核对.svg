@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="694" viewBox="0 0 1150 694">
+<title>实习飞行时长与完成期限分开核对</title><desc>Q20　·　“实习飞行不少于60小时”和“自获得执照之日起180日内完成”限制不同的量。</desc>
+<defs><marker id="arr" orient="auto" markerWidth="12" markerHeight="12" refX="8" refY="6" markerUnits="userSpaceOnUse"><path d="M2,1 L8,6 L2,11" stroke="#698398" stroke-width="2" stroke-linejoin="round" fill="none"/></marker></defs>
+<rect width="1150" height="694" fill="#fff"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-variant-numeric="tabular-nums">
+<text x="45" y="59" font-size="31" fill="#152e46" font-weight="700" text-anchor="start">实习飞行时长与完成期限分开核对</text>
+<text x="1104" y="54" font-size="18" fill="#485f74" font-weight="500" text-anchor="end">图 36-1</text>
+<text x="46" y="96" font-size="18" fill="#485f74" font-weight="400" text-anchor="start">Q20　·　“实习飞行不少于60小时”和“自获得执照之日起180日内完成”限制不同的量。</text>
+<line x1="46" x2="1104" y1="119" y2="119" stroke="#dbe4ec" stroke-width="1"/>
+<text x="46" y="166" font-size="21" fill="#26639a" font-weight="650" text-anchor="start">累计时长</text>
+<text x="220" y="166" font-size="18" fill="#485f74" font-weight="400" text-anchor="start">比较原文中的完整下限。小时数等于 60 时，满足这一项。</text>
+<rect x="46" y="190" width="332" height="126" rx="9" fill="#fdf3e9"/>
+<text x="66" y="242" font-size="29" fill="#ad481d" font-weight="700" text-anchor="start">59 小时</text>
+<text x="66" y="285" font-size="19" fill="#152e46" font-weight="500" text-anchor="start">小于 60，未达到</text>
+<rect x="409" y="190" width="332" height="126" rx="9" fill="#e8f6f2"/>
+<text x="429" y="242" font-size="29" fill="#087767" font-weight="700" text-anchor="start">60 小时</text>
+<text x="429" y="285" font-size="19" fill="#152e46" font-weight="500" text-anchor="start">等于 60，达到</text>
+<rect x="772" y="190" width="332" height="126" rx="9" fill="#e8f6f2"/>
+<text x="792" y="242" font-size="29" fill="#087767" font-weight="700" text-anchor="start">61 小时</text>
+<text x="792" y="285" font-size="19" fill="#152e46" font-weight="500" text-anchor="start">大于 60，达到</text>
+<text x="47" y="357" font-size="18" fill="#485f74" font-weight="400" text-anchor="start">60 学时与 60 小时的单位不同。没有换算依据时停止比较。</text>
+<line x1="46" x2="1104" y1="386" y2="386" stroke="#dbe4ec" stroke-width="1"/>
+<text x="46" y="432" font-size="21" fill="#26639a" font-weight="650" text-anchor="start">完成期限</text>
+<text x="220" y="432" font-size="18" fill="#485f74" font-weight="400" text-anchor="start">起点和计时口径均已核实时，才能对照经过的日数。</text>
+<line x1="94" x2="1032" y1="494" y2="494" stroke="#26639a" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="99" y="481" width="4" height="27" rx="0" fill="#26639a"/>
+<rect x="964" y="481" width="4" height="27" rx="0" fill="#26639a"/>
+<text x="50" y="542" font-size="19" fill="#152e46" font-weight="600" text-anchor="start">获得执照之日</text>
+<text x="1050" y="542" font-size="19" fill="#152e46" font-weight="600" text-anchor="end">180 日边界</text>
+<text x="540" y="477" font-size="19" fill="#26639a" font-weight="600" text-anchor="middle">原文给出 180 日内</text>
+<text x="46" y="595" font-size="18" fill="#485f74" font-weight="400" text-anchor="start">即使累计时长达到要求，也不能据此断言在期限内完成。</text>
+<line x1="46" x2="1104" y1="628" y2="628" stroke="#dbe4ec" stroke-width="1"/>
+<text x="46" y="664" font-size="17" fill="#485f74" font-weight="400" text-anchor="start">这里只比较数值与原文字段，未计算具体日期，未判定个案是否适用。</text>
+</g>
+</svg>

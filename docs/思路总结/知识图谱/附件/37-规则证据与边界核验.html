@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>规则证据与边界核验 · 民航知识图谱</title>
+<style>
+:root{color-scheme:light dark;--ink:#172f3e;--muted:#506476;--body:#f2f5f6;--paper:#fff;--line:#d7e1e6;--sea:#006856;--mint:#e3f3ed;--rust:#9a4119;--sand:#fdf0e3;--blue:#275c94;--tint:#e8f0fb;--mark:#fcebbd;--focus:#5a6fce}
+@media(prefers-color-scheme:dark){:root{--ink:#ecf3f6;--muted:#b2c2cd;--body:#101a21;--paper:#182630;--line:#354955;--sea:#88e7cb;--mint:#153c37;--rust:#fec598;--sand:#472b1f;--blue:#a6d4ff;--tint:#203858;--mark:#594620;--focus:#bec4ff}}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.65 "Microsoft YaHei","PingFang SC",system-ui,sans-serif;background:var(--body);color:var(--ink);overflow-wrap:anywhere}
+main{max-width:1060px;margin:auto;padding:30px 26px 46px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(1.55rem,3vw,2rem);font-weight:680;letter-spacing:.035em;line-height:1.32}
+h2{font-weight:650;font-size:1.05rem}
+h3{font-size:1rem}
+a{color:var(--blue);text-underline-offset:4px}
+button,select{font:inherit;color:inherit;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:8px 11px;max-width:100%;min-height:42px}
+select{width:100%;font-size:16px;cursor:pointer;text-overflow:ellipsis}
+button,summary{cursor:pointer}
+button:hover{border-color:var(--sea)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+section,.box{background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:21px 23px}
+.top,.row,.stamp{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.top{margin-bottom:18px}
+.kicker{font-size:.81rem;letter-spacing:.15em;color:var(--sea);font-weight:650;margin-bottom:6px}
+.stamp{font-size:13px;color:var(--rust);font-weight:600;border:1px solid var(--line);border-radius:8px;padding:5px 10px;gap:7px}
+.stamp:before{content:"";width:7px;height:7px;background:currentColor;border-radius:100%}
+.menu{display:grid;grid-template-columns: auto minmax(0,1fr) auto auto;gap:8px;align-items:center;margin:14px 0}
+.menu label{padding-right:9px;font-size:.9rem;color:var(--muted)}
+.grid{display:grid;grid-template-columns:1.2fr 1fr;gap:15px;align-items:start;margin-top:15px}
+aside{display:grid;gap:15px;min-width:0}
+.cardtitle{margin-bottom:14px}
+.headline{font-size:1.25rem;font-weight:650;line-height:1.45}
+.meta{font-size:13px;color:var(--muted)}
+.mark{color:var(--sea);background:var(--mint);font-weight:600;font-size:.83rem;padding:3px 8px;border-radius:6px}
+.material{font-size:1rem;line-height:1.96;white-space:pre-wrap;max-width:100%;margin-top:12px;text-wrap:pretty}
+mark{background:var(--mark);color:var(--ink);border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:2px 0}
+.rule{display:flex;gap:9px;align-items:baseline;margin:10px 0 0}
+.rule b{font-weight:620;color:var(--blue)}
+.flow{display:grid;gap:0}
+.prompt{display:flex;gap:9px;align-items:center;justify-content:space-between;flex-wrap:wrap;border-top:1px solid var(--line);padding:14px 0}
+.prompt:last-child{padding-bottom:3px}
+.prompt .name{flex:1 1 166px;font-weight:550}
+.choices{display:flex;gap:5px;flex-wrap:wrap}
+.choices button{font-size:14px;font-variant-numeric:tabular-nums;min-width:50px;min-height:38px;border-radius:7px;padding:6px 10px}
+.choices button[aria-pressed=true]{background:var(--tint);border-color:var(--blue);color:var(--blue);font-weight:630;box-shadow:inset 0 -2px var(--blue)}
+.outcome{border-radius:10px;padding:15px 17px;background:var(--tint);color:var(--blue);margin-top:1px}
+.outcome.y{background:var(--mint);color:var(--sea)}
+.outcome.n{background:var(--sand);color:var(--rust)}
+.outcome strong{display:block;font-size:1.15rem;font-weight:670;line-height:1.6}
+.outcome p{margin-top:6px;font-size:.9rem}
+.outcome+.outcome{margin-top:9px}
+#explain{margin-top:12px;font-size:.94rem;color:var(--muted)}
+#holds{padding-left:1.2em;font-size:.93rem;margin:12px 0 0}
+#holds li+li{margin-top:4px}
+#ref{display:inline-block;font-size:.86rem;margin-top:11px}
+#reading{min-width:0}
+details>summary{font-weight:600}
+footer{margin:20px 0 0;display:flex;gap:10px 18px;justify-content:space-between;flex-wrap:wrap}
+.hints{margin-top:12px;color:var(--muted);font-size:.92rem}
+.narrow{margin-top:10px;line-height:1.75}
+@media(max-width:770px){.grid{grid-template-columns:1fr}main{padding:20px 15px}.menu{grid-template-columns:minmax(0,1fr) auto auto}.menu label{grid-column:1/-1}.menu button{padding:6px 10px}section,.box{padding:16px}.prompt .name{flex-basis:45%}.top{gap:8px}.material{font-size:.95rem}.headline{font-size:1.12rem}}
+@media(max-width:450px){.menu{grid-template-columns:minmax(0,1fr) auto auto}.menu select{grid-column:1/-1;grid-row:2}.menu label{grid-column:1}.menu button{grid-row:1}.prompt .name{flex-basis:100%}.meta{font-size:12px}body{font-size:14px}.grid{gap:12px}main{padding:16px 12px}.top{align-items:start}}
+@media(pointer:coarse){.choices button,button,select{min-height:44px}}
+</style>
+</head>
+<body>
+<main>
+<header class="top"><div><p class="kicker">民航知识图谱　/　语义复核 37</p><h1>规则证据与边界核验</h1></div><div class="stamp">开发样本 · 未发布</div></header>
+<div class="menu">
+<label for="pick" id="index">选择场景</label><select id="pick" aria-label="选择条文和实验"></select>
+<button type="button" id="back">上一条</button><button type="button" id="next">下一条</button>
+</div>
+<section id="reading">
+<div class="row"><h2 id="origin"></h2><span class="meta" id="loc"></span></div>
+<p id="body" class="material"></p>
+<a id="ref" href="./34-业务候选证据核验台.html">查看原动作与六类角色 ↗</a>
+</section>
+<div class="grid">
+<section><div class="row cardtitle"><h2 id="title" class="headline"></h2><span class="mark" id="mode"></span></div>
+<p id="question" class="narrow"></p>
+<div id="entries" class="flow"></div></section>
+<aside>
+<section><h2 class="cardtitle">本次推演</h2><div id="answer" aria-live="polite" aria-atomic="true"></div><p id="explain"></p></section>
+<details class="box" open><summary id="risk">仍要核验的内容</summary><ul id="holds"></ul></details>
+</aside>
+</div>
+<footer class="meta"><span>所有选项均是假设。推演只检查指定片段，不能作为合规结论。</span><a href="./37-逐条语义核验记录.md">查看 80 个动作的核验记录</a></footer>
+</main>
+<script id="raw" type="application/json">{"approved":0,"cases":[{"axis":"actions","case":"备选动作 · 任一","highlights":[[104,106,"或者"],[102,104,"控制"],[106,108,"减少"]],"holds":["上游有待核项","共用主体或规范词待核"],"key":"logic-12ff04148295a9695d2bfa6ef7333e31","kind":"logic","name":"Q06-102-actions","op":"any","options":["控制","减少"],"out":"000012022","pos":102,"sid":"Q06","verb":"控制"},{"axis":"objects","case":"备选对象 · 任一","highlights":[[36,38,"或者"],[30,36,"航空安保机构"],[38,45,"航空安保负责人"]],"holds":["备选对象后另有职责"],"key":"logic-412cd3d604d1418485dc34fc046eca71","kind":"logic","name":"Q05-29-objects","op":"any","options":["航空安保机构","航空安保负责人"],"out":"000012022","pos":29,"sid":"Q05","verb":"有"},{"axis":"exception","case":"告知对象的局部例外","highlights":[[54,62,"体检合格证持有人"],[62,71,"(已经死亡的除外)"],[72,76,"所在单位"]],"holds":["上游有待核项","例外只与特定对象关联","共用主体或规范词待核","分项内部还有条件组合","本句还有未归属的连接词"],"key":"except-c720c810121ab398e214e020f65bd6b3","kind":"local","name":"Q11-52-exception","options":["适用条件组成立","已经死亡"],"out":[[1,0],[0,0],[2,0],[1,1],[1,1],[1,1],[1,2],[2,2],[2,2]],"people":["体检合格证持有人","所在单位"],"pos":52,"sid":"Q11","verb":"告知"},{"alternate":"学时","anchor":null,"axis":"comparison","case":"数量边界 · 不少于60小时","highlights":[[28,32,"实习飞行"],[32,39,"不少于60小时"]],"holds":["保留限定语并核对适用范围","度量对象与义务主体分开核对","未定位执行人或执法方","未确认义务、禁止或许可","本句还有未归属的连接词","规范词位置不匹配"],"key":"quantity-efe6054d6d7ee3f43a07e5e5a62873aa","kind":"numeric","label":"≥60小时","name":"Q20-33-comparison","period":null,"pos":33,"raw":"不少于60小时","sid":"Q20","target":"实习飞行","trials":[{"met":false,"unit":"小时","value":"59"},{"met":true,"unit":"小时","value":"60"},{"met":true,"unit":"小时","value":"61"}],"unit":"小时","verb":"少于"},{"alternate":"小时","anchor":null,"axis":"comparison","case":"接受民航局组织的理论培训和考核 · ≥30学时","highlights":[[14,29,"接受民航局组织的理论培训和考核"],[32,40,"不少于３０个学时"]],"holds":["合并时长不能分摊到各项"],"key":"quantity-5f1837de117af475a75d1c1351ff2d8e","kind":"numeric","label":"≥30学时","name":"Q21-14-comparison","period":null,"pos":14,"raw":"不少于３０个学时","sid":"Q21","target":"接受民航局组织的理论培训和考核","trials":[{"met":false,"unit":"学时","value":"29"},{"met":true,"unit":"学时","value":"30"},{"met":true,"unit":"学时","value":"31"}],"unit":"学时","verb":"接受"},{"alternate":"小时","anchor":null,"axis":"frequency","case":"周期与次数 · 至少每三年开展一次","highlights":[[108,110,"开展"],[103,112,"至少每三年开展一次"]],"holds":["上游有待核项","保留限定语并核对适用范围","未定位执行人或执法方","未确认义务、禁止或许可","需确认统计周期"],"key":"quantity-7b021e1463f6ce7578ba1f1aab0358a0","kind":"numeric","label":"每3年 ≥1次","name":"Q22-108-frequency","period":{"span":[106,108,"三年"],"unit":"年","value":"3"},"pos":108,"raw":"至少每三年开展一次","sid":"Q22","target":"开展","trials":[{"met":false,"unit":"次","value":"0"},{"met":true,"unit":"次","value":"1"},{"met":true,"unit":"次","value":"2"}],"unit":"次","verb":"开展"},{"axis":"conditions","case":"触发条件 · 任一","highlights":[[15,21,"下列情形之一"],[40,53,"批准函持有人的名称发生变更"],[58,71,"批准函持有人的注册地址变更"],[76,91,"批准函持有人的生产地址发生变更"],[96,110,"产品的使用范围和限制发生变更"],[115,125,"产品使用说明书的变更"],[130,147,"局方规定的其它需要变更批准函的情形"]],"holds":["上游有待核项"],"key":"logic-8bce91ea04774d9f801e90cb2664c080","kind":"logic","name":"Q13-28-conditions","op":"any","options":["批准函持有人的名称发生变更","批准函持有人的注册地址变更","批准函持有人的生产地址发生变更","产品的使用范围和限制发生变更","产品使用说明书的变更","局方规定的其它需要变更批准函的情形"],"out":"000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000012022000022022000000000000022022000022022000000000000000000000000000000000000000022022000022022000000000000022022000022022000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000022022000022022000000000000022022000022022000000000000000000000000000000000000000022022000022022000000000000022022000022022","pos":28,"sid":"Q13","verb":"申请"},{"axis":"contents","case":"最低内容清单 · 全部","highlights":[[53,61,"至少明确如下内容"],[66,72,"服务事项范围"],[77,81,"收费标准"],[86,95,"服务流程与服务标准"],[100,135,"包机飞行使用的航空器地面第三人责任险、乘客责任险、机身险等保险购买情况"],[140,148,"服务纠纷解决方案"],[153,167,"人员伤亡与财产损失的赔偿方案"],[172,187,"涉及双方权利义务关系的其他事项"]],"holds":["保留限定语并核对适用范围","最低内容清单不代表全部要求","未定位执行人或执法方"],"key":"logic-539684cc2726d8f8aa30acede1189424","kind":"logic","name":"Q16-55-contents","op":"all","options":["服务事项范围","收费标准","服务流程与服务标准","包机飞行使用的航空器地面第三人责任险、乘客责任险、机身险等保险购买情况","服务纠纷解决方案","人员伤亡与财产损失的赔偿方案","涉及双方权利义务关系的其他事项"],"out":"012111212111111111212111212111111111111111111111111111212111212111111111212111212111111111111111111111111111111111111111111111111111111111111111111111111111111111212111212111111111212111212111111111111111111111111111212111212111111111212111212111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111212111212111111111212111212111111111111111111111111111212111212111111111212111212111111111111111111111111111111111111111111111111111111111111111111111111111111111212111212111111111212111212111111111111111111111111111212111212111111111212111212111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111212111212111111111212111212111111111111111111111111111212111212111111111212111212111111111111111111111111111111111111111111111111111111111111111111111111111111111212111212111111111212111212111111111111111111111111111212111212111111111212111212111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111212111212111111111212111212111111111111111111111111111212111212111111111212111212111111111111111111111111111111111111111111111111111111111111111111111111111111111212111212111111111212111212111111111111111111111111111212111212111111111212111212","pos":55,"sid":"Q16","verb":"明确"},{"axis":"actors","case":"主体选择 · 任一","highlights":[[36,38,"或者"],[30,36,"航空安保机构"],[38,45,"航空安保负责人"]],"holds":["主体或接收方有备选","共用主体或规范词待核"],"key":"logic-c3a0c1b9f41452788322a3643f6529a5","kind":"logic","name":"Q05-49-actors","op":"any","options":["航空安保机构","航空安保负责人"],"out":"000012022","pos":49,"sid":"Q05","verb":"落实"},{"alternate":"学时","anchor":null,"axis":"within","case":"履行期间 · 在2小时内","highlights":[[58,60,"报告"],[43,48,"在2小时内"]],"holds":["未核定计时口径","缺少明确的起算点"],"key":"quantity-0a4050d0f0d910465d2158a7709ef297","kind":"numeric","label":"≤2小时","name":"Q07-58-within","period":null,"pos":58,"raw":"在2小时内","sid":"Q07","target":"报告","trials":[],"unit":"小时","verb":"报告"},{"alternate":"学时","anchor":null,"axis":"within","case":"履行期间 · 在24小时内","highlights":[[68,70,"报送"],[62,68,"在24小时内"]],"holds":["共用主体或规范词待核","未核定计时口径","缺少明确的起算点"],"key":"quantity-4b744ce3f167d369efed841549cb8c7a","kind":"numeric","label":"≤24小时","name":"Q07-68-within","period":null,"pos":68,"raw":"在24小时内","sid":"Q07","target":"报送","trials":[],"unit":"小时","verb":"报送"},{"alternate":null,"anchor":null,"axis":"within","case":"禁止期间 · 在１年内","highlights":[[76,82,"不得再次申请"],[72,76,"在１年内"]],"holds":["上游有待核项","未核定计时口径","未确认义务、禁止或许可","禁止期间另核","缺少明确的起算点","部分角色未能定位"],"key":"quantity-8041590ba4ed3ce26d4cbf70b08aacd7","kind":"numeric","label":"≤1年","name":"Q08-76-within","period":null,"pos":76,"raw":"在１年内","sid":"Q08","target":"不得再次申请","trials":[],"unit":"年","verb":"不得再次申请"},{"alternate":null,"anchor":null,"axis":"within","case":"禁止期间 · 在３年内","highlights":[[145,151,"不得再次申请"],[141,145,"在３年内"]],"holds":["上游有待核项","未核定计时口径","未确认义务、禁止或许可","禁止期间另核","缺少明确的起算点","部分角色未能定位"],"key":"quantity-07bbbcfee53d6d21ab9f3da009062269","kind":"numeric","label":"≤3年","name":"Q08-145-within","period":null,"pos":145,"raw":"在３年内","sid":"Q08","target":"不得再次申请","trials":[],"unit":"年","verb":"不得再次申请"},{"alternate":"万元","anchor":null,"axis":"interval","case":"金额区间 · 1万元以上3万元以下","highlights":[[99,100,"处"],[100,110,"1万元以上3万元以下"]],"holds":["分项内部还有条件组合","区间是否含端点须复核","多个条件的关系不明","未确认义务、禁止或许可","本句还有未归属的连接词","需核对处罚分支"],"key":"quantity-e7579325bfe0e16063717b6e2021573c","kind":"numeric","label":"≥10000元 且 ≤30000元","name":"Q09-99-interval","period":null,"pos":99,"raw":"1万元以上3万元以下","sid":"Q09","target":"处","trials":[{"met":false,"unit":"元","value":"9999"},{"met":true,"unit":"元","value":"10000"},{"met":true,"unit":"元","value":"10001"},{"met":true,"unit":"元","value":"29999"},{"met":true,"unit":"元","value":"30000"},{"met":false,"unit":"元","value":"30001"}],"unit":"元","verb":"处"},{"alternate":"万元","anchor":null,"axis":"interval","case":"金额区间 · 2 万元以上5 万元以下","highlights":[[72,73,"处"],[73,85,"2 万元以上5 万元以下"]],"holds":["区间是否含端点须复核","多个条件的关系不明","未确认义务、禁止或许可","需核对处罚分支"],"key":"quantity-d1807be0b320fa5312fb0c5a3618126e","kind":"numeric","label":"≥20000元 且 ≤50000元","name":"Q10-72-interval","period":null,"pos":72,"raw":"2 万元以上5 万元以下","sid":"Q10","target":"处","trials":[{"met":false,"unit":"元","value":"19999"},{"met":true,"unit":"元","value":"20000"},{"met":true,"unit":"元","value":"20001"},{"met":true,"unit":"元","value":"49999"},{"met":true,"unit":"元","value":"50000"},{"met":false,"unit":"元","value":"50001"}],"unit":"元","verb":"处"},{"alternate":"万元","anchor":null,"axis":"interval","case":"金额区间 · 5 万元以上10 万元以下","highlights":[[96,97,"处"],[97,110,"5 万元以上10 万元以下"]],"holds":["区间是否含端点须复核","未定位执行人或执法方","未确认义务、禁止或许可","需核对处罚分支"],"key":"quantity-c3a2fe35956bdf4c2b282ea44d3b657f","kind":"numeric","label":"≥50000元 且 ≤100000元","name":"Q10-96-interval","period":null,"pos":96,"raw":"5 万元以上10 万元以下","sid":"Q10","target":"处","trials":[{"met":false,"unit":"元","value":"49999"},{"met":true,"unit":"元","value":"50000"},{"met":true,"unit":"元","value":"50001"},{"met":true,"unit":"元","value":"99999"},{"met":true,"unit":"元","value":"100000"},{"met":false,"unit":"元","value":"100001"}],"unit":"元","verb":"处"},{"alternate":"万元","anchor":null,"axis":"interval","case":"金额区间 · 10 万元以上20 万元以下","highlights":[[122,123,"处"],[123,137,"10 万元以上20 万元以下"]],"holds":["区间是否含端点须复核","多个条件的关系不明","未确认义务、禁止或许可","需核对处罚分支"],"key":"quantity-651008e571058a3c69b375b2232ca26e","kind":"numeric","label":"≥100000元 且 ≤200000元","name":"Q10-122-interval","period":null,"pos":122,"raw":"10 万元以上20 万元以下","sid":"Q10","target":"处","trials":[{"met":false,"unit":"元","value":"99999"},{"met":true,"unit":"元","value":"100000"},{"met":true,"unit":"元","value":"100001"},{"met":true,"unit":"元","value":"199999"},{"met":true,"unit":"元","value":"200000"},{"met":false,"unit":"元","value":"200001"}],"unit":"元","verb":"处"},{"axis":"conditions","case":"触发条件 · 任一","highlights":[[17,23,"下列情形之一"],[87,102,"体检合格证有效期届满为未延续的"],[106,125,"体检合格证持有人死亡或者丧失行为能力的"],[129,140,"体检合格证被依法撤销的"],[144,165,"法律、法规规定的应当注销行政许可的其他情形"]],"holds":["上游有待核项","分项内部还有条件组合","本句还有未归属的连接词"],"key":"logic-9b6262d0f74081a099a52c247a665390","kind":"logic","name":"Q11-31-conditions","op":"any","options":["体检合格证有效期届满为未延续的","体检合格证持有人死亡或者丧失行为能力的","体检合格证被依法撤销的","法律、法规规定的应当注销行政许可的其他情形"],"out":"000000000000000000000000000000000000000012022000022022000000000000022022000022022","pos":31,"sid":"Q11","verb":"收回"},{"axis":"conditions","case":"触发条件 · 任一","highlights":[[17,23,"下列情形之一"],[87,102,"体检合格证有效期届满为未延续的"],[106,125,"体检合格证持有人死亡或者丧失行为能力的"],[129,140,"体检合格证被依法撤销的"],[144,165,"法律、法规规定的应当注销行政许可的其他情形"]],"holds":["上游有待核项","共用主体或规范词待核","分项内部还有条件组合","本句还有未归属的连接词"],"key":"logic-f873c4fc859cc0e85458d3d2759a6043","kind":"logic","name":"Q11-39-conditions","op":"any","options":["体检合格证有效期届满为未延续的","体检合格证持有人死亡或者丧失行为能力的","体检合格证被依法撤销的","法律、法规规定的应当注销行政许可的其他情形"],"out":"000000000000000000000000000000000000000012022000022022000000000000022022000022022","pos":39,"sid":"Q11","verb":"办理"},{"axis":"conditions","case":"触发条件 · 任一","highlights":[[17,23,"下列情形之一"],[87,102,"体检合格证有效期届满为未延续的"],[106,125,"体检合格证持有人死亡或者丧失行为能力的"],[129,140,"体检合格证被依法撤销的"],[144,165,"法律、法规规定的应当注销行政许可的其他情形"]],"holds":["上游有待核项","例外只与特定对象关联","共用主体或规范词待核","分项内部还有条件组合","本句还有未归属的连接词"],"key":"logic-3d3a8376ca425d06163f302647ba49f6","kind":"logic","name":"Q11-52-conditions","op":"any","options":["体检合格证有效期届满为未延续的","体检合格证持有人死亡或者丧失行为能力的","体检合格证被依法撤销的","法律、法规规定的应当注销行政许可的其他情形"],"out":"000000000000000000000000000000000000000012022000022022000000000000022022000022022","pos":52,"sid":"Q11","verb":"告知"},{"alternate":"学时","anchor":[16,20,"在评标前"],"axis":"before_window","case":"提前窗口 · 在评标前４４小时内","highlights":[[25,27,"进行"],[16,25,"在评标前４４小时内"]],"holds":["例外修饰对象不明","保留限定语并核对适用范围","动作缺少实质内容","未定位执行人或执法方","未核定计时口径","本句还有未归属的连接词","通常或原则上仍需保留"],"key":"quantity-560c1743da755e5f237f438d02532c1f","kind":"numeric","label":"≤44小时","name":"Q12-25-before_window","period":null,"pos":25,"raw":"在评标前４４小时内","sid":"Q12","target":"进行","trials":[{"met":true,"unit":"小时","value":"43"},{"met":true,"unit":"小时","value":"44"},{"met":false,"unit":"小时","value":"45"}],"unit":"小时","verb":"进行"},{"alternate":"小时","anchor":[57,63,"在评标开始前"],"axis":"before_offset","case":"提前量 · 在评标开始前３０分钟","highlights":[[87,89,"发送"],[57,67,"在评标开始前３０分钟"]],"holds":["并列短语未安全拆分","未定位执行人或执法方","未核定计时口径","本句还有未归属的连接词"],"key":"quantity-009df7270d98458003d11cadad5800db","kind":"numeric","label":"原文给出30分钟","name":"Q12-87-before_offset","period":null,"pos":87,"raw":"在评标开始前３０分钟","sid":"Q12","target":"发送","trials":[],"unit":"分钟","verb":"发送"},{"alternate":"小时","anchor":null,"axis":"comparison","case":"条件内的次数 · ２次以上","highlights":[[73,99,"违反同一法律条款的同类违法行为，半年内发生２次以上的"],[94,98,"２次以上"]],"holds":["上游有待核项","保留半年等原文窗口","动作缺少实质内容","区间是否含端点须复核","未定位执行人或执法方","未确认义务、禁止或许可","次数属于触发情形","补回的分项组未复核"],"key":"quantity-984a2865fecb94af2f24a4485158e530","kind":"numeric","label":"≥2次","name":"Q14-28-comparison","period":null,"pos":28,"raw":"２次以上","sid":"Q14","target":"违反同一法律条款的同类违法行为，半年内发生２次以上的","trials":[{"met":false,"unit":"次","value":"1"},{"met":true,"unit":"次","value":"2"},{"met":true,"unit":"次","value":"3"}],"unit":"次","verb":"进行"},{"axis":"conditions","case":"触发条件 · 任一","highlights":[[14,20,"以下情形之一"],[39,56,"该违法行为中存在重大过失或者故意的"],[61,68,"应当从重处理的"],[73,99,"违反同一法律条款的同类违法行为，半年内发生２次以上的"],[104,129,"被列入民航行业严重失信行为信用记录，且在有效期内的"],[134,162,"法律、行政法规、部门规章及民航局规定的其他不得容错的情形"]],"holds":["上游有待核项","保留半年等原文窗口","动作缺少实质内容","区间是否含端点须复核","未定位执行人或执法方","未确认义务、禁止或许可","次数属于触发情形","补回的分项组未复核"],"key":"logic-6116c7d942e94d888c3d4a77a72ea498","kind":"logic","name":"Q14-28-conditions","op":"any","options":["该违法行为中存在重大过失或者故意的","应当从重处理的","违反同一法律条款的同类违法行为，半年内发生２次以上的","被列入民航行业严重失信行为信用记录，且在有效期内的","法律、行政法规、部门规章及民航局规定的其他不得容错的情形"],"out":"000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000012022000022022000000000000022022000022022000000000000000000000000000000000000000022022000022022000000000000022022000022022","pos":28,"sid":"Q14","verb":"进行"},{"alternate":"工作日","anchor":[94,102,"自获得执照之日起"],"axis":"within","case":"履行期间 · 自获得执照之日起180日内","highlights":[[107,109,"完成"],[94,107,"自获得执照之日起180日内"]],"holds":["未定位执行人或执法方","未核定计时口径"],"key":"quantity-3bcda3ef351a57e4f3d4d4a4f1d5a294","kind":"numeric","label":"≤180日","name":"Q20-107-within","period":null,"pos":107,"raw":"自获得执照之日起180日内","sid":"Q20","target":"完成","trials":[{"met":true,"unit":"日","value":"179"},{"met":true,"unit":"日","value":"180"},{"met":false,"unit":"日","value":"181"}],"unit":"日","verb":"完成"},{"alternate":"小时","anchor":null,"axis":"comparison","case":"接受民航地区管理局组织的技能培训 · ≥10学时","highlights":[[49,65,"接受民航地区管理局组织的技能培训"],[68,76,"不少于１０个学时"]],"holds":["未定位执行人或执法方","未确认义务、禁止或许可"],"key":"quantity-90087a879bd8b60ca7539bf278a4bd3c","kind":"numeric","label":"≥10学时","name":"Q21-49-comparison","period":null,"pos":49,"raw":"不少于１０个学时","sid":"Q21","target":"接受民航地区管理局组织的技能培训","trials":[{"met":false,"unit":"学时","value":"9"},{"met":true,"unit":"学时","value":"10"},{"met":true,"unit":"学时","value":"11"}],"unit":"学时","verb":"接受"},{"alternate":"小时","anchor":null,"axis":"comparison","case":"接受民航局每年组织的复训和考核 · ≥10学时","highlights":[[89,104,"接受民航局每年组织的复训和考核"],[107,115,"不少于１０个学时"]],"holds":["合并时长不能分摊到各项","多处时间用途不同","时间片段可能跨作用范围","未定位执行人或执法方","频率属于内层动作","频率未明确次数"],"key":"quantity-58c1f36d84df2008f99ccc37b202addb","kind":"numeric","label":"≥10学时","name":"Q21-89-comparison","period":null,"pos":89,"raw":"不少于１０个学时","sid":"Q21","target":"接受民航局每年组织的复训和考核","trials":[{"met":false,"unit":"学时","value":"9"},{"met":true,"unit":"学时","value":"10"},{"met":true,"unit":"学时","value":"11"}],"unit":"学时","verb":"接受"},{"alternate":null,"anchor":null,"axis":"frequency","case":"内层频率 · 每年","highlights":[[96,98,"组织"],[94,96,"每年"]],"holds":["合并时长不能分摊到各项","多处时间用途不同","时间片段可能跨作用范围","未定位执行人或执法方","频率属于内层动作","频率未明确次数"],"key":"quantity-44e4aa0238ffd20c87879ee3f41fdd83","kind":"numeric","label":"每1年 次数未明示","name":"Q21-89-frequency","period":{"span":[94,96,"每年"],"unit":"年","value":"1"},"pos":89,"raw":"每年","sid":"Q21","target":"组织","trials":[],"unit":null,"verb":"接受"}],"sources":{"Q05":{"label":"第六条","page":null,"sha":"10360da8f14ff4484ac202c9a1f7710909f946732981aedce51432ab5054263d","text":"第六条　运营人应当根据本规则制定航空安保方案。\n运营人应当有航空安保机构或者航空安保负责人负责协调落实本规则和航空安保方案的要求。","title":"通用航空安全保卫规则"},"Q06":{"label":"第十四条","page":7,"sha":"641e44573a544f62b1134f0e23eb3504bf99c6ef01856906fcfedbf2e1479174","text":"第十四条机场管理机构应当不定期向机场周边居民宣传放飞鸽子对飞行安全的危害，并配合当地人民政府发布限制放飞鸽子的规定。\n机场管理机构应当积极协调当地人民政府有关行政主管部门，科学规划、合理利用机场周边土地，控制或者减少机场附近区域内吸引鸟类和其他动物的露天垃圾场、露天养殖场、农作物（植物）晾晒场、养鸽户的数量和农作物、树木等。","title":"关于印发《运输机场鸟击及动物侵入防范管理办法》的通知"},"Q07":{"label":"第八条","page":4,"sha":"e37c9a4a5a64d18772729ff204901a1a21c7efda3c9711853d3ebefbbba98273","text":"第八条工程建设过程中，发现质量事故的，事故发生单位应当立即向建设单位报告。建设单位应当在2小时内向辖区民航地区管理局报告，并在24小时内报送事故报告。\n事故报告应当及时、准确、完整，任何单位和个人对事故不得迟报、漏报、谎报或瞒报。逾期不报的，按隐瞒事故的相关规定处理。","title":"民航局关于印发《民航专业工程质量事故报告和调查处理办法（试行）》的通知"},"Q08":{"label":"第６０．６５条","page":41,"sha":"1fd1f44ef916d68b13c21abba86b5ad0633f13ebe8f2caff8bb8ab314ae4b415","text":"第６０．６５条　法律责任之一(a)申请人隐瞒有关情况或者提供虚假材料申请飞行模拟训练设备合格证的,民航局不予受理或者不予许可,并给予警告;申请人在１年内不得再次申请.(b)申请人以欺骗、贿赂等不正当手段取得飞行模拟训练设备合格证的,民航局应当撤销许可,并处以１万元以下的罚款;申请人在３年内不得再次申请.","title":"飞行模拟训练设备管理和运行规则"},"Q09":{"label":"第六十二条","page":null,"sha":"c9382d2a30fae3ec29d4a120dfc0d816c921c71b099a7d302724a81b824159d3","text":"第六十二条　校验对象的运行管理单位违反本规则第二十二条规定，未向校验机构提供飞行校验所需的航空情报、设备、勘测、气象等资料，或者提供错误、无效资料的，由民航地区管理局责令改正，给予警告；情节严重的，处1万元以上3万元以下的罚款。","title":"民用航空通信导航监视设备飞行校验管理规则"},"Q10":{"label":"第六十六条","page":16,"sha":"41d816dbb5d0cb9dd2142bffd30b3572a8e4859793cfe3bfca652cf3b6a32e68","text":"第六十六条　建设单位违反本规定第十五条，飞行区指标Ⅰ达到2 的跑道型机场专业工程的初步设计未经批准擅自组织实施的，由民航地区管理局责令限期改正，处2 万元以上5 万元以下的罚款；逾期未改正的，处5 万元以上10 万元以下的罚款；造成危害后果的，处10 万元以上20 万元以下的罚款。","title":"通用机场管理规定"},"Q11":{"label":"第６７．５１条","page":28,"sha":"96e3caf048844e1aa6f2b4d97e15c83e7092855ccb1f0f7ff06a3dbae5a78f79","text":"第６７．５１条　体检合格证的注销有下列情形之一的,颁证机关应当收回体检合格证,办理注销手续,并以书面形式告知体检合格证持有人(已经死亡的除外)和所在单位注销理由及依据:(a)体检合格证有效期届满为未延续的;(b)体检合格证持有人死亡或者丧失行为能力的;(c)体检合格证被依法撤销的;(d)法律、法规规定的应当注销行政许可的其他情形.","title":"交通运输部关于修改《民用航空人员体检合格证管理规则》的决定"},"Q12":{"label":"第十九条","page":10,"sha":"717fa6e076289ca5ac71183f21f718c71dfbc3b2715669336c649123d75e8358","text":"第十九条评标专家抽取工作通常应当在评标前４４小时内进行（法定公休日、法定节假日除外）。抽取完成的评标专家名单，应当在评标开始前３０分钟通过民航专业工程建设项目招标投标管理系统发送至地区管理局认定的驻场服务单位、工作人员或评标现场服务器。","title":"民航专业工程建设项目评标专家和专家库管理办法"},"Q13":{"label":"第二十二条","page":6,"sha":"3efaae683a6bfc8a6c5c8e0e12da4e3f6f08dd4d6add723474d3fab4858a320b","text":"第二十二条　批准函持有人,遇有下列情形之一时,应当向局方申请变更批准函：\n（一）批准函持有人的名称发生变更；\n（二）批准函持有人的注册地址变更；\n（三）批准函持有人的生产地址发生变更；\n（四）产品的使用范围和限制发生变更。\n（五）产品使用说明书的变更；\n（六）局方规定的其它需要变更批准函的情形。","title":"民用航空用化学产品适航规定"},"Q14":{"label":"第七条","page":2,"sha":"9ffcdda8bc7aa43f2127a8b48d13f802b59a267e6145fcc130196c89906890db","text":"第七条在行政检查过程中，具有以下情形之一的违法行为，不得进行容错处理：\n（一）该违法行为中存在重大过失或者故意的；\n（二）应当从重处理的；\n（三）违反同一法律条款的同类违法行为，半年内发生２次以上的；\n（四）被列入民航行业严重失信行为信用记录，且在有效期内的；\n（五）法律、行政法规、部门规章及民航局规定的其他不得容错的情形。","title":"民航行业法定自查容错规范"},"Q16":{"label":"第七条","page":2,"sha":"89ea1b15f189052b6cfeffc273ce33e7c4407fcf5620f4d24228191485530316","text":"第七条包机飞行企业应当与包机方订立合法的、不可转售的文本合同，并依据合同约定提供包机飞行服务。\n合同中应当至少明确如下内容：\n（一）服务事项范围；\n（二）收费标准；\n（三）服务流程与服务标准；\n（四）包机飞行使用的航空器地面第三人责任险、乘客责任险、机身险等保险购买情况；\n（五）服务纠纷解决方案；\n（六）人员伤亡与财产损失的赔偿方案；\n（七）涉及双方权利义务关系的其他事项。","title":"通用航空包机飞行管理暂行办法"},"Q20":{"label":"第十三条","page":null,"sha":"879093661730959ae5a667e91330c4d85272fe5e7e7121a86a0ba026ddce7439","text":"第十三条　申请人在获得航空安全员执照后方可进行实习飞行，实习飞行不少于60小时。实习飞行结束后，由教员实施考核，并由申请人所在单位向颁发执照的地区管理局提交实习飞行考核报告。\n实习飞行应当自获得执照之日起180日内完成。","title":"航空安全员合格审定规则"},"Q21":{"label":"第十二条","page":6,"sha":"6f962b8b117b9fbe7ea5bde9fb2018caabb89bad278f19c311e1cbce7943fc99","text":"第十二条检查员在受聘前，应当接受民航局组织的理论培训和考核，时间不少于３０个学时。理论考核合格者，接受民航地区管理局组织的技能培训，时间不少于１０个学时。\n检查员在受聘期间，应当接受民航局每年组织的复训和考核，时间不少于１０个学时。","title":"民用航空无线电管理检查员管理办法"},"Q22":{"label":"第四十四条","page":15,"sha":"5796d998c1eade201ccff4cc1d95f4ec08e45081184184b217efc50515dd60dc","text":"第四十四条通用机场运营人应当参照本章上述运输机场有关规定，根据本机场实际，做好以下有关应急救援日常管理工作：\n（一）制定年度培训和演练计划；\n（二）对参与应急救援的人员开展必要的培训，熟悉相关应急设备。同时至少每三年开展一次综合演练，并不定期开展桌面演练和单项演练；\n（三）定期对机场及其邻近区域进行巡视检查；\n（四）开展应急救援预案动态管理。","title":"民用机场航空器突发事件应急救援实施细则"}}}</script>
+<script>
+'use strict'
+const data=JSON.parse(document.getElementById('raw').textContent)
+const id=s=>document.getElementById(s), list=data.cases
+const node=(tag,txt,cls)=>{const el=document.createElement(tag);if(txt!==undefined)el.textContent=txt;if(cls)el.className=cls;return el}
+const full={actions:'“控制”和“减少”由“或者”连接。不能据此要求两个动作都完成。谁负责实施仍须另核。',objects:'只比较两个备选对象。随后“负责协调落实”的职责需另行核对。',
+actors:'同一短语在这个动作中充当主体候选，不能直接把两项责任分给两个主体。',conditions:'只检验列举条件。分项内部事实仍需完整核实。',
+contents:'七项全部列入才能覆盖这个最低清单。不能据此断言合同内容已经完备。'}
+let at=0,c,values=[]
+function choose(label,options,start){
+ const ix=values.length
+ values.push(start)
+ const row=node('div',undefined,'prompt'),p=node('span',label,'name')
+ const group=node('div',undefined,'choices')
+ group.setAttribute('role','group')
+ group.setAttribute('aria-label',label)
+ options.forEach((opt,k)=>{
+  const button=node('button',opt)
+  button.type='button'
+  button.setAttribute('aria-pressed',String(start===k))
+  button.addEventListener('click',()=>{
+   values[ix]=k
+   Array.from(group.children).forEach((b,j)=>b.setAttribute('aria-pressed',String(j===k)))
+   compute()
+  })
+  group.append(button)
+ })
+ row.append(p,group);id('entries').append(row)
+}
+function state(title,code,description){
+ const e=node('div',undefined,'outcome '+['y','n','u'][code])
+ e.append(node('strong',title))
+ if(description)e.append(node('p',description))
+ id('answer').append(e)
+}
+function compute(){
+ const v=values
+ id('answer').replaceChildren()
+ if(c.kind==='logic'){
+  const x=Number(c.out[v.reduce((k,value)=>3*k+value,0)])
+  const cond=c.axis==='conditions'
+  state([cond?'触发条件组成立':'这组条件已满足',cond?'触发条件组不成立':'这组条件未满足','信息不足'][x],x,
+    c.op==='any'?'只要有一项成立即可。只有全部不成立才能排除。':'有一项不成立就无法满足整组要求。所有成员都成立才能确认。')
+  id('explain').textContent=full[c.axis]||'仅核对原文中直接关联的成员。'
+ }else if(c.kind==='local'){
+  const r=c.out[v[0]*3+v[1]]
+  c.people.forEach((p,j)=>state(p+' · '+['纳入本次告知范围','本次不触发','信息不足'][r[j]],r[j]))
+  id('explain').textContent='括号中的例外只跟随持有人。所在单位、收回证件、办理注销各自核对。'
+ }else{
+  const m=c.trials[v[0]]
+  if(!c.trials.length){
+   const why=c.axis==='frequency'?'只写明每年组织，没有明示每年几次。':c.axis==='before_offset'?'只给出提前量，不能改写为上限或下限。':'原文没有给出可安全采用的起算点。'
+   state('暂不进行数值比较',2,why)
+  }else if(!m){state('缺少观测值',2,'未知数值不会默认取零。')}
+  else if(c.alternate&&v[1]===1){state('单位不一致',2,'需要 '+c.unit+'，当前选择了 '+c.alternate+'。不自动换算。')}
+  else if((c.period||c.anchor)&&v[v.length-1]===1){state('缺少时间依据',2,'需要同一统计周期或相同起算点。')}
+  else{state(m.met?'数值在边界内':'数值超出边界',m.met?0:1,m.value+' '+m.unit+'　与　'+c.label+' 比较')}
+  id('explain').textContent=c.axis==='interval'?'只试算金额端点。处罚前提和相应分支须另核。':c.axis==='frequency'?'重复周期、实际次数与适用期间分开判断。':c.target==='实习飞行'?'原动作码 LT 漏掉了“不”。完整比较为 GE，下限含 60。':'原文所指为“'+c.target+'”。仅测试数值表达，适用条件及效力仍待复核。'
+ }
+}
+function render(index){
+ at=index
+ c=list[index]
+ values=[]
+ const src=data.sources[c.sid]
+ id('pick').selectedIndex=index
+ id('index').textContent='场景 '+String(index+1).padStart(2,'0')+' / '+list.length
+ id('title').textContent=c.case
+ id('origin').textContent=src.title
+ id('loc').textContent=c.sid+'　'+src.label+(src.page?'　原件第 '+src.page+' 页':'')
+ id('ref').href='./34-业务候选证据核验台.html#'+c.sid+'-'+c.pos
+ const out=id('body'),text=Array.from(src.text)
+ out.replaceChildren()
+ let start=0
+ for(const [i,j,w] of [...c.highlights].sort((a,b)=>a[0]-b[0]||b[1]-a[1])){
+  if(i<start)continue
+  out.append(document.createTextNode(text.slice(start,i).join('')),node('mark',w))
+  start=j
+ }
+ out.append(document.createTextNode(text.slice(start).join('')))
+ id('entries').replaceChildren()
+ id('holds').replaceChildren(...c.holds.map(x=>node('li',x)),node('li','还需有效版本依据和两份独立审核记录'))
+ id('risk').textContent='仍要核验的内容'
+ if(c.kind==='numeric'){
+  id('mode').textContent='数值试算'
+  id('question').textContent='原文表达　'+c.label
+  if(c.trials.length){
+   choose('观测值',c.trials.map(t=>t.value).concat('未知'),1)
+   if(c.alternate)choose('计量单位',[c.unit,c.alternate],0)
+   if(c.period||c.anchor)choose(c.anchor?c.anchor[2]:'统计周期 '+c.period.value+c.period.unit,['已对齐','未知'],0)
+  }
+ }else{
+  id('mode').textContent=c.kind==='local'?'局部例外':c.op==='any'?'至少一项':'同时满足'
+  id('question').textContent=c.kind==='local'?'切换死亡例外，观察两类告知对象。':c.axis==='actions'?'如果只完成“控制”，这个选择组是否成立？':'切换各项事实，观察组合结果。'
+  c.options.forEach((p,j)=>choose(p,['是','否','未知'],c.kind==='local'?0:j===0?0:c.axis==='actions'?1:2))
+ }
+ compute()
+}
+function change(index){
+ const next=(index+list.length)%list.length
+ if(location.hash==='#'+list[next].name)render(next)
+ else location.hash=list[next].name
+}
+function hash(){
+ const n=list.findIndex(x=>x.name===location.hash.slice(1))
+ render(n===-1?0:n)
+}
+list.forEach(x=>id('pick').append(new Option(x.sid+'　'+x.verb+'　/　'+x.case,x.name)))
+id('pick').addEventListener('change',e=>change(e.target.selectedIndex))
+id('back').addEventListener('click',()=>change(at-1))
+id('next').addEventListener('click',()=>change(at+1))
+window.addEventListener('hashchange',hash)
+hash()
+</script>
+</body>
+</html>

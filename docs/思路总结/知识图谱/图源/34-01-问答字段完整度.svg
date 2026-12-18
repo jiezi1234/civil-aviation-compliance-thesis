@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="694" viewBox="0 0 1150 694">
+<title>181 个字段查询中，哪些能在候选图里完整找到</title><desc>已给定条文版本和动作位置。片段集合必须与冻结参考完全相同，才计为完整。</desc>
+<defs><marker id="arr" orient="auto" markerWidth="12" markerHeight="12" refX="8" refY="6" markerUnits="userSpaceOnUse"><path d="M2,1 L8,6 L2,11" stroke="#698398" stroke-width="2" stroke-linejoin="round" fill="none"/></marker></defs>
+<rect width="1150" height="694" fill="#fff"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-variant-numeric="tabular-nums">
+<text x="45" y="59" font-size="31" fill="#152e46" font-weight="700" text-anchor="start">181 个字段查询中，哪些能在候选图里完整找到</text>
+<text x="1104" y="54" font-size="18" fill="#485f74" font-weight="500" text-anchor="end">图 34-1</text>
+<text x="46" y="96" font-size="18" fill="#485f74" font-weight="400" text-anchor="start">已给定条文版本和动作位置。片段集合必须与冻结参考完全相同，才计为完整。</text>
+<line x1="46" x2="1104" y1="119" y2="119" stroke="#dbe4ec" stroke-width="1"/>
+<rect x="46" y="148" width="16" height="16" rx="2" fill="#087767"/>
+<text x="72" y="163" font-size="18" fill="#485f74" font-weight="400" text-anchor="start">完整匹配</text>
+<rect x="270" y="148" width="16" height="16" rx="2" fill="#ad481d"/>
+<text x="296" y="163" font-size="18" fill="#485f74" font-weight="400" text-anchor="start">已返回但有差异</text>
+<rect x="548" y="148" width="16" height="16" rx="2" fill="#b9c8d6"/>
+<text x="574" y="163" font-size="18" fill="#485f74" font-weight="400" text-anchor="start">缺动作或缺值</text>
+<text x="1104" y="163" font-size="17" fill="#485f74" font-weight="500" text-anchor="end">完整数 / 参考数</text>
+<text x="46" y="227" font-size="19" fill="#152e46" font-weight="500" text-anchor="start">主体</text>
+<rect x="236" y="202" width="436.667" height="34" rx="0" fill="#087767"/>
+<text x="454.33349999999996" y="227" font-size="17" fill="white" font-weight="600" text-anchor="middle">44</text>
+<rect x="672.6669999999999" y="202" width="29.773" height="34" rx="0" fill="#ad481d"/>
+<text x="687.5534999999999" y="227" font-size="17" fill="white" font-weight="600" text-anchor="middle">3</text>
+<rect x="702.4399999999999" y="202" width="188.561" height="34" rx="0" fill="#d8e2eb"/>
+<text x="796.7204999999999" y="227" font-size="17" fill="#152e46" font-weight="600" text-anchor="middle">19</text>
+<text x="1104" y="227" font-size="20" fill="#152e46" font-weight="600" text-anchor="end">44 / 66</text>
+<text x="46" y="286" font-size="19" fill="#152e46" font-weight="500" text-anchor="start">条件</text>
+<rect x="236" y="261" width="252.807" height="34" rx="0" fill="#087767"/>
+<text x="362.4035" y="286" font-size="17" fill="white" font-weight="600" text-anchor="middle">22</text>
+<rect x="488.807" y="261" width="91.93" height="34" rx="0" fill="#ad481d"/>
+<text x="534.772" y="286" font-size="17" fill="white" font-weight="600" text-anchor="middle">8</text>
+<rect x="580.7370000000001" y="261" width="310.263" height="34" rx="0" fill="#d8e2eb"/>
+<text x="735.8685" y="286" font-size="17" fill="#152e46" font-weight="600" text-anchor="middle">27</text>
+<text x="1104" y="286" font-size="20" fill="#152e46" font-weight="600" text-anchor="end">22 / 57</text>
+<text x="46" y="345" font-size="19" fill="#152e46" font-weight="500" text-anchor="start">接收或被处理方</text>
+<rect x="236" y="320" width="284.783" height="34" rx="0" fill="#087767"/>
+<text x="378.3915" y="345" font-size="17" fill="white" font-weight="600" text-anchor="middle">10</text>
+<rect x="520.783" y="320" width="28.478" height="34" rx="0" fill="#ad481d"/>
+<text x="535.022" y="345" font-size="17" fill="white" font-weight="600" text-anchor="middle">1</text>
+<rect x="549.261" y="320" width="341.739" height="34" rx="0" fill="#d8e2eb"/>
+<text x="720.1305" y="345" font-size="17" fill="#152e46" font-weight="600" text-anchor="middle">12</text>
+<text x="1104" y="345" font-size="20" fill="#152e46" font-weight="600" text-anchor="end">10 / 23</text>
+<text x="46" y="404" font-size="19" fill="#152e46" font-weight="500" text-anchor="start">材料</text>
+<rect x="236" y="379" width="363.889" height="34" rx="0" fill="#087767"/>
+<text x="417.9445" y="404" font-size="17" fill="white" font-weight="600" text-anchor="middle">10</text>
+<rect x="599.889" y="379" width="72.778" height="34" rx="0" fill="#ad481d"/>
+<text x="636.278" y="404" font-size="17" fill="white" font-weight="600" text-anchor="middle">2</text>
+<rect x="672.667" y="379" width="218.333" height="34" rx="0" fill="#d8e2eb"/>
+<text x="781.8335000000001" y="404" font-size="17" fill="#152e46" font-weight="600" text-anchor="middle">6</text>
+<text x="1104" y="404" font-size="20" fill="#152e46" font-weight="600" text-anchor="end">10 / 18</text>
+<text x="46" y="463" font-size="19" fill="#152e46" font-weight="500" text-anchor="start">时间</text>
+<rect x="236" y="438" width="393.0" height="34" rx="0" fill="#087767"/>
+<text x="432.5" y="463" font-size="17" fill="white" font-weight="600" text-anchor="middle">9</text>
+<rect x="629.0" y="438" width="87.333" height="34" rx="0" fill="#ad481d"/>
+<text x="672.6665" y="463" font-size="17" fill="white" font-weight="600" text-anchor="middle">2</text>
+<rect x="716.333" y="438" width="174.667" height="34" rx="0" fill="#d8e2eb"/>
+<text x="803.6664999999999" y="463" font-size="17" fill="#152e46" font-weight="600" text-anchor="middle">4</text>
+<text x="1104" y="463" font-size="20" fill="#152e46" font-weight="600" text-anchor="end">9 / 15</text>
+<text x="46" y="522" font-size="19" fill="#152e46" font-weight="500" text-anchor="start">例外</text>
+<rect x="236" y="497" width="655.0" height="34" rx="0" fill="#087767"/>
+<text x="563.5" y="522" font-size="17" fill="white" font-weight="600" text-anchor="middle">2</text>
+<rect x="891.0" y="497" width="0.0" height="34" rx="0" fill="#ad481d"/>
+<rect x="891.0" y="497" width="0.0" height="34" rx="0" fill="#d8e2eb"/>
+<text x="1104" y="522" font-size="20" fill="#152e46" font-weight="600" text-anchor="end">2 / 2</text>
+<line x1="46" x2="1104" y1="542" y2="542" stroke="#dbe4ec" stroke-width="1"/>
+<text x="46" y="581" font-size="19" fill="#152e46" font-weight="700" text-anchor="start">合计</text>
+<rect x="236" y="556" width="351.022" height="34" rx="0" fill="#087767"/>
+<text x="411.51099999999997" y="581" font-size="17" fill="white" font-weight="600" text-anchor="middle">97</text>
+<rect x="587.0219999999999" y="556" width="57.901" height="34" rx="0" fill="#ad481d"/>
+<text x="615.9725" y="581" font-size="17" fill="white" font-weight="600" text-anchor="middle">16</text>
+<rect x="644.9229999999999" y="556" width="246.077" height="34" rx="0" fill="#d8e2eb"/>
+<text x="767.9614999999999" y="581" font-size="17" fill="#152e46" font-weight="600" text-anchor="middle">68</text>
+<text x="1104" y="581" font-size="20" fill="#152e46" font-weight="600" text-anchor="end">97 / 181</text>
+<line x1="46" x2="1104" y1="628" y2="628" stroke="#dbe4ec" stroke-width="1"/>
+<text x="46" y="664" font-size="17" fill="#485f74" font-weight="400" text-anchor="start">例外仅有两个正例。相同条文可产生多个字段查询，不能把这些查询计作独立的最终问答题。</text>
+</g>
+</svg>

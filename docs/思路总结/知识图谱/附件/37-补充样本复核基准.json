@@ -1,0 +1,249 @@
+{
+  "authority": "assistant_prelabel_before_scoring",
+  "entries": {
+    "T01": {
+      "note": "前3年为取数范围。原则上限定上调频率，下调另述。",
+      "quantities": [
+        {
+          "anchor": null,
+          "kind": "coverage",
+          "limits": [
+            [
+              "lookback",
+              "3",
+              "年"
+            ]
+          ],
+          "period": null,
+          "text": "前3年"
+        },
+        {
+          "anchor": null,
+          "kind": "frequency",
+          "limits": [
+            [
+              "lte",
+              "1",
+              "次"
+            ]
+          ],
+          "period": [
+            "3",
+            "年"
+          ],
+          "text": "每3年上调不超过一次"
+        }
+      ],
+      "signal": null
+    },
+    "T02": {
+      "note": "飞行小时和循环为两种经历。第二个数值的比较词是否共享需要另核。",
+      "quantities": [
+        {
+          "anchor": null,
+          "kind": "comparison",
+          "limits": [
+            [
+              "gte",
+              "2500",
+              "飞行小时"
+            ]
+          ],
+          "period": null,
+          "text": "至少2500 飞行小时"
+        },
+        {
+          "anchor": null,
+          "kind": "alternative",
+          "limits": [
+            [
+              "stated_value",
+              "1250",
+              "循环"
+            ]
+          ],
+          "period": null,
+          "text": "1250 循环"
+        }
+      ],
+      "signal": [
+        "all",
+        "并且"
+      ]
+    },
+    "T03": {
+      "note": "系统和重要部件的两个严格下限不可互换。",
+      "quantities": [
+        {
+          "anchor": null,
+          "kind": "comparison",
+          "limits": [
+            [
+              "gt",
+              "4500",
+              "小时"
+            ]
+          ],
+          "period": null,
+          "text": "大于4500 小时"
+        },
+        {
+          "anchor": null,
+          "kind": "comparison",
+          "limits": [
+            [
+              "gt",
+              "26300",
+              "小时"
+            ]
+          ],
+          "period": null,
+          "text": "大于26300 小时"
+        }
+      ],
+      "signal": null
+    },
+    "T04": {
+      "note": "保留原则上及百分比基数，不给出实际金额。",
+      "quantities": [
+        {
+          "anchor": null,
+          "kind": "comparison",
+          "limits": [
+            [
+              "gte",
+              "1.5",
+              "%"
+            ]
+          ],
+          "period": null,
+          "text": "不低于１．５％"
+        }
+      ],
+      "signal": null
+    },
+    "T05": {
+      "note": "一名及以上是人数下限，同时有从业与回避要求。",
+      "quantities": [
+        {
+          "anchor": null,
+          "kind": "comparison",
+          "limits": [
+            [
+              "gte",
+              "1",
+              "人"
+            ]
+          ],
+          "period": null,
+          "text": "至少应包括一名及以上"
+        }
+      ],
+      "signal": [
+        "all",
+        "且"
+      ]
+    },
+    "T06": {
+      "note": "报告是事发后计时，录像保存为另一下限。",
+      "quantities": [
+        {
+          "anchor": "在事发后",
+          "kind": "within",
+          "limits": [
+            [
+              "lte",
+              "24",
+              "小时"
+            ]
+          ],
+          "period": null,
+          "text": "在事发后24小时内"
+        },
+        {
+          "anchor": null,
+          "kind": "comparison",
+          "limits": [
+            [
+              "gte",
+              "3",
+              "年"
+            ]
+          ],
+          "period": null,
+          "text": "不少于3年"
+        }
+      ],
+      "signal": null
+    },
+    "T07": {
+      "note": "指定两个月份各自的第五个工作日。不能简化成每年一次。",
+      "quantities": [
+        {
+          "anchor": "每年七月和次年一月",
+          "kind": "calendar",
+          "limits": [
+            [
+              "ordinal",
+              "5",
+              "工作日"
+            ]
+          ],
+          "period": null,
+          "text": "每年七月和次年一月的第五个工作日"
+        }
+      ],
+      "signal": null
+    },
+    "T08": {
+      "note": "起点为收到委托评估。",
+      "quantities": [
+        {
+          "anchor": "在收到委托评估之日起",
+          "kind": "within",
+          "limits": [
+            [
+              "lte",
+              "15",
+              "工作日"
+            ]
+          ],
+          "period": null,
+          "text": "在收到委托评估之日起十五个工作日内"
+        }
+      ],
+      "signal": null
+    },
+    "T09": {
+      "note": "额度余量为另一动态上限。此处另有明确的周班次量上限。",
+      "quantities": [
+        {
+          "anchor": null,
+          "kind": "comparison",
+          "limits": [
+            [
+              "lte",
+              "7",
+              "班"
+            ]
+          ],
+          "period": null,
+          "text": "不得超过7 班"
+        }
+      ],
+      "signal": [
+        "all",
+        "且"
+      ]
+    },
+    "T10": {
+      "note": "篡改与编造属于内层动作，不能直接写成两个应履行义务。",
+      "quantities": [],
+      "signal": [
+        "any",
+        "或者"
+      ]
+    }
+  },
+  "sample": "b540e5c5eb209ee019fab0403f937992e957fecfbf8c7bd2ede17fe8dbd2159c"
+}

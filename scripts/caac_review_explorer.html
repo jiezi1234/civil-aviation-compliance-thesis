@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>业务候选证据核验台 · 民航合规知识图谱</title>
+<style>
+:root{color-scheme:light dark;--paper:light-dark(#f4f6f8,#10171e);--card:light-dark(white,#16212b);--ink:light-dark(#172e42,#e3edf6);--sub:light-dark(#4d6476,#adc0d1);--brand:light-dark(#0e5a78,#84cdef);--line:light-dark(#d9e1e8,#374958);--focus:light-dark(#1b639a,#9bccfb);--good:light-dark(#096a59,#81debd);--bad:light-dark(#a03a17,#ffb593);--dim:color-mix(in srgb,var(--brand) 7%,var(--card));--accent:color-mix(in srgb,var(--good) 13%,var(--card));--warning:color-mix(in srgb,var(--bad) 9%,var(--card));font:15px/1.65 "Microsoft YaHei","PingFang SC",system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,dl,dd{margin:0}main{max-width:1250px;margin:auto;padding:24px clamp(12px,3vw,36px) 42px}
+header,.bar,.tools,.tabs,.headline,.key,.dual{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+header,.bar,.headline,.dual{justify-content:space-between}
+header{padding:0 0 17px;border-bottom:1px solid var(--line)}h1{font-size:25px;letter-spacing:.02em}h2{font-size:18px;line-height:1.55}h3{font-size:16px;line-height:1.4}
+.eyebrow,small,.note{font-size:13px;color:var(--sub)}.eyebrow{letter-spacing:.11em;font-weight:600;color:var(--brand)}
+.status{font-size:14px;font-weight:600;color:var(--bad);padding:5px 10px;background:var(--warning);border-radius:6px}
+button,select{font:inherit;line-height:1.5;border-radius:6px;min-height:36px;background:var(--card);color:var(--ink);border:1px solid var(--line);padding:6px 11px;max-width:100%}
+button:hover,select:hover,button:focus-visible{border-color:var(--brand);background:var(--dim)}button[aria-pressed=true]{background:var(--brand);color:var(--card);border-color:var(--brand);font-weight:600}
+button:disabled{opacity:.6}button,select,summary{cursor:pointer}label{color:var(--sub);font-size:14px}select{font-size:15px;display:block;width:100%;text-overflow:ellipsis}
+.tools{align-items:end;margin:16px 0;gap:8px}.tools label{flex:1 1 390px;min-width:0}.tools button{min-height:37px}.tabs{gap:6px}.tabs small{margin-right:4px}
+a{color:var(--brand);text-underline-offset:3px}a:hover{text-decoration-thickness:2px}
+.stats{display:flex;flex-wrap:wrap;gap:8px 22px;margin:13px 0;color:var(--sub);font-size:14px}.stats b{font-variant-numeric:tabular-nums;font-size:18px;color:var(--ink)}
+.wrap{display:grid;grid-template-columns:minmax(0,43fr) minmax(0,57fr);gap:16px;align-items:start;margin-top:16px}
+article,section{min-width:0;background:var(--card);border:1px solid var(--line);border-radius:11px;padding:18px}
+aside{display:grid;gap:14px;min-width:0}article{align-self:start}
+.source{line-height:2.06;white-space:pre-wrap;font-size:16px;overflow-wrap:anywhere;margin:13px 0;padding:15px;border-left:3px solid var(--brand);background:var(--dim)}
+.key{font-size:13px;color:var(--sub);gap:6px 14px}
+mark{color:inherit;background:transparent}mark.act,.swAct{font-weight:650;color:var(--focus);border-bottom:2px solid var(--focus)}
+mark.val,.swVal{background:color-mix(in srgb,var(--good) 22%,transparent)}
+mark.ref,.swRef{text-decoration:underline var(--bad) dotted 2px;text-underline-offset:4px}
+hr{border:0;border-top:1px solid var(--line);margin:16px 0}details{margin-top:12px}summary{color:var(--brand);font-size:14px}dl{margin-top:10px;overflow-wrap:anywhere;font-size:13px}dt{font-weight:600}dd{color:var(--sub);margin:0 0 9px}code{overflow-wrap:anywhere}
+.banner{margin:12px 0 0;padding:11px 14px;font-size:14px;background:var(--warning);color:var(--bad);border-radius:6px}
+.banner[hidden]{display:none}.smallbtn{font-size:13px;min-height:31px;padding:3px 9px}
+.logic{margin:6px 0 12px;color:var(--sub);font-size:14px}.ok{color:var(--good)}.bad{color:var(--bad)}.muted{color:var(--sub)}
+.field{display:grid;grid-template-columns:82px 1fr 1fr;gap:12px;padding:12px 8px;border-top:1px solid var(--line);overflow-wrap:anywhere;font-size:14px;align-items:start}
+.field.active{background:var(--dim);box-shadow:inset 3px 0 var(--brand)}.field>div{min-width:0}
+.field.head{font-size:13px;color:var(--sub);border-top:0;padding:9px 8px}
+.tag{font-size:12px;margin-top:5px;display:block}.valrow{margin:0 0 4px}.valrow:last-child{margin-bottom:0}.offset{color:var(--sub);font-size:11px;margin-left:4px;white-space:nowrap}
+.leg{font-size:12px;color:var(--sub);display:none}
+footer{margin-top:20px;color:var(--sub);font-size:13px}#explain{margin-top:8px}
+@media(min-width:541px){.wide{grid-column:span 2}}
+@media(min-width:901px){aside{position:sticky;top:14px}}
+@media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr)}main{padding-top:16px}h1{font-size:22px}.source{padding:12px 14px}}
+@media(max-width:540px){article,section{padding:13px}.field{grid-template-columns:minmax(0,1fr);gap:7px}.field>:first-child{display:flex;gap:8px;align-items:center}.field.head{display:none}.leg{display:block}.tools label{flex-basis:100%}button,select,.smallbtn{min-height:44px}h2{font-size:16px}.tag{font-size:13px;margin:0}}
+</style>
+</head>
+<body>
+<main id="caac-review">
+<header><div><div class="eyebrow">民航合规知识图谱　/　开发组 Q</div><h1>业务候选证据核验台</h1></div><span class="status">仅供复核　·　正式业务事实 0</span></header>
+<div class="stats" id="totals"></div>
+<div class="tools">
+<label for="case">条文<select id="case"></select></label>
+<button id="prev">上一条</button><button id="next">下一条</button>
+</div>
+<div id="actions" class="tabs" aria-label="动作列表"></div>
+<div class="wrap">
+<aside>
+<section>
+<div class="headline"><h2 id="caption"></h2><a target="_blank" rel="noreferrer noopener" id="link">查看原件 ↗</a></div>
+<p class="note" id="position"></p>
+<div class="source" id="source"></div>
+<div class="key"><span class="swAct">当前动作</span><span class="swVal">候选片段</span><span class="swRef">参考片段</span></div>
+<div class="banner" id="risk"></div>
+<hr>
+<div class="headline"><h3>本条复标提示</h3><button class="smallbtn" id="jump">查看相关动作</button></div>
+<p id="review" style="margin-top:8px;font-size:14px"></p>
+<small>助手按入集正文整理，未经独立审核</small>
+<details><summary>来源、位置与证据标识</summary><dl id="located"></dl></details>
+</section>
+</aside>
+<article>
+<div class="headline"><h2 id="subject"></h2><small id="status"></small></div>
+<p class="logic" id="logic"></p>
+<div class="bar"><h3>六类角色</h3><small>选择字段可对照原文</small></div>
+<div class="field head"><strong>字段</strong><strong>候选图</strong><strong>冻结预标注</strong></div>
+<div id="fields"></div>
+<hr>
+<h3 id="compared"></h3>
+<div id="history"></div>
+<p class="note" id="explain" aria-live="polite"></p>
+</article>
+</div>
+<footer>开发组的参考由助手预标注，仍需独立复标。空白表示未取得该项证据。原文位置按入集正文从 0 起算。页面只读，不会签发审核结论。</footer>
+</main>
+<script id="cases" type="application/json">__CAAC34_DATA__</script>
+<script>
+"use strict";
+const data=JSON.parse(document.getElementById('cases').textContent), $=id=>document.getElementById(id);
+const fields={actors:'主体',recipients:'接收方',conditions:'条件',exceptions:'例外',materials:'材料',times:'时间'};
+const codes={exact:['匹配','ok'],partial_or_extra:['缺项或多项','bad'],mismatch:['位置不符','bad'],no_action:['缺动作','bad'],no_value:['缺字段','bad'],extra:['参考留空','bad'],new_action:['动作未对齐','bad'],blank:['待核','muted']};
+const risks={operator_conflict:'比较方向冲突。动作码为 LT，阈值运算符为 gte，禁止单独用动作码回答。',unmodeled_threshold:'限定语含数值阈值，尚无可查询的数值属性。',modality_unknown:'尚未确认义务、许可或禁止的方向。',unlocated_field:'有片段无法准确定位，已单独隔离。',actor_unknown:'主体待核。',time_scope_review:'多条时间可能约束不同动作，需核对各自范围。',upstream_hold:'上游已暂缓该事件。',connector_unknown:'多个条件的组合逻辑待核。',sanction_scope_review:'需要复核处罚对象、依据与作用范围。'};
+risks.unmodeled_choice='备选主体、对象或动作之间的选择关系尚未核验，不能回答为全部必须。';
+risks.qualified_scope='限定语会影响适用范围或最低要求，需单独核对。';
+const node=(tag,txt,cls)=>{const el=document.createElement(tag);if(txt!=null)el.textContent=txt;if(cls)el.className=cls;return el};
+let i=data.rows.findIndex(r=>r.sid==='Q11'),j=0,selected='conditions';
+function metric(t,v){const el=node('span',t+' ');el.append(node('b',String(v)));$('totals').append(el)}
+const m=data.metrics;
+metric('候选动作',data.candidates);metric('字段查询',m.total);metric('完整匹配',m.exact);metric('返回有差异',m.available-m.exact);metric('查无对应值',m.total-m.available);
+data.rows.forEach((r,n)=>$('case').add(new Option(r.sid+'　'+r.source.title+'　'+r.source.label,String(n))));
+function change(n){i=(n+data.rows.length)%data.rows.length;j=0;selected='conditions';draw()}
+$('case').onchange=e=>change(Number(e.currentTarget.value));
+$('prev').onclick=()=>change(i-1);$('next').onclick=()=>change(i+1);
+function jump(sample,offset){
+ const found=data.rows.findIndex(r=>r.sid===sample);
+ if(found<0)return;
+ const k=data.rows[found].items.findIndex(v=>v.focus[0]===offset && v.id);
+ if(k<0)return;
+ i=found;j=k;selected='conditions';draw()
+}
+function route(){
+ const match=/^#(Q\d{2})-(\d+)$/.exec(location.hash);
+ if(match)jump(match[1],Number(match[2]));
+}
+$('jump').onclick=()=>jump(data.rows[i].sid,data.rows[i].jump);
+window.addEventListener('hashchange',route);
+function values(terms,caption){
+ const box=node('div');box.append(node('div',caption,'leg'));
+ if(!terms||!terms.length)box.append(node('p',terms?'未标出':'动作未对齐','muted'));
+ else terms.forEach(t=>{const p=node('p',t[2],'valrow');p.append(node('span',t[0]<0?'未定位':'@'+t[0],'offset'));box.append(p)});
+ return box;
+}
+function markText(text,focus,left,right){
+ const root=$('source'), points=Array.from(text), all=[focus,...left,...right], cuts=new Set([0,points.length]);
+ for(const [a,b] of all)if(a>=0&&b<=points.length){cuts.add(a);cuts.add(b)}
+ const indexes=Array.from(cuts).sort((a,b)=>a-b);
+ root.replaceChildren();
+ for(let n=1;n<indexes.length;n++){
+   const a=indexes[n-1],b=indexes[n], word=points.slice(a,b).join('');
+   const match=t=>t[0]<=a&&t[1]>=b,classes=[];
+   if(match(focus))classes.push('act');
+   if(left.some(match))classes.push('val');
+   if(right.some(match))classes.push('ref');
+   root.append(node(classes.length?'mark':'span',word,classes.join(' ')));
+ }
+}
+function addDetails(name,value){$('located').append(node('dt',name),node('dd',value||'暂缺'))}
+function draw(){
+ const r=data.rows[i],s=r.source,v=r.items[j];
+ $('case').value=String(i);$('actions').replaceChildren(node('small','动作'));
+ r.items.forEach((e,n)=>{
+  const b=node('button',e.focus[2]+' · '+e.focus[0]);
+  b.setAttribute('aria-pressed',String(j===n));b.onclick=()=>{j=n;draw();$('actions').querySelectorAll('button')[n].focus({preventScroll:true})};$('actions').append(b)
+ });
+ $('caption').textContent=s.title;
+ const page=s.page_start?'原件第 '+s.page_start+(s.page_end!==s.page_start?'–'+s.page_end:'')+' 页':'网页原件';
+ $('position').textContent=r.sid+'　'+s.label+'　'+page;
+ $('link').href=s.url+(s.page_start?'#page='+s.page_start:'');
+ $('subject').textContent=v.kind+' · '+v.focus[2];
+ $('status').textContent=v.id?'候选待核':'参考动作未对齐';
+ $('logic').textContent='规范词 '+(v.modal?v.modal[2]:'待核')+'　 条件组合 '+({any:'满足任一',all:'全部满足'}[v.logic]||'待核')+(v.cue?'　触发词“'+v.cue[2]+'”':'');
+ const warnings=v.issues.filter(k=>k in risks).map(k=>risks[k]);
+ if(v.change)warnings.unshift('本次按完整分项提出补充。动作和其他角色保持原样。');
+ if(!v.expected) warnings.unshift('该候选未与参考动作严格对齐。请对照同一条文的相邻动作位置。');
+ if(!v.candidate) warnings.unshift('预览图没有同类别、同位置的动作，不能据此认定没有义务。');
+ if(v.qualifiers.length)warnings.push('需连同限定语核对　'+v.qualifiers.join(' / '));
+ $('risk').hidden=!warnings.length;$('risk').textContent=warnings.join(' ');
+ $('review').textContent='“'+r.excerpt[2]+'”　'+r.review;
+ const a=v.candidate?.[selected]||[],b=v.expected?.[selected]||[];
+ markText(s.body_text,v.focus,a,b);
+ $('located').replaceChildren();addDetails('文件载体',s.doc_version_id);addDetails('条文版本',s.unit_id);
+ addDetails('文件 SHA-256',s.file_sha256);addDetails('正文 SHA-256',s.body_sha256);addDetails('候选动作标识',v.id);
+ addDetails(fields[selected]+'证据路径',(v.paths[selected]||[]).map(x=>[...x.path,x.span].join(' → ')).join(' / '));
+ if(s.flags)addDetails('源文件筛查提示',s.flags);
+ if(v.held.length)addDetails('隔离项',v.held.map(x=>fields[x.field]+' · '+x.term[2]).join(' / '));
+ $('fields').replaceChildren();
+ Object.entries(fields).forEach(([k,name])=>{
+  const row=node('div',null,'field'+(selected===k?' active':'')),left=node('div');
+  const btn=node('button',name,'smallbtn');btn.setAttribute('aria-pressed',String(selected===k));btn.id='b-'+k;
+  btn.onclick=()=>{selected=k;draw();$('b-'+k).focus({preventScroll:true})};
+  const stat=codes[v.results[k]];
+  left.append(btn,node('span',stat[0],'tag '+stat[1]));row.append(left,values(v.candidate?.[k],'候选图'),values(v.expected?.[k],'冻结预标注'));$('fields').append(row);
+ });
+ $('compared').textContent=fields[selected]+' · 看两次抽取的差异';
+ $('history').replaceChildren();
+ for(const [key,txt] of [['before','旧混合'],['typed','分型重判']]){
+  const x=node('div',null,'field');const val=values(v[key]?.[selected],'片段');val.classList.add('wide');x.append(node('strong',txt),val);$('history').append(x);
+ }
+ $('explain').textContent=fields[selected]+' · '+codes[v.results[selected]][0]+'。仅核对同一动作与片段的位置。';
+}
+draw();route()
+</script>
+</body></html>

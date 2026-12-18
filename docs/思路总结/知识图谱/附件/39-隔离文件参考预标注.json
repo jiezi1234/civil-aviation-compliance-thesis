@@ -1,0 +1,682 @@
+{
+  "packets": "e326cb3db3b0ec14d8f7d7a8c8c83b76b4b3cfed2d0259b95ac039348c5daece",
+  "policy": [
+    "只核所给文字。缺损文本不猜主体。可定位的业务谓词仍计入。",
+    "主句和具有执行内容的受托子动作分别保留，职责、目的、定义、解释和方法不单独计作动作。",
+    "清单或受检技术对象不是责任主体，明确的人和机构按本动作填报。相对方和协作对象单列。",
+    "原文要求的报告、手册、文件、凭证入材料；方向、说明、系统、内容和被检查对象不自动算材料。",
+    "并列共用的主体和时限可承接。后续分句另有前提时不借用未明确延续的接收人。",
+    "标注为单一开发参考。分歧与可接受的不同分析保留，不是专业人员裁决。"
+  ],
+  "samples": [
+    {
+      "body_sha256": "42b22baadc94f021e9190a849a39ba6a8e6a4b5690c4db4bc004fd29606c72b7",
+      "note": "安排工作与实际接收、处理区分。执行者换为专人，不把信息系统当主体。",
+      "reference": [
+        {
+          "actors": [
+            [
+              4,
+              11,
+              "民航企事业单位"
+            ]
+          ],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            13,
+            15,
+            "安排"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [
+            [
+              15,
+              17,
+              "专人"
+            ]
+          ],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            56,
+            58,
+            "接收"
+          ],
+          "kind": "要求",
+          "materials": [
+            [
+              68,
+              78,
+              "《航空安全预警警示》"
+            ],
+            [
+              78,
+              86,
+              "《航空安全通告》"
+            ]
+          ],
+          "recipients": [],
+          "times": [
+            [
+              54,
+              56,
+              "及时"
+            ]
+          ]
+        },
+        {
+          "actors": [
+            [
+              15,
+              17,
+              "专人"
+            ]
+          ],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            59,
+            61,
+            "处理"
+          ],
+          "kind": "要求",
+          "materials": [
+            [
+              68,
+              78,
+              "《航空安全预警警示》"
+            ],
+            [
+              78,
+              86,
+              "《航空安全通告》"
+            ]
+          ],
+          "recipients": [],
+          "times": [
+            [
+              54,
+              56,
+              "及时"
+            ]
+          ]
+        }
+      ],
+      "sample_id": "V01",
+      "unit_id": "caac-gfxwj-20220826_215130:F001:9494a873739d:U00010"
+    },
+    {
+      "body_sha256": "e52ed4485de3193d3c968396fea0db96a9cd22eb6e8cd209727b7c9503c9ab73",
+      "note": "分类叙述与运输单位应做的动作分开。按技术细则是依据。",
+      "reference": [
+        {
+          "actors": [
+            [
+              157,
+              163,
+              "民航运输单位"
+            ]
+          ],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            200,
+            202,
+            "确定"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        }
+      ],
+      "sample_id": "V02",
+      "unit_id": "caac-gfxwj-20240424_223961:F001:4191f060b5b1:U00005"
+    },
+    {
+      "body_sha256": "ffebae5c7c3a0cc84a42006ac303342075ec8a7a802eeffdab06c731d0c3c026",
+      "note": "说明性条文。标题、技术对象和检查目的均不能充当执行者。第4项描述用途。",
+      "reference": [
+        {
+          "actors": [],
+          "conditions": [
+            [
+              85,
+              90,
+              "持久试验后"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            98,
+            100,
+            "分解"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            101,
+            103,
+            "确认"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            120,
+            122,
+            "确定"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            189,
+            191,
+            "写入"
+          ],
+          "kind": "要求",
+          "materials": [
+            [
+              191,
+              195,
+              "相应手册"
+            ],
+            [
+              196,
+              198,
+              "文件"
+            ]
+          ],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            205,
+            207,
+            "记录"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            299,
+            301,
+            "保持"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        }
+      ],
+      "sample_id": "V03",
+      "unit_id": "caac-gfxwj-20240618_224488:F001:447f9c5bc5e4:U00047"
+    },
+    {
+      "body_sha256": "4e87cedf5222e4947f15e0eb4527da4f752ada70255c0787f5168705bf899b26",
+      "note": "负责组织实施视作一个责任动作，机构名必须完整。",
+      "reference": [
+        {
+          "actors": [
+            [
+              19,
+              33,
+              "中国民用航空局空中交通管理局"
+            ]
+          ],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            35,
+            39,
+            "组织实施"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        }
+      ],
+      "sample_id": "V04",
+      "unit_id": "caac-gfxwj-20231120_222090:F001:0f6c6548861f:U00004"
+    },
+    {
+      "body_sha256": "97b0aceb172b9eefcad34c814a320089a9ae90aecc9ec9693a7fbce9d67f91a6",
+      "note": "制度描述与逐级报告分开。重大事项及时报告的接收方不另推断。",
+      "reference": [
+        {
+          "actors": [
+            [
+              31,
+              34,
+              "监管局"
+            ]
+          ],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            45,
+            47,
+            "报告"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [
+            [
+              47,
+              52,
+              "地区管理局"
+            ]
+          ],
+          "times": [
+            [
+              36,
+              38,
+              "每月"
+            ]
+          ]
+        },
+        {
+          "actors": [
+            [
+              54,
+              59,
+              "地区管理局"
+            ]
+          ],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            73,
+            75,
+            "报告"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [
+            [
+              75,
+              86,
+              "民航局空管行业管理部门"
+            ]
+          ],
+          "times": [
+            [
+              61,
+              63,
+              "每月"
+            ]
+          ]
+        },
+        {
+          "actors": [
+            [
+              54,
+              59,
+              "地区管理局"
+            ]
+          ],
+          "conditions": [
+            [
+              87,
+              91,
+              "重大事项"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            93,
+            95,
+            "报告"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": [
+            [
+              91,
+              93,
+              "及时"
+            ]
+          ]
+        },
+        {
+          "actors": [
+            [
+              97,
+              102,
+              "地区管理局"
+            ]
+          ],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            118,
+            119,
+            "报"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [
+            [
+              119,
+              130,
+              "民航局空管行业管理部门"
+            ]
+          ],
+          "times": [
+            [
+              107,
+              109,
+              "及时"
+            ]
+          ]
+        }
+      ],
+      "sample_id": "V05",
+      "unit_id": "caac-gfxwj-20151102_8046:F001:23862dfcfb3d:U00021"
+    },
+    {
+      "body_sha256": "74de78d9f24b564ac345a40f56c00ab4b027a3473d72e03862b87eb7f212d2df",
+      "note": "首句可能跨条或残缺。保留省略许可及增加义务，不能把训练目的当成额外执行主体义务。",
+      "reference": [
+        {
+          "actors": [],
+          "conditions": [
+            [
+              59,
+              65,
+              "根据适用情况"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            110,
+            112,
+            "省略"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [
+            [
+              131,
+              137,
+              "合格证持有人"
+            ]
+          ],
+          "conditions": [
+            [
+              139,
+              148,
+              "根据本单位具体情况"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            155,
+            157,
+            "增加"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        }
+      ],
+      "sample_id": "V06",
+      "unit_id": "caac-gfxwj-20230421_218298:F001:08ebebe68b31:U00033"
+    },
+    {
+      "body_sha256": "5ce8c954188d915267bc6966f030bbc6dad11831929c451c1fb6eb15a4751310",
+      "note": "仅监管要点标记前的规范性段落作为本次建图目标，解释可作为辅助线索。协调、开展和提出主语有分歧空间。",
+      "reference": [
+        {
+          "actors": [
+            [
+              6,
+              12,
+              "机场管理机构"
+            ]
+          ],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            14,
+            16,
+            "加强"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [
+            [
+              6,
+              12,
+              "机场管理机构"
+            ]
+          ],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            23,
+            25,
+            "监控"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [
+            [
+              6,
+              12,
+              "机场管理机构"
+            ]
+          ],
+          "conditions": [
+            [
+              68,
+              71,
+              "必要时"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            73,
+            75,
+            "协调"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [
+            [
+              75,
+              79,
+              "有关部门"
+            ]
+          ],
+          "conditions": [
+            [
+              68,
+              71,
+              "必要时"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            88,
+            90,
+            "开展"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [],
+          "conditions": [
+            [
+              68,
+              71,
+              "必要时"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            95,
+            97,
+            "提出"
+          ],
+          "kind": "要求",
+          "materials": [
+            [
+              97,
+              101,
+              "解决方案"
+            ]
+          ],
+          "recipients": [],
+          "times": []
+        }
+      ],
+      "sample_id": "V07",
+      "unit_id": "caac-gfxwj-20240620_224527:F001:febbaab4a9da:U00148"
+    },
+    {
+      "body_sha256": "6b30cf7c2e89fd5bb7138694104f05af262310b7722f594855baf8ad0081dd1b",
+      "note": "地点和布局不能充当责任人。可选缓冲区取决于必要时。根据口岸实际情况能否跨逗号承接待核。",
+      "reference": [
+        {
+          "actors": [],
+          "conditions": [
+            [
+              6,
+              14,
+              "根据口岸实际情况"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            29,
+            31,
+            "划定"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [],
+          "conditions": [
+            [
+              50,
+              53,
+              "必要时"
+            ]
+          ],
+          "exceptions": [],
+          "focus": [
+            54,
+            56,
+            "设置"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        },
+        {
+          "actors": [],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            65,
+            67,
+            "符合"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        }
+      ],
+      "sample_id": "V08",
+      "unit_id": "caac-gfxwj-20230203_217079:F001:75a0151060db:U00047"
+    },
+    {
+      "body_sha256": "1f61627948f6ee7d0b94a9bc3b6f687e5b881086aa5fab8b7d7b664bef1303a6",
+      "note": "前置括号及条号疑似残缺。保留能定位的审查动作，不补齐对象或主体。",
+      "reference": [
+        {
+          "actors": [],
+          "conditions": [],
+          "exceptions": [],
+          "focus": [
+            44,
+            46,
+            "审查"
+          ],
+          "kind": "要求",
+          "materials": [],
+          "recipients": [],
+          "times": []
+        }
+      ],
+      "sample_id": "V09",
+      "unit_id": "caac-gfxwj-20151102_8265:F001:1868ba2e3361:U00004"
+    }
+  ],
+  "status": "assistant_prelabel_before_inference",
+  "study": "836f8e4357998e013bda7d073fe11a1c4b0fd7063655e34b6ab91bc8db515915"
+}

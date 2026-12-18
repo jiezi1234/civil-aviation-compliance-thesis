@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>业务规则逐项核验 · 民航法规知识图谱</title>
+<style>
+:root{color-scheme:light dark;--page:light-dark(#f3f5f5,#121a24);--paper:light-dark(#fff,#192432);--ink:light-dark(#192f44,#e5edf7);--dim:light-dark(#506573,#b1bfd0);--line:light-dark(#d6dfe4,#415268);--deep:light-dark(#124c6c,#92d0f6);--sea:light-dark(#086654,#81daca);--warn:light-dark(#954514,#ffb17c);--accent:color-mix(in srgb,var(--deep) 8%,var(--paper));--sand:color-mix(in srgb,var(--warn) 8%,var(--paper));--mint:color-mix(in srgb,var(--sea) 9%,var(--paper));--high:light-dark(#f9dc84,#825000)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;font:15px/1.65 "Microsoft YaHei","PingFang SC",system-ui,sans-serif;background:var(--page);color:var(--ink);overflow-wrap:anywhere}
+header,main,footer{width:min(1240px,94%);margin:auto}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:24px 0 15px}
+h1,h2,h3,h4,p{margin:0}
+h1{font-size:clamp(23px,3.5vw,32px);letter-spacing:.04em}
+h2{font-size:20px;line-height:1.5}
+h3{font-size:17px}
+h4{font-size:15px}
+.muted,small,footer{color:var(--dim);font-size:13px}
+.tag,.count{color:var(--sea);font-weight:600;letter-spacing:.05em;font-size:13px}
+.warn{color:var(--warn)}
+a,button,select,summary{color:var(--deep)}
+a{text-underline-offset:.2em}
+button,select{font:inherit;background:var(--paper);border:1px solid var(--line);border-radius:7px;padding:6px 12px;max-width:100%}
+select{font-size:16px}
+button,summary,select{cursor:pointer}
+button:hover,.choose[aria-pressed=true]{border-color:var(--deep);background:var(--accent)}
+button:disabled{opacity:.5;cursor:default}
+button.choose[aria-pressed=true]{font-weight:bold;box-shadow:inset 0 -3px var(--deep)}
+button.qu{font:inherit;text-align:left;display:inline;background:none;padding:0;border:0;border-radius:1px;text-decoration:underline dotted .08em;text-underline-offset:4px;white-space:pre-wrap;overflow-wrap:anywhere}
+button.qu:hover,button.qu.sel{background:var(--high);color:var(--ink)}
+nav,.flex,.spread{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+nav{padding:0 0 14px}
+nav select{flex:1}
+.spread{justify-content:space-between}
+.hero,.pane{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 22px}
+.hero{border-top:4px solid var(--deep)}
+#guide{margin:6px 0 14px}
+#choices{gap:7px}
+#choices small{margin-left:6px}
+.grid{margin-top:14px;display:grid;grid-template-columns:1fr 1.1fr;gap:14px;align-items:start}
+.pane{display:grid;gap:12px}
+#source{background:var(--paper);border-left:3px solid var(--sea);padding:2px 0 2px 15px;font:17px/2.05 "Noto Serif SC","Songti SC","SimSun",serif;white-space:pre-wrap}
+mark{background:var(--high);color:var(--ink);font-weight:bold;outline:1px solid var(--warn);outline-offset:2px;border-radius:1px}
+#loc{scroll-margin-top:18px}
+.box,.attention,.ok{padding:10px 13px;border-radius:7px;background:var(--accent);display:grid;gap:5px}
+.attention{background:var(--sand)}
+.ok{background:var(--mint)}
+#why,.attention>h4{color:var(--warn)}
+#why{font-weight:bold}
+#action{font-size:23px}
+details{border-top:1px solid var(--line);padding:8px 0 0}
+summary{font-weight:600;padding:4px 0}
+details[open]>summary{margin-bottom:7px}
+details>div+div,details>p+p{margin-top:7px}
+dl{margin:0;display:grid;grid-template-columns:6.8em minmax(0,1fr);gap:6px 9px}
+dt{color:var(--dim)}
+dd{margin:0}
+.qrow{display:flex;gap:4px 9px;flex-wrap:wrap}
+code{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
+#compare{font-size:14px}
+.review{margin-top:11px}
+.review>p{margin-top:6px}
+#hint{color:var(--warn);font-weight:600}
+footer{padding:20px 0 32px}
+@media(max-width:850px){.grid{grid-template-columns:1fr}#source{font-size:16px}.hero,.pane{padding:15px}header{gap:6px}}
+@media(max-width:580px){nav select{order:-1;flex:1 1 100%;width:100%}nav button{flex:1}dl{grid-template-columns:5.1em minmax(0,1fr)}.hero,.pane{padding:13px}body{font-size:14px}#loc{font-size:13px}.tag{letter-spacing:0}}
+@media(pointer:coarse){button,select,summary{min-height:44px}button.qu{padding-block:5px}}
+@media print{body{background:var(--paper)}nav,#choices,button#reset{display:none}.grid{grid-template-columns:1fr}.pane,.hero{border:0}details,.box,.attention{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header>
+<div><div class="tag">民航法规知识图谱　/　证据核查</div><h1>业务规则逐项核验</h1></div>
+<div><strong>44 条原文　151 个候选动作</strong><p class="muted">只读 · 无人工签署 · 无版本确认 · 正式发布 0 项</p></div>
+</header>
+<main>
+<noscript>请在本地浏览器中允许此文件运行脚本。内容已内嵌，无需联网。</noscript>
+<nav aria-label="选择条文"><button id="prev">← 上一条</button><select id="case" aria-label="选择样本"></select><button id="next">下一条 →</button></nav>
+<p id="hint" role="alert"></p>
+<section class="hero">
+<div class="spread"><div class="tag" id="stage"></div><span id="rate" class="muted"></span></div>
+<h2 id="title"></h2>
+<p id="guide"></p>
+<div id="choices" class="flex" role="group" aria-label="本条动作与起始字符位置"></div>
+</section>
+<div class="grid">
+<section class="pane" aria-label="原文与出处">
+<div class="spread"><h3>原文定位</h3><button id="reset">返回当前谓词</button></div>
+<div id="loc" aria-live="polite" class="count"></div>
+<p id="source"></p>
+<p class="muted" id="tip">点按带下划线的证据可定位到原文。字符区间从 0 开始，不含右端点。</p>
+<div id="attribution"></div>
+<div id="context"></div>
+<div id="trace"></div>
+<div id="isolated"></div>
+<div id="controls"></div>
+</section>
+<section class="pane" aria-label="候选与复核记录">
+<div class="spread"><h2 id="action" aria-live="polite"></h2><span id="type" class="tag"></span></div>
+<div class="attention"><p id="why"></p><p id="parties"></p></div>
+<div id="phrases"></div>
+<div id="limits"></div>
+<div id="fields"></div>
+<div id="layers"></div>
+<div id="compare"></div>
+<div id="origin"></div>
+<div id="opinions"></div>
+<div id="signals"></div>
+</section>
+</div>
+</main>
+<footer>本页依据冻结的条文底稿和模型回复生成。原文可能含转写、字体或切分问题。首测和修复回放分开统计，预标注与机器复核均不能确认法规效力。<br>回放文件 SHA-256　<code id="seal"></code></footer>
+<script id="cases" type="application/json">@@ENTRIES@@</script>
+<script>
+'use strict';
+const data=JSON.parse(document.getElementById('cases').textContent), rows=data.cases, names=Object.keys(rows);
+const $=id=>document.getElementById(id);
+const el=(name,cls='',text)=>{const o=document.createElement(name);if(cls)o.className=cls;if(text!==undefined)o.textContent=text;return o};
+const txt=(s,cls='')=>el('p',cls,s), head=s=>el('h4','',s), box=(cls='box')=>el('div',cls);
+const section=(label,open=false)=>{const o=el('details');o.open=open;o.append(el('summary','',label));return o};
+const empty='未标明';
+const fields={actors:'执行主体',conditions:'局部条件',recipients:'接收方',materials:'材料',exceptions:'例外',times:'时间'};
+const stages={Q:'既有开发样本',U:'补充文本核对',V:'短条文隔离测试',W:'长条文与弱提示迁移测试'};
+const routes={scope_or_version:'范围、来源或版本待核',review_disagreement:'整组支持，分项提出异议',review_incomplete:'复核缺失、无效或未定',review_objection:'模型复核提出异议',source_disagreement:'与原文检查结果冲突',awaiting_independent_signoff:'等待独立审核与版本确认'};
+const roles={proposed:'有候选主体，仍需核对适用范围。',object_only:'当前只识别到被描述的对象。',no_secure_agent:'原文尚不能稳定确定执行人，保留空位。',explicit_gap:'原文可能明确给出了主体，当前缺项。',contested:'主体与原文明示证据冲突。'};
+const uncertainty={document_genre:'需核对文种和适用范围',possible_embedded_reference:'可能从被引用的段落中间切入',unmatched_closing:'右括号未配对'};
+const linkKind={alias:'简称',definition:'定义',citation:'明确引条',previous_article:'前条',neighbour:'相邻线索',internal_or_broad:'内部或宽泛引用'};
+const kindNames={possible_parent:'待核父级条件',measure:'数值属性',body:'动作原文',qualified_group:'限定后主体',group_head:'核心称谓',possible_recipient:'可能共享的接收方',local_limit:'局部范围',shared_target:'并列动作的共同对象',inclusive_definition:'含举例的范围',business_object:'业务对象',normative_basis:'规范依据',condition_time:'条件内时间',actor_set:'主体组',activity_object:'活动对象',condition_object:'条件对象',counterparty:'相对方',actor_modifier:'主体限定',predicate_qualifier:'动作限定',technical_topic:'技术对象',basis_or_organizer:'依据或组织方',branch_context:'分支背景',document_coordination:'并列材料',activity_participant:'参与方',embedded_organizer:'内层组织者',actor_qualification:'主体资格',frequency_piece:'频次片段',embedded_time:'内层时间',location:'地点',activity_or_reviewed_party:'活动或受审方',previous_sentence_condition:'上句条件',nonlocal_time:'其他动作时间',delivery_endpoint:'交付地点',delegation_marker:'委派标志',intended_beneficiary:'受益方',document_scope:'文件范围',unspecified_deadline:'不定期限',quality_attribute:'质量属性',governing_actor_candidate:'上级主体候选',organization_frequency:'组织频率',document_period:'文件周期',descriptive_context:'描述背景',assignment_target:'受派对象',object_qualifier:'对象限定',cross_reference_note:'引文线索',source_basis:'来源依据',affected_content:'影响内容',additional_to:'其他对象',coordination_target:'协调对象',condition_extent_pending:'条件范围待核',source_issuer:'来源发布者',actor_exception_scope:'主体例外',preceding_exception_unresolved:'前项例外待核',indirect_target:'间接对象',unproven_permission:'许可证据待核',scheduled_object:'安排对象',classification_subject:'分类所指对象',qualified_actor:'受限主体',organizing_action:'组织动作',source_instead_of_agent:'出处信息',coordinated_actors:'并列主体'};
+const bars={semantic_flags:'存在未决语义问题',projected_fields_need_new_review:'修正后的字段尚未重审',role_variance:'角色范围存在差异',second_read_mismatch:'盲提无法唯一对齐或存在分歧',review_objection:'有反对意见',post_trial_recheck:'回放后需重新复核',structural_revision_unreviewed:'结构调整未复核',review_absent:'缺少独立意见',review_inconclusive:'复核未形成有效判断'};
+const broken={classification_evidence:'分类示例',commentary:'解说或监管要点',explanatory_use:'解释用语',purpose_or_result:'目的或结果',regime_description:'制度概述',scope_of_document:'文件适用范围',trigger_instead_of_consequence:'后果触发条件',list_heading:'列项标题',requirement_member:'要求内成员',time_member:'时间属性',unanchored_action:'未唯一定位'};
+const passes={contrasts:'正反单项题',initial:'首次混合题',repeated:'拆分复测'};
+const stageLabel={before_window:'提前窗口',before_offset:'提前量',comparison:'数值比较',frequency:'频次',interval:'区间',within:'期限'};
+let sid,clause,card;
+$('seal').textContent=data.archive;
+for(const key of names){
+ const c=rows[key],o=el('option','',key+'　'+c.source.title+'　'+c.source.label);
+ o.value=key;$('case').append(o)
+}
+function showSpan(p,ref='T',sender=null){
+ const src=ref==='T'?clause.source:clause.context[ref], a=Array.from(src.span[2]);
+ if(!p||a.slice(p[0],p[1]).join('')!==p[2])throw Error('错误的原文定位 '+sid);
+ const m=el('mark','',p[2]);$('source').replaceChildren(a.slice(0,p[0]).join(''),m,a.slice(p[1]).join(''));
+ $('loc').textContent=(ref==='T'?'本条':ref+' · 解释线索')+'　'+src.label+'　['+p[0]+', '+p[1]+')'+pages(src);
+ $('loc').dataset.ref=ref;
+ for(const e of document.querySelectorAll('.qu.sel'))e.classList.remove('sel');
+ if(sender){
+  sender.classList.add('sel');
+  const r=m.getBoundingClientRect();
+  if(r.top<0||r.bottom>innerHeight)m.scrollIntoView({block:'center'});
+ }
+}
+function pages(s){return s.page_start?'　底稿第 '+s.page_start+(s.page_end&&s.page_end!==s.page_start?'–'+s.page_end:'')+' 页':''}
+function quote(p,ref='T'){
+ if(!p)return el('span','muted','未唯一定位');
+ const b=el('button','qu',p[2]);
+ b.setAttribute('aria-label','定位 '+ref+' 第 '+p[0]+' 字 '+p[2]);b.dataset.ref=ref;b.dataset.pos=p[0];b.dataset.end=p[1];
+ b.onclick=()=>showSpan(p,ref,b);return b
+}
+function quotes(ps){
+ const q=el('div','qrow');
+ if(!ps?.length)q.append(el('span','muted',empty));
+ else for(const p of ps)q.append(quote(p));
+ return q
+}
+function line(label,...parts){const p=el('div');if(label)p.append(el('span','muted',label+'　'));p.append(...parts);return p}
+function pair(dl,k,v){const body=el('dd');body.append(v);dl.append(el('dt','',k),body)}
+function seek(uid){
+ const x=clause.items.find(i=>i.id===uid);
+ if(!x)return el('span','muted','待核');
+ const a=el('a','',x.event.focus[2]+' · '+x.event.focus[0]);a.href='#'+sid+'-'+x.event.focus[0];return a
+}
+function evidence(x,item){for(const k of item.evidence)x.append(line(k.source==='T'?'原文短引':'辅助短引 '+k.source,quote(k.span,k.source)))}
+function provenance(){
+ const s=clause.source,a=$('attribution'),ct=$('context'),tr=$('trace'),ls=$('isolated');
+ if(s.flags||clause.source_warnings.length){
+  const w=box('attention');w.append(head('来源提示'));
+  if(s.flags)w.append(txt(s.flags));
+  for(const q of clause.source_warnings)w.append(txt(uncertainty[q.reason]||q.reason));
+  a.append(w)
+ }
+ const info=section('查看出处与文件指纹');
+ info.append(txt(s.title+'　'+s.label+pages(s)));
+ if(/^https:\/\/www\.caac\.gov\.cn\//.test(s.url)){
+  const l=el('a','','在民航局网站查看来源 ↗');l.target='_blank';l.rel='noreferrer noopener';l.href=s.url;info.append(l)
+ }
+ for(const [title,val] of [['条文编号',s.unit_id],['文件 SHA-256',s.file_sha256],['正文 SHA-256',s.body_sha256],['候选 SHA-256',card.claim_sha]])info.append(line(title,el('code','',val)));
+ a.append(info);
+ if(clause.links.length||card.coreference.length||card.supplemental.length){
+  const d=section('指代、定义与跨条线索',true);
+  for(const x of card.coreference)d.append(line('条内回指',quote(x.mention),' → ',quote(x.antecedent)));
+  for(const [p,ref,dest] of card.supplemental)d.append(line('模型辅助依据',quote(p),' → '+ref+' ',quote(dest,ref)));
+  for(const x of clause.links){
+   const q=box();q.append(line(linkKind[x.kind],quote(x.trigger)));
+   if(x.ref){
+    const s=clause.context[x.ref];q.append(line(x.ref+' · '+s.label,quote(x.evidence||s.span,x.ref)));
+    q.append(txt(x.authority==='lead_only'?'只供寻找相邻文字，不能据此补责任人。':'仅供解释，引用范围与版本效力均未确认。','muted'))
+   }else q.append(txt('尚未确定唯一可用的解释来源。','muted'));
+   d.append(q)
+  }
+  ct.append(d)
+ }
+ if(card.embedded.length||card.object_options.length||card.num.length){
+  const d=section('其他保留的原文片段');
+  if(card.object_options.length)d.append(line('备选对象',quotes(card.object_options)));
+  if(card.num.length)d.append(line('数字原文',quotes(card.num)));
+  for(const z of card.embedded)d.append(line(kindNames[z.type]||z.type,quote(z.mention)));
+  tr.append(d)
+ }
+ if(clause.detached.length||clause.held.length){
+  const d=section('未单列为动作的内容与未定位片段');
+  for(const x of clause.detached)d.append(line(broken[x.reason],quote(x.span)));
+  for(const x of clause.held)d.append(line(broken[x.type],x.occurrence?quote(x.occurrence):'原提案 '+x.act));
+  ls.append(d)
+ }
+}
+function highlightLimits(){
+ const x=card,e=x.event,o=$('limits'),s=x.scope;
+ if(x.parent)o.append(line('上层动作',seek(x.parent)));
+ if(s.parent)o.append(line('父级条件待核',seek(s.parent.id),quotes(s.parent.conditions)));
+ if(s.outer.length)o.append(line('外层限定',quotes(s.outer)));
+ for(const u of x.exceptions){
+  const k=box('attention');k.append(head('局部例外 · 作用范围待核'),line('例外',quote(u.exception)),line('限定对象',quote(u.target)));
+  if(u.untouched)k.append(line('不随之排除',quote(u.untouched)));o.append(k)
+ }
+ if(x.conditional){
+  const q=x.conditional;
+  o.append(line('条件组',q.cue?quote(q.cue):'', '　'+({any:'任一项',all:'全部满足'}[q.op]||'逻辑待核')+' · '+q.members.length+' 项'))
+ }
+ if(x.classification){
+  const d=section('分类与示例 · 逻辑待核',true);
+  for(const m of x.classification.members){
+   d.append(line('分类',quote(m.label)));
+   if(m.intro)d.append(line('引导语',quote(m.intro)));
+   for(const ex of m.examples){
+    d.append(line('示例 '+ex.index,quote(ex.text)));
+    for(const z of ex.operator_may_conflict)d.append(line('边界冲突待核',quote(z)))
+   }
+  }
+  o.append(d)
+ }
+ for(const g of x.lists){
+  const d=section(({minimum_contents:'最低内容',submission_list:'提交材料',eligibility:'适用条件'}[g.kind]||'清单')+' · '+g.members.length+' 项',true);
+  g.members.forEach((p,i)=>d.append(line(String(i+1),quote(p))));
+  for(const m of g.local)d.append(line('局部限制',quote(m.test),' → ',quote(m.target)));o.append(d)
+ }
+ for(const m of x.amounts){
+  const d=box();d.append(line(stageLabel[m.kind],quote(m.span)));
+  d.append(txt(m.limits.map(l=>({lte:'≤ ',gte:'≥ ',stated_offset:'原文提前量 '}[l.op]||'')+l.value+l.unit).join('　')));
+  if(m.anchor)d.append(line('参照点',quote(m.anchor)));
+  if(m.period)d.append(line('周期',quote(m.period.span)));
+  if(m.issues.length)d.append(txt('参照点、范围或换算仍需回看原文。','muted'));o.append(d)
+ }
+ const dl=el('dl');
+ for(const [f,name] of Object.entries(fields))pair(dl,name+(f==='conditions'&&e.conditions.length>1?' · '+(e.condition_logic||'待核'):''),quotes(e[f]));
+ if(x.subjects.topics.length)pair(dl,'描述对象',quotes(x.subjects.topics));
+ if(e.cue)pair(dl,'情态依据',quote(e.cue));
+ $('fields').append(dl)
+}
+function ancillary(){
+ const q=clause.additional_scope[card.id];if(!q)return;
+ const d=box('attention');d.append(head('补充读法 · 未改写候选或评分'));
+ for(const v of q.qualified){
+  d.append(line('核心称谓',quote(v.head)),line('必要限定',quote(v.qualifier)),line('完整称谓',quote(v.qualified)),line(v.cue,quote(v.examples)),txt('独立使用核心称谓可能扩大适用人群。'))
+ }
+ if(q.conditional){
+  const z=q.conditional;d.append(line('本项',quote(z.marker),' ',quote(z.local)),line('可能沿用',quote(z.possible_parent)),txt('只适用本项条件，或还需满足上层条件，尚待裁决。'))
+ }
+ for(const v of q.related){
+  d.append(line(kindNames[v.kind],quote(v.proof)));
+  if(v.governs)d.append(line('并列谓词',quotes(v.governs)));
+  if(v.link)d.append(line('前项与连接语',quote(v.from_focus),' → ',quote(v.link)),txt('不能仅凭“并”把前项接收方写成本项事实。'))
+ }
+ $('layers').append(d)
+}
+function differences(){
+ const z=clause.differences,o=$('compare');
+ if(!z){
+  const d=section('补充检查点 · 仅核对文本覆盖',true);
+  for(const q of clause.checks)d.append(line(q.passes?'已覆盖':'待复查',quote(q.focus),'　'+q.question));
+  o.append(d);return
+ }
+ const row=z.items[card.id],d=section('与预标注对照 · '+({exact:'六类角色一致',partial:'部分字段不同',extra:'未匹配到同位置动作'}[row.status]),row.status!=='exact'||z.absent.length>0);
+ d.append(txt('只比较谓词位置、动作类别与六类角色。外层条件参与对照，父级待核关系不强行展开。未计入版本、情态和完整逻辑。','muted'));
+ for(const [field,r] of Object.entries(row.fields)){
+  for(const m of r.missing){
+   d.append(line('预标注 · '+fields[field],quote(m.span)));
+   for(const h of m.elsewhere)d.append(line('另见 · '+(kindNames[h.kind]||h.kind),quote(h.span)))
+  }
+  if(r.added.length)d.append(line('本次多出 · '+fields[field],quotes(r.added)))
+ }
+ for(const m of z.absent){
+  d.append(line('本条未对齐谓词',quote(m.focus)));
+  for(const y of m.elsewhere)d.append(line('位置另见',seek(y.id),'　',y.matches.map(h=>kindNames[h.kind]||h.kind).join('、')))
+ }
+ o.append(d)
+}
+function proposal(){
+ const x=card,v=x.blind,groups=clause.groups,orig=x.origin.current;
+ const r=clause.comparison[x.id];
+ if(r.modal_disagreement){
+  const z=r.modal_disagreement,d=box('attention');
+  d.append(head('情态分歧 · 需回查'),line('候选与盲提',z.current+' / '+z.blind));
+  if(z.adjacent_cue)d.append(line('紧邻谓词的原词',quote(z.adjacent_cue)));
+  else d.append(txt('此处没有足够的紧邻情态证据，保留分歧。'));
+  $('limits').prepend(d)
+ }
+ const d=section('DeepSeek 初稿与千问盲提',true);
+ const own=groups.filter(g=>g.acts.some(z=>orig.includes(z.id)));
+ if(!own.length)d.append(txt('当前动作没有直接对齐的主模型原始项。其依据可能来自旧候选、局部拆分或重复短语重定位。','warn'));
+ for(const g of own){
+  const a=box();a.append(head('主模型原始组　'+g.m+' · '+g.via),line('主体',quotes(g.s)));
+  if(g.cond.length)a.append(line('条件 · '+g.join,quotes(g.cond)));
+  for(const z of g.acts.filter(q=>orig.includes(q.id))){
+   a.append(line('原动作',quote(z.b||z.h)));
+   for(const [k,label] of Object.entries({to:'接收方',docs:'材料',time:'时间',num:'数字',alt:'备选'}))if(z[k].length)a.append(line(label,quotes(z[k])))
+  }
+  if(g.exc.length)for(const r of g.exc)a.append(line('例外',quote(r[0]),' → ',quote(r[1])));
+  else if(x.exceptions.length)a.append(txt('初稿未单列该例外。','warn'));
+  d.append(a)
+ }
+ const b=box('ok');b.append(head('千问盲提 · '+({aligned:'位置可对齐',no_match:'未对齐',multiple:'有多个可能位置'}[v.status])));
+ if(v.modes?.length)b.append(line('情态',v.modes.join('、')));
+ for(const [k,y] of Object.entries(v.fields)){
+  if(y.status==='neither')continue;
+  b.append(line(fields[k]+' · '+({same:'一致',different:'不同',boundary:'边界不同',blind_only:'仅盲提',draft_only:'仅候选'}[y.status]),quotes(y.blind)))
+ }
+ b.append(txt('以上按候选合并时的规则对齐。下面按动作类别、完整位置和六类角色重新比较。','muted'));
+ b.append(line('严格对照',({no_exact_anchor:'无相同位置和类别的动作',multiple:'同位置有多个动作',roles_differ:'角色有差异',six_roles_equal:'六类角色相同'}[r.state])));
+ if(r.role_differences?.length)b.append(line('差异字段',r.role_differences.map(k=>fields[k]).join('、')));
+ if(r.mode_equal!==null)b.append(line('情态',r.mode_equal?'相同':'不同'));
+ b.append(txt('盲提只看原文材料。两路一致也需要独立核对。','muted'));d.append(b);
+ const all=section('本条全部主模型动作组 · '+groups.length);
+ for(const g of groups){
+  const q=box();q.append(line('主体 · '+g.m,quotes(g.s)),line('动作 · '+g.op,quotes(g.acts.map(z=>z.b||z.h))));
+  for(const [a,r,p] of g.ref)q.append(line('辅助引文',quote(a),' → '+r+' ',quote(p,r)));
+  all.append(q)
+ }
+ d.append(all);$('origin').append(d)
+}
+function opinions(){
+ const x=card,host=$('opinions');
+ host.append(el('h3','','原始提案的模型复核'),txt(clause.comparison[x.id].revised?'候选内容经过修订。下列意见针对初稿，修订稿仍需单独复核。':'下列理由来自模型，仍需独立审核与版本确认。','muted'));
+ for(const [k,label] of [['group_votes','整组'],['act_votes','分项']]){
+  const v=x.votes[k];
+  if(!v.length)host.append(txt(label+' · 未取得对应意见','muted'));
+  for(const u of v){
+   const a=box(u.usable&&['支持','可省'].includes(u.tag)?'box review':'attention review');
+   a.append(head(label+' · '+(u.usable?u.tag:'无效，不计作通过')),txt(u.reason||'没有可用理由'));
+   evidence(a,u);host.append(a)
+  }
+ }
+ const s=section('原文字段检查与追踪信息');
+ for(const z of x.triage.checks){
+  const k={actor:'主体',mode:'情态',join:'条件逻辑',exception:'例外'}[z.field]||z.field;
+  s.append(line(k+' · '+z.result,'候选 '+(z.proposed||empty)+'　局部证据 '+(z.expected||'不足以判定')))
+ }
+ if(x.barriers.length)s.append(txt(x.barriers.map(k=>bars[k]||k).join(' · ')));
+ s.append(line('处理记录',el('code','',x.repairs.join(' / ')||'无')),line('诊断标记',el('code','',x.flags.join(' / ')||'无')));
+ $('signals').append(s)
+}
+function controls(){
+ if(!clause.controls.length)return;
+ const changed=clause.controls.some(q=>q.before!==q.after);
+ const d=section('复核对照题 · '+clause.controls.length+' 次'+(changed?' · 有回查':''),changed);
+ d.append(txt('题目刻意混有错误说法。预设标签供实验比对，原文证据优先。','muted'));
+ for(const v of clause.controls){
+  const a=box(v.before!==v.after?'attention':'box');
+  a.append(head(passes[v.stage]+'　预设 '+v.expected+' · 复核 '+v.before+(v.after===v.before?'':' → '+v.after)),txt(v.question),line('送审说法',v.answer));
+  if(!v.valid)a.append(txt('判定或引文无法使用。','warn'));
+  else if(!v.overlap)a.append(txt('短引未覆盖预设争点。','warn'));
+  a.append(txt(v.reason||'未返回可用理由','muted'));evidence(a,v);d.append(a)
+ }
+ $('controls').append(d)
+}
+function loadItem(index){
+ card=clause.items[index];const f=card.event.focus;
+ $('action').textContent=f[2]+' · '+f[0];$('type').textContent=card.event.kind+'　'+card.event.mode;
+ $('why').textContent=routes[card.triage.route];$('parties').textContent=roles[card.triage.role];
+ document.querySelectorAll('.choose').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)));
+ for(const id of ['attribution','context','trace','isolated','controls','phrases','limits','fields','layers','compare','origin','opinions','signals'])$(id).replaceChildren();
+ showSpan(f);
+ const p=$('phrases');p.append(head('候选动作短语'));
+ if(card.bodies.length)p.append(quotes(card.bodies));
+ else p.append(quote(f),txt('只定位到谓词，完整短语仍待复核。','muted'));
+ provenance();highlightLimits();ancillary();differences();proposal();opinions();controls()
+}
+function draw(){
+ const target=location.hash.slice(1)||'Q11-52',m=/^([QUVW]\d\d)(?:-(\d+))?$/.exec(target);
+ const valid=m&&Object.hasOwn(rows,m[1]);sid=valid?m[1]:'Q11';clause=rows[sid];
+ const pos=valid&&m[2]?Number(m[2]):clause.start;
+ let i=clause.items.findIndex(x=>x.event.focus[0]===pos);
+ $('hint').textContent=(!valid||i<0)?'未找到指定位置，已显示本条推荐核对的动作。':'';
+ if(i<0)i=clause.items.findIndex(x=>x.event.focus[0]===clause.start);
+ $('case').value=sid;$('prev').disabled=sid===names[0];$('next').disabled=sid===names.at(-1);
+ $('stage').textContent=sid+'　'+stages[sid[0]]+'　·　'+clause.items.length+' 个候选';
+ $('title').textContent=clause.source.title+'　'+clause.source.label;
+ $('guide').textContent=clause.guide;
+ const d=clause.differences;
+ $('rate').textContent=d?'严格命中　'+(sid[0]==='Q'?'旧候选 ':'首测 ')+clause.first+'/'+d.total+' → 回放 '+d.exact+'/'+d.total:'仅查文本覆盖 · '+clause.checks.length+' 个检查点';
+ if($('choices').dataset.sid!==sid){
+  $('choices').dataset.sid=sid;$('choices').replaceChildren();
+  clause.items.forEach(x=>{
+   const f=x.event.focus,b=el('button','choose',f[2]);b.append(el('small','',f[0]));
+   b.onclick=()=>{if(card.id===x.id)showSpan(f);else location.hash=sid+'-'+f[0]};$('choices').append(b)
+  })
+ }
+ loadItem(i)
+}
+$('prev').onclick=()=>{location.hash=names[names.indexOf(sid)-1]};
+$('next').onclick=()=>{location.hash=names[names.indexOf(sid)+1]};
+$('case').onchange=e=>{location.hash=e.target.value};
+$('reset').onclick=e=>{showSpan(card.event.focus);$('source').querySelector('mark').scrollIntoView({block:'center'})};
+window.addEventListener('hashchange',draw);draw();
+</script>
+</body>
+</html>

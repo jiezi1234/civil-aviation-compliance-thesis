@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="694" viewBox="0 0 1150 694">
+<title>首测结果和修复回放应当分开看</title><desc>每条横线的总长代表该组参考动作数。着色长度表示动作类型、原文位置和六类角色均匹配的比例。</desc>
+<defs><marker id="arr" orient="auto" markerWidth="12" markerHeight="12" refX="8" refY="6" markerUnits="userSpaceOnUse"><path d="M2,1 L8,6 L2,11" stroke="#698398" stroke-width="2" stroke-linejoin="round" fill="none"/></marker></defs>
+<rect width="1150" height="694" fill="#fff"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-variant-numeric="tabular-nums">
+<text x="45" y="59" font-size="31" fill="#152e46" font-weight="700" text-anchor="start">首测结果和修复回放应当分开看</text>
+<text x="1104" y="54" font-size="18" fill="#485f74" font-weight="500" text-anchor="end">图 39-1</text>
+<text x="46" y="96" font-size="18" fill="#485f74" font-weight="400" text-anchor="start">每条横线的总长代表该组参考动作数。着色长度表示动作类型、原文位置和六类角色均匹配的比例。</text>
+<line x1="46" x2="1104" y1="119" y2="119" stroke="#dbe4ec" stroke-width="1"/>
+<text x="46" y="200" font-size="20" fill="#152e46" font-weight="650" text-anchor="start">Q　开发组</text>
+<text x="46" y="230" font-size="16" fill="#485f74" font-weight="400" text-anchor="start">87 个参考动作</text>
+<text x="244" y="190" font-size="18" fill="#26639a" font-weight="600" text-anchor="end">旧候选</text>
+<rect x="270" y="173" width="621" height="18" rx="3" fill="#edf1f5"/>
+<rect x="270" y="173" width="185.58620689655172" height="18" rx="3" fill="#26639a"/>
+<text x="982" y="190" font-size="20" fill="#152e46" font-weight="650" text-anchor="end">26 / 87</text>
+<text x="1102" y="190" font-size="19" fill="#26639a" font-weight="600" text-anchor="end">29.9%</text>
+<text x="244" y="235" font-size="18" fill="#087767" font-weight="600" text-anchor="end">修复回放</text>
+<rect x="270" y="218" width="621" height="18" rx="3" fill="#edf1f5"/>
+<rect x="270" y="218" width="506.7931034482759" height="18" rx="3" fill="#087767"/>
+<text x="982" y="235" font-size="20" fill="#152e46" font-weight="650" text-anchor="end">71 / 87</text>
+<text x="1102" y="235" font-size="19" fill="#087767" font-weight="600" text-anchor="end">81.6%</text>
+<line x1="46" x2="1104" y1="264" y2="264" stroke="#dbe4ec" stroke-width="1"/>
+<text x="46" y="332" font-size="20" fill="#152e46" font-weight="650" text-anchor="start">V　短条文</text>
+<text x="46" y="362" font-size="16" fill="#485f74" font-weight="400" text-anchor="start">26 个参考动作</text>
+<text x="244" y="322" font-size="18" fill="#26639a" font-weight="600" text-anchor="end">隔离首测</text>
+<rect x="270" y="305" width="621" height="18" rx="3" fill="#edf1f5"/>
+<rect x="270" y="305" width="167.19230769230768" height="18" rx="3" fill="#26639a"/>
+<text x="982" y="322" font-size="20" fill="#152e46" font-weight="650" text-anchor="end">7 / 26</text>
+<text x="1102" y="322" font-size="19" fill="#26639a" font-weight="600" text-anchor="end">26.9%</text>
+<text x="244" y="367" font-size="18" fill="#087767" font-weight="600" text-anchor="end">修复回放</text>
+<rect x="270" y="350" width="621" height="18" rx="3" fill="#edf1f5"/>
+<rect x="270" y="350" width="621.0" height="18" rx="3" fill="#087767"/>
+<text x="982" y="367" font-size="20" fill="#152e46" font-weight="650" text-anchor="end">26 / 26</text>
+<text x="1102" y="367" font-size="19" fill="#087767" font-weight="600" text-anchor="end">100.0%</text>
+<line x1="46" x2="1104" y1="396" y2="396" stroke="#dbe4ec" stroke-width="1"/>
+<text x="46" y="464" font-size="20" fill="#152e46" font-weight="650" text-anchor="start">W　迁移组</text>
+<text x="46" y="494" font-size="16" fill="#485f74" font-weight="400" text-anchor="start">28 个参考动作</text>
+<text x="244" y="454" font-size="18" fill="#26639a" font-weight="600" text-anchor="end">迁移首测</text>
+<rect x="270" y="437" width="621" height="18" rx="3" fill="#edf1f5"/>
+<rect x="270" y="437" width="110.89285714285714" height="18" rx="3" fill="#26639a"/>
+<text x="982" y="454" font-size="20" fill="#152e46" font-weight="650" text-anchor="end">5 / 28</text>
+<text x="1102" y="454" font-size="19" fill="#26639a" font-weight="600" text-anchor="end">17.9%</text>
+<text x="244" y="499" font-size="18" fill="#087767" font-weight="600" text-anchor="end">修复回放</text>
+<rect x="270" y="482" width="621" height="18" rx="3" fill="#edf1f5"/>
+<rect x="270" y="482" width="554.4642857142857" height="18" rx="3" fill="#087767"/>
+<text x="982" y="499" font-size="20" fill="#152e46" font-weight="650" text-anchor="end">25 / 28</text>
+<text x="1102" y="499" font-size="19" fill="#087767" font-weight="600" text-anchor="end">89.3%</text>
+<rect x="46" y="541" width="1058" height="61" rx="8" fill="#fdf3e9"/>
+<text x="65" y="579" font-size="19" fill="#ad481d" font-weight="600" text-anchor="start">回放已使用这批样本发现的问题。估计新文件表现时，应保留两次首测各自的结果。</text>
+<line x1="46" x2="1104" y1="628" y2="628" stroke="#dbe4ec" stroke-width="1"/>
+<text x="46" y="664" font-size="17" fill="#485f74" font-weight="400" text-anchor="start">分母是预标注动作数，图中百分比为严格匹配召回率。额外动作另计，图中不评价完整逻辑、效力或法律结论。</text>
+</g>
+</svg>

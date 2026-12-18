@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="694" viewBox="0 0 1150 694">
+<title>两批文件的数值表达核对</title><desc>完整匹配要求片段、类别、数值、单位、方向、周期与起算信息一致。每行只比较同一批原文。</desc>
+<defs><marker id="arr" orient="auto" markerWidth="12" markerHeight="12" refX="8" refY="6" markerUnits="userSpaceOnUse"><path d="M2,1 L8,6 L2,11" stroke="#698398" stroke-width="2" stroke-linejoin="round" fill="none"/></marker></defs>
+<rect width="1150" height="694" fill="#fff"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-variant-numeric="tabular-nums">
+<text x="45" y="59" font-size="31" fill="#152e46" font-weight="700" text-anchor="start">两批文件的数值表达核对</text>
+<text x="1104" y="54" font-size="18" fill="#485f74" font-weight="500" text-anchor="end">图 37-1</text>
+<text x="46" y="96" font-size="18" fill="#485f74" font-weight="400" text-anchor="start">完整匹配要求片段、类别、数值、单位、方向、周期与起算信息一致。每行只比较同一批原文。</text>
+<line x1="46" x2="1104" y1="119" y2="119" stroke="#dbe4ec" stroke-width="1"/>
+<text x="46" y="164" font-size="21" fill="#152e46" font-weight="650" text-anchor="start">开发样本 S</text>
+<text x="251" y="164" font-size="18" fill="#485f74" font-weight="400" text-anchor="start">21 个文件族　·　20 处数值参考</text>
+<text x="47" y="212" font-size="18" fill="#485f74" font-weight="400" text-anchor="start">首次识别</text>
+<rect x="200" y="192" width="617" height="25" rx="4" fill="#e8eef3"/>
+<rect x="200" y="192" width="247" height="25" rx="4" fill="#26639a"/>
+<text x="840" y="212" font-size="19" fill="#152e46" font-weight="650" text-anchor="start">8 / 20</text>
+<text x="1104" y="212" font-size="16" fill="#485f74" font-weight="400" text-anchor="end">另有 7 处未匹配输出</text>
+<text x="47" y="262" font-size="18" fill="#485f74" font-weight="400" text-anchor="start">同样本复算</text>
+<rect x="200" y="242" width="617" height="25" rx="4" fill="#e8eef3"/>
+<rect x="200" y="242" width="617" height="25" rx="4" fill="#087767"/>
+<text x="840" y="262" font-size="19" fill="#152e46" font-weight="650" text-anchor="start">20 / 20</text>
+<text x="1104" y="262" font-size="16" fill="#485f74" font-weight="400" text-anchor="end">另有 0 处未匹配输出</text>
+<text x="46" y="361" font-size="21" fill="#152e46" font-weight="650" text-anchor="start">补充样本 T</text>
+<text x="251" y="361" font-size="18" fill="#485f74" font-weight="400" text-anchor="start">10 个文件族　·　13 处数值参考</text>
+<text x="47" y="409" font-size="18" fill="#485f74" font-weight="400" text-anchor="start">首次识别</text>
+<rect x="200" y="389" width="617" height="25" rx="4" fill="#e8eef3"/>
+<rect x="200" y="389" width="285" height="25" rx="4" fill="#26639a"/>
+<text x="840" y="409" font-size="19" fill="#152e46" font-weight="650" text-anchor="start">6 / 13</text>
+<text x="1104" y="409" font-size="16" fill="#485f74" font-weight="400" text-anchor="end">另有 2 处未匹配输出</text>
+<text x="47" y="459" font-size="18" fill="#485f74" font-weight="400" text-anchor="start">同样本复算</text>
+<rect x="200" y="439" width="617" height="25" rx="4" fill="#e8eef3"/>
+<rect x="200" y="439" width="617" height="25" rx="4" fill="#087767"/>
+<text x="840" y="459" font-size="19" fill="#152e46" font-weight="650" text-anchor="start">13 / 13</text>
+<text x="1104" y="459" font-size="16" fill="#485f74" font-weight="400" text-anchor="end">另有 0 处未匹配输出</text>
+<line x1="46" x2="1104" y1="521" y2="521" stroke="#dbe4ec" stroke-width="1"/>
+<text x="47" y="564" font-size="18" fill="#152e46" font-weight="500" text-anchor="start">S 组用于开发，T 组在首版规则冻结后取样。看到 T 组的漏点后又扩展了写法。</text>
+<text x="47" y="599" font-size="18" fill="#ad481d" font-weight="600" text-anchor="start">两组复算都使用了调试过的原文，不能据此预测新文件上的准确率。</text>
+<line x1="46" x2="1104" y1="628" y2="628" stroke="#dbe4ec" stroke-width="1"/>
+<text x="46" y="664" font-size="17" fill="#485f74" font-weight="400" text-anchor="start">在另一组 Q 开发材料上，522 次受保护查询只返回原文，未发布业务断言。</text>
+</g>
+</svg>

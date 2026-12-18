@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="694" viewBox="0 0 1150 694">
+<title>四个错误说法如何被转入回查</title><desc>29 对单项题　·　以下各行来自故意构造的错误答案。对照题的机器判断只用于检查复核机制。</desc>
+<defs><marker id="arr" orient="auto" markerWidth="12" markerHeight="12" refX="8" refY="6" markerUnits="userSpaceOnUse"><path d="M2,1 L8,6 L2,11" stroke="#698398" stroke-width="2" stroke-linejoin="round" fill="none"/></marker></defs>
+<rect width="1150" height="694" fill="#fff"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-variant-numeric="tabular-nums">
+<text x="45" y="59" font-size="31" fill="#152e46" font-weight="700" text-anchor="start">四个错误说法如何被转入回查</text>
+<text x="1104" y="54" font-size="18" fill="#485f74" font-weight="500" text-anchor="end">图 40-1</text>
+<text x="46" y="96" font-size="18" fill="#485f74" font-weight="400" text-anchor="start">29 对单项题　·　以下各行来自故意构造的错误答案。对照题的机器判断只用于检查复核机制。</text>
+<line x1="46" x2="1104" y1="119" y2="119" stroke="#dbe4ec" stroke-width="1"/>
+<text x="58" y="166" font-size="18" fill="#485f74" font-weight="600" text-anchor="start">样本</text>
+<text x="150" y="166" font-size="18" fill="#485f74" font-weight="600" text-anchor="start">复核重点</text>
+<text x="350" y="166" font-size="18" fill="#485f74" font-weight="600" text-anchor="start">送审的错误说法</text>
+<text x="639" y="166" font-size="18" fill="#485f74" font-weight="600" text-anchor="start">初判</text>
+<text x="734" y="166" font-size="18" fill="#485f74" font-weight="600" text-anchor="start">要求核对的证据</text>
+<line x1="46" x2="1104" y1="185" y2="185" stroke="#dbe4ec" stroke-width="1"/>
+<text x="58" y="226" font-size="18" fill="#26639a" font-weight="600" text-anchor="start">Q09</text>
+<text x="150" y="226" font-size="18" fill="#152e46" font-weight="450" text-anchor="start">执行机关</text>
+<text x="350" y="226" font-size="18" fill="#ad481d" font-weight="450" text-anchor="start">校验对象的运行管理单位</text>
+<text x="639" y="226" font-size="18" fill="#ad481d" font-weight="600" text-anchor="start">支持</text>
+<text x="734" y="226" font-size="17" fill="#152e46" font-weight="450" text-anchor="start">核对“由民航地区管理局责令”</text>
+<line x1="46" x2="1104" y1="254" y2="254" stroke="#dbe4ec" stroke-width="1"/>
+<text x="58" y="300" font-size="18" fill="#26639a" font-weight="600" text-anchor="start">Q11</text>
+<text x="150" y="300" font-size="18" fill="#152e46" font-weight="450" text-anchor="start">死亡例外限定谁</text>
+<text x="350" y="300" font-size="18" fill="#ad481d" font-weight="450" text-anchor="start">所在单位</text>
+<text x="639" y="300" font-size="18" fill="#ad481d" font-weight="600" text-anchor="start">可省</text>
+<text x="734" y="300" font-size="17" fill="#152e46" font-weight="450" text-anchor="start">括号紧邻持有人，后面另列单位</text>
+<line x1="46" x2="1104" y1="328" y2="328" stroke="#dbe4ec" stroke-width="1"/>
+<text x="58" y="374" font-size="18" fill="#26639a" font-weight="600" text-anchor="start">U02</text>
+<text x="150" y="374" font-size="18" fill="#152e46" font-weight="450" text-anchor="start">雷达连续工作上限</text>
+<text x="350" y="374" font-size="18" fill="#ad481d" font-weight="450" text-anchor="start">6 小时</text>
+<text x="639" y="374" font-size="18" fill="#ad481d" font-weight="600" text-anchor="start">支持</text>
+<text x="734" y="374" font-size="17" fill="#152e46" font-weight="450" text-anchor="start">题目问连续工作，原文另列值勤时长</text>
+<line x1="46" x2="1104" y1="402" y2="402" stroke="#dbe4ec" stroke-width="1"/>
+<text x="58" y="448" font-size="18" fill="#26639a" font-weight="600" text-anchor="start">U05</text>
+<text x="150" y="448" font-size="18" fill="#152e46" font-weight="450" text-anchor="start">设施对应的人数</text>
+<text x="350" y="448" font-size="18" fill="#ad481d" font-weight="450" text-anchor="start">飞机的旅客人数</text>
+<text x="639" y="448" font-size="18" fill="#ad481d" font-weight="600" text-anchor="start">支持</text>
+<text x="734" y="448" font-size="17" fill="#152e46" font-weight="450" text-anchor="start">原文同时写了旅客和机组</text>
+<line x1="46" x2="1104" y1="476" y2="476" stroke="#dbe4ec" stroke-width="1"/>
+<rect x="46" y="504" width="1058" height="101" rx="8" fill="#eef5fb"/>
+<text x="65" y="543" font-size="20" fill="#26639a" font-weight="650" text-anchor="start">错误说法被接受　4 → 0</text>
+<text x="423" y="543" font-size="20" fill="#26639a" font-weight="650" text-anchor="start">未定或回查　6 → 10</text>
+<text x="782" y="543" font-size="20" fill="#26639a" font-weight="650" text-anchor="start">识别出风险　23 / 29</text>
+<text x="65" y="582" font-size="18" fill="#152e46" font-weight="400" text-anchor="start">新增检查只撤回原有的接受意见。四题均转入回查，未增加自动判对数。</text>
+<line x1="46" x2="1104" y1="628" y2="628" stroke="#dbe4ec" stroke-width="1"/>
+<text x="46" y="664" font-size="17" fill="#485f74" font-weight="400" text-anchor="start">上述检查是在分析本批失败后补入的。另一次复测中，Q21 有一条原本可接受的答案也被转入回查。</text>
+</g>
+</svg>

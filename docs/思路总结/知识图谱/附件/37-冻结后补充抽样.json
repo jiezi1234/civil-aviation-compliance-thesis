@@ -1,0 +1,122 @@
+{
+  "desired": {
+    "coordination": 2,
+    "quantity": 6,
+    "time": 4
+  },
+  "entries": [
+    {
+      "body_sha256": "3e9c224b051dc974fd649615a9e022c9f0a105e74088ed833f0940a8104cefe0",
+      "doc_version_id": "caac-gfxwj-20240320_223258:F001:c7635a2f8f9b",
+      "family": "803c327f393304533e9bdbd30b5eb0dbaa41506551d58b2018381a318e3ea0bc",
+      "file_sha256": "c7635a2f8f9b4a3037b7ffaf48f50599d13af4c44b1147c17b4937e4b39c6209",
+      "id": "T01",
+      "source_id": "caac-gfxwj-20240320_223258",
+      "topic": "quantity",
+      "unit_id": "caac-gfxwj-20240320_223258:F001:c7635a2f8f9b:U00018"
+    },
+    {
+      "body_sha256": "b15579ad401b30e93c97cf90217e19df7704e7b1a119bf3f0268a593dfe2258a",
+      "doc_version_id": "caac-gfxwj-20151102_7894:F001:88cb2a7fc09e",
+      "family": "0a4acb8d971bb832cf8455ee36f40b9b3ecc2dea3a326f30537662bf371720f6",
+      "file_sha256": "88cb2a7fc09e3ffa10fefa93323048e0678aae839478e5f4d800c482ea9de98b",
+      "id": "T02",
+      "source_id": "caac-gfxwj-20151102_7894",
+      "topic": "quantity",
+      "unit_id": "caac-gfxwj-20151102_7894:F001:88cb2a7fc09e:U00022"
+    },
+    {
+      "body_sha256": "19ceafdb4d1677d8c8f731317d7e447acd811bc1307097dd1c535c1341e6d6a1",
+      "doc_version_id": "caac-gfxwj-20180313_55745:F001:ad511ee67987",
+      "family": "1f09f894f1a65d42ebf06de3b2a5280ef55ff581cd8fdeecedce8426164ed9e1",
+      "file_sha256": "ad511ee6798783f6c58567746474fca079ea10d144eaa3c1d4fc4396633a41e6",
+      "id": "T03",
+      "source_id": "caac-gfxwj-20180313_55745",
+      "topic": "quantity",
+      "unit_id": "caac-gfxwj-20180313_55745:F001:ad511ee67987:U00029"
+    },
+    {
+      "body_sha256": "64cb96eafeb6533569d9ddf17f379059de083d03c0fadc42585ec3f516019b76",
+      "doc_version_id": "caac-gfxwj-20200401_201844:F001:4138884ada94",
+      "family": "71d22d468fb03168971f6857bf18381498e15d031c475616278e2aa47a7edb7a",
+      "file_sha256": "4138884ada94504a4b9e2daf5e48f4cb83453b0d30d7da571bf039371390c998",
+      "id": "T04",
+      "source_id": "caac-gfxwj-20200401_201844",
+      "topic": "quantity",
+      "unit_id": "caac-gfxwj-20200401_201844:F001:4138884ada94:U00009"
+    },
+    {
+      "body_sha256": "85d0e274f1ffa9ae62e4477332bbcc8ed2f5c2f73708bb58c48199723a70930e",
+      "doc_version_id": "caac-gfxwj-20231204_222220:F001:7fbe44ddacda",
+      "family": "80dd2079a147a442d7a47577e749f50c3ab12bbd7c090b5ed2d904c07b7d6433",
+      "file_sha256": "7fbe44ddacdaa15b672ded2085dccec14340acfdb4da1db23918a8944439bdad",
+      "id": "T05",
+      "source_id": "caac-gfxwj-20231204_222220",
+      "topic": "quantity",
+      "unit_id": "caac-gfxwj-20231204_222220:F001:7fbe44ddacda:U00012"
+    },
+    {
+      "body_sha256": "eed30e770f2272ead43046618323180469e7762e986efe9f83e5edc5cf28a872",
+      "doc_version_id": "caac-gfxwj-20240227_223036:F001:8ba05d7fbc03",
+      "family": "2732819058bd684c8fb67b082e916268f18f80f8faaa4e522976d2706bb0ee2b",
+      "file_sha256": "8ba05d7fbc034e011269c9d1e37e3c98e63c43d5452607c45758766ea3b975b6",
+      "id": "T06",
+      "source_id": "caac-gfxwj-20240227_223036",
+      "topic": "quantity",
+      "unit_id": "caac-gfxwj-20240227_223036:F001:8ba05d7fbc03:U00017"
+    },
+    {
+      "body_sha256": "863bdafab1c710e2bd7edbcb0816a914261df50aafee58da9a86bc3b9f80ab61",
+      "doc_version_id": "caac-gfxwj-20151102_8132:F001:f4b29763ee4c",
+      "family": "a81a6fadda072404c811a341cc63f9e0c207cd6f959fcab5975f489ad296ddb7",
+      "file_sha256": "f4b29763ee4c2c2661debb8191112f307a2194a8e4f7b32717b836a90baaa3fb",
+      "id": "T07",
+      "source_id": "caac-gfxwj-20151102_8132",
+      "topic": "time",
+      "unit_id": "caac-gfxwj-20151102_8132:F001:f4b29763ee4c:U00007"
+    },
+    {
+      "body_sha256": "5c5864fd33cf523d7619e6d7589d6cc12e6896956abdb13c12f96a0d408ba89c",
+      "doc_version_id": "caac-gfxwj-20230822_221113:F001:902c6a92d7c7",
+      "family": "f2e8d40852c595848bff8a88fa970fa643ebb5248052bc469a9c9dcf20f80733",
+      "file_sha256": "902c6a92d7c73102ab750b0149bf61c85e7ff68c7ee22a88ad839cbb60206c9b",
+      "id": "T08",
+      "source_id": "caac-gfxwj-20230822_221113",
+      "topic": "time",
+      "unit_id": "caac-gfxwj-20230822_221113:F001:902c6a92d7c7:U00009"
+    },
+    {
+      "body_sha256": "83b6f27479114649d2f301e1b4e72f974b095adc8eda32bc0e011a8c2bf5eef4",
+      "doc_version_id": "caac-gfxwj-20220105_210757:F001:72eb68adbc45",
+      "family": "425c4181e62715b8f535d5662ef01c1d60256b7b1754bc184a37de8fbec988b1",
+      "file_sha256": "72eb68adbc45ac864df124cb2a1857759ad5658d8a8f1bee4fdfd2fca2a0dd26",
+      "id": "T09",
+      "source_id": "caac-gfxwj-20220105_210757",
+      "topic": "time",
+      "unit_id": "caac-gfxwj-20220105_210757:F001:72eb68adbc45:U00007"
+    },
+    {
+      "body_sha256": "92e344aa5597b6c6a0142163af57e0a175ad397886fa6efbe6b0dd84719598ac",
+      "doc_version_id": "caac-gfxwj-20210207_206396:F001:276d9837350d",
+      "family": "860f9c7f51c288f58e4c9c82f62e6b3307a1d1cc2959fabd296562d05eaffbbc",
+      "file_sha256": "276d9837350d11cbdec33589b09b832c794de266513a9d3a3d1b53101b7083f9",
+      "id": "T10",
+      "source_id": "caac-gfxwj-20210207_206396",
+      "topic": "coordination",
+      "unit_id": "caac-gfxwj-20210207_206396:F001:276d9837350d:U00012"
+    }
+  ],
+  "frozen": {
+    "caac_rule_logic.py": "d446e7c933a4da064b7b8639f83c283c325b10ce3865125a03fdd6efb064bfe1",
+    "caac_rule_quantity.py": "a7593c44de076a294c40022c06c0100d961cb34612ae32e051d559e7d50d7468"
+  },
+  "observed": {
+    "coordination": 1,
+    "quantity": 6,
+    "time": 3
+  },
+  "qa_reserve_sha256": "027e598f273b5b3758a5f6d7ce5a0b4c2630661aea3a75821fe962ede7abddfc",
+  "seed": "caac-rule-probe-37-b",
+  "snapshot": "0ecf9b559eff0bf4f7c440a0506ead6506274be2b876f2e2de04750cc984bc10",
+  "status": "development_only"
+}

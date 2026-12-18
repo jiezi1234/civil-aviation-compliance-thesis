@@ -1,0 +1,436 @@
+{
+  "authority": "assistant_development_reference_only",
+  "entries": {
+    "S01": {
+      "note": "延期上限和期满后的情形不同。末句除外作用于哪一分支待核。",
+      "quantities": [
+        {
+          "anchor": null,
+          "kind": "comparison",
+          "limits": [
+            [
+              "lte",
+              "3",
+              "月"
+            ]
+          ],
+          "period": null,
+          "text": "不超过三个月"
+        },
+        {
+          "anchor": null,
+          "kind": "after_offset",
+          "limits": [
+            [
+              "stated_offset",
+              "3",
+              "月"
+            ]
+          ],
+          "period": null,
+          "text": "三个月后"
+        }
+      ],
+      "signal": [
+        "exception",
+        "除外"
+      ]
+    },
+    "S02": {
+      "note": "括号紧跟项目范围，不能据此免除全部抄报义务。",
+      "quantities": [],
+      "signal": [
+        "exception",
+        "除外"
+      ]
+    },
+    "S03": {
+      "note": "五项择一，分项内部的或不改变上层组。",
+      "quantities": [],
+      "signal": [
+        "list",
+        "下列情况之一",
+        "any",
+        5
+      ]
+    },
+    "S04": {
+      "note": "三项失效情形，二十四个月只属于前句。",
+      "quantities": [
+        {
+          "anchor": null,
+          "kind": "comparison",
+          "limits": [
+            [
+              "lte",
+              "24",
+              "月"
+            ]
+          ],
+          "period": null,
+          "text": "不超过二十四个月"
+        }
+      ],
+      "signal": [
+        "list",
+        "下列情形之一",
+        "any",
+        3
+      ]
+    },
+    "S05": {
+      "note": "三项任选。变更环节另有情节严重的门槛。",
+      "quantities": [],
+      "signal": [
+        "list",
+        "下列情形之一",
+        "any",
+        3
+      ]
+    },
+    "S06": {
+      "note": "技术指标有四个含等号边界，波段、故障与修复不能互换。",
+      "quantities": [
+        {
+          "anchor": null,
+          "kind": "comparison",
+          "limits": [
+            [
+              "lte",
+              "0.16",
+              "度"
+            ]
+          ],
+          "period": null,
+          "text": "小于等于0.16 度"
+        },
+        {
+          "anchor": null,
+          "kind": "comparison",
+          "limits": [
+            [
+              "lte",
+              "0.15",
+              "度"
+            ]
+          ],
+          "period": null,
+          "text": "小于等于0.15 度"
+        },
+        {
+          "anchor": null,
+          "kind": "comparison",
+          "limits": [
+            [
+              "gte",
+              "500",
+              "小时"
+            ]
+          ],
+          "period": null,
+          "text": "大于等于500 小时"
+        },
+        {
+          "anchor": null,
+          "kind": "comparison",
+          "limits": [
+            [
+              "lte",
+              "0.5",
+              "小时"
+            ]
+          ],
+          "period": null,
+          "text": "小于等于0.5 小时"
+        }
+      ],
+      "signal": null
+    },
+    "S07": {
+      "note": "至少修饰数量，购买与租赁之间给出选择。",
+      "quantities": [
+        {
+          "anchor": null,
+          "kind": "comparison",
+          "limits": [
+            [
+              "gte",
+              "1",
+              "架"
+            ]
+          ],
+          "period": null,
+          "text": "至少购买或租赁1 架"
+        }
+      ],
+      "signal": [
+        "any",
+        "或"
+      ]
+    },
+    "S08": {
+      "note": "保留一般，不能自动当作无例外上限。",
+      "quantities": [
+        {
+          "anchor": null,
+          "kind": "comparison",
+          "limits": [
+            [
+              "lte",
+              "25",
+              "字"
+            ]
+          ],
+          "period": null,
+          "text": "不超过二十五个字"
+        }
+      ],
+      "signal": null
+    },
+    "S09": {
+      "note": "初始培训与年度复训的下限分别计算。",
+      "quantities": [
+        {
+          "anchor": null,
+          "kind": "comparison",
+          "limits": [
+            [
+              "gte",
+              "24",
+              "学时"
+            ]
+          ],
+          "period": null,
+          "text": "不少于24学时"
+        },
+        {
+          "anchor": null,
+          "kind": "comparison",
+          "limits": [
+            [
+              "gte",
+              "8",
+              "学时"
+            ]
+          ],
+          "period": null,
+          "text": "不少于8学时"
+        }
+      ],
+      "signal": null
+    },
+    "S10": {
+      "note": "至少保存是保留时长的下限。",
+      "quantities": [
+        {
+          "anchor": null,
+          "kind": "comparison",
+          "limits": [
+            [
+              "gte",
+              "90",
+              "日"
+            ]
+          ],
+          "period": null,
+          "text": "至少保存90 日"
+        }
+      ],
+      "signal": null
+    },
+    "S11": {
+      "note": "两年内次数和累计时长并存，不能互换。",
+      "quantities": [
+        {
+          "anchor": null,
+          "kind": "frequency",
+          "limits": [
+            [
+              "gte",
+              "1",
+              "次"
+            ]
+          ],
+          "period": [
+            "2",
+            "年"
+          ],
+          "text": "每两年至少进行一次"
+        },
+        {
+          "anchor": null,
+          "kind": "comparison",
+          "limits": [
+            [
+              "gte",
+              "40",
+              "小时"
+            ]
+          ],
+          "period": null,
+          "text": "不得少于40小时"
+        }
+      ],
+      "signal": [
+        "all",
+        "且"
+      ]
+    },
+    "S12": {
+      "note": "以材料齐全起算，不能替换成收到之日。",
+      "quantities": [
+        {
+          "anchor": "自地面服务代理人提交的备案材料齐全之日起",
+          "kind": "within",
+          "limits": [
+            [
+              "lte",
+              "20",
+              "日"
+            ]
+          ],
+          "period": null,
+          "text": "自地面服务代理人提交的备案材料齐全之日起二十日内"
+        }
+      ],
+      "signal": null
+    },
+    "S13": {
+      "note": "通常保留原文，一次不自动补成至少一次。",
+      "quantities": [
+        {
+          "anchor": null,
+          "kind": "frequency",
+          "limits": [
+            [
+              "stated_count",
+              "1",
+              "次"
+            ]
+          ],
+          "period": [
+            "1",
+            "年"
+          ],
+          "text": "每年集中办理一次"
+        }
+      ],
+      "signal": null
+    },
+    "S14": {
+      "note": "20 个工作日与 20 日不可直接换算。",
+      "quantities": [
+        {
+          "anchor": "自收到管理局呈报的审查报告和建议起",
+          "kind": "within",
+          "limits": [
+            [
+              "lte",
+              "20",
+              "工作日"
+            ]
+          ],
+          "period": null,
+          "text": "自收到管理局呈报的审查报告和建议起20个工作日内"
+        }
+      ],
+      "signal": null
+    },
+    "S15": {
+      "note": "起算点为校验完成，约束出具报告。",
+      "quantities": [
+        {
+          "anchor": "在飞行校验完成后",
+          "kind": "within",
+          "limits": [
+            [
+              "lte",
+              "24",
+              "小时"
+            ]
+          ],
+          "period": null,
+          "text": "在飞行校验完成后24小时内"
+        }
+      ],
+      "signal": null
+    },
+    "S16": {
+      "note": "五个工作日只约束核实。立即、及时不换算为数字。",
+      "quantities": [
+        {
+          "anchor": "在收到材料之日起",
+          "kind": "within",
+          "limits": [
+            [
+              "lte",
+              "5",
+              "工作日"
+            ]
+          ],
+          "period": null,
+          "text": "在收到材料之日起５个工作日内"
+        }
+      ],
+      "signal": null
+    },
+    "S17": {
+      "note": "备选地点，不能把抽查抽测当成这里的备选项。",
+      "quantities": [],
+      "signal": [
+        "any",
+        "或者"
+      ]
+    },
+    "S18": {
+      "note": "括号内提供者的选择，不直接影响叠加动作。",
+      "quantities": [],
+      "signal": [
+        "any",
+        "或者"
+      ]
+    },
+    "S19": {
+      "note": "标注与采取等效措施相连，需要对照两个完整短语。",
+      "quantities": [],
+      "signal": [
+        "any",
+        "或者"
+      ]
+    },
+    "S20": {
+      "note": "注册或运行描述适用范围，不是两项履行义务。",
+      "quantities": [],
+      "signal": [
+        "any",
+        "或者"
+      ]
+    },
+    "S21": {
+      "note": "初训与复训的备选不能拆成每项各一次。",
+      "quantities": [
+        {
+          "anchor": null,
+          "kind": "frequency",
+          "limits": [
+            [
+              "gte",
+              "1",
+              "次"
+            ]
+          ],
+          "period": [
+            "2",
+            "年"
+          ],
+          "text": "每两年至少参加一次"
+        }
+      ],
+      "signal": [
+        "any",
+        "或者"
+      ]
+    }
+  },
+  "sample": "0120d97a24ec0793c0858283f61a3d72bf02c76bc3a629a086fd69ea0a341052"
+}

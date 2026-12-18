@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="694" viewBox="0 0 1150 694">
+<title>“除外”影响哪一位告知对象</title><desc>Q11　·　只检查一个告知分支。假设外层触发条件已成立，分别改变括号中的事实。</desc>
+<defs><marker id="arr" orient="auto" markerWidth="12" markerHeight="12" refX="8" refY="6" markerUnits="userSpaceOnUse"><path d="M2,1 L8,6 L2,11" stroke="#698398" stroke-width="2" stroke-linejoin="round" fill="none"/></marker></defs>
+<rect width="1150" height="694" fill="#fff"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-variant-numeric="tabular-nums">
+<text x="45" y="59" font-size="31" fill="#152e46" font-weight="700" text-anchor="start">“除外”影响哪一位告知对象</text>
+<text x="1104" y="54" font-size="18" fill="#485f74" font-weight="500" text-anchor="end">图 35-1</text>
+<text x="46" y="96" font-size="18" fill="#485f74" font-weight="400" text-anchor="start">Q11　·　只检查一个告知分支。假设外层触发条件已成立，分别改变括号中的事实。</text>
+<line x1="46" x2="1104" y1="119" y2="119" stroke="#dbe4ec" stroke-width="1"/>
+<rect x="46" y="144" width="1058" height="102" rx="10" fill="#eef5fb"/>
+<text x="67" y="180" font-size="17" fill="#26639a" font-weight="600" text-anchor="start">原文片段</text>
+<text x="67" y="220" font-size="24" fill="#152e46" font-weight="600" text-anchor="start">告知体检合格证持有人(已经死亡的除外)和所在单位</text>
+<text x="68" y="300" font-size="21" fill="#26639a" font-weight="650" text-anchor="start">已确认的事实</text>
+<text x="448" y="300" font-size="21" fill="#26639a" font-weight="650" text-anchor="start">体检合格证持有人</text>
+<text x="814" y="300" font-size="21" fill="#26639a" font-weight="650" text-anchor="start">所在单位</text>
+<line x1="46" x2="1104" y1="319" y2="319" stroke="#dbe4ec" stroke-width="1"/>
+<text x="68" y="363" font-size="20" fill="#152e46" font-weight="550" text-anchor="start">持有人已经死亡</text>
+<text x="448" y="363" font-size="20" fill="#ad481d" font-weight="650" text-anchor="start">从该分支排除</text>
+<text x="814" y="363" font-size="20" fill="#087767" font-weight="650" text-anchor="start">保留在范围内</text>
+<line x1="46" x2="1104" y1="391" y2="391" stroke="#dbe4ec" stroke-width="1"/>
+<text x="68" y="442" font-size="20" fill="#152e46" font-weight="550" text-anchor="start">持有人未死亡</text>
+<text x="448" y="442" font-size="20" fill="#087767" font-weight="650" text-anchor="start">保留在范围内</text>
+<text x="814" y="442" font-size="20" fill="#087767" font-weight="650" text-anchor="start">保留在范围内</text>
+<line x1="46" x2="1104" y1="470" y2="470" stroke="#dbe4ec" stroke-width="1"/>
+<text x="68" y="521" font-size="20" fill="#152e46" font-weight="550" text-anchor="start">持有人情况未知</text>
+<text x="448" y="521" font-size="20" fill="#485f74" font-weight="650" text-anchor="start">信息不足</text>
+<text x="814" y="521" font-size="20" fill="#087767" font-weight="650" text-anchor="start">保留在范围内</text>
+<line x1="46" x2="1104" y1="549" y2="549" stroke="#dbe4ec" stroke-width="1"/>
+<text x="68" y="597" font-size="18" fill="#485f74" font-weight="400" text-anchor="start">括号与持有人紧邻，后面另列所在单位。原文未将这个例外附到收回证件和办理注销两个动作上。</text>
+<line x1="46" x2="1104" y1="628" y2="628" stroke="#dbe4ec" stroke-width="1"/>
+<text x="46" y="664" font-size="17" fill="#485f74" font-weight="400" text-anchor="start">推演仅供核对作用范围。原文版本、触发事实和完整业务含义仍待复核。</text>
+</g>
+</svg>
