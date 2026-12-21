@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="heading detail" width="1150" height="694" viewBox="0 0 1150 694">
+<title id="heading">三种清单怎样确定业务动作</title>
+<desc id="detail">自拟示例。工作清单列出核对和报送两个动作。材料清单只需提取提交。触发清单只需提取复查，未核对和未报送是可选触发条件。</desc>
+<defs>
+  <style>
+    text{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#152e46;font-size:19px}
+    .title{font-size:31px;font-weight:700}
+    .meta{font-size:18px;fill:#485f74}
+    .caption{font-size:17px;fill:#485f74}
+    .name{font-size:22px;font-weight:700}
+    .strong{font-weight:700}
+    .key{font-size:21px;font-weight:700;fill:#075f55}
+    .keybg{fill:#e2f4ef}
+    .term{fill:#255f92;font-weight:600}
+    .rule{fill:none;stroke:#dbe4ec;stroke-width:1.1}
+    .flow{fill:none;stroke:#617d93;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+    .center{text-anchor:middle}
+  </style>
+  <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M1 1L8 5 1 9" fill="none" stroke="#617d93" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  </marker>
+</defs>
+<rect width="1150" height="694" fill="#ffffff"/>
+<text x="45" y="59" class="title">三种清单怎样确定业务动作</text>
+<text x="1104" y="54" text-anchor="end" class="meta">图 44-1</text>
+<text x="46" y="96" class="meta">先读引导句，再看每一项回答什么问题。三个示例都列了两项，最终保留的动作数量不同。</text>
+<path class="rule" d="M46 119H1104 M46 173H1104 M46 324H1104 M46 474H1104 M46 628H1104"/>
+<text x="46" y="155" class="caption">引导句</text>
+<text x="422" y="155" class="caption">两个列项</text>
+<text x="738" y="155" class="caption">保留的动作</text>
+<text x="1104" y="155" class="caption" text-anchor="end">动作数</text>
+<g id="work">
+  <text x="46" y="212" class="name">工作清单</text>
+  <text x="46" y="250">运营人应当完成下列两项工作</text>
+  <text x="46" y="289" class="term">分别要做什么？</text>
+  <text x="422" y="229">（一）核对记录</text>
+  <text x="422" y="282">（二）报送清单</text>
+  <path class="flow" d="M598 221H724" marker-end="url(#arr)"/>
+  <path class="flow" d="M598 274H724" marker-end="url(#arr)"/>
+  <rect x="738" y="201" width="88" height="40" rx="7" class="keybg"/>
+  <rect x="738" y="254" width="88" height="40" rx="7" class="keybg"/>
+  <text x="782" y="229" class="key center">核对</text>
+  <text x="782" y="282" class="key center">报送</text>
+  <path class="flow" d="M838 221H852V274H838 M852 248H866"/>
+  <text x="877" y="255" class="meta">两项都要做</text>
+  <text x="1083" y="257" class="name center">2</text>
+</g>
+<g id="materials">
+  <text x="46" y="362" class="name">材料清单</text>
+  <text x="46" y="400">运营人应当提交下列两份材料</text>
+  <text x="46" y="439" class="term">要提交什么？</text>
+  <text x="422" y="379">（一）核对记录表</text>
+  <text x="422" y="432">（二）报送回执</text>
+  <path class="flow" d="M598 371H644V424H598 M644 398H724" marker-end="url(#arr)"/>
+  <rect x="738" y="378" width="88" height="40" rx="7" class="keybg"/>
+  <text x="782" y="406" class="key center">提交</text>
+  <text x="850" y="405" class="meta">关联两份材料</text>
+  <text x="1083" y="407" class="name center">1</text>
+</g>
+<g id="conditions">
+  <text x="46" y="512" class="name">触发条件清单</text>
+  <text x="46" y="550">有下列情形之一，管理机构应当复查</text>
+  <text x="46" y="589" class="term">什么情况下复查？</text>
+  <text x="422" y="529">（一）未核对记录</text>
+  <text x="422" y="582">（二）未报送清单</text>
+  <path class="flow" d="M598 521H644V574H598 M644 548H724" marker-end="url(#arr)"/>
+  <rect x="738" y="528" width="88" height="40" rx="7" class="keybg"/>
+  <text x="782" y="556" class="key center">复查</text>
+  <text x="850" y="555" class="meta">任一情形触发</text>
+  <text x="1083" y="557" class="name center">1</text>
+</g>
+<text x="46" y="664" class="caption">自拟例句，仅用于讨论。材料名称和触发事实中出现的动词仍保留原文证据，不由此新增业务要求。</text>
+</svg>

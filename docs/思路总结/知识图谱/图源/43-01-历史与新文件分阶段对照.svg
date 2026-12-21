@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="694" viewBox="0 0 1150 694">
+<title>在哪一步拉开了完整匹配 F1 的差距</title><desc>复用已保存的两路回复，统一去掉历史候选和复核意见。两组用同一冻结程序回放。纵轴从零开始。</desc>
+<defs><marker id="arr" orient="auto" markerWidth="12" markerHeight="12" refX="8" refY="6" markerUnits="userSpaceOnUse"><path d="M2,1 L8,6 L2,11" stroke="#698398" stroke-width="2" stroke-linejoin="round" fill="none"/></marker></defs>
+<rect width="1150" height="694" fill="#fff"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-variant-numeric="tabular-nums">
+<text x="45" y="59" font-size="31" fill="#152e46" font-weight="700" text-anchor="start">在哪一步拉开了完整匹配 F1 的差距</text>
+<text x="1104" y="54" font-size="18" fill="#485f74" font-weight="500" text-anchor="end">图 43-1</text>
+<text x="46" y="96" font-size="18" fill="#485f74" font-weight="400" text-anchor="start">复用已保存的两路回复，统一去掉历史候选和复核意见。两组用同一冻结程序回放。纵轴从零开始。</text>
+<line x1="46" x2="1104" y1="119" y2="119" stroke="#dbe4ec" stroke-width="1"/>
+<line x1="116" x2="1084" y1="533" y2="533" stroke="#dbe4ec" stroke-width="1"/>
+<text x="96" y="538" font-size="16" fill="#485f74" font-weight="400" text-anchor="end">0%</text>
+<line x1="116" x2="1084" y1="462" y2="462" stroke="#dbe4ec" stroke-width="1"/>
+<text x="96" y="467" font-size="16" fill="#485f74" font-weight="400" text-anchor="end">20%</text>
+<line x1="116" x2="1084" y1="391" y2="391" stroke="#dbe4ec" stroke-width="1"/>
+<text x="96" y="396" font-size="16" fill="#485f74" font-weight="400" text-anchor="end">40%</text>
+<line x1="116" x2="1084" y1="320" y2="320" stroke="#dbe4ec" stroke-width="1"/>
+<text x="96" y="325" font-size="16" fill="#485f74" font-weight="400" text-anchor="end">60%</text>
+<line x1="116" x2="1084" y1="249" y2="249" stroke="#dbe4ec" stroke-width="1"/>
+<text x="96" y="254" font-size="16" fill="#485f74" font-weight="400" text-anchor="end">80%</text>
+<line x1="116" x2="1084" y1="178" y2="178" stroke="#dbe4ec" stroke-width="1"/>
+<text x="96" y="183" font-size="16" fill="#485f74" font-weight="400" text-anchor="end">100%</text>
+<text x="166" y="580" font-size="18" fill="#152e46" font-weight="500" text-anchor="middle">主模型初读</text>
+<text x="375" y="580" font-size="18" fill="#152e46" font-weight="500" text-anchor="middle">融合</text>
+<text x="584" y="580" font-size="18" fill="#152e46" font-weight="500" text-anchor="middle">角色归类</text>
+<text x="793" y="580" font-size="18" fill="#152e46" font-weight="500" text-anchor="middle">结构处理</text>
+<text x="1002" y="580" font-size="18" fill="#152e46" font-weight="500" text-anchor="middle">范围修订后</text>
+<line x1="148" x2="184" y1="147" y2="147" stroke="#26639a" stroke-width="3"/>
+<circle cx="166" cy="147" r="5" fill="#26639a"/>
+<text x="198" y="153" font-size="17" fill="#26639a" font-weight="600" text-anchor="start">开发文件 39 份</text>
+<line x1="166" x2="375" y1="502.836715" y2="475.902155" stroke="#26639a" stroke-width="3"/>
+<line x1="375" x2="584" y1="475.902155" y2="334.39844500000004" stroke="#26639a" stroke-width="3"/>
+<line x1="584" x2="793" y1="334.39844500000004" y2="284.625315" stroke="#26639a" stroke-width="3"/>
+<line x1="793" x2="1002" y1="284.625315" y2="227.98187000000001" stroke="#26639a" stroke-width="3"/>
+<circle cx="166" cy="502.836715" r="6" fill="#26639a"/>
+<text x="166" y="485.836715" font-size="18" fill="#26639a" font-weight="650" text-anchor="middle">8.50%</text>
+<circle cx="375" cy="475.902155" r="6" fill="#26639a"/>
+<text x="375" y="458.902155" font-size="18" fill="#26639a" font-weight="650" text-anchor="middle">16.08%</text>
+<circle cx="584" cy="334.39844500000004" r="6" fill="#26639a"/>
+<text x="584" y="317.39844500000004" font-size="18" fill="#26639a" font-weight="650" text-anchor="middle">55.94%</text>
+<circle cx="793" cy="284.625315" r="6" fill="#26639a"/>
+<text x="793" y="267.625315" font-size="18" fill="#26639a" font-weight="650" text-anchor="middle">69.96%</text>
+<circle cx="1002" cy="227.98187000000001" r="6" fill="#26639a"/>
+<text x="1002" y="210.98187000000001" font-size="18" fill="#26639a" font-weight="650" text-anchor="middle">85.92%</text>
+<line x1="397" x2="433" y1="147" y2="147" stroke="#ad481d" stroke-width="3"/>
+<circle cx="415" cy="147" r="5" fill="#ad481d"/>
+<text x="447" y="153" font-size="17" fill="#ad481d" font-weight="600" text-anchor="start">库外新文件 30 份</text>
+<line x1="166" x2="375" y1="510.725525" y2="502.49201" stroke="#ad481d" stroke-width="3"/>
+<line x1="375" x2="584" y1="502.49201" y2="466.4375" stroke="#ad481d" stroke-width="3"/>
+<line x1="584" x2="793" y1="466.4375" y2="465.648335" stroke="#ad481d" stroke-width="3"/>
+<line x1="793" x2="1002" y1="465.648335" y2="465.111575" stroke="#ad481d" stroke-width="3"/>
+<circle cx="166" cy="510.725525" r="6" fill="#ad481d"/>
+<text x="166" y="539.7255250000001" font-size="18" fill="#ad481d" font-weight="650" text-anchor="middle">6.27%</text>
+<circle cx="375" cy="502.49201" r="6" fill="#ad481d"/>
+<text x="375" y="531.4920099999999" font-size="18" fill="#ad481d" font-weight="650" text-anchor="middle">8.59%</text>
+<circle cx="584" cy="466.4375" r="6" fill="#ad481d"/>
+<text x="584" y="495.4375" font-size="18" fill="#ad481d" font-weight="650" text-anchor="middle">18.75%</text>
+<circle cx="793" cy="465.648335" r="6" fill="#ad481d"/>
+<text x="793" y="494.648335" font-size="18" fill="#ad481d" font-weight="650" text-anchor="middle">18.97%</text>
+<circle cx="1002" cy="465.111575" r="6" fill="#ad481d"/>
+<text x="1002" y="494.111575" font-size="18" fill="#ad481d" font-weight="650" text-anchor="middle">19.12%</text>
+<line x1="46" x2="1104" y1="628" y2="628" stroke="#dbe4ec" stroke-width="1"/>
+<text x="46" y="664" font-size="17" fill="#485f74" font-weight="400" text-anchor="start">两组文件的来源、难度和标注语境不同。此图展示回放差异，不能把差值全部归因于某一条规则。</text>
+</g>
+</svg>

@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>新文件首次验证 · 民航合规知识图谱</title>
+<style>
+:root{color-scheme:light dark;--bg:#f4f6f9;--panel:#fff;--ink:#193149;--muted:#4f6579;--line:#d7e0e7;--accent:#12568c;--teal:#087366;--rust:#9d4019;--soft:#eaf3fb;--warm:#fff2df;--green:#e3f5ee;--marked:#ffe299;--marked-ink:#4b2e0a;--mono:ui-monospace,Consolas,monospace}
+@media(prefers-color-scheme:dark){:root{--bg:#101a24;--panel:#192937;--ink:#edf3fb;--muted:#b3c4d6;--line:#385063;--accent:#93cbff;--teal:#79d8c7;--rust:#ffba94;--soft:#1f3851;--warm:#482e21;--green:#163d3a;--marked:#e8c25e;--marked-ink:#31210a}}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);overflow-wrap:anywhere}
+header{border-bottom:1px solid var(--line);background:var(--panel)}
+main,.bar{width:min(1240px,100%);margin:auto;padding:22px 30px 44px}
+.bar{padding-block:18px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+h1,h2,h3,p{margin:0}
+h1{font-size:25px;line-height:1.35;letter-spacing:.01em}
+h2{font-size:20px;line-height:1.5}
+h3{font-size:16px}
+.sub,small{font-size:13px;color:var(--muted)}
+a{color:var(--accent);text-underline-offset:3px}
+a,button,summary,select{-webkit-tap-highlight-color:transparent}
+button,select{font:inherit;min-height:37px;padding:5px 11px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:7px;cursor:pointer;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+button:hover,summary:hover,select:hover{color:var(--accent);border-color:var(--accent)}
+button:disabled{cursor:default;opacity:.45}
+button[aria-pressed=true]{background:var(--soft);border-color:var(--accent);color:var(--accent);box-shadow:inset 0 -2px var(--accent)}
+.num,.code{font:14px var(--mono);font-variant-numeric:tabular-nums}
+button:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+nav{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:9px;margin-bottom:15px}
+nav select{width:100%;font-size:15px;text-overflow:ellipsis;white-space:nowrap;overflow:hidden}
+.flex{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.spread{justify-content:space-between;gap:8px}
+.meta{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center;margin:10px 0 18px}
+.meta h2{margin:4px 0;font-size:23px;text-wrap:balance}
+.metrics{display:flex;gap:21px}
+.metric{min-width:75px;font-variant-numeric:tabular-nums;line-height:1.35}
+.metric strong{display:block;font-size:20px;margin-top:5px}
+.badge{display:inline-block;line-height:1.5;padding:3px 9px;border-radius:5px;font-size:13px;background:var(--soft);color:var(--accent);font-weight:600}
+.warn{background:var(--warm);color:var(--rust)}
+.pass{background:var(--green);color:var(--teal)}
+section,details.box{border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:18px 20px;min-width:0}
+details.box{margin-top:16px}
+details.box[open]>summary{margin-bottom:14px}
+summary{font-weight:600;cursor:pointer;color:var(--ink);min-height:29px}
+.workspace{display:grid;grid-template-columns:minmax(0, .94fr) minmax(0,1.22fr);gap:16px;align-items:start}
+.left{position:sticky;top:12px;min-width:0}
+#text{font-family:"Songti SC","SimSun",serif;line-height:1.98;font-size:18px;margin:16px 0 12px;white-space:pre-wrap}
+mark{border-radius:2px;background:var(--marked);color:var(--marked-ink);padding:2px 0}
+#selection{min-height:23px;color:var(--accent);font-size:13px;font-variant-numeric:tabular-nums}
+.comment{border-left:3px solid var(--accent);padding:0 0 0 12px;margin:17px 0 4px}
+.comment p{margin:5px 0}
+.explain{margin-top:8px;color:var(--muted);font-size:14px}
+.context{margin-top:10px;border-top:1px solid var(--line);padding-top:11px;white-space:pre-wrap}
+.pills{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 16px}
+.pills button{font-size:14px;text-align:left}
+.details-head{margin:0 0 9px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:start}
+.side{padding:12px;background:var(--bg);border-radius:8px;min-width:0}
+.side h3{margin-bottom:8px}
+.side .field{border-top:1px solid var(--line);padding:7px 0}
+.side .field:last-child{padding-bottom:0}
+.field b{display:block;color:var(--muted);font-size:12.5px;margin-bottom:3px;font-weight:500}
+.field.different b{color:var(--rust);font-weight:650}
+.ev{border:0;border-bottom:1px dashed currentColor;padding:0 2px;margin:0 3px 4px 0;border-radius:0;min-height:24px;background:transparent;color:var(--accent);font:inherit;line-height:1.55;text-align:left}
+.ev:hover,.ev.current{background:var(--marked);color:var(--marked-ink)}
+.ev .code{font-size:11px;margin-left:3px;opacity:.85}
+.reason{padding-top:10px;margin-top:10px;border-top:1px solid var(--line)}
+.reason p{margin:4px 0;font-size:14px}
+.blurb{padding:9px 11px;border-radius:8px;background:var(--soft);font-size:14px}
+pre{white-space:pre-wrap;font:13px/1.55 var(--mono);word-break:break-word;overflow-wrap:anywhere;margin:0}
+#raw{margin-top:15px}
+#condition{margin:13px 0 0}
+footer{margin-top:23px;color:var(--muted);font-size:13px}
+@media(max-width:920px){.workspace,.meta{grid-template-columns:1fr}.left{position:static}.metrics{gap:24px}.meta{gap:10px}.metric strong{display:inline;margin-left:5px;font-size:17px}}
+@media(max-width:620px){main,.bar{padding:15px 12px}.bar{gap:8px}h1{font-size:22px}.meta h2{font-size:20px}.metrics{gap:5px;justify-content:space-between}.metric{min-width:0}.metric strong{display:block;margin:2px 0 0}.bar .sub{font-size:12px}.pair{grid-template-columns:1fr}section,details.box{padding:13px}.workspace{gap:12px}#text{font-size:17px}nav{grid-template-columns:1fr 1fr}nav select{grid-row:1;grid-column:1/-1}button,select,summary{min-height:43px}.ev{min-height:33px}.spread{gap:6px}}
+@media print{body{background:white;color:black}nav,.pills{display:none}section,.box{break-inside:avoid}.left{position:static}}
+</style>
+</head>
+<body>
+<header><div class="bar"><div><div class="sub">民航合规知识图谱　/　研究记录 42</div><h1>新文件首次验证</h1></div><div><span class="badge">30 个文件族</span> <span class="badge warn">仅作研究 · 未发布</span><div class="sub">参考动作 137　候选 114　完整匹配 24</div></div></div></header>
+<main>
+<nav aria-label="浏览独立文件"><button id="prev" type="button">← 上一条</button><select aria-label="选择文件" id="jump"></select><button id="next" type="button">下一条 →</button></nav>
+<div class="meta"><div><div id="category" class="flex"></div><h2 id="title"></h2><div id="origin" class="flex sub"></div></div><div class="metrics" id="scores" aria-label="当前条文 F1"></div></div>
+<div class="workspace">
+<div class="left">
+<section><div class="flex spread"><h2>条文原文</h2><span class="sub" id="label"></span></div>
+<p id="text"></p><div id="selection" aria-live="polite"></div>
+<div class="comment" id="analysis"></div>
+<details class="explain"><summary>抽取前的标注理由</summary><p id="before"></p></details>
+</section>
+<details class="box" id="contextBox"><summary id="contextTitle">同文件上下文</summary><div id="contexts"></div></details>
+</div>
+<section id="right">
+<div class="flex spread"><h2>逐项对照</h2><span class="sub" id="totals"></span></div>
+<div class="explain">按类别和原文位置计分。选中动作或带下划线的字段可定位原文。✓ 完整匹配　△ 角色差异　漏 未对齐　多 额外候选</div>
+<div id="choices" class="pills" aria-label="选择动作"></div>
+<div id="outcome" class="flex details-head" aria-live="polite"></div>
+<div id="paired" class="pair"></div><div id="condition"></div>
+<div id="votes"></div>
+</section>
+</div>
+<details class="box" id="probeBox"><summary id="probeTitle">独立核验题</summary><div id="question"></div><div class="pair" id="answers"></div><p class="explain">正反题分开发送，两次判定都没有看到另一道题和预设答案。程序按原始标签计分，未用理由回改判定。</p></details>
+<details class="box" id="rawBox"><summary>初读回复与机器数据</summary><div class="flex" id="views"></div><pre id="raw"></pre></details>
+<details class="box" id="about"><summary>如何理解分数与复核结论</summary>
+<p>本页只统计当前条文。动作严格匹配要求类别和原文位置一致。完整匹配还要求主体、相对方、条件、时限、材料、例外按动作逐项相同。情态另列，未纳入以上三项 F1。全组 F1 按合并计数计算。</p>
+<p class="explain">原文位置为去除版式空白后的字符下标，从 0 开始，不含右端。单一参考在模型调用前封存，由助手依据原文拟定。动作拆分、承接和角色边界有些仍可讨论。两个模型的判断均无发布效力。复核意见针对主模型原始提案，后续修订可能改变字段。</p>
+<p class="explain" id="hash"></p>
+</details>
+<footer>G 组 · 只读离线核验　｜　仅当主动打开政府来源时需要联网。语料用于文本抽取实验，未审定法规版本效力。</footer>
+</main>
+<script type="application/json" id="archive">@@ARCHIVE@@</script>
+<script>
+"use strict";
+
+const $=id=>document.getElementById(id), db=JSON.parse($("archive").textContent), ids=Object.keys(db).sort();
+const fields={actors:"责任主体",recipients:"相对方",conditions:"条件",times:"时间",materials:"材料",exceptions:"例外"};
+const routes={scope_or_version:"范围或来源待核",source_disagreement:"来源检查有异议",review_disagreement:"两层意见冲突",review_objection:"复核有异议",review_incomplete:"复核不完整",awaiting_independent_signoff:"等待独立审核"};
+const make=(tag,txt,cls)=>{const el=document.createElement(tag);if(txt!==undefined)el.textContent=String(txt);if(cls)el.className=cls;return el};
+const badge=(txt,cls="")=>make("span",txt,"badge "+cls);
+function btn(txt,fn,cls){const el=make("button",txt,cls);el.type="button";el.onclick=fn;return el}
+function link(txt,url){const el=make("a",txt);el.href=url;el.target="_blank";el.rel="noreferrer noopener";return el}
+function ratio(x){return x==null?"—":(x*100).toFixed(1)+"%"}
+let sid="", rec, units, pointer=-1;
+function mark(span,label,scroll=false){
+  const [a,b,literal]=span, source=[...rec.source];
+  if(source.slice(a,b).join("")!==literal)throw Error(sid+" evidence mismatch");
+  $("text").replaceChildren(document.createTextNode(source.slice(0,a).join("")),make("mark",literal),document.createTextNode(source.slice(b).join("")));
+  $("selection").textContent=label+"　["+a+", "+b+")";
+  for(const el of document.querySelectorAll(".ev"))el.classList.toggle("current",el.dataset.span===JSON.stringify(span));
+  if(scroll){
+    const m=$("text").querySelector("mark"), box=m.getBoundingClientRect();
+    if(box.top<12||box.bottom>innerHeight-10)m.scrollIntoView({block:"center"});
+  }
+}
+function ev(v,label){
+  const b=btn(v[2],()=>mark(v,label,true),"ev");
+  b.dataset.span=JSON.stringify(v);
+  b.setAttribute("aria-label",label+" "+v[2]+"，第 "+v[0]+" 至 "+v[1]+" 位");
+  if(rec.source.split(v[2]).length>2)b.append(make("span","@"+v[0],"code"));
+  return b;
+}
+function field(out,name,spans,diff){
+  const x=make("div",undefined,"field"+(diff?" different":""));
+  x.append(make("b",name+(diff?" · 有差异":"")));
+  if(typeof spans==="string")x.append(make("span",spans));
+  else if(!spans.length)x.append(make("span","未填","sub"));
+  else spans.forEach(v=>x.append(ev(v,name)));
+  out.append(x);
+}
+function side(title,item,other,row,card){
+  const out=make("div",undefined,"side");
+  out.append(make("h3",title));
+  if(!item){out.append(make("p",title==="参考标注"?"没有同类别同位置的参考动作。":"没有同类别同位置的候选动作。","explain"));return out}
+  field(out,"动作", [item.focus]);
+  field(out,"类别 · 情态",item.kind+" · "+item.mode,other&&!row.mode_same);
+  for(const [k,note] of Object.entries(fields)){
+    if(item[k].length||(other&&other[k].length))field(out,note,item[k],(row.fields||[]).includes(k));
+  }
+  if(card&&card.body.length)field(out,"动作短语",card.body);
+  if(card&&card.cue)field(out,"情态原词",[card.cue]);
+  return out;
+}
+function opinion(where,head,vote){
+  const el=make("div",undefined,"reason"), line=make("div",undefined,"flex");
+  line.append(make("b",head),badge(vote.usable?vote.tag:"无效",vote.usable&&["支持","可省"].includes(vote.tag)?"pass":"warn"));
+  el.append(line,make("p",vote.reason||"缺少判断理由"));
+  for(const e of vote.evidence){
+    if(e.source==="T")el.append(ev(e.span,"复核引文"));
+    else el.append(make("p",e.source+"　"+e.span[2],"sub"));
+  }
+  if(vote.errors.length)el.append(make("p","引文或格式校验未通过","sub"));
+  where.append(el);
+}
+function selectUnit(index){
+  pointer=index;
+  const u=units[index], tr=u.val, ref=u.gold, act=tr.index===null?null:rec.actual[tr.index], card=act&&rec.cards[tr.index];
+  [...$("choices").children].forEach((b,i)=>b.setAttribute("aria-pressed",String(index===i)));
+  $("outcome").replaceChildren(badge(u.status,u.status==="完整匹配"?"pass":"warn"));
+  if(tr.reason)$("outcome").append(make("span",tr.reason,"sub"));
+  if(ref&&act&&!tr.mode_same)$("outcome").append(badge("情态不同","warn"));
+  const neighbors=ref&&!act?rec.actual.map((x,i)=>({x,i})).filter(y=>Math.max(y.x.focus[0],ref.focus[0])<Math.min(y.x.focus[1],ref.focus[1])):[];
+  const near=neighbors.length===1?neighbors[0]:null;
+  const right=near?side("位置交叠 · 未命中",near.x,null,tr,rec.cards[near.i]):side("最终候选",act,ref,tr,card);
+  if(near){
+    right.append(make("p","仅供查看同一位置的提案。该候选没有与左侧动作严格匹配。","explain"));
+    const idx=units.findIndex(v=>v.val.index===near.i);
+    right.append(btn("查看该候选的复核意见",()=>{selectUnit(idx);setHash(idx)}));
+  }
+  $("paired").replaceChildren(side("参考标注",ref,act,tr),right);
+  $("condition").replaceChildren();$("votes").replaceChildren();
+  if(tr.trace){
+    const tip=make("div","同位线索　","blurb");tip.append(ev(tr.trace,"对应片段"));$("condition").append(tip);
+  }
+  if(card){
+    const ar=make("div",undefined,"reason"), cap=make("div",undefined,"flex");
+    cap.append(make("h3","原始提案复核"),badge(routes[card.triage.route]));
+    ar.append(cap,make("p","意见针对后处理前的原始提案，不能视作对修订后字段的确认。","sub"));
+    card.group.forEach(v=>opinion(ar,"整组",v));card.atom.forEach(v=>opinion(ar,"分项",v));
+    if(!card.atom.length)ar.append(make("p","没有对应的分项意见。","sub"));
+    $("votes").append(ar);
+  }
+  mark((ref||act).focus,"动作");
+  if($("rawBox").open)showRaw(2);
+}
+function probes(){
+  const ok=v=>v.vote.usable&&(v.truth?["支持","可省"]:["反驳","缺项","无据"]).includes(v.vote.tag);
+  $("probeTitle").textContent="独立核验题　"+rec.probes.filter(ok).length+" / 2 判定正确";
+  const h=make("p",rec.question);h.append(document.createTextNode("　"),ev(rec.anchor,"预设争点"));
+  $("question").replaceChildren(h);$("answers").replaceChildren();
+  for(const r of rec.probes){
+    const col=make("div",undefined,"side");
+    col.append(badge(r.truth?"原文支持的说法":"原文不支持的说法"),make("p",r.answer));
+    opinion(col,ok(r)?"判对":r.truth?"正确说法未获接受":"错误说法未被拒绝",r.vote);
+    $("answers").append(col);
+  }
+}
+function showRaw(index){
+  const u=units[pointer];
+  const raw=[rec.raw.whole,rec.raw.blind,{参考:u.gold,候选:rec.actual[u.val.index]??null,复核及变更:rec.cards[u.val.index]??null},rec.meta];
+  $("raw").textContent=JSON.stringify(raw[index],null,2);
+  [...$("views").children].forEach((b,i)=>b.setAttribute("aria-pressed",String(index===i)));
+}
+function go(key,n=0,fromHash=false){
+  if(!ids.includes(key))return;
+  sid=key;rec=db[sid];const m=rec.meta, t=m.trace;
+  $("jump").value=sid;
+  $("prev").disabled=sid===ids[0];$("next").disabled=sid===ids.at(-1);
+  $("category").replaceChildren(badge(sid),badge(m.stratum),make("span",m.channel,"sub"));
+  $("title").textContent=m.title;
+  const pages=t.page_start?"第 "+t.page_start+(t.page_end!==t.page_start?"–"+t.page_end:"")+" 页":"网页正文";
+  $("origin").replaceChildren(make("span",m.label+"　"+pages+"　"+m.size+" 字"),link("政府发布页 ↗",m.page));
+  if(m.url!==m.page)$("origin").append(link("原始附件 ↗",m.url));
+  $("label").textContent=m.label;
+  $("scores").replaceChildren();
+  for(const [k,name] of [["action","动作"],["relation","关系"],["complete","完整匹配"]]){
+    const v=rec.grades[k], b=make("div",undefined,"metric");
+    b.append(make("span",name+" F1","sub"),make("strong",ratio(v.f1)));
+    $("scores").append(b);
+  }
+  $("analysis").replaceChildren(make("h3","结果回查 · "+rec.after[0]),make("p",rec.after[1]));
+  $("before").textContent=rec.note;
+  $("contextTitle").textContent="同文件上下文 · "+m.context.length+" 段";
+  $("contexts").replaceChildren();
+  if(!m.context.length)$("contexts").append(make("p","本条未提供额外上下文。","sub"));
+  for(const [k,x] of Object.entries(rec.contexts)){
+    const el=make("div",undefined,"context");
+    el.append(make("b",k+"　"+x.label),make("p",x.span[2]));$("contexts").append(el);
+  }
+  $("totals").textContent="参考 "+rec.refs.length+"　候选 "+rec.actual.length+"　完整匹配 "+rec.grades.complete.tp;
+  units=rec.details.map((q,i)=>({val:q,gold:rec.refs[i],status:q.state}));
+  units.push(...rec.extras.map(q=>({val:q,gold:null,status:"额外候选"})));
+  units.sort((a,b)=>a.val.focus[0]-b.val.focus[0]);
+  $("choices").replaceChildren();
+  units.forEach((u,i)=>{
+    const prefix=({"完整匹配":"✓","角色有差异":"△","动作未对齐":"漏","额外候选":"多"})[u.status];
+    const b=btn(prefix+" "+u.val.focus[2],()=>{selectUnit(i);setHash(i)});
+    b.setAttribute("aria-label",u.status+" "+u.val.focus[2]+"，位置 "+u.val.focus[0]);
+    $("choices").append(b);
+  });
+  for(const el of document.querySelectorAll("details"))el.open=false;
+  probes();$("hash").textContent="载体 SHA-256　"+m.file_sha+"　｜　正文 SHA-256　"+m.body_sha256;
+  selectUnit(n<units.length&&n>=0?n:0);
+  showRaw(0);
+  document.title=sid+" · "+m.title+" · 独立核验";
+  if(!fromHash)setHash(pointer);
+}
+function setHash(n){
+ const dest="#"+sid+(n?"-"+(n+1):"");
+ if(location.hash!==dest){try{history.replaceState(null,"",dest)}catch(_){location.hash=dest}}
+}
+function jumpHash(){
+ const m=/^#(G\d{2})(?:-(\d+))?$/.exec(location.hash);
+  go(m&&ids.includes(m[1])?m[1]:"G27",m&&m[2]?Number(m[2])-1:m?0:3,true);
+}
+for(const key of ids){const x=db[key].meta;const o=make("option",key+" · "+x.title+" "+x.label);o.value=key;$("jump").append(o)}
+for(const [i,label] of ["DeepSeek 初读","千问盲提","当前动作","来源登记"].entries())$("views").append(btn(label,()=>showRaw(i)));
+$("jump").onchange=e=>go(e.target.value);
+$("prev").onclick=()=>go(ids[ids.indexOf(sid)-1]);
+$("next").onclick=()=>go(ids[ids.indexOf(sid)+1]);
+addEventListener("hashchange",jumpHash);
+jumpHash();
+</script>
+</body>
+</html>

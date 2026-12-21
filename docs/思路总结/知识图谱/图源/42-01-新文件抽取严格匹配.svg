@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="694" viewBox="0 0 1150 694">
+<title>新文件首次验证中的严格匹配 F1</title><desc>同一组 30 份文件，137 个参考动作、363 条角色关系。圆点表示微平均 F1，横线表示按文件族重抽的 95% 区间。</desc>
+<defs><marker id="arr" orient="auto" markerWidth="12" markerHeight="12" refX="8" refY="6" markerUnits="userSpaceOnUse"><path d="M2,1 L8,6 L2,11" stroke="#698398" stroke-width="2" stroke-linejoin="round" fill="none"/></marker></defs>
+<rect width="1150" height="694" fill="#fff"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-variant-numeric="tabular-nums">
+<text x="45" y="59" font-size="31" fill="#152e46" font-weight="700" text-anchor="start">新文件首次验证中的严格匹配 F1</text>
+<text x="1104" y="54" font-size="18" fill="#485f74" font-weight="500" text-anchor="end">图 42-1</text>
+<text x="46" y="96" font-size="18" fill="#485f74" font-weight="400" text-anchor="start">同一组 30 份文件，137 个参考动作、363 条角色关系。圆点表示微平均 F1，横线表示按文件族重抽的 95% 区间。</text>
+<line x1="46" x2="1104" y1="119" y2="119" stroke="#dbe4ec" stroke-width="1"/>
+<line x1="324.0" x2="324.0" y1="173" y2="588" stroke="#dbe4ec" stroke-width="1"/>
+<text x="324.0" y="159" font-size="15" fill="#485f74" font-weight="400" text-anchor="middle">0%</text>
+<line x1="413.2" x2="413.2" y1="173" y2="588" stroke="#dbe4ec" stroke-width="1"/>
+<text x="413.2" y="159" font-size="15" fill="#485f74" font-weight="400" text-anchor="middle">20%</text>
+<line x1="502.4" x2="502.4" y1="173" y2="588" stroke="#dbe4ec" stroke-width="1"/>
+<text x="502.4" y="159" font-size="15" fill="#485f74" font-weight="400" text-anchor="middle">40%</text>
+<line x1="591.5999999999999" x2="591.5999999999999" y1="173" y2="588" stroke="#dbe4ec" stroke-width="1"/>
+<text x="591.5999999999999" y="159" font-size="15" fill="#485f74" font-weight="400" text-anchor="middle">60%</text>
+<line x1="680.8" x2="680.8" y1="173" y2="588" stroke="#dbe4ec" stroke-width="1"/>
+<text x="680.8" y="159" font-size="15" fill="#485f74" font-weight="400" text-anchor="middle">80%</text>
+<line x1="770.0" x2="770.0" y1="173" y2="588" stroke="#dbe4ec" stroke-width="1"/>
+<text x="770.0" y="159" font-size="15" fill="#485f74" font-weight="400" text-anchor="middle">100%</text>
+<text x="46" y="159" font-size="16" fill="#485f74" font-weight="400" text-anchor="start">检验内容</text>
+<text x="170" y="159" font-size="16" fill="#485f74" font-weight="400" text-anchor="start">阶段</text>
+<text x="883" y="159" font-size="16" fill="#485f74" font-weight="400" text-anchor="end">F1</text>
+<text x="1101" y="159" font-size="16" fill="#485f74" font-weight="400" text-anchor="end">命中 / 多报 / 漏报</text>
+<text x="46" y="242" font-size="21" fill="#152e46" font-weight="650" text-anchor="start">动作</text>
+<text x="170" y="209" font-size="17" fill="#485f74" font-weight="400" text-anchor="start">主模型初读</text>
+<line x1="508.77155600000003" x2="621.333482" y1="204" y2="204" stroke="#485f74" stroke-width="3"/>
+<line x1="508.77155600000003" x2="508.77155600000003" y1="199" y2="209" stroke="#485f74" stroke-width="1.5"/>
+<line x1="621.333482" x2="621.333482" y1="199" y2="209" stroke="#485f74" stroke-width="1.5"/>
+<circle cx="568.86292" cy="204" r="6" fill="#485f74"/>
+<text x="883" y="210" font-size="18" fill="#485f74" font-weight="400" text-anchor="end">54.90%</text>
+<text x="1101" y="210" font-size="17" fill="#152e46" font-weight="400" text-anchor="end">70 / 48 / 67</text>
+<text x="170" y="247" font-size="17" fill="#26639a" font-weight="400" text-anchor="start">独立盲提</text>
+<line x1="507.148116" x2="612.957602" y1="242" y2="242" stroke="#26639a" stroke-width="3"/>
+<line x1="507.148116" x2="507.148116" y1="237" y2="247" stroke="#26639a" stroke-width="1.5"/>
+<line x1="612.957602" x2="612.957602" y1="237" y2="247" stroke="#26639a" stroke-width="1.5"/>
+<circle cx="564.0162379999999" cy="242" r="6" fill="#26639a"/>
+<text x="883" y="248" font-size="18" fill="#26639a" font-weight="400" text-anchor="end">53.82%</text>
+<text x="1101" y="248" font-size="17" fill="#152e46" font-weight="400" text-anchor="end">67 / 45 / 70</text>
+<text x="170" y="285" font-size="17" fill="#087767" font-weight="600" text-anchor="start">冻结程序</text>
+<line x1="541.8933" x2="646.445958" y1="280" y2="280" stroke="#087767" stroke-width="3"/>
+<line x1="541.8933" x2="541.8933" y1="275" y2="285" stroke="#087767" stroke-width="1.5"/>
+<line x1="646.445958" x2="646.445958" y1="275" y2="285" stroke="#087767" stroke-width="1.5"/>
+<circle cx="597.641516" cy="280" r="6" fill="#087767"/>
+<text x="883" y="286" font-size="18" fill="#087767" font-weight="650" text-anchor="end">61.35%</text>
+<text x="1101" y="286" font-size="17" fill="#152e46" font-weight="400" text-anchor="end">77 / 37 / 60</text>
+<line x1="46" x2="1104" y1="315" y2="315" stroke="#dbe4ec" stroke-width="1"/>
+<text x="46" y="387" font-size="21" fill="#152e46" font-weight="650" text-anchor="start">角色关系</text>
+<text x="170" y="354" font-size="17" fill="#485f74" font-weight="400" text-anchor="start">主模型初读</text>
+<line x1="460.646818" x2="543.907436" y1="349" y2="349" stroke="#485f74" stroke-width="3"/>
+<line x1="460.646818" x2="460.646818" y1="344" y2="354" stroke="#485f74" stroke-width="1.5"/>
+<line x1="543.907436" x2="543.907436" y1="344" y2="354" stroke="#485f74" stroke-width="1.5"/>
+<circle cx="504.47746800000004" cy="349" r="6" fill="#485f74"/>
+<text x="883" y="355" font-size="18" fill="#485f74" font-weight="400" text-anchor="end">40.47%</text>
+<text x="1101" y="355" font-size="17" fill="#152e46" font-weight="400" text-anchor="end">139 / 185 / 224</text>
+<text x="170" y="392" font-size="17" fill="#26639a" font-weight="400" text-anchor="start">独立盲提</text>
+<line x1="432.873506" x2="523.107334" y1="387" y2="387" stroke="#26639a" stroke-width="3"/>
+<line x1="432.873506" x2="432.873506" y1="382" y2="392" stroke="#26639a" stroke-width="1.5"/>
+<line x1="523.107334" x2="523.107334" y1="382" y2="392" stroke="#26639a" stroke-width="1.5"/>
+<circle cx="481.09859400000005" cy="387" r="6" fill="#26639a"/>
+<text x="883" y="393" font-size="18" fill="#26639a" font-weight="400" text-anchor="end">35.22%</text>
+<text x="1101" y="393" font-size="17" fill="#152e46" font-weight="400" text-anchor="end">118 / 189 / 245</text>
+<text x="170" y="430" font-size="17" fill="#087767" font-weight="600" text-anchor="start">冻结程序</text>
+<line x1="482.91961200000003" x2="574.875" y1="425" y2="425" stroke="#087767" stroke-width="3"/>
+<line x1="482.91961200000003" x2="482.91961200000003" y1="420" y2="430" stroke="#087767" stroke-width="1.5"/>
+<line x1="574.875" x2="574.875" y1="420" y2="430" stroke="#087767" stroke-width="1.5"/>
+<circle cx="532.519272" cy="425" r="6" fill="#087767"/>
+<text x="883" y="431" font-size="18" fill="#087767" font-weight="650" text-anchor="end">46.75%</text>
+<text x="1101" y="431" font-size="17" fill="#152e46" font-weight="400" text-anchor="end">144 / 109 / 219</text>
+<line x1="46" x2="1104" y1="460" y2="460" stroke="#dbe4ec" stroke-width="1"/>
+<text x="46" y="532" font-size="21" fill="#152e46" font-weight="650" text-anchor="start">完整匹配</text>
+<text x="170" y="499" font-size="17" fill="#485f74" font-weight="400" text-anchor="start">主模型初读</text>
+<line x1="331.999902" x2="377.140454" y1="494" y2="494" stroke="#485f74" stroke-width="3"/>
+<line x1="331.999902" x2="331.999902" y1="489" y2="499" stroke="#485f74" stroke-width="1.5"/>
+<line x1="377.140454" x2="377.140454" y1="489" y2="499" stroke="#485f74" stroke-width="1.5"/>
+<circle cx="351.98427" cy="494" r="6" fill="#485f74"/>
+<text x="883" y="500" font-size="18" fill="#485f74" font-weight="400" text-anchor="end">6.27%</text>
+<text x="1101" y="500" font-size="17" fill="#152e46" font-weight="400" text-anchor="end">8 / 110 / 129</text>
+<text x="170" y="537" font-size="17" fill="#26639a" font-weight="400" text-anchor="start">独立盲提</text>
+<line x1="340.277216" x2="379.365548" y1="532" y2="532" stroke="#26639a" stroke-width="3"/>
+<line x1="340.277216" x2="340.277216" y1="527" y2="537" stroke="#26639a" stroke-width="1.5"/>
+<line x1="379.365548" x2="379.365548" y1="527" y2="537" stroke="#26639a" stroke-width="1.5"/>
+<circle cx="359.823166" cy="532" r="6" fill="#26639a"/>
+<text x="883" y="538" font-size="18" fill="#26639a" font-weight="400" text-anchor="end">8.03%</text>
+<text x="1101" y="538" font-size="17" fill="#152e46" font-weight="400" text-anchor="end">10 / 102 / 127</text>
+<text x="170" y="575" font-size="17" fill="#087767" font-weight="600" text-anchor="start">冻结程序</text>
+<line x1="360.825774" x2="457.355338" y1="570" y2="570" stroke="#087767" stroke-width="3"/>
+<line x1="360.825774" x2="360.825774" y1="565" y2="575" stroke="#087767" stroke-width="1.5"/>
+<line x1="457.355338" x2="457.355338" y1="565" y2="575" stroke="#087767" stroke-width="1.5"/>
+<circle cx="409.29080999999996" cy="570" r="6" fill="#087767"/>
+<text x="883" y="576" font-size="18" fill="#087767" font-weight="650" text-anchor="end">19.12%</text>
+<text x="1101" y="576" font-size="17" fill="#152e46" font-weight="400" text-anchor="end">24 / 90 / 113</text>
+<line x1="46" x2="1104" y1="628" y2="628" stroke="#dbe4ec" stroke-width="1"/>
+<text x="46" y="664" font-size="17" fill="#485f74" font-weight="400" text-anchor="start">完整匹配要求动作和六类角色全部一致。另加情态后，命中从 24 个降到 17 个。区间只反映本组样本波动。</text>
+</g>
+</svg>

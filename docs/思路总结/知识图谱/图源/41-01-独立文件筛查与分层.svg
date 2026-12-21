@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="694" viewBox="0 0 1150 694">
+<title>从库外原件选取 30 个独立文件族</title><desc>先排除历史文件和相近版本，再按条文线索分配样本。每个文件族只取一条完整原文。</desc>
+<defs><marker id="arr" orient="auto" markerWidth="12" markerHeight="12" refX="8" refY="6" markerUnits="userSpaceOnUse"><path d="M2,1 L8,6 L2,11" stroke="#698398" stroke-width="2" stroke-linejoin="round" fill="none"/></marker></defs>
+<rect width="1150" height="694" fill="#fff"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-variant-numeric="tabular-nums">
+<text x="45" y="59" font-size="31" fill="#152e46" font-weight="700" text-anchor="start">从库外原件选取 30 个独立文件族</text>
+<text x="1104" y="54" font-size="18" fill="#485f74" font-weight="500" text-anchor="end">图 41-1</text>
+<text x="46" y="96" font-size="18" fill="#485f74" font-weight="400" text-anchor="start">先排除历史文件和相近版本，再按条文线索分配样本。每个文件族只取一条完整原文。</text>
+<line x1="46" x2="1104" y1="119" y2="119" stroke="#dbe4ec" stroke-width="1"/>
+<rect x="46" y="148" width="246" height="142" rx="9" fill="#f2f6fa"/>
+<text x="60" y="181" font-size="18" fill="#26639a" font-weight="600" text-anchor="start">取得原件</text>
+<text x="60" y="228" font-size="32" fill="#152e46" font-weight="700" text-anchor="start">63 份</text>
+<text x="60" y="265" font-size="14" fill="#485f74" font-weight="400" text-anchor="start">另有 16 个入口未取到合格原件</text>
+<line x1="295" x2="311" y1="217" y2="217" stroke="#698398" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="316" y="148" width="246" height="142" rx="9" fill="#f2f6fa"/>
+<text x="330" y="181" font-size="18" fill="#26639a" font-weight="600" text-anchor="start">连续条文</text>
+<text x="330" y="228" font-size="32" fill="#152e46" font-weight="700" text-anchor="start">48 份</text>
+<text x="330" y="265" font-size="14" fill="#485f74" font-weight="400" text-anchor="start">取得 1,629 段带下一条锚点的文本</text>
+<line x1="565" x2="581" y1="217" y2="217" stroke="#698398" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="586" y="148" width="246" height="142" rx="9" fill="#f2f6fa"/>
+<text x="600" y="181" font-size="18" fill="#26639a" font-weight="600" text-anchor="start">去重分组</text>
+<text x="600" y="228" font-size="32" fill="#152e46" font-weight="700" text-anchor="start">41 族</text>
+<text x="600" y="265" font-size="14" fill="#485f74" font-weight="400" text-anchor="start">47 份通过旧库标题及文件检查</text>
+<line x1="835" x2="851" y1="217" y2="217" stroke="#698398" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="856" y="148" width="246" height="142" rx="9" fill="#e8f5f1"/>
+<text x="870" y="181" font-size="18" fill="#087767" font-weight="600" text-anchor="start">首次验证</text>
+<text x="870" y="228" font-size="32" fill="#152e46" font-weight="700" text-anchor="start">30 族</text>
+<text x="870" y="265" font-size="14" fill="#485f74" font-weight="400" text-anchor="start">共 4,056 字正文，另验同文件上下文</text>
+<text x="46" y="341" font-size="22" fill="#152e46" font-weight="600" text-anchor="start">六类预设线索</text>
+<rect x="758" y="325" width="17" height="16" rx="3" fill="#26639a"/>
+<text x="785" y="340" font-size="17" fill="#485f74" font-weight="400" text-anchor="start">地区管理局</text>
+<rect x="924" y="325" width="17" height="16" rx="3" fill="#087767"/>
+<text x="951" y="340" font-size="17" fill="#485f74" font-weight="400" text-anchor="start">其他政府部门</text>
+<text x="48" y="404" font-size="19" fill="#152e46" font-weight="500" text-anchor="start">许可与义务</text>
+<rect x="233" y="380" width="132" height="32" rx="4" fill="#26639a"/>
+<text x="299" y="402" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">3</text>
+<rect x="379" y="380" width="88" height="32" rx="4" fill="#087767"/>
+<text x="423" y="402" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">2</text>
+<text x="533" y="404" font-size="17" fill="#485f74" font-weight="400" text-anchor="end">5 条</text>
+<text x="596" y="404" font-size="19" fill="#152e46" font-weight="500" text-anchor="start">委派和执行主体</text>
+<rect x="781" y="380" width="132" height="32" rx="4" fill="#26639a"/>
+<text x="847" y="402" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">3</text>
+<rect x="927" y="380" width="88" height="32" rx="4" fill="#087767"/>
+<text x="971" y="402" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">2</text>
+<text x="1081" y="404" font-size="17" fill="#485f74" font-weight="400" text-anchor="end">5 条</text>
+<text x="48" y="478" font-size="19" fill="#152e46" font-weight="500" text-anchor="start">例外范围</text>
+<rect x="233" y="454" width="132" height="32" rx="4" fill="#26639a"/>
+<text x="299" y="476" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">3</text>
+<rect x="379" y="454" width="88" height="32" rx="4" fill="#087767"/>
+<text x="423" y="476" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">2</text>
+<text x="533" y="478" font-size="17" fill="#485f74" font-weight="400" text-anchor="end">5 条</text>
+<text x="596" y="478" font-size="19" fill="#152e46" font-weight="500" text-anchor="start">同名动作</text>
+<rect x="781" y="454" width="132" height="32" rx="4" fill="#26639a"/>
+<text x="847" y="476" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">3</text>
+<rect x="927" y="454" width="88" height="32" rx="4" fill="#087767"/>
+<text x="971" y="476" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">2</text>
+<text x="1081" y="478" font-size="17" fill="#485f74" font-weight="400" text-anchor="end">5 条</text>
+<text x="48" y="552" font-size="19" fill="#152e46" font-weight="500" text-anchor="start">多层条件</text>
+<rect x="233" y="528" width="132" height="32" rx="4" fill="#26639a"/>
+<text x="299" y="550" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">3</text>
+<rect x="379" y="528" width="88" height="32" rx="4" fill="#087767"/>
+<text x="423" y="550" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">2</text>
+<text x="533" y="552" font-size="17" fill="#485f74" font-weight="400" text-anchor="end">5 条</text>
+<text x="596" y="552" font-size="19" fill="#152e46" font-weight="500" text-anchor="start">说明或无动作</text>
+<rect x="781" y="528" width="132" height="32" rx="4" fill="#26639a"/>
+<text x="847" y="550" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">3</text>
+<rect x="927" y="528" width="88" height="32" rx="4" fill="#087767"/>
+<text x="971" y="550" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">2</text>
+<text x="1081" y="552" font-size="17" fill="#485f74" font-weight="400" text-anchor="end">5 条</text>
+<line x1="46" x2="1104" y1="628" y2="628" stroke="#dbe4ec" stroke-width="1"/>
+<text x="46" y="664" font-size="17" fill="#485f74" font-weight="400" text-anchor="start">分层依据是抽样前可观察的文字线索。各层数量相同，不能据此推断整个民航语料库的分布。</text>
+</g>
+</svg>
