@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="694" viewBox="0 0 1150 694">
+<title>一项择一要求，两个可以回查的动作</title><desc>自拟例句　「设施损坏的，应当修复或者更换。」　位置从 0 开始，右端不计。</desc>
+<defs><marker id="arr" orient="auto" markerWidth="12" markerHeight="12" refX="8" refY="6" markerUnits="userSpaceOnUse"><path d="M2,1 L8,6 L2,11" stroke="#698398" stroke-width="2" stroke-linejoin="round" fill="none"/></marker></defs>
+<rect width="1150" height="694" fill="#fff"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-variant-numeric="tabular-nums">
+<text x="45" y="59" font-size="31" fill="#152e46" font-weight="700" text-anchor="start">一项择一要求，两个可以回查的动作</text>
+<text x="1104" y="54" font-size="18" fill="#485f74" font-weight="500" text-anchor="end">图 45-1</text>
+<text x="46" y="96" font-size="18" fill="#485f74" font-weight="400" text-anchor="start">自拟例句　「设施损坏的，应当修复或者更换。」　位置从 0 开始，右端不计。</text>
+<line x1="46" x2="1104" y1="119" y2="119" stroke="#dbe4ec" stroke-width="1"/>
+<text x="46" y="164" font-size="21" fill="#26639a" font-weight="700" text-anchor="start">01　结构定位</text>
+<text x="234" y="164" font-size="18" fill="#485f74" font-weight="400" text-anchor="start">条　›　段 1　›　分句 1</text>
+<text x="1104" y="164" font-size="18" fill="#485f74" font-weight="400" text-anchor="end">两片相接，逐字还原目标原文</text>
+<rect x="46" y="188" width="392" height="108" rx="9" fill="#edf5fc"/>
+<text x="68" y="224" font-size="18" fill="#26639a" font-weight="600" text-anchor="start">片 1    [0, 6)</text>
+<text x="417" y="224" font-size="18" fill="#485f74" font-weight="500" text-anchor="end">条件</text>
+<text x="68" y="270" font-size="25" fill="#152e46" font-weight="700" text-anchor="start">设施损坏的，</text>
+<rect x="462" y="188" width="642" height="108" rx="9" fill="#edf5fc"/>
+<text x="484" y="224" font-size="18" fill="#26639a" font-weight="600" text-anchor="start">片 2    [6, 15)</text>
+<text x="1083" y="224" font-size="18" fill="#485f74" font-weight="500" text-anchor="end">行为与情态</text>
+<text x="484" y="270" font-size="25" fill="#152e46" font-weight="700" text-anchor="start">应当修复或者更换。</text>
+<line x1="242" x2="242" y1="296" y2="343" stroke="#698398" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="627" x2="627" y1="296" y2="343" stroke="#698398" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="956" x2="956" y1="296" y2="343" stroke="#698398" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="46" y="351" width="392" height="111" rx="8" fill="#e6f6f1"/>
+<text x="68" y="388" font-size="19" fill="#087767" font-weight="600" text-anchor="start">片 1　修饰两个候选动作</text>
+<text x="68" y="432" font-size="21" fill="#152e46" font-weight="600" text-anchor="start">不把“损坏”列为一项义务</text>
+<rect x="462" y="351" width="292" height="111" rx="8" fill="#e6f6f1"/>
+<text x="484" y="388" font-size="18" fill="#087767" font-weight="600" text-anchor="start">A1　→　片 2</text>
+<text x="484" y="433" font-size="27" fill="#152e46" font-weight="700" text-anchor="start">修复</text>
+<text x="732" y="432" font-size="19" fill="#485f74" font-weight="400" text-anchor="end">[8, 10)</text>
+<rect x="812" y="351" width="292" height="111" rx="8" fill="#e6f6f1"/>
+<text x="834" y="388" font-size="18" fill="#087767" font-weight="600" text-anchor="start">A2　→　片 2</text>
+<text x="834" y="433" font-size="27" fill="#152e46" font-weight="700" text-anchor="start">更换</text>
+<text x="1082" y="432" font-size="19" fill="#485f74" font-weight="400" text-anchor="end">[12, 14)</text>
+<text x="783" y="416" font-size="23" fill="#087767" font-weight="700" text-anchor="middle">或</text>
+<text x="46" y="518" font-size="20" fill="#26639a" font-weight="700" text-anchor="start">02　从原文查去向</text>
+<text x="296" y="518" font-size="19" fill="#152e46" font-weight="400" text-anchor="start">每个片段都留下用途或疑点，检查是否遗漏分支、误把触发事实当作动作。</text>
+<line x1="46" x2="1104" y1="547" y2="547" stroke="#dbe4ec" stroke-width="1"/>
+<text x="46" y="591" font-size="20" fill="#087767" font-weight="700" text-anchor="start">03　从动作查原文</text>
+<text x="296" y="591" font-size="19" fill="#152e46" font-weight="400" text-anchor="start">核对每个核心、完整短语及选择关系。“或”不能被改成两项都要做。</text>
+<line x1="46" x2="1104" y1="628" y2="628" stroke="#dbe4ec" stroke-width="1"/>
+<text x="46" y="664" font-size="17" fill="#485f74" font-weight="400" text-anchor="start">图中展示期望的结构。两个候选仍需核实主体、条件范围与原件版本，不能直接作为业务事实。</text>
+</g>
+</svg>

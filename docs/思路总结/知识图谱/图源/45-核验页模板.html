@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>民航法规 · 条文与动作核验</title>
+<style>
+:root{color-scheme:light;--ink:#172f43;--nav:#112f47;--soft:#586f80;--bg:#f2f5f7;--paper:white;--line:#d9e3e9;--cloud:#f4f8fa;--teal:#06695f;--tint:#e2f4ee;--amber:#8e470b;--sun:#fff0da;--blue:#205e9b;--sky:#eaf3fc;--rust:#a03927;--coral:#fdece8;--mono:Consolas,"Liberation Mono",monospace;font:15px/1.65 "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif}
+*{box-sizing:border-box}body,h1,h2,h3,p{margin:0}body{background:var(--bg);color:var(--ink);overflow-wrap:anywhere}button,select{font:inherit;color:inherit;cursor:pointer;min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:7px;min-height:36px}button{padding:5px 11px}button:hover,select:hover{border-color:var(--teal);color:var(--teal)}button:focus-visible,a:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid #3286e7;outline-offset:2px}button:disabled{opacity:.45;cursor:default}a{color:var(--blue);text-underline-offset:3px}a:hover{text-decoration-thickness:2px}header{background:var(--nav);color:white}.wrap{max-width:1390px;margin:auto;padding:0 3.2%}.row,.spread,.links,.choices,.tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.spread{justify-content:space-between}.brand{min-height:62px;letter-spacing:.05em}.brand b{font-size:17px}.brand .mini{color:#d3e2eb}.brand svg{width:28px;height:28px}.flag{font-size:13px;border:1px solid #74bcac;color:#a7efdb;padding:2px 9px;border-radius:5px}
+.tools{padding:20px 0 16px;gap:14px}.toggle{display:flex;padding:3px;border-radius:9px;background:var(--line);gap:2px}.toggle button{border:0;background:transparent;padding:4px 13px;font-size:14px;line-height:1.4;min-height:34px}.toggle button[aria-pressed=true]{background:var(--paper);color:var(--teal);font-weight:700;box-shadow:0 1px 3px #18394d16}.select{display:flex;align-items:center;gap:6px;min-width:100px;flex:1}.select select{flex:1;height:40px;width:0;padding:0 26px 0 11px}.select button{width:40px;min-height:40px;font-size:20px;line-height:1}
+.grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px;align-items:start}.panel{background:var(--paper);border:1px solid var(--line);border-radius:12px;min-width:0;padding:23px 25px;box-shadow:0 2px 4px #12314605}.mini,.help,.reason,.tagline{font-size:13px;color:var(--soft)}.help,.tagline{margin:7px 0 1px}.caption{font-size:13px;font-weight:bold;color:var(--teal);letter-spacing:.05em}code{font-family:var(--mono);font-variant-numeric:tabular-nums}.links{font-size:13px}h1{font-size:23px;line-height:1.45;margin:9px 0 5px;letter-spacing:.015em}h1 span{color:var(--soft);font-weight:500;font-size:19px;display:inline-block}.line{height:1px;background:var(--line);margin:19px 0}.stat{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-top:15px}.stat b{font-size:19px;line-height:1.25;font-variant-numeric:tabular-nums}.good{color:var(--teal)}.bad{color:var(--rust)}.warn{color:var(--amber)}
+.copy{margin-top:12px;line-height:2.15;font-size:16px}.fragment{display:inline;min-height:0;text-align:left;padding:3px 3px;margin:0 2px 3px 0;max-width:100%;font-weight:400;vertical-align:baseline;line-height:1.85;border:0;border-bottom:2px solid transparent;border-radius:3px;white-space:normal;box-decoration-break:clone}.fragment:hover{background:var(--bg)}.fragment small{font:600 12px var(--mono);color:var(--soft);margin:0 4px 0 0;vertical-align:super}.fragment[aria-pressed=true]{background:var(--sky);border-bottom-color:var(--blue);color:var(--blue);font-weight:600}.fragment[aria-pressed=true] small{color:var(--blue)}.fragment.link{background:var(--tint);color:var(--teal)}.fragment i{font-style:normal;border-bottom:2px solid var(--teal);color:var(--teal);font-weight:600}.fragment:not([aria-pressed=true]).pending small,.fragment:not([aria-pressed=true]).conflict small{color:var(--amber)}.legend{display:flex;flex-wrap:wrap;gap:16px;color:var(--soft);font-size:12px;margin-top:11px}.legend .under{border-bottom:2px solid var(--teal);color:var(--teal)}.legend .sel{background:var(--sky);color:var(--blue);padding:0 4px}
+.choices{margin:11px 0 5px;gap:7px}.chip{font-size:14px;line-height:1.55;min-height:32px;text-align:left;padding:5px 8px;border-radius:6px}.chip span{padding:0 6px 0 0;font:600 12px var(--mono);color:inherit}.chip.hit{border-color:#abd7cc;color:var(--teal)}.chip.miss{background:var(--coral);border-color:var(--coral);color:var(--rust)}.chip.held{background:var(--cloud);color:var(--ink)}.chip[aria-pressed=true]{background:var(--nav);color:white;border-color:var(--nav)}.sect{font-size:16px;line-height:1.5}.memo,.note{background:var(--cloud);padding:12px 14px;border-radius:7px;font-size:14px;margin:13px 0 1px}.memo{background:var(--sun);color:var(--amber)}.note b,.memo b{font-size:13px;display:block;margin-bottom:3px}
+.status{font-size:12px;line-height:1.6;background:var(--tint);color:var(--teal);font-weight:600;padding:2px 8px;border-radius:5px}.status.pending,.status.conflict{background:var(--sun);color:var(--amber)}.status.soft{background:var(--sky);color:var(--blue)}.path{font-size:13px;color:var(--soft);line-height:1.6;margin:7px 0}.path span{color:var(--blue);font-weight:600}.focus{background:var(--sky);color:var(--ink);border-left:3px solid var(--blue);font-size:17px;font-weight:600;line-height:1.75;padding:10px 13px;border-radius:0 6px 6px 0}mark{background:#ffe194;color:#503500;padding:0 1px}.reading{display:grid;grid-template-columns:80px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}.reading:last-child{border:0}.reading b{font-weight:600}.box{border-top:1px solid var(--line);margin-top:16px;padding-top:16px}div.action{font-size:14px;border-radius:8px;border:1px solid var(--line);margin-top:12px;overflow:hidden}.action .top{padding:9px 13px;background:var(--cloud)}.action .body{padding:12px 13px}.action b{font-size:16px}.action .status{margin:1px 0}.inline{appearance:none;color:var(--blue);text-decoration:underline;text-underline-offset:3px;padding:0;margin-right:7px;font:inherit;min-height:auto;background:none;border:0}.role{display:grid;grid-template-columns:62px 1fr;font-size:14px;padding:4px 0;gap:6px}.role>span{color:var(--soft)}summary{cursor:pointer;font-size:14px;font-weight:600;padding:7px 0}details{margin-top:9px}details[open] summary{color:var(--blue)}.smallrow{border-bottom:1px solid var(--line);display:grid;grid-template-columns:80px minmax(74px,1fr) 1.3fr;gap:8px;padding:7px 0;font-size:13px}.smallrow:last-child{border:0}.key{font:600 12px var(--mono);letter-spacing:.04em;color:var(--blue)}.navsteps button{font-size:13px;padding:3px 7px;min-height:30px}footer{padding:17px 0 26px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:1000px){.wrap{padding:0 2%}.grid{gap:12px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.panel{padding:17px}.tools{gap:8px}.toggle button{padding:4px 8px}.copy{font-size:15px}h1{font-size:21px}}
+@media(max-width:800px){.select{flex-basis:100%;order:3}.tools .toggle:last-child{margin-left:auto}.grid{grid-template-columns:1fr}.wrap{padding:0 3.5%}.brand .mini{display:none}.brand{min-height:54px}.tools{padding:14px 0}.copy{line-height:1.8}.fragment{margin:0 1px 2px 0}.line{margin:15px 0}.select select{font-size:16px}.panel{padding:16px}h1{font-size:20px}.smallrow{grid-template-columns:67px 1fr 1fr}.stat{font-size:13px;gap:12px}.stat b{font-size:17px}.brand b{font-size:15px}.links{gap:9px}}
+@media(max-width:480px){.tools .toggle:last-child{margin-left:0}.tools{justify-content:space-between}.toggle button{font-size:13px;padding:4px 7px}.brand svg{display:none}.flag{font-size:12px}.grid{gap:11px}.reading{grid-template-columns:60px 1fr}.toggle{flex:1}.toggle button{flex:1}.tools .toggle{flex-basis:155px}.select button{width:36px}.stat{gap:8px}.stat span:last-child{flex-basis:100%}.brand{gap:4px}.path{font-size:12px}.panel{padding:13px}.caption,.links{font-size:12px}}
+@media(pointer:coarse){.chip,.fragment,.tools button,.navsteps button{min-height:42px}.inline{line-height:2}}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#101d2b;--paper:#172738;--line:#354b5e;--ink:#e4eef6;--soft:#acc1d2;--nav:#123951;--cloud:#203548;--sky:#193e5d;--blue:#91ccff;--tint:#173f3b;--teal:#70dbc3;--amber:#ffce80;--sun:#49311c;--rust:#ffab9b;--coral:#4c2d30}.chip[aria-pressed=true]{border-color:var(--blue);color:var(--ink);background:var(--sky)}.chip.hit{border-color:var(--teal)}}
+@media print{.tools,.navsteps,header .flag{display:none}.grid{display:block}.panel{break-inside:avoid;box-shadow:none;margin:10px auto}.wrap{max-width:none}body{background:white}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="brand spread">
+<div class="row"><svg viewBox="0 0 30 30" fill="none" aria-hidden="true"><path d="M5 4v22M5 9h8v6h10M5 21h8" stroke="#94e4d5" stroke-width="2.3"/><path d="M11 5h15M17 21h9" stroke="#fff" stroke-width="2.3"/></svg><b>民航法规 · 条文与动作核验</b><span class="mini">毕业设计研究记录</span></div>
+<span class="flag">候选草稿　未入图</span></div></div></header>
+<main class="wrap">
+<nav class="tools" aria-label="选择语料和阅读版本">
+<div class="toggle" aria-label="样本组"><button data-group="G">回归 30 条</button><button data-group="H">新文件 12 条</button></div>
+<div class="select"><button data-dir="-1" aria-label="上一条">‹</button><label class="sr" for="choose">条文</label><select id="choose"></select><button data-dir="1" aria-label="下一条">›</button></div>
+<div class="toggle" aria-label="查看版本"><button data-run="first">冻结结果</button><button data-run="dev">修正回放</button></div>
+</nav>
+<div class="grid"><article class="source panel" id="article"></article><section class="panel" id="detail" aria-label="片段检查"></section></div>
+<p id="announce" class="sr" aria-live="polite"></p>
+<footer class="mini">原文位置从 0 开始，右端不含。预标注由助手依据原文完成，未经独立专业人员裁决。仅用于抽取研究，未核对文件当前效力。</footer>
+</main>
+<script id="payload" type="application/json">__PAYLOAD__</script>
+<script>
+"use strict"
+const by=id=>document.getElementById(id)
+const db=JSON.parse(by("payload").textContent)
+const all=Object.keys(db).sort()
+const esc=s=>String(s??"").replace(/[&<>'"]/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;","'":"&#39;",'"':"&quot;"})[ch])
+const state={action:"有动作",linked:"已关联",explained:"已说明",pending:"待核",conflict:"有分歧"}
+const origin={whole:"主读",blind:"独立阅读",local:"局部复读",rule:"结构规则",control:"子动作",part:"拆分"}
+const disposition={held:"保留争点",selected:"选为候选",aligned:"同位支持",excluded:"排除",invalid:"无效提议",decomposed:"已拆分"}
+const why={
+  unrequested_fragment:"复读包含了范围外的片段",operator_without_peers:"只有一个成员，无法确认组内关系",different_proposed_boundary:"提议的核心边界不一致",possible_composite:"可能包含多个动作",
+  primary:"取自主读",same_anchor:"位置和类别一致",listed_trigger:"属于触发事实",listed_materials:"属于材料",listed_method:"属于方式",
+  list_introduction:"清单总领",modal_without_action:"只有情态词",overlapping_variant:"存在重叠边界",not_in_source:"片内没有原词",bad_kind:"动作类别无效",
+  explicit_control:"原文明确支配子动作",function_opposes_action:"用途与动作不符",duplicate_predicate:"同位重复",no_independent_support:"缺少独立支持",
+  invalid_ordinal:"出现次序不合法",unrequested_action:"越出请求范围",ambiguous_occurrence:"出现不止一次",enactment_only:"制定说明",modal_and_predicate:"情态与动作分开定位",
+  rejected_predicate:"核心未通过校核",action_not_in_source:"动作原词无法定位",missing_reading:"缺少有效判断",unaccounted_fragment:"未有效交代本片",
+  semantic_disagreement:"不同读法对本片是否规定动作有分歧",no_action_label:"未标为动作片",unresolved_candidate:"存在另一种动作解读",
+  consequence_conflict:"后果类别冲突",uncovered_action_label:"标为动作但没有有效候选",duplicate_fragment:"重复提交片段",
+  multiple_possible_targets:"存在多个可能关联目标",unanchored_proposal:"含未通过定位或格式检查的提议",unresolved_target:"目标未能关联到动作",
+  undecided:"用途未定",no_role_target:"未找到受修饰的动作",unexplained_cue:"情态依据尚未说明",bad_reason:"用途引文无效",
+  incomplete_work_list:"工作清单仍有空项",different_actions:"动作或核心位置有差异",different_functions:"用途不一致",limiter_conflict:"限制类型不同",
+  function_conflict:"用途与动作数量矛盾",possible_delegation:"可能还有受托动作",possible_choice:"可能遗漏择一分支",missing_parent:"未标父动作",
+  parent_disputed:"子动作关系待核",kind_function_mismatch:"后果与用途不符",different_modality_or_logic:"情态或连接关系不同",combined_alternatives:"备选路径合在一起",
+  action_bad_kind_or_mode:"动作类别或情态无效",action_ambiguous_occurrence:"原词多处出现",bad_targets:"目标片号无效",check_list_tail:"核实清单结束位置",
+  missing_item_action:"未找到列项中的动作",unclassified:"片段未分类",unexplained_work_item:"整项没有候选",check_choice_scope:"核对选择范围",
+  check_list_scope:"核实清单和动作的关系",check_roles_after_change:"角色需要重新核对",check_separate_modal:"核对分离的情态",check_subordinate_scope:"核对子动作范围",
+  disputed_boundary_or_kind:"动作边界或类别有分歧",disputed_modality:"情态分歧",disputed_operator:"连接关系分歧",disputed_parent:"父动作分歧",
+  disputed_roles:"角色原词不同",unknown_mode:"情态未知",dangling_group:"并列组不完整",exemption_not_prohibition:"免除义务，不能解释为禁止",
+  fragment_review:"片段仍需核实",indirect_target_review:"相对方可能是间接对象",joint_scope_required:"必须结合分组阅读",
+  no_cross_provider_match:"两路没有同位同类匹配",nonoperative_label:"用途未包含行为",operator_contradiction:"连接词与模型判断冲突",operator_not_located:"连接词未定位",
+  restored_negation:"已恢复否定",rule_child:"按原文定位从属动作",unresolved_parent:"未定位父动作",parent_unspecified:"从属关系未给父动作",
+  unique_phrase_anchor:"完整短语唯一定位重词",local_method_boundary:"收窄方式范围",measure_example:"措施的举例",proposal_content:"属于建议内容",
+  preserve_proposed_predicate:"保留完整谓词",post_test_recheck:"首测后修正，需核实",check_compound_boundary:"复合词边界待核",identified_primary_gap:"补足主读空位",
+  repeated_challenger:"独立阅读与局部复读同位",single_provider_addition:"单一模型补充",no_explanation:"未给出排除原因",mixed_list:"混合清单需单独判断",
+  ambiguous_list_target:"清单无法唯一归属",invalid_literal:"引文格式有误",detached_body:"短语没有包含核心",invalid_modality:"无效情态",bad_group:"组号无效",
+  "Invalid JSON":"JSON 无效，整份回复未采用",incomplete_reply:"回复未完整结束"
+}
+function explain(k){
+ if(why[k])return why[k]
+ const m=/^(s|c|d|t|to|e|cue|parent|body)_(.+)/.exec(k)
+ if(m)return ({s:"主体",c:"条件",d:"材料",t:"时限",to:"相对方",e:"例外",cue:"情态",parent:"父动作",body:"短语"})[m[1]]+" · "+(why[m[2]]||m[2])
+ return k
+}
+function words(xs){return [...new Set(xs.map(explain))].map(esc).join("，")}
+const interval=h=>"["+h[0]+", "+h[1]+")"
+const same=(x,y)=>x.k===y.k&&x.h[0]===y.h[0]&&x.h[1]===y.h[1]
+const roleKey=x=>JSON.stringify(Object.entries(x.roles).map(([k,v])=>[k,v.map(h=>h.slice(0,2)).sort()]).sort())
+const active=(x,y)=>'aria-pressed="'+(x===y)+'"'
+let sid,part,version,selected,rows,stamp,chosen
+function setHash(id,i,dev,action){
+ const h="#"+id+"-"+i+(dev?"-dev":"")+(action?"-a"+action:"")
+ if(location.hash===h)load()
+ else location.hash=h
+}
+function load(){
+ const p=/^#([GH]\d\d)(?:-(\d+))?(-dev)?(?:-a(\d+))?$/.exec(location.hash)
+ sid=p&&db[p[1]]?p[1]:"G05"
+ version=p&&p[3]?"dev":"first"
+ rows=version==="dev"?{...db[sid],...db[sid].revised}:db[sid]
+ part=Math.max(1,Math.min(rows.pieces.length,Number(p?.[2]??(sid==="G05"?11:1))))
+ selected=rows.pieces[part-1]
+ chosen=selected.actions.includes(Number(p?.[4]))?Number(p[4]):(selected.actions[0]||0)
+ stamp=all.filter(k=>k[0]===sid[0])
+ render()
+}
+function leaf(h){return rows.pieces.find(x=>x.span[0]<=h[0]&&h[0]<x.span[1])}
+function jump(i,txt,id=0){return `<button type="button" class="inline" data-piece="${i}" data-act="${id}">${esc(txt)}</button>`}
+function tokens(text,left,marks,highlight=false){
+ const a=Array.from(text)
+ let html="",at=0
+ for(const h of marks.sort((x,y)=>x[0]-y[0])){
+  if(h[0]<left+at||h[1]>left+a.length)continue
+  const l=h[0]-left,r=h[1]-left
+  html+=esc(a.slice(at,l).join(""))+(highlight?"<mark>":"<i>")+esc(a.slice(l,r).join(""))+(highlight?"</mark>":"</i>")
+  at=r
+ }
+ return html+esc(a.slice(at).join(""))
+}
+function chip(x,ref){
+ const match=ref?rows.actions.find(z=>same(x,z)):rows.reference.find(z=>same(x,z))
+ const pos=leaf(x.h).i
+ const id=ref?(match?.id||0):x.id
+ const state=ref?"held":(match?"hit":"miss")
+ const label=ref?"参考":(match?"命中":"多报")
+ return `<button class="chip ${state}" data-piece="${pos}" data-act="${id}" ${active(!!id&&id===chosen||!id&&part===pos,true)} aria-label="${label} ${esc(x.h[2])} 第${pos}片"><span>${ref?pos:"A"+id}</span>${esc(x.h[2])}${x.k==="后果"?" · 后果":""}${!match&&!ref?" · 多报":""}</button>`
+}
+function locateTerms(list){return list.map(h=>jump(leaf(h).i,h[2])).join("　")}
+function roleView(x,y){
+ const fields=[...new Set([...Object.keys(x.roles),...Object.keys(y?.roles||{})])]
+ if(!fields.length)return '<p class="help">没有填入角色原词。</p>'
+ return fields.map(k=>{
+  const a=x.roles[k]||[],b=y?.roles[k]||[]
+  const diff=y&&JSON.stringify(a.map(interval).sort())!==JSON.stringify(b.map(interval).sort())
+  return `<div class="role"><span>${esc(k)}</span><div>${locateTerms(a)||"未填"}${diff?`<p class="reason"><span class="warn">预标注</span>　${locateTerms(b)||"未填"}</p>`:""}</div></div>`
+ }).join("")
+}
+function toAct(n){return jump(rows.actions[n-1].i,"A"+n+" "+rows.actions[n-1].h[2],n)}
+function actionCard(x){
+ const ref=rows.reference.find(y=>same(x,y))
+ const exact=ref&&roleKey(ref)===roleKey(x)
+ const label=!ref?"动作多报":exact?"角色也完全匹配":"动作命中 · 角色有差异"
+ const related=x.peers.map(toAct).join(" ")
+ return `<div class="action" id="A${x.id}"><div class="top spread"><div><span class="key">A${x.id}</span>　<b>${esc(x.h[2])}</b></div><span class="status ${exact?"":"pending"}">${label}</span></div>
+ <div class="body"><div class="row"><span>${x.k} · ${x.exempt?"豁免":x.m}</span>${ref&&ref.m!==x.m?`<span class="warn">预标情态 ${ref.m}</span>`:""}<code class="mini">${interval(x.h)}</code></div>
+ <p>${tokens(x.body[2],x.body[0],[x.h],true)}</p>
+ ${x.h[2]!==x.prior[2]?`<p class="reason">原提议　${esc(x.prior[2])}</p>`:""}
+ ${related?`<div class="tagline">组内关系「${x.op}」　${related}</div>`:""}
+ ${x.parent?`<div class="tagline">父动作　${toAct(x.parent)}</div>`:""}
+ ${x.operator!=="单"&&x.roles.条件?.length>1?`<div class="tagline">条件关系「${x.operator}」</div>`:""}
+ ${roleView(x,ref)}
+ <details><summary>核验依据与限制</summary><p class="mini">${x.support.map(ref=>esc(ref)).join("　")}</p><p>${words(x.flags)||"未记录额外疑点，仍待独立复核。"}</p></details></div></div>`
+}
+function render(){
+ for(const b of document.querySelectorAll("[data-group]"))b.setAttribute("aria-pressed",b.dataset.group===sid[0])
+ for(const b of document.querySelectorAll("[data-run]"))b.setAttribute("aria-pressed",b.dataset.run===version)
+ for(const b of document.querySelectorAll("[data-dir]"))b.disabled=!stamp[stamp.indexOf(sid)+Number(b.dataset.dir)]
+ by("choose").innerHTML=stamp.map(k=>`<option value="${k}" ${sid===k?"selected":""}>${k}　${esc(db[k].title)}　${esc(db[k].label)}</option>`).join("")
+ const s=rows.scores.action
+ const missing=rows.reference.filter(z=>!rows.actions.some(x=>same(x,z)))
+ const pieces=rows.pieces.map(x=>{
+  const linked=part!==x.i&&(selected.linked.some(y=>x.actions.includes(y))||x.linked.includes(chosen))
+  const cls="fragment "+x.state+(linked?" link":"")
+  const content=tokens(x.span[2],x.span[0],x.actions.map(n=>rows.actions[n-1].h))
+  return `<button class="${cls}" data-piece="${x.i}" ${active(x.i,part)}><small>${x.i}</small>${content}</button>`
+ }).join("")
+ const edits=rows.edits||[]
+ const probes=rows.probes||[]
+ const currentChecks=probes.filter(x=>x.i===part)
+ const reviewLinks=probes.length?`<div class="tagline">片内核验　${[...new Set(probes.map(p=>p.i))].map(i=>jump(i,"第 "+i+" 片")).join("　")}</div>`:""
+ const note=version!=="dev"?"":`<div class="memo"><b>开发回放 · 不计入独立成绩</b>${edits.length?edits.map(e=>jump(e.i,"第 "+e.i+" 片")+esc(explain(e.code))).join("　"):"本条的候选与冻结版本一致。"}</div>`
+ const empty=rows.empty==="explicit_empty"?"两路已说明本条未提取动作的原因。":"没有保留动作，还有片段需要核实。"
+ by("article").innerHTML=`<div class="spread"><span class="caption">${sid}　/　${esc(rows.stratum)}</span><div class="links">
+ <a rel="noreferrer" target="_blank" href="${esc(rows.url)}">${rows.source_page?"原件第 "+rows.source_page+" 页":"本地原件"} ↗</a>
+ <a rel="noreferrer" target="_blank" href="${esc(rows.page)}">官方来源 ↗</a></div></div>
+ <h1>${esc(rows.title)}　<span>${esc(rows.label)}</span></h1>
+ <p class="mini">${sid[0]==="G"?"开发回归":version==="first"?"新文件首次验证":"新文件已用于开发"}　·　${rows.pieces.length} 个片段　·　${rows.reference.length} 个参考动作</p>
+ ${note}${reviewLinks}
+ <div class="stat"><span>命中 <b class="good">${s.tp}</b></span><span>多报 <b class="bad">${s.fp}</b></span><span>漏报 <b class="warn">${s.fn}</b></span><span>角色也完整匹配 <b>${rows.scores.complete.tp}</b></span></div>
+ <div class="line"></div>
+ <div class="spread"><h2 class="sect">从原文查看片段</h2><span class="mini">点选原文查看依据</span></div>
+ <div class="copy" id="passage">${pieces}</div>
+ <div class="legend"><span class="sel">当前片段</span><span class="under">动作核心</span><span style="background:var(--tint)">关联片段</span><span class="warn">橙色序号有待核事项</span></div>
+ <div class="line"></div>
+ <h2 class="sect">从动作回到原文</h2>
+ <div class="choices" id="actionList">${rows.actions.map(x=>chip(x,false)).join("")||`<p class="mini">${empty}</p>`}</div>
+ ${missing.length?`<h3 class="mini warn" style="margin-top:12px">参考动作中未命中的位置</h3><div class="choices" id="missingList">${missing.map(x=>chip(x,true)).join("")}</div>`:""}
+ <details class="box"><summary>查看原版候选和预标注依据</summary>
+ <p class="caption">原版候选</p><div class="choices">${rows.baseline.map(x=>jump(leaf(x.h).i,x.h[2]+" "+interval(x.h))).join("")||"空"}</div>
+ <p class="caption">参考动作</p><div class="choices">${rows.reference.map(x=>chip(x,true)).join("")||"空"}</div>
+ <p class="note">${esc(rows.note)}</p></details>`
+ const z=selected
+ const hits=z.actions.map(n=>rows.actions[n-1]).sort((a,b)=>Number(b.id===chosen)-Number(a.id===chosen))
+ const missed=missing.filter(x=>leaf(x.h).i===part)
+ const old=rows.baseline.filter(x=>leaf(x.h).i===part)
+ const reads=["whole","blind","local"].filter(k=>z.readings[k]).map(k=>{
+  const q=z.readings[k]
+  return `<div class="reading"><span class="mini">${origin[k]}</span><div><b>${esc(q.uses.join(" · "))}</b><p class="reason">${q.quote?"“"+esc(q.quote)+"”":"缺少有效片内依据"}</p>
+  ${q.targets.length?`<p class="mini">指向　${q.targets.map(n=>jump(n,"片 "+n)).join("")}</p>`:""}</div></div>`
+ }).join("")
+ const decisions=rows.decisions.filter(x=>x.i===part)
+ const renderDecisions=list=>list.map(q=>`<div class="smallrow" data-ref="${esc(q.ref)}"><span>${esc(origin[q.ref.split("/")[0]]||"规则")}<br><code>${esc(q.ref.split("/").pop())}</code></span>
+ <span>${q.h?esc(q.h[2]):"未定位"}<br>${q.h?`<code class="mini">${interval(q.h)}</code>`:""}</span>
+ <span><b>${disposition[q.disposition]}</b>　${q.id?toAct(q.id):""}<br>${esc(explain(q.why))}</span></div>`).join("")
+ const report=renderDecisions(decisions)
+ const excluded=rows.decisions.filter(q=>!q.i)
+ const issues=rows.issues.map(x=>origin[x.channel]+" · "+explain(x.code))
+ const restrictions=z.limitations.length?`<div class="memo"><b>本片待核</b>${words(z.limitations)}</div>`:""
+ const current=hits.find(x=>x.id===chosen)
+ by("detail").innerHTML=`<div class="spread">
+ <div class="row"><h2 class="sect">第 ${part} 片</h2><span class="status ${z.state}">${state[z.state]}</span></div>
+ <div class="row navsteps"><button data-piece="${part-1}" ${part===1?"disabled":""}>上一片</button><button data-piece="${part+1}" ${part===rows.pieces.length?"disabled":""}>下一片</button></div></div>
+ <div class="path">${esc(rows.label)}　›　${esc(z.path.join("　›　"))}　<code>${interval(z.span)}</code></div>
+ <div class="focus">${tokens(z.span[2],z.span[0],current?[current.h]:[],true)}</div>
+ ${currentChecks.length?`<div class="memo" id="checks"><b>片内核验 · 仅作提示</b>${currentChecks.map(q=>`<p>${esc(q.label)}　“${esc(q.evidence[2])}” ${interval(q.evidence)}　${q.additional?"新增待核":"原片已有疑点"}</p>`).join("")}<p>核对是否还有独立动作。提示本身不改变抽取结果。</p></div>`:""}
+ <div class="box"><h3 class="sect">本片动作与关联</h3>
+ ${hits.map(actionCard).join("")||'<p class="help">本片没有保留单独的动作候选。</p>'}
+ ${z.linked.length?`<p class="tagline">可能关联的动作　${z.linked.map(toAct).join(" ")}</p>`:""}
+ ${missed.map(x=>`<div class="memo"><b>漏报　${esc(x.h[2])}　${interval(x.h)}　${x.k} · ${x.m}</b>${roleView(x,null)}</div>`).join("")}
+ <p class="tagline">原版在本片　${old.map(x=>esc(x.h[2])+" "+interval(x.h)).join("　")||"没有候选"}</p></div>
+ <div class="box"><h3 class="sect">语义用途与片内证据</h3>${reads}</div>
+ ${restrictions}
+ ${z.questions.length?`<p class="help">复读原因　${words(z.questions)}</p>`:""}
+ ${report?`<details><summary>逐条查看 ${decisions.length} 个提议的处理结果</summary>${report}</details>`:""}
+ ${issues.length?`<details><summary>整条回复异常（${issues.length} 处）</summary><p class="mini">${esc([...new Set(issues)].join("，"))}</p>
+ ${excluded.length?`<p class="mini">以下 ${excluded.length} 个提议超出复读范围，未归入片段。</p>${renderDecisions(excluded)}`:""}</details>`:""}
+ `
+ by("announce").textContent=sid+" 第 "+part+" 片，"+state[z.state]+"，"+hits.length+" 个动作。"
+ document.title=sid+" · "+rows.title+" · 条文核验"
+}
+by("choose").addEventListener("change",e=>setHash(e.target.value,1,version==="dev"))
+document.addEventListener("click",e=>{
+ const b=e.target.closest("button")
+ if(!b||b.disabled)return
+ const d=b.dataset
+ if(d.group)setHash(d.group==="G"?"G05":"H10",d.group==="G"?11:2,version==="dev")
+ else if(d.run)setHash(sid,part,d.run==="dev")
+ else if(d.dir)setHash(stamp[stamp.indexOf(sid)+Number(d.dir)],1,version==="dev")
+ else if(d.piece){
+  const from=b.closest("#article")
+  setHash(sid,Number(d.piece),version==="dev",Number(d.act))
+  if(from&&matchMedia("(max-width:800px)").matches)requestAnimationFrame(()=>by("detail").scrollIntoView({block:"start"}))
+  else if(!from&&by("detail").getBoundingClientRect().top< -100)by("detail").scrollIntoView({block:"start"})
+ }
+})
+window.addEventListener("hashchange",load)
+load()
+</script>
+</body></html>

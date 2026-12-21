@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="694" viewBox="0 0 1150 694">
+<title>看过结果再修正，只计为开发回放</title><desc>H 组　·　复用原始回复　·　5 条候选变化，另外 7 条保持原样　·　未覆盖首次成绩</desc>
+<defs><marker id="arr" orient="auto" markerWidth="12" markerHeight="12" refX="8" refY="6" markerUnits="userSpaceOnUse"><path d="M2,1 L8,6 L2,11" stroke="#698398" stroke-width="2" stroke-linejoin="round" fill="none"/></marker></defs>
+<rect width="1150" height="694" fill="#fff"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-variant-numeric="tabular-nums">
+<text x="45" y="59" font-size="31" fill="#152e46" font-weight="700" text-anchor="start">看过结果再修正，只计为开发回放</text>
+<text x="1104" y="54" font-size="18" fill="#485f74" font-weight="500" text-anchor="end">图 47-1</text>
+<text x="46" y="96" font-size="18" fill="#485f74" font-weight="400" text-anchor="start">H 组　·　复用原始回复　·　5 条候选变化，另外 7 条保持原样　·　未覆盖首次成绩</text>
+<line x1="46" x2="1104" y1="119" y2="119" stroke="#dbe4ec" stroke-width="1"/>
+<text x="46" y="167" font-size="18" fill="#485f74" font-weight="600" text-anchor="start">条文</text>
+<text x="163" y="167" font-size="18" fill="#485f74" font-weight="600" text-anchor="start">修正内容</text>
+<text x="710" y="167" font-size="18" fill="#485f74" font-weight="600" text-anchor="middle">动作命中</text>
+<text x="864" y="167" font-size="18" fill="#485f74" font-weight="600" text-anchor="middle">多报</text>
+<text x="1018" y="167" font-size="18" fill="#485f74" font-weight="600" text-anchor="middle">漏报</text>
+<text x="59" y="219" font-size="20" fill="#26639a" font-weight="700" text-anchor="start">H02</text>
+<text x="163" y="219" font-size="19" fill="#152e46" font-weight="400" text-anchor="start">用所在短语区分重复的“报”</text>
+<text x="710" y="219" font-size="21" fill="#087767" font-weight="600" text-anchor="middle">5 → 6</text>
+<text x="864" y="219" font-size="21" fill="#485f74" font-weight="600" text-anchor="middle">0 → 0</text>
+<text x="1018" y="219" font-size="21" fill="#087767" font-weight="600" text-anchor="middle">1 → 0</text>
+<line x1="46" x2="1104" y1="242" y2="242" stroke="#dbe4ec" stroke-width="1"/>
+<text x="59" y="279" font-size="20" fill="#26639a" font-weight="700" text-anchor="start">H03</text>
+<text x="163" y="279" font-size="19" fill="#152e46" font-weight="400" text-anchor="start">排除措施举例，复合动作仍有边界差异</text>
+<text x="710" y="279" font-size="21" fill="#485f74" font-weight="600" text-anchor="middle">8 → 8</text>
+<text x="864" y="279" font-size="21" fill="#087767" font-weight="600" text-anchor="middle">3 → 1</text>
+<text x="1018" y="279" font-size="21" fill="#485f74" font-weight="600" text-anchor="middle">1 → 1</text>
+<line x1="46" x2="1104" y1="302" y2="302" stroke="#dbe4ec" stroke-width="1"/>
+<text x="59" y="339" font-size="20" fill="#26639a" font-weight="700" text-anchor="start">H08</text>
+<text x="163" y="339" font-size="19" fill="#152e46" font-weight="400" text-anchor="start">收窄方式的范围，找回提出、填写、注明</text>
+<text x="710" y="339" font-size="21" fill="#087767" font-weight="600" text-anchor="middle">1 → 4</text>
+<text x="864" y="339" font-size="21" fill="#485f74" font-weight="600" text-anchor="middle">0 → 0</text>
+<text x="1018" y="339" font-size="21" fill="#087767" font-weight="600" text-anchor="middle">3 → 0</text>
+<line x1="46" x2="1104" y1="362" y2="362" stroke="#dbe4ec" stroke-width="1"/>
+<text x="59" y="399" font-size="20" fill="#26639a" font-weight="700" text-anchor="start">H10</text>
+<text x="163" y="399" font-size="19" fill="#152e46" font-weight="400" text-anchor="start">排除建议内容中的两个处置动作</text>
+<text x="710" y="399" font-size="21" fill="#485f74" font-weight="600" text-anchor="middle">4 → 4</text>
+<text x="864" y="399" font-size="21" fill="#087767" font-weight="600" text-anchor="middle">2 → 0</text>
+<text x="1018" y="399" font-size="21" fill="#485f74" font-weight="600" text-anchor="middle">0 → 0</text>
+<line x1="46" x2="1104" y1="422" y2="422" stroke="#dbe4ec" stroke-width="1"/>
+<text x="59" y="459" font-size="20" fill="#26639a" font-weight="700" text-anchor="start">H11</text>
+<text x="163" y="459" font-size="19" fill="#152e46" font-weight="400" text-anchor="start">保留“建立健全”的完整谓词</text>
+<text x="710" y="459" font-size="21" fill="#087767" font-weight="600" text-anchor="middle">6 → 7</text>
+<text x="864" y="459" font-size="21" fill="#087767" font-weight="600" text-anchor="middle">2 → 1</text>
+<text x="1018" y="459" font-size="21" fill="#087767" font-weight="600" text-anchor="middle">1 → 0</text>
+<rect x="46" y="482" width="1058" height="58" rx="8" fill="#edf5fc"/>
+<text x="59" y="519" font-size="20" fill="#26639a" font-weight="700" text-anchor="start">合计</text>
+<text x="163" y="519" font-size="19" fill="#152e46" font-weight="600" text-anchor="start">全部 12 条，包括未变的 7 条</text>
+<text x="710" y="519" font-size="21" fill="#087767" font-weight="600" text-anchor="middle">28 → 33</text>
+<text x="864" y="519" font-size="21" fill="#087767" font-weight="600" text-anchor="middle">13 → 8</text>
+<text x="1018" y="519" font-size="21" fill="#087767" font-weight="600" text-anchor="middle">12 → 7</text>
+<text x="46" y="589" font-size="19" fill="#ad481d" font-weight="600" text-anchor="start">找回 5 个旧漏报，移除 6 个旧多报，新增 1 个多报。“组织排除”与预标的“排除”位置不同。</text>
+<line x1="46" x2="1104" y1="628" y2="628" stroke="#dbe4ec" stroke-width="1"/>
+<text x="46" y="664" font-size="17" fill="#485f74" font-weight="400" text-anchor="start">变化按同一批样本逐条比较。动作定位更准确时，主体或条件依然可能错配。仍需用另一批新文件复验。</text>
+</g>
+</svg>

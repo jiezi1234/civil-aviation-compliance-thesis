@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="694" viewBox="0 0 1150 694">
+<title>新文件首次对照中，动作命中增加，完整匹配减少</title><desc>H 组　·　12 个新文件族各 1 条　·　40 个预标动作、113 条预标角色关系　·　只用冻结结果</desc>
+<defs><marker id="arr" orient="auto" markerWidth="12" markerHeight="12" refX="8" refY="6" markerUnits="userSpaceOnUse"><path d="M2,1 L8,6 L2,11" stroke="#698398" stroke-width="2" stroke-linejoin="round" fill="none"/></marker></defs>
+<rect width="1150" height="694" fill="#fff"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-variant-numeric="tabular-nums">
+<text x="45" y="59" font-size="31" fill="#152e46" font-weight="700" text-anchor="start">新文件首次对照中，动作命中增加，完整匹配减少</text>
+<text x="1104" y="54" font-size="18" fill="#485f74" font-weight="500" text-anchor="end">图 46-1</text>
+<text x="46" y="96" font-size="18" fill="#485f74" font-weight="400" text-anchor="start">H 组　·　12 个新文件族各 1 条　·　40 个预标动作、113 条预标角色关系　·　只用冻结结果</text>
+<line x1="46" x2="1104" y1="119" y2="119" stroke="#dbe4ec" stroke-width="1"/>
+<text x="46" y="170" font-size="18" fill="#485f74" font-weight="600" text-anchor="start">F1 指标</text>
+<text x="213" y="170" font-size="18" fill="#485f74" font-weight="600" text-anchor="middle">原版</text>
+<text x="320" y="170" font-size="18" fill="#485f74" font-weight="600" text-anchor="middle">新版</text>
+<text x="440" y="170" font-size="18" fill="#485f74" font-weight="600" text-anchor="middle">差值</text>
+<text x="806" y="170" font-size="18" fill="#485f74" font-weight="600" text-anchor="middle">新版减原版的差值和 95% 配对区间</text>
+<line x1="568.0" x2="568.0" y1="199" y2="496" stroke="#dbe4ec" stroke-width="1"/>
+<text x="568.0" y="525" font-size="16" fill="#485f74" font-weight="400" text-anchor="middle">-0.2</text>
+<line x1="672.0" x2="672.0" y1="199" y2="496" stroke="#dbe4ec" stroke-width="1"/>
+<text x="672.0" y="525" font-size="16" fill="#485f74" font-weight="400" text-anchor="middle">-0.1</text>
+<line x1="776" x2="776" y1="199" y2="496" stroke="#8193a6" stroke-width="2"/>
+<text x="776" y="525" font-size="16" fill="#485f74" font-weight="400" text-anchor="middle">0</text>
+<line x1="880.0" x2="880.0" y1="199" y2="496" stroke="#dbe4ec" stroke-width="1"/>
+<text x="880.0" y="525" font-size="16" fill="#485f74" font-weight="400" text-anchor="middle">+0.1</text>
+<line x1="984.0" x2="984.0" y1="199" y2="496" stroke="#dbe4ec" stroke-width="1"/>
+<text x="984.0" y="525" font-size="16" fill="#485f74" font-weight="400" text-anchor="middle">+0.2</text>
+<line x1="1088.0" x2="1088.0" y1="199" y2="496" stroke="#dbe4ec" stroke-width="1"/>
+<text x="1088.0" y="525" font-size="16" fill="#485f74" font-weight="400" text-anchor="middle">+0.3</text>
+<text x="46" y="243" font-size="22" fill="#152e46" font-weight="700" text-anchor="start">动作</text>
+<text x="46" y="273" font-size="16" fill="#485f74" font-weight="400" text-anchor="start">命中 25 → 28</text>
+<text x="213" y="253" font-size="24" fill="#152e46" font-weight="500" text-anchor="middle">0.588</text>
+<text x="320" y="253" font-size="24" fill="#152e46" font-weight="500" text-anchor="middle">0.691</text>
+<text x="440" y="253" font-size="23" fill="#087767" font-weight="700" text-anchor="middle">+0.103</text>
+<line x1="720.53264" x2="1048.65992" y1="246" y2="246" stroke="#087767" stroke-width="4"/>
+<line x1="720.53264" x2="720.53264" y1="239" y2="253" stroke="#087767" stroke-width="2"/>
+<line x1="1048.65992" x2="1048.65992" y1="239" y2="253" stroke="#087767" stroke-width="2"/>
+<rect x="876.24792" y="239" width="14" height="14" rx="7" fill="#087767"/>
+<text x="884.59628" y="226" font-size="17" fill="#087767" font-weight="500" text-anchor="middle">[-0.053,  +0.262]</text>
+<text x="46" y="353" font-size="22" fill="#152e46" font-weight="700" text-anchor="start">角色关系</text>
+<text x="46" y="383" font-size="16" fill="#485f74" font-weight="400" text-anchor="start">命中 44 → 43</text>
+<text x="213" y="363" font-size="24" fill="#152e46" font-weight="500" text-anchor="middle">0.456</text>
+<text x="320" y="363" font-size="24" fill="#152e46" font-weight="500" text-anchor="middle">0.439</text>
+<text x="440" y="363" font-size="23" fill="#ad481d" font-weight="700" text-anchor="middle">-0.017</text>
+<line x1="624.7268" x2="850.32672" y1="356" y2="356" stroke="#ad481d" stroke-width="4"/>
+<line x1="624.7268" x2="624.7268" y1="349" y2="363" stroke="#ad481d" stroke-width="2"/>
+<line x1="850.32672" x2="850.32672" y1="349" y2="363" stroke="#ad481d" stroke-width="2"/>
+<rect x="751.12968" y="349" width="14" height="14" rx="7" fill="#ad481d"/>
+<text x="737.52676" y="336" font-size="17" fill="#ad481d" font-weight="500" text-anchor="middle">[-0.145,  +0.071]</text>
+<text x="46" y="463" font-size="22" fill="#152e46" font-weight="700" text-anchor="start">完整匹配</text>
+<text x="46" y="493" font-size="16" fill="#485f74" font-weight="400" text-anchor="start">命中 10 → 6</text>
+<text x="213" y="473" font-size="24" fill="#152e46" font-weight="500" text-anchor="middle">0.235</text>
+<text x="320" y="473" font-size="24" fill="#152e46" font-weight="500" text-anchor="middle">0.148</text>
+<text x="440" y="473" font-size="23" fill="#ad481d" font-weight="700" text-anchor="middle">-0.087</text>
+<line x1="568.0" x2="818.4112" y1="466" y2="466" stroke="#ad481d" stroke-width="4"/>
+<line x1="568.0" x2="568.0" y1="459" y2="473" stroke="#ad481d" stroke-width="2"/>
+<line x1="818.4112" x2="818.4112" y1="459" y2="473" stroke="#ad481d" stroke-width="2"/>
+<rect x="678.36816" y="459" width="14" height="14" rx="7" fill="#ad481d"/>
+<text x="693.2056" y="446" font-size="17" fill="#ad481d" font-weight="500" text-anchor="middle">[-0.200,  +0.041]</text>
+<rect x="46" y="553" width="1058" height="54" rx="7" fill="#edf5fc"/>
+<text x="66" y="587" font-size="19" fill="#26639a" font-weight="600" text-anchor="start">三个区间都跨过零。样本较少，单个长清单就能明显改变动作 F1 的差值。</text>
+<line x1="46" x2="1104" y1="628" y2="628" stroke="#dbe4ec" stroke-width="1"/>
+<text x="46" y="664" font-size="17" fill="#485f74" font-weight="400" text-anchor="start">按文件族配对重抽 5,000 次，取差值的分位数区间。完整匹配要求同一动作和六类角色完全一致，情态另计。</text>
+</g>
+</svg>
