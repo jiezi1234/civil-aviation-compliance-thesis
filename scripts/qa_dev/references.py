@@ -6,8 +6,8 @@ from . import answer
 
 LABEL = r"第[〇零一二三四五六七八九十百千万0-9.]+条"
 REFERENCE = re.compile(r"(?<![A-Z0-9])E\d+(?![A-Z0-9])", re.I)
+REQUEST = re.compile(r"请|麻烦|能否|能不能|帮我|把|我想|再|给我|查看|看一下|看看|看|给出|显示|打开|出示|提供|列出|展示|定位|查阅")
 SOURCE = re.compile(
-    r"(?:请|麻烦|能否|能不能|帮我|把|我想|再|给我|查看|看一下|看看|显示|打开|出示|提供|列出|展示|定位|查阅)*"
     r"(?:它|其|这|该|对应|刚才|上一轮|上条|这条|上述|前面|引用|具体|相关|完整|的|条文|条款|法律|法规)*"
     r"(?:原文|全文|出处|依据|证据|来源|哪一?条|哪份文件|第几条|条文内容)"
     r"(?:在哪(?:里)?|是(?:哪一?条|什么|哪份文件)?|是什么|呢|吗|给我|看一下|看看|啊|一下|怎么写的)*"
@@ -58,7 +58,11 @@ def looks_like_source(message):
     text = re.sub(r"[\s，,、。！？!?：:【】\[\]]", "", message)
     if REFERENCE.fullmatch(text):
         return True
-    return bool(SOURCE.fullmatch(REFERENCE.sub("", text)))
+    text = REFERENCE.sub("", text)
+    start = 0
+    while m := REQUEST.match(text, start):
+        start = m.end()
+    return bool(SOURCE.fullmatch(text, start))
 
 
 def choose(context, turn):

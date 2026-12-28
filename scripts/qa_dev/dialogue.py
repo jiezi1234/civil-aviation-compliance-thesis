@@ -1,0 +1,84 @@
+"""Dialogue policy. Context contains user facts and validated citation handles only."""
+from caac_source_graph import Invalid
+from . import facts, followup, references, reports
+from .answer import FACT_NAMES, MESSAGES
+from .flow import Question
+from .routing import decide
+
+
+def _point(sources, previous, turn, plan):
+    handle, problem = references.choose(previous, turn)
+    current = dict(previous)
+    if problem:
+        if problem.get("choices") and plan.kind == "followup" and not turn.ref:
+            current["waiting_question"] = plan.message
+        return current, problem
+    pending = current.pop("waiting_question", None)
+    current["focus"] = handle["ref"]
+    selection_only = references.REFERENCE.fullmatch(plan.message.strip("。？!！? "))
+    if plan.kind == "source" and not (selection_only and pending):
+        return current, references.original(sources, handle)
+    question = pending if selection_only and pending else plan.message
+    out = followup.query(sources, handle, question)
+    if out["citations"]:
+        new_handle, = references.handles(sources, out["citations"])
+        current["refs"] = [new_handle if h["ref"] == new_handle["ref"] else h
+                           for h in current["refs"]]
+    return current, out
+
+
+def _answer(sources, previous, turn, plan, run):
+    if plan.kind in {"source","followup"}:
+        return _point(sources, previous, turn, plan)
+    if plan.kind == "unclear" or len(plan.message) < 2 and plan.kind == "new":
+        return previous, references.result("clarify", "请说明要问的事件、条款或具体条件。")
+    fresh = plan.kind in {"report_new","new"}
+    current = {} if fresh else previous
+    topic = "report" if plan.kind.startswith("report") else "query"
+    root = plan.message if fresh else current["root"]
+    delta = plan.delta
+    if delta.conflicts or delta.ambiguous:
+        if delta.conflicts:
+            fields = "、".join(FACT_NAMES[k] for k in sorted(delta.conflicts))
+            message = f"同一轮有互相冲突的信息，请明确{fields}。本轮条件均未写入。"
+        else:
+            message = "有多项条件或没有明确的待答项，请说明具体是哪一项。"
+        frame = current or dict(root=root,topic=topic,facts={},basis={},refs=[],pending=[])
+        return frame, references.result("clarify", message, conflicts=sorted(delta.conflicts))
+    values, basis = facts.merge(current, delta, turn.revision+1)
+    if topic == "report":
+        out = reports.resolve(sources, values)
+    else:
+        # Preserve the original query and the single-turn evidence budget. No transcript in prompts.
+        out = run(Question(question=root, facts=values))
+    if out["status"] in {"outside","unavailable","invalid_evidence","empty"}:
+        return current, out
+    refs = references.handles(sources, out.get("citations", []))
+    waiting = [k for k in out.get("missing", []) if k in reports.PROMPTS]
+    frame = dict(root=root, topic=topic, facts=values, basis=basis, pending=waiting, refs=refs)
+    if plan.hypothetical:
+        # The newest references remain browsable, but the case itself has not been edited.
+        out["comparison"] = values
+        out["answer"] = "以下按假设条件比较，原事件记录保持不变。\n" + out["answer"]
+        frame = dict(current, refs=refs)
+        frame.pop("focus", None)
+        frame.pop("waiting_question", None)
+    return frame, out
+
+
+def transition(sources, previous, turn, run):
+    """Pure turn boundary. The caller commits only after all reference checks succeed."""
+    plan = decide(previous, turn)
+    try:
+        current, reply = _answer(sources, previous, turn, plan, run)
+    except (Invalid, OSError, KeyError):
+        # Do not expose old quotes after source drift. Keep facts for a later retry.
+        current = {k:v for k,v in previous.items() if k not in ("refs","focus","waiting_question")}
+        reply = references.result("invalid_evidence", MESSAGES["invalid_evidence"])
+    reply.setdefault("model_mode","local")
+    reply.setdefault("citations",[])
+    reply.setdefault("paths",[])
+    reply["action"] = plan.kind
+    reply["authority"] = "development"
+    reply["published"] = False
+    return current, reply
