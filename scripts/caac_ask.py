@@ -38,7 +38,8 @@ def main():
         if args.command=="serve":
             import uvicorn
             from qa_dev.api import make_app
-            uvicorn.run(make_app(corpus,idx,config,live=args.live),host="127.0.0.1",port=18781,
+            uvicorn.run(make_app(corpus,idx,config,live=args.live,
+                                 session_path=WORK/"dialogue.sqlite3"),host="127.0.0.1",port=18781,
                         access_log=False)
             return
         workflow=pipeline(corpus,idx,config,models)
