@@ -27,8 +27,8 @@ class Turn(BaseModel):
 # Each match consumes its negation. Never infer the opposite from lack of evidence.
 _PATTERNS = {
     "confirmed": (
-        r"疑似|(?:尚未|还没(?:有)?|未|无法|不能|待|尚待|没有)确认|不确定(?:是否)?已?确认",
-        r"(?:已(?:经)?)?(?:排除(?:了)?|确认(?:并)?(?:不是|不属于|没有|无))(?:外来物)?损伤",
+        r"疑似|(?:尚未|还没(?:有)?|未|无法|不能|待|尚待|没有)确认(?!是否(?:符合|属于紧急))|(?:不确定|不知道|不清楚)(?:是否)?(?:已(?:经)?)?确认",
+        r"(?:已(?:经)?)?(?:排除(?:了)?|确认(?:并)?(?:不是|不属于|没有|无))(?:外来物(?:造成的|引起的)?)?损伤",
         r"(?:已(?:经)?|现已|刚刚|确实)确认|确认(?:是|为|属于)(?:外来物)?损伤|损伤已核实",
     ),
     "reportable": (
@@ -58,7 +58,7 @@ PATTERNS = {
 }
 BOOLEAN = {"是":True, "是的":True, "对":True, "对的":True, "否":False, "不是":False,
            "不是的":False, "不确定":None, "不知道":None, "不清楚":None}
-QUESTION = re.compile(r"是否|能否|有没有|是不是|可否|算不算|属不属于|符合不符合|还是|或是")
+QUESTION = re.compile(r"是否|能否|有没有|是不是|可否|算不算|属不属于|符合不符合|怎么|如何|什么|为何|哪些|怎样|请问|想知道|请解释")
 HYPOTHETICAL = re.compile(r"如果|假如|假设|要是|假定")
 
 
@@ -77,16 +77,18 @@ class Changes:
 
 
 def extract(turn, pending=()):
-    text = re.sub(r"\s+", "", turn.message)
+    text = re.sub(r"[^\S\n]+", "", turn.message)
     delta = Changes()
     for part in re.split(r"[。；;，,、！!？?\n]", text):
         if not part:
             continue
         for key, pattern in PATTERNS.items():
             for match in pattern.finditer(part):
-                before = part[:match.start()]
+                before, after = part[:match.start()], part[match.end():]
                 if match.lastgroup != "unknown":
-                    if (QUESTION.search(part) or part.endswith(("吗","了没","与否","没有"))
+                    if (QUESTION.search(before) or "还是" in part or "或是" in part
+                            or after.startswith(("吗","了没","与否","有没有","了吗","没有"))
+                            or (part.endswith("吗") and not HYPOTHETICAL.search(before))
                             or re.search(r"(?:并未|不曾|并不|不能确定|未必|无法确定|可能(?:是)?)$", before)):
                         continue
                 delta.add(key, {"unknown":None, "no":False, "yes":True}[match.lastgroup],

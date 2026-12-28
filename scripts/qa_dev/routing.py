@@ -5,7 +5,7 @@ import re
 from .facts import BOOLEAN, HYPOTHETICAL, Changes, extract
 from .references import LABEL, REFERENCE, looks_like_source
 
-NEW = re.compile(r"^(?:另(?:外)?(?:问|一个问题)|换个(?:话题|问题)|换一?件事|新问题|重新提问|新案例)[，,:：。\s]*")
+NEW = re.compile(r"^(?:另(?:外)?(?:问|一个问题)|换个(?:话题|问题)|换一?件事|新问题|重新提问|新案例|(?:这是)?另(?:外)?一(?:起|架|件)|第二起)[，,:：。\s]*")
 REPORT = re.compile(r"外来物.{0,16}损伤|损伤.{0,16}外来物")
 REPORT_FOCUS = re.compile(r"报告|填报|报送|提交|时限|小时|紧急|确认表")
 FOLLOW = re.compile(r"^(?:那|那么|这(?:条|个|种|项|里|些|时)|该(?:条|项|规定|单位|事件)|前述|它|他|她|上述|刚才|上面|还有|其中|具体|继续|再说)")
@@ -45,14 +45,20 @@ def decide(context, turn):
         return Plan("source", message, Changes())
     if not force_new and has_ref:
         return Plan("followup", message, Changes())
-    if report and (force_new or not active or explicit or not CHANGE.match(text)):
-        return Plan("report_new", message, delta)
+    if report:
+        same_case = active.get("topic") == "report" and not explicit and (
+            turn.action == "followup" or CHANGE.match(text) or FOLLOW.match(text)
+            or re.search(r"已(?:经)?确认|现已|刚确认|进一步|经核实", text))
+        if not same_case:
+            return Plan("report_new", message, extract(turn))
     if force_new or explicit or (has_label and not same_label) or changed:
         return Plan("new", message, extract(turn))
     wants_more = (turn.action == "followup" or same_label or FOLLOW.match(text)
                   or SHORT.fullmatch(text) or text in VAGUE)
     is_update = bool(delta.values or delta.ambiguous or text in BOOLEAN)
     if active.get("topic") == "report":
+        if not is_update and re.search(r"怎么认定|如何认定|怎样认定|如何判断|是否属于|是否符合|怎么判断",text):
+            return Plan("clarify_criteria", message, delta)
         if is_update or (wants_more and REPORT_FOCUS.search(text)):
             return Plan("report_continue", message, delta, bool(HYPOTHETICAL.search(text)))
     if active.get("topic") == "query" and active.get("pending") and is_update:

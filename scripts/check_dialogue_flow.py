@@ -103,3 +103,27 @@ class Conversation(unittest.TestCase):
         self.ctx["refs"][0]["sha"]="changed"
         self.assertEqual(self.say("E1")["status"],"invalid_evidence")
         self.assertFalse(self.ctx.get("refs"))
+
+    def test_full_followup_and_distinct_event(self):
+        self.say(ROOT)
+        result = self.say("已确认是外来物损伤事件，符合报告标准，属于紧急事件，不涉及空管。")
+        self.assertIn("12小时", result["answer"])
+        self.assertEqual(self.ctx["basis"]["domestic"]["turn"],1)
+        self.assertIn("12小时",self.say("这个外来物损伤事件还需要多久报告？")["answer"])
+        self.say("这是另一起境外外来物损伤事件，需何时报告？")
+        self.assertEqual(self.ctx["facts"],{"domestic":False})
+        self.assertTrue(self.ctx["pending"])
+
+    def test_asking_about_a_condition_does_not_set_it(self):
+        self.say(ROOT)
+        for message in ["我想知道怎么认定紧急事件？","是否属于紧急事件？"]:
+            self.assertEqual(self.say(message)["status"],"clarify")
+            self.assertEqual(self.ctx["facts"],{"domestic":True})
+
+    def test_hypothetical_branch_does_not_replace_references(self):
+        self.complete()
+        old = self.ctx.copy()
+        self.assertIn("24小时",self.say("如果事发地改为境外是否还要在12小时内提交？")["answer"])
+        self.assertEqual(self.say("假如不是紧急事件呢？")["citations"][-1]["label"],"第十五条")
+        self.assertEqual(self.ctx,old)
+        self.assertEqual(self.say("E3")["citations"][0]["label"],"第十四条")

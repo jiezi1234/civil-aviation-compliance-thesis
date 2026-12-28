@@ -30,6 +30,9 @@ def _point(sources, previous, turn, plan):
 def _answer(sources, previous, turn, plan, run):
     if plan.kind in {"source","followup"}:
         return _point(sources, previous, turn, plan)
+    if plan.kind == "clarify_criteria":
+        return previous, references.result("clarify", "当前路径需要已核实的事件条件，不能代为认定。"
+                                            "如需查认定依据，请指定文件或条款。原条件未更改。")
     if plan.kind == "unclear" or len(plan.message) < 2 and plan.kind == "new":
         return previous, references.result("clarify", "请说明要问的事件、条款或具体条件。")
     fresh = plan.kind in {"report_new","new"}
@@ -60,12 +63,10 @@ def _answer(sources, previous, turn, plan, run):
     waiting = [k for k in out.get("missing", []) if k in reports.PROMPTS]
     frame = dict(root=root, topic=topic, facts=values, basis=basis, pending=waiting, refs=refs)
     if plan.hypothetical:
-        # The newest references remain browsable, but the case itself has not been edited.
+        # A comparison has its own browsable history. It never replaces the active case.
         out["comparison"] = values
-        out["answer"] = "以下按假设条件比较，原事件记录保持不变。\n" + out["answer"]
-        frame = dict(current, refs=refs)
-        frame.pop("focus", None)
-        frame.pop("waiting_question", None)
+        out["answer"] = "本轮按假设条件比较，可在下方查原文。后续追问仍沿用原事件。\n" + out["answer"]
+        frame = current
     return frame, out
 
 
