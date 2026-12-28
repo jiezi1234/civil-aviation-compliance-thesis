@@ -106,3 +106,12 @@ class DialogueHTTP(unittest.TestCase):
             self.assertEqual(source["source"]["label"],label)
             self.assertEqual(source["source"]["span"][2][source["start"]:source["end"]],source["focus"])
         self.assertEqual(h.get("/sessions/current",headers=self.auth).json()["revision"],2)
+
+    def test_form_does_not_parse_its_own_labels(self):
+        h = self.http
+        send(h,self.auth,0,ROOT).raise_for_status()
+        changes = dict(confirmed=True,reportable=True,emergency=True,is_atc=False)
+        out = send(h,self.auth,1,"更新事件条件",facts=changes,action="followup").json()
+        self.assertEqual(out["session"]["history"][-1]["submitted_facts"],changes)
+        self.assertEqual(out["session"]["context"]["facts"],changes|{"domestic":True})
+        self.assertIn("12小时",out["reply"]["answer"])

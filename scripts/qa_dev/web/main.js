@@ -5,7 +5,14 @@ const names = {clarify:"待补充",source_only:"条文查证",insufficient_path:
   outside:"超出样本范围",empty:"未找到依据",scope_mismatch:"需重新核对条件",
   invalid_evidence:"依据核验失败",unavailable:"服务不可用"};
 const modes = {local:"本地查证",replay:"模型回放",online:"在线检索"};
-let session, token = sessionStorage.getItem(KEY), busy = false, health;
+let session, token = sessionStorage.getItem(KEY), busy = false, health, editing = false;
+const fields = {
+  domestic:["事发地点","境内","境外"],
+  confirmed:["外来物损伤","已确认","已排除"],
+  reportable:["报告标准","符合","不符合"],
+  emergency:["事件类别","紧急","非紧急"],
+  is_atc:["空管单位涉事","是","否"],
+};
 
 function node(tag, text, cls) {
   const el = document.createElement(tag);
@@ -40,7 +47,9 @@ function lock(value) {
   $("question").disabled = busy || !session;
   $("clear").disabled = busy || !session?.history.length;
   $("action").disabled = busy;
-  for (const b of document.querySelectorAll("#starters button,#quick button")) b.disabled = value;
+  for (const b of document.querySelectorAll("#starters button,#quick button,#conditions select,#references button"))
+    b.disabled = value;
+  if ($("apply")) $("apply").disabled = value || !editing;
 }
 async function connect() {
   if (token) {
@@ -115,7 +124,8 @@ function renderTurn(t) {
     content = t.citations.map(c=>c.focus).join("\n");
   if (t.action==="followup" && t.citations.length)
     content = t.citations.map(c=>c.focus).join("\n");
-  wrap.append(node("p",t.message,"message"),meta,node("p",content,"answer"));
+  const submitted = Object.entries(t.submitted_facts || {}).map(([k,v])=>factText(k,v));
+  wrap.append(node("p",[t.message,...submitted].join("\n"),"message"),meta,node("p",content,"answer"));
   if (t.degraded) wrap.append(node("small","图谱服务暂时不可用，本轮未完成图谱增强。","warning"));
   const first = t.citations[0];
   if (first && t.route==="report_case" && t.status==="clarify" && first.label==="第七十五条")
@@ -132,9 +142,92 @@ function renderTurn(t) {
   }
   return wrap;
 }
+function factText(k,v) {
+  const [label, yes, no] = fields[k];
+  return label + " · " + (v==null ? "待确认" : v ? yes : no);
+}
+function showConditions() {
+  if (matchMedia("(max-width:760px)").matches) panel(true);
+  const target = document.querySelector("#conditions .needed select") || document.querySelector("#conditions select");
+  target?.focus();
+}
+function editFacts(ctx) {
+  const table = node("section");
+  const heading = node("h3","事件条件");
+  heading.append(node("small",ctx.pending.length?"待补 "+ctx.pending.length+" 项":"可更正或撤回",
+                      ctx.pending.length?"warning":""));
+  table.append(heading);
+  const changes = {};
+  const submit = button("应用条件",()=>{
+    send("更新事件条件",{action:"followup",facts:changes});
+  },"primary");
+  submit.id = "apply";
+  submit.disabled = true;
+  for (const [key,[label,yes,no]] of Object.entries(fields)) {
+    const pending = ctx.pending.includes(key);
+    const value = ctx.facts[key] ?? null;
+    const row = node("label",undefined,pending?"needed":"");
+    const name = node("span",label);
+    const source = ctx.basis[key];
+    const detail = pending?"待补充":source?"第 "+source.turn+" 轮":"尚未提供";
+    const desc = node("small",detail);
+    if (source) desc.title = "第 "+source.turn+" 轮 · "+source.phrase;
+    name.append(desc);
+    const sel = node("select");
+    sel.id = "field-" + key;
+    sel.setAttribute("aria-label",label);
+    for (const [text,v] of [["待确认",null],[yes,true],[no,false]]) {
+      const opt = node("option",text);
+      opt.value = String(v);
+      opt.selected = value===v;
+      sel.append(opt);
+    }
+    sel.onchange = () => {
+      const choice = JSON.parse(sel.value);
+      if (choice===value) delete changes[key];
+      else changes[key]=choice;
+      desc.textContent = choice===value ? detail : "未应用";
+      editing = !!Object.keys(changes).length;
+      submit.disabled = busy || !editing;
+    };
+    row.append(name,sel);
+    table.append(row);
+  }
+  table.append(submit);
+  return table;
+}
 function renderPanel(c) {
   $("scope").replaceChildren(node("small",c.root?"起始问题":"尚未开始"),
     node("p",c.root || "提问后，这里会显示已知条件、待补信息和可追问的条款。"));
+  $("conditions").replaceChildren();
+  $("references").replaceChildren();
+  editing = false;
+  if (c.topic==="report") {
+    $("conditions").append(editFacts(c));
+    if (c.pending.length===1) {
+      const key = c.pending[0];
+      for (const val of [true,false]) {
+        const text = factText(key,val);
+        $("quick").append(button(text,()=>send("补充事件条件",{action:"followup",facts:{[key]:val}})));
+      }
+    } else if (c.pending.length) {
+      $("quick").append(button("补充事件条件",showConditions));
+    } else if (c.facts.emergency && c.facts.confirmed && c.facts.reportable && !c.facts.is_atc) {
+      const compare = c.facts.domestic?"如果发生在境外呢？":"如果发生在境内呢？";
+      $("quick").append(button(compare,()=>send(compare)),button("谁上传确认表？",()=>send("E2 中谁上传签字确认表？")));
+    }
+  }
+  if (c.refs?.length) {
+    const list = node("section");
+    list.append(node("h3","可追问条款"));
+    for (const r of c.refs) {
+      const b = button("",()=>send(r.ref,{action:"auto"}));
+      b.append(node("b",r.ref),node("span",r.title+" · "+r.label));
+      b.setAttribute("aria-pressed",String(c.focus===r.ref));
+      list.append(b);
+    }
+    $("references").append(list);
+  }
   $("range").textContent = health.clauses + " 条开发条款。外来物损伤示例另有 3 条同版原文可供回查。\n" +
     (health.live_models ? "在线模式会将检索问题和相关条文发送至百炼。" :
      "模型回放模式。没有缓存的新问题使用本地条号或关键词查找。");
@@ -157,13 +250,18 @@ function render() {
 }
 async function send(message, extra={}) {
   if (busy || !session || !message.trim()) return;
+  if (editing && message!=="更新事件条件") {
+    $("notice").textContent = "有尚未应用的修改。请先应用条件，或将选项改回原值。";
+    showConditions();
+    return;
+  }
   lock(true);
   $("notice").textContent = "";
   try {
     const body = {message,revision:session.revision,action:$("action").value,...extra};
     const data = await api("/sessions/turns","POST",body);
     session = data.session;
-    $("question").value = "";
+    if (!extra.facts) $("question").value = "";
     $("action").value = "auto";
     panel(false);
     render();

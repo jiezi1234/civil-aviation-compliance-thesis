@@ -21,6 +21,8 @@ class Revision(BaseModel):
 def record(turn, reply):
     """Minimal UI history. Never persist complete model, retrieval or prompt payloads."""
     item = dict(revision=turn.revision+1, message=turn.message)
+    if turn.facts:
+        item["submitted_facts"] = turn.facts
     for k in ("answer","status","action","comparison","missing","model_mode","degraded","choices","route"):
         if k in reply:
             item[k] = reply[k]
