@@ -1,6 +1,6 @@
 """Dialogue policy. Context contains user facts and validated citation handles only."""
 from caac_source_graph import Invalid
-from . import facts, followup, references, reports
+from . import facts, followup, local_lookup, references, reports
 from .answer import FACT_NAMES, MESSAGES
 from .flow import Question
 from .routing import decide
@@ -51,6 +51,9 @@ def _answer(sources, previous, turn, plan, run):
     else:
         # Preserve the original query and the single-turn evidence budget. No transcript in prompts.
         out = run(Question(question=root, facts=values))
+        if (out.get("model_mode") == "replay" and out["status"] == "unavailable"
+                and any(t.get("error") == "cache_miss" for t in out.get("trace",[]))):
+            out = local_lookup.lookup(sources.base, root)
     if out["status"] in {"outside","unavailable","invalid_evidence","empty"}:
         return current, out
     refs = references.handles(sources, out.get("citations", []))

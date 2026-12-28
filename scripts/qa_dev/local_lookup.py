@@ -1,0 +1,45 @@
+"""When replay has no model result, offer local text matches for the user to inspect."""
+import re
+
+from . import answer, references
+
+
+def _terms(text):
+    text = re.sub(r"《[^》]*》|" + references.LABEL, " ", text)
+    text = re.sub(r"可以|多少|是否|不得|如何|应该|规定|应当|请问|有关|需要|哪些|什么|能否|负责|单位|情况|民航|人员", " ", text)
+    return set(s[i:i+2] for s in re.findall(r"[\u4e00-\u9fff]+", text)
+               for i in range(len(s)-1))
+
+
+def lookup(base, question):
+    named, state = answer.anchor(question, base)
+    if state in {"empty","clarify"}:
+        return references.result(state, answer.MESSAGES[state], model_mode="local")
+    exact = bool(named and re.search(references.LABEL, question))
+    terms = _terms(question)
+    candidates = []
+    for uid in named or base.rows:
+        row = base.rows[uid]
+        matches = {t for t in terms if t in row["body_text"]}
+        if exact or (not terms and named) or (len(matches)>=3 and len(matches)*3>=len(terms)):
+            candidates.append((-len(matches),uid))
+    if not candidates:
+        return references.result("empty", "开发样本中没有找到匹配度足够的原文。"
+                                 "可以补充文件名、中文条号或动作关键词。", model_mode="local")
+    status = "source_only" if exact else "clarify"
+    out = references.result(status, "已按指定条号定位到原文。" if exact else
+                            "本地按关键词找到以下候选条款。请选择一条继续核对，尚未判断是否适用。",
+                            sources={}, model_mode="local", route="local_lookup")
+    for i, (_, uid) in enumerate(sorted(candidates)[:3], 1):
+        ref = f"E{i}"
+        row = out["sources"][ref] = base.clause(uid)
+        c = references.excerpt(row, ref, origin="local_lookup")
+        if not exact and terms:
+            matches = list(answer.segments({ref:row}).values())
+            if matches:
+                _,a,b = max(matches, key=lambda v:sum(t in c["text"][v[1]:v[2]] for t in terms))
+                c = references.excerpt(row, ref, a, b, origin="local_lookup")
+        out["citations"].append(c)
+    if not exact:
+        out["choices"] = [{k:c[k] for k in ("ref","title","label")} for c in out["citations"]]
+    return out
