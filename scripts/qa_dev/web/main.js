@@ -151,6 +151,16 @@ function routes(paths) {
       trail.append(link);
     }
     box.append(trail);
+    if (path.fragment) {
+      const context = node("li",undefined,"pathFocus");
+      const chars = Array.from(path.fragment);
+      const start = path.offset;
+      const term = path.steps[0].target;
+      const size = chars.slice(start).join("").startsWith(term) ? Array.from(term).length : 1;
+      context.append(node("small","第 "+(path.position+1)+" 字起"),chars.slice(0,start).join(""),
+        node("mark",chars.slice(start,start+size).join("")),chars.slice(start+size).join(""));
+      trail.append(context);
+    }
   }
   return box;
 }

@@ -7,6 +7,9 @@ from fastapi.testclient import TestClient
 from check_dialogue_reports import dev_sources
 from check_dialogue_routing import ROOT
 from qa_dev.api import make_app
+from qa_dev.dialogue_api import record
+from qa_dev.facts import Turn
+from qa_dev.references import excerpt
 
 
 def app(path=":memory:"):
@@ -115,3 +118,15 @@ class DialogueHTTP(unittest.TestCase):
         self.assertEqual(out["session"]["history"][-1]["submitted_facts"],changes)
         self.assertEqual(out["session"]["context"]["facts"],changes|{"domestic":True})
         self.assertIn("12小时",out["reply"]["answer"])
+
+    def test_neo4j_action_occurrences(self):
+        row = dev_sources().by_name("start")
+        text = row["span"][2]
+        starts = [text.index("确认"),text.rindex("确认")]
+        data = record(Turn(message="谁确认？",revision=0),dict(
+            sources={"E1":row},citations=[excerpt(row,"E1")],
+            paths=[dict(unit_id=row["unit_id"],source="neo4j",focus_start=i,
+                        steps=[dict(relation="STATES",target="确认")]) for i in starts]))
+        self.assertNotEqual(data["paths"][0]["fragment"],data["paths"][1]["fragment"])
+        for p in data["paths"]:
+            self.assertTrue(p["fragment"][p["offset"]:].startswith("确认"))

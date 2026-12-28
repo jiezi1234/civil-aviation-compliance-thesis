@@ -38,7 +38,13 @@ def record(turn, reply):
     for path in reply["paths"]:
         links = [dict(relation=step["relation"],target=labels.get(step["target"],step["target"]))
                  for step in path["steps"]]
-        item["paths"].append(dict(source=path["source"], start=labels[path["unit_id"]], steps=links))
+        trail = dict(source=path["source"], start=labels[path["unit_id"]], steps=links)
+        if path["source"] == "neo4j":
+            pos = path["focus_start"]
+            body = next(c["text"] for c in reply["citations"] if c["unit_id"] == path["unit_id"])
+            lo, hi = max(0,pos-8), min(len(body),pos+14)
+            trail.update(position=pos, fragment=body[lo:hi], offset=pos-lo)
+        item["paths"].append(trail)
     return item
 
 
