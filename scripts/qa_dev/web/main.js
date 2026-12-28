@@ -47,6 +47,7 @@ function lock(value) {
   $("question").disabled = busy || !session;
   $("clear").disabled = busy || !session?.history.length;
   $("action").disabled = busy;
+  $("browse").disabled = busy;
   for (const b of document.querySelectorAll("#starters button,#quick button,#conditions select,#references button"))
     b.disabled = value;
   if ($("apply")) $("apply").disabled = value || !editing;
@@ -286,6 +287,10 @@ function renderPanel(c) {
 function render() {
   const items = session.history;
   $("start").hidden = items.length > 0;
+  $("browse").hidden = !items.length;
+  $("browse").textContent = "换个示例";
+  $("browse").setAttribute("aria-expanded","false");
+  $("quick").hidden = false;
   $("history").hidden = !items.length;
   $("history").replaceChildren(...items.map(renderTurn));
   $("quick").replaceChildren();
@@ -312,7 +317,7 @@ async function send(message, extra={}) {
     const body = {message,revision:session.revision,action:$("action").value,...extra};
     const data = await api("/sessions/turns","POST",body);
     session = data.session;
-    if (!extra.facts) $("question").value = "";
+    if ($("question").value === message) $("question").value = "";
     $("action").value = "auto";
     panel(false);
     render();
@@ -328,6 +333,21 @@ async function send(message, extra={}) {
   }
 }
 $("composer").onsubmit = e => { e.preventDefault(); send($("question").value); };
+$("browse").onclick = () => {
+  if (editing) {
+    $("notice").textContent = "有尚未应用的修改，请先处理事件条件。";
+    showConditions();
+    return;
+  }
+  if (!$("start").hidden) { render(); return; }
+  $("start").hidden = false;
+  $("history").hidden = true;
+  $("quick").hidden = true;
+  $("browse").textContent = "返回对话";
+  $("browse").setAttribute("aria-expanded","true");
+  $("thread").scrollTop = 0;
+  $("starters").firstElementChild.focus();
+};
 $("question").oninput = () => { $("send").disabled = busy || !$("question").value.trim(); };
 $("question").onkeydown = e => {
   if (e.key==="Enter" && !e.shiftKey && !e.isComposing && e.keyCode!==229) {

@@ -67,6 +67,7 @@ textarea {display:block;resize:none;width:100%;border:0;outline:0!important;line
 textarea::placeholder {color:var(--sub);opacity:1}
 .actions {justify-content:space-between;margin-top:8px}
 .actions small {margin-left:auto}
+#browse {font-size:.85rem;color:var(--brand);border-color:transparent;white-space:nowrap}
 select {max-width:100%;padding-inline:6px;font-size:.85rem;color:var(--sub)}
 #send {display:flex;gap:8px;align-items:center;padding-inline:18px}
 footer {text-align:center;margin-top:9px;line-height:1.5}
@@ -164,6 +165,7 @@ dialog::backdrop {background:rgb(9 28 43/.45)}
   .dock {padding-bottom:max(7px,env(safe-area-inset-bottom))}
   footer {font-size:.75rem;text-align:left}
   .actions {gap:6px}
+  #browse {padding-inline:4px}
   #send {padding-inline:12px}
   #composer {padding:9px 10px}
   textarea {min-height:44px}
@@ -172,5 +174,7 @@ dialog::backdrop {background:rgb(9 28 43/.45)}
   h1 svg {display:none}
   #thread {padding-inline:12px}
   .dock {width:calc(100% - 24px)}
+  .actions select {min-width:0;max-width:110px}
+  #send {padding-inline:9px;gap:2px}
 }
 @media(prefers-reduced-motion:reduce) {* {transition:none!important}}
