@@ -11,6 +11,7 @@ from .flow import Question, ask, pipeline
 from .paths import live_paths
 from .reports import DialogueSources
 from .dialogue_api import mount
+from .ui import attach
 
 
 def make_app(corpus,index,settings,*,live=False,reader=live_paths,session_path=":memory:"):
@@ -71,4 +72,5 @@ def make_app(corpus,index,settings,*,live=False,reader=live_paths,session_path="
             return run(Question(**QUESTIONS[key]),False)
 
     mount(app, sources, session_path, exclusive, lambda request: run(request,live))
+    attach(app)
     return app

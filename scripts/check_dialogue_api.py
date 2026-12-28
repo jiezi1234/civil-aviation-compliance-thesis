@@ -44,6 +44,17 @@ class DialogueHTTP(unittest.TestCase):
         self.assertNotIn(self.auth["Authorization"].split()[1],r.text)
         self.assertNotIn("sources",r.json()["session"]["history"][0])
 
+    def test_web_assets_and_examples(self):
+        h = self.http
+        response = h.get("/")
+        self.assertEqual(response.url.path,"/chat")
+        self.assertIn("民航合规问答", response.text)
+        self.assertIn("frame-ancestors 'none'",response.headers["content-security-policy"])
+        self.assertEqual(len(h.get("/chat/examples").json()),4)
+        self.assertIn("javascript",h.get("/chat/main.js").headers["content-type"])
+        self.assertIn("text/css",h.get("/chat/style.css").headers["content-type"])
+        self.assertEqual(h.get("/chat/dialogue.sqlite3").status_code,404)
+
     def test_stale_and_reset(self):
         h = self.http
         r = send(h,self.auth,0,ROOT)

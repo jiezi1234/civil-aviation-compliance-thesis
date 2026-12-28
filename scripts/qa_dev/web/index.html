@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>民航合规问答</title>
+  <link rel="stylesheet" href="/chat/style.css">
+  <script defer src="/chat/main.js"></script>
+</head>
+<body>
+  <header><div class="bar">
+    <h1><svg aria-hidden="true" viewBox="0 0 36 36"><rect width="36" height="36" rx="9" fill="currentColor"/>
+      <g fill="none" stroke="var(--surface)" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M8 14 28 8l-8 19-3-10-9-3Z M17 17 28 8 M8 23l4-4 M12 27l3-3"/></g>
+    </svg>民航合规问答</h1>
+    <span id="mode">正在连接</span>
+    <button id="toggle" aria-controls="context" aria-expanded="false">上下文</button>
+    <button id="clear" disabled>新对话</button>
+  </div></header>
+  <main>
+    <section class="workspace" aria-label="问答">
+      <div id="thread" tabindex="0" aria-label="对话记录">
+        <div id="start">
+          <h2>想核对哪条规定？</h2>
+          <p>输入问题，或从下面的情形开始。暂时不确定的条件，可以后续补充。</p>
+          <div id="starters"></div>
+        </div>
+        <div id="history"></div>
+      </div>
+      <div class="dock">
+        <div id="quick"></div>
+        <div id="notice" role="status" aria-live="polite"></div>
+        <form id="composer">
+          <textarea id="question" rows="2" required maxlength="500" aria-label="提问或补充条件"
+                    placeholder="输入民航问题、文件名或需要核对的条号…" disabled></textarea>
+          <div class="actions">
+            <select id="action" aria-label="如何使用上文">
+              <option value="auto">自动识别话题</option>
+              <option value="new">新话题</option>
+              <option value="followup">沿用上文</option>
+            </select>
+            <small>Enter 发送，Shift + Enter 换行</small>
+            <button id="send" class="primary" disabled>发送<svg aria-hidden="true" viewBox="0 0 20 20">
+              <path d="M10 16V4M4 10l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </form>
+        <footer>开发样本仅供原文查证，未核定个案适用性。会话闲置 1 小时后过期。</footer>
+      </div>
+    </section>
+    <aside id="context" aria-label="当前上下文">
+      <div class="paneltop"><h2>当前上下文</h2><button id="close">收起</button></div>
+      <div id="scope"></div>
+      <div id="conditions"></div>
+      <div id="references"></div>
+      <section class="about">
+        <h3>查询范围</h3><p id="range"></p>
+        <a href="/docs" target="_blank" rel="noreferrer">查看接口文档</a>
+      </section>
+    </aside>
+  </main>
+  <dialog id="confirm" aria-labelledby="confirmTitle">
+    <h2 id="confirmTitle">开始新对话？</h2><p>当前会话及历史记录将被删除。保留记录时，请在输入框里选择“新话题”。</p>
+    <button id="cancel">保留对话</button><button id="delete" class="primary">删除并新建</button>
+  </dialog>
+</body>
+</html>
