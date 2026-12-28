@@ -7,7 +7,7 @@ from fastapi.testclient import TestClient
 from check_dialogue_reports import dev_sources
 from check_dialogue_routing import ROOT
 from qa_dev.api import make_app
-from qa_dev.dialogue_api import record
+from qa_dev.dialogue_api import passage, record
 from qa_dev.facts import Turn
 from qa_dev.references import excerpt
 
@@ -130,3 +130,11 @@ class DialogueHTTP(unittest.TestCase):
         self.assertNotEqual(data["paths"][0]["fragment"],data["paths"][1]["fragment"])
         for p in data["paths"]:
             self.assertTrue(p["fragment"][p["offset"]:].startswith("确认"))
+
+    def test_clause_boundary_and_truncation(self):
+        phrase = passage("第一条　甲方组织演练，乙方参加。",6)
+        self.assertEqual(phrase["fragment"], "甲方组织演练，")
+        clipped = passage("甲"*50+"负责"+"乙"*50, 50)
+        self.assertTrue(clipped["fragment"].startswith("…"))
+        self.assertTrue(clipped["fragment"].endswith("…"))
+        self.assertEqual(clipped["fragment"][clipped["offset"]:][:2],"负责")

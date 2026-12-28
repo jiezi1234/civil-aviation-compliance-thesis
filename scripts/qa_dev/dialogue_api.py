@@ -18,6 +18,17 @@ class Revision(BaseModel):
     revision: int = Field(ge=0, strict=True)
 
 
+def passage(body, pos):
+    """Show a complete nearby phrase when possible, preserving the original character offset."""
+    delimiters = "，。；！\n　"
+    lo = max(body.rfind(d,0,pos) for d in delimiters) + 1
+    hi = next((i+1 for i in range(pos,len(body)) if body[i] in delimiters),len(body))
+    left = max(lo,pos-28)
+    right = min(hi,pos+38)
+    prefix, suffix = ("…" if left>lo else ""), ("…" if right<hi else "")
+    return dict(position=pos, fragment=prefix+body[left:right]+suffix, offset=pos-left+len(prefix))
+
+
 def record(turn, reply):
     """Minimal UI history. Never persist complete model, retrieval or prompt payloads."""
     item = dict(revision=turn.revision+1, message=turn.message)
@@ -42,8 +53,7 @@ def record(turn, reply):
         if path["source"] == "neo4j":
             pos = path["focus_start"]
             body = next(c["text"] for c in reply["citations"] if c["unit_id"] == path["unit_id"])
-            lo, hi = max(0,pos-8), min(len(body),pos+14)
-            trail.update(position=pos, fragment=body[lo:hi], offset=pos-lo)
+            trail.update(passage(body,pos))
         item["paths"].append(trail)
     return item
 
