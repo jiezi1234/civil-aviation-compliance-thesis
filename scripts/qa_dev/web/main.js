@@ -72,6 +72,16 @@ function panel(open) {
   document.querySelector(".workspace").inert = open;
   if (open) $("close").focus();
 }
+function reveal(box) {
+  requestAnimationFrame(()=>{
+    if (!box.open || !box.isConnected) return;
+    const thread = $("thread");
+    const rect = box.getBoundingClientRect(), viewport = thread.getBoundingClientRect();
+    if (rect.bottom>viewport.bottom || rect.top<viewport.top) {
+      thread.scrollTop += Math.min(rect.top-viewport.top-8,rect.bottom-viewport.bottom+12);
+    }
+  });
+}
 function sourceDetails(t,c) {
   const box = node("details",undefined,"source");
   const title = node("summary");
@@ -80,7 +90,8 @@ function sourceDetails(t,c) {
   box.append(title,body);
   box.ontoggle = async () => {
     title.lastChild.textContent = box.open ? "收起" : "查原文";
-    if (!box.open || box.dataset.loaded) return;
+    if (!box.open) return;
+    if (box.dataset.loaded) return reveal(box);
     box.dataset.loaded = "busy";
     body.replaceChildren(node("small","正在核对原文和文件版本…"));
     try {
@@ -111,6 +122,7 @@ function sourceDetails(t,c) {
       body.replaceChildren(node("small","该轮引文未能核对。请刷新会话后重新查证。","warning"));
       delete box.dataset.loaded;
     }
+    reveal(box);
   };
   return box;
 }
@@ -122,6 +134,7 @@ const relationNames = {
 };
 function routes(paths) {
   const box = node("details",undefined,"routes");
+  box.ontoggle = () => reveal(box);
   const curated = paths[0].source==="curated";
   const count = curated ? paths[0].steps.length+" 跳" : paths.length+" 条";
   box.append(node("summary",(curated?"人工对照路径":"Neo4j 候选路径")+" · "+count));
