@@ -30,7 +30,7 @@ case "${1:-status}" in
     if ready; then echo 'Dialogue ready'; else echo 'Dialogue offline or in a different mode'; exit 1; fi ;;
   stop)
     if tmux has-session -t "=$name" 2>/dev/null; then
-      pid="$(tmux display-message -p -t "=$name" '#{pane_pid}')"
+      pid="$(tmux display-message -p -t "=$name:" '#{pane_pid}')"
       test "$(readlink "/proc/$pid/cwd")" = "$PWD"
       test "$(tr '\0' ' ' < "/proc/$pid/cmdline")" = '.venv/bin/python -B -u scripts/caac_ask.py serve '
       kill -TERM "$pid"
