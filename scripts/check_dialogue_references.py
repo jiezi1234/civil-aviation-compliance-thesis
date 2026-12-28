@@ -49,6 +49,14 @@ class Citations(unittest.TestCase):
         self.assertEqual(result["citations"][0]["focus"], ROWS["a"]["span"][2])
         self.assertFalse(result["paths"])
 
+    def test_ordinal_is_display_order_and_not_a_clause_number(self):
+        for message in ["看第二个依据","给我第二份文件的原文","第二个","选第2个吧"]:
+            self.assertTrue(refs.looks_like_source(message))
+            self.assertEqual(refs.choose(self.ctx,turn(message))[0]["ref"], "E3")
+        self.assertFalse(refs.looks_like_source("第二条说的是什么？"))
+        self.assertFalse(refs.looks_like_source("第一个人是谁？"))
+        self.assertEqual(refs.choose(self.ctx,turn("第三个"))[1]["status"],"clarify")
+
     def test_stale_rejected(self):
         for patch in [dict(sha="old"),dict(version="old"),dict(file="old"),
                       dict(quote_sha="wrong"),dict(start=1)]:

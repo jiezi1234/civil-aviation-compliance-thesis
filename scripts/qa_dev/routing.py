@@ -3,7 +3,7 @@ from dataclasses import dataclass
 import re
 
 from .facts import BOOLEAN, HYPOTHETICAL, Changes, extract
-from .references import LABEL, REFERENCE, looks_like_source
+from .references import LABEL, ORDINAL, REFERENCE, looks_like_source
 
 NEW = re.compile(r"^(?:另(?:外)?(?:问|一个问题)|换个(?:话题|问题)|换一?件事|新问题|重新提问|新案例|(?:这是)?另(?:外)?一(?:起|架|件)|第二起)[，,:：。\s]*")
 REPORT = re.compile(r"外来物.{0,16}损伤|损伤.{0,16}外来物")
@@ -39,7 +39,9 @@ def decide(context, turn):
     has_label = re.search(LABEL, message)
     same_label = has_label and any(h["label"] == has_label.group() for h in active.get("refs", []))
     changed = any(s in message and s not in root for s in TOPICS)
-    has_ref = turn.ref or REFERENCE.search(text)
+    has_ref = turn.ref or REFERENCE.search(text) or (
+        active.get("refs") and not explicit and not has_label and ORDINAL.search(text)
+        and re.search(r"依据|引用|条款|来源|证据|文件",text))
     if not force_new and (turn.action == "source" or looks_like_source(message)
                           or (same_label and not explicit and looks_like_source(re.sub(LABEL, "", message)))):
         return Plan("source", message, Changes())

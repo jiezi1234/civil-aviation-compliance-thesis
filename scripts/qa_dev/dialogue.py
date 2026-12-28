@@ -15,7 +15,9 @@ def _point(sources, previous, turn, plan):
         return current, problem
     pending = current.pop("waiting_question", None)
     current["focus"] = handle["ref"]
-    selection_only = references.REFERENCE.fullmatch(plan.message.strip("。？!！? "))
+    choice = plan.message.strip("。？!！? ")
+    selection_only = (references.REFERENCE.fullmatch(choice) or
+                      references.ORDINAL.fullmatch(choice.removeprefix("选").removesuffix("吧")))
     if plan.kind == "source" and not (selection_only and pending):
         return current, references.original(sources, handle)
     question = pending if selection_only and pending else plan.message

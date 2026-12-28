@@ -84,6 +84,12 @@ class Conversation(unittest.TestCase):
         self.assertNotIn("waiting_question",self.ctx)
         self.assertEqual(self.say("请看原文")["citations"][0]["ref"],"E2")
 
+    def test_choice_by_ordinal(self):
+        self.complete()
+        self.assertEqual(self.say("看第二个依据")["citations"][0]["label"],"第二十八条")
+        self.assertEqual(self.say("第三份文件的原文")["citations"][0]["label"],"第十四条")
+        self.assertEqual(self.say("第一个依据里谁要确认？")["citations"][0]["label"],"第七十六条")
+
     def test_original_question_not_the_entire_chat(self):
         self.say("追溯示例")
         self.say("是")
