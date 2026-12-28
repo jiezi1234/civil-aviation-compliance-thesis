@@ -56,3 +56,29 @@ class ReportEvidence(unittest.TestCase):
         data.base.records["deadline"]["file_sha256"] = "other"
         with self.assertRaises(sg.Invalid):
             data.by_name("ordinary")
+
+    def test_corrected_jurisdiction_recomputes_chain(self):
+        for domestic, wanted in [(True, "12"), (False, "24")]:
+            out = reports.resolve(self.sources, fixture.FIX|{"domestic":domestic})
+            self.assertIn(f"事件发生后{wanted}小时内", out["answer"])
+            self.assertEqual([c["label"] for c in out["citations"]], ["第七十六条","第二十八条","第十四条"])
+            self.assertEqual(out["paths"][0]["source"],"curated")
+            self.assertEqual(len(out["paths"][0]["steps"]),2)
+            self.assertFalse(out["published"])
+            references.handles(self.sources,out["citations"])
+
+    def test_nonurgent_and_atc_do_not_reuse_deadline(self):
+        ordinary = reports.resolve(self.sources, fixture.FIX|{"emergency":False})
+        self.assertFalse(ordinary["paths"])
+        self.assertNotIn("第十四条", str(ordinary))
+        self.assertIn("不适用于外国航空公司", ordinary["citations"][-1]["focus"])
+        atc = reports.resolve(self.sources, fixture.FIX|{"is_atc":True})
+        self.assertFalse(atc["paths"])
+        self.assertNotIn("12小时", atc["citations"][0]["focus"])
+        self.assertEqual(atc["status"], "scope_mismatch")
+
+    def test_changed_path_evidence_refused(self):
+        data = dev_sources()
+        data.base.edges[0]["evidence"][0]["span"][0] += 1
+        with self.assertRaises(sg.Invalid):
+            reports.resolve(data, fixture.FIX)

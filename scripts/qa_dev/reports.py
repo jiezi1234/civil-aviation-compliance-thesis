@@ -2,6 +2,7 @@
 from contextlib import closing
 import json
 
+import caac_qa_paths as fixture
 import caac_source_graph as sg
 from .corpus import RESERVE, separated
 from .references import excerpt, result
@@ -84,3 +85,47 @@ def partial(sources, facts):
     parts.append("现有条件还不能确定填报时限。")
     parts.extend(PROMPTS[k] for k in missing)
     return result("clarify", "".join(parts), missing=missing) | quote(sources, keys)
+
+
+def resolve(sources, facts):
+    """Recompute on every correction. Never reuse a result from a different set of facts."""
+    waiting = partial(sources, facts)
+    if waiting is not None:
+        return waiting
+    if facts["emergency"] is False:
+        return result("source_only", "已切换为非紧急事件。请核对第十五条的原文和例外。"
+                      "当前样例没有核定主体是否适用该条。") | quote(sources, ["start","ordinary"])
+    if facts["is_atc"]:
+        out = quote(sources, ["deadline"])
+        row = out["sources"]["E1"]
+        text = row["span"][2]
+        marker = "（三）当空管单位为事发相关单位时"
+        sg.ensure(text.count(marker) == 1, "Recipient scope changed")
+        out["citations"] = [excerpt(row, "E1", text.index(marker), origin="development_case")]
+        return result("scope_mismatch", "涉及空管特殊情形，普通报送路径已停止。"
+                      "请先核对第十四条第（三）项中的受理范围。") | out
+    base = sources.base
+    trail = fixture.route(base.records, base.edges, "start", "period", facts, depth=2)
+    sg.ensure(trail["status"] == "development_only" and trail["official"] is False
+              and trail["ordered"] == ["start","form","deadline"], "Unverified report path")
+    out = quote(sources, trail["ordered"])
+    rows = list(out["sources"].values())
+    steps = []
+    for i, edge in enumerate(trail["steps"]):
+        fixture.verify_edge(base.records, edge)
+        proof = []
+        for row, item in zip(rows[i:i+2], edge["evidence"], strict=True):
+            sg.ensure(row["unit_id"] == item["unit_id"], "Report endpoint changed")
+            sg.span(row["span"][2], *item["span"])
+            proof.append(dict(unit_id=row["unit_id"], span=item["span"]))
+        steps.append(dict(relation=edge["kind"], target=rows[i+1]["unit_id"], evidence=proof))
+    sg.ensure(len(steps)==2 and rows[-1]["unit_id"]==trail["citation"]["unit_id"],
+              "Incomplete report path")
+    sg.span(rows[-1]["span"][2], *trail["citation"]["span"])
+    location = "境内" if facts["domestic"] else "境外"
+    response = result("source_only", f"按本轮提供的{location}紧急事件条件，开发样例在 E3 中定位到"
+                      f"“{trail['answer']}”这一填报时限。请结合完整原文核对。"
+                      "E2 涉及签字确认表，E3 涉及民用航空安全信息报告表。")
+    response["paths"] = [dict(source="curated", review="pending",
+                              unit_id=rows[0]["unit_id"], steps=steps)]
+    return response | out
