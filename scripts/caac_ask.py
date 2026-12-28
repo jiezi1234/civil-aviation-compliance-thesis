@@ -1,0 +1,89 @@
+"""Run the development QA pipeline. No external model requests without --live."""
+from argparse import ArgumentParser
+import os
+import json
+
+from dotenv import dotenv_values
+import caac_source_graph as sg
+from qa_dev.corpus import Corpus,WORK
+from qa_dev.provider import Models
+from qa_dev.retrieval import Index
+from qa_dev.flow import Question,pipeline,ask
+from qa_dev.demo import QUESTIONS
+
+
+def main():
+    parser=ArgumentParser(description=__doc__)
+    parser.add_argument("command",choices=["build","demo","ask","serve"])
+    parser.add_argument("question",nargs="?")
+    parser.add_argument("--live",action="store_true",help="Allow online DashScope calls")
+    parser.add_argument("--mode",choices=["vector","hybrid"],default="hybrid")
+    parser.add_argument("--hops",type=int,choices=[1,2,3],default=2)
+    parser.add_argument("--facts",type=json.loads,default={})
+    parser.add_argument("--json",action="store_true")
+    args=parser.parse_args()
+    if args.command=="ask" and not args.question:
+        parser.error("A question is required")
+    if os.name!="nt":
+        os.umask(0o077)
+    config=dotenv_values(sg.ROOT/".env")
+    corpus=Corpus()
+    models=Models(config,live=args.live,cache=args.command!="ask" or not args.live)
+    try:
+        idx=Index(corpus)
+        if args.command=="build":
+            print(sg.pack(idx.build(models)))
+            return
+        idx.open()
+        if args.command=="serve":
+            import uvicorn
+            from qa_dev.api import make_app
+            uvicorn.run(make_app(corpus,idx,config,live=args.live),host="127.0.0.1",port=18781,
+                        access_log=False)
+            return
+        workflow=pipeline(corpus,idx,config,models)
+        if args.command=="ask":
+            request=Question(question=args.question,hops=args.hops,mode=args.mode,facts=args.facts)
+            out=ask(workflow,corpus,request)
+            if args.json:
+                print(sg.pack(out))
+            else:
+                print(out["answer"])
+                for c in out.get("citations",[]):
+                    print(c["ref"],c["url"])
+                for p in out.get("paths",[]):
+                    label=("Neo4j 候选上下文" if p["source"]=="neo4j" else "人工对照路径")
+                    print(label,corpus.samples[p["unit_id"]],
+                          " ".join(f'—{e["relation"]}→ {e["target"]}' for e in p["steps"]))
+                if out.get("degraded"):
+                    print("降级",out["degraded"])
+                if out["status"]=="unavailable":
+                    print("服务不可用或没有匹配的历史回复。使用 --live 允许模型调用。")
+            return
+        report={}
+        for key,params in QUESTIONS.items():
+            for mode in ("vector","hybrid"):
+                req=Question(**params,mode=mode)
+                result=ask(workflow,corpus,req)
+                report[key+"_"+mode]=dict(request=req.model_dump(),result=result)
+                print(key,mode,result["status"],[corpus.samples[x["unit_id"]] for x in result.get("citations",[])],
+                      "paths",len(result.get("paths",[])),flush=True)
+        for name,params in [("missing",{"facts":{}}),("depth1",{"hops":1})]:
+            req=Question(**(QUESTIONS["path"]|params))
+            result=ask(workflow,corpus,req)
+            report[name]=dict(request=req.model_dump(),result=result)
+            print(name,result["status"],flush=True)
+        target=WORK/("flow-live.json" if args.live else "flow-replay.json")
+        target.write_text(sg.pack(dict(runs=report,usage=models.calls)),encoding="utf8")
+        if any(p["result"]["status"] in {"invalid_evidence","unavailable"} for p in report.values()):
+            raise SystemExit("Check failed stages in "+target.name)
+    finally:
+        if args.command!="ask":
+            charged=[e for e in models.calls if not e["cached"]]
+            print("model requests",len(charged),"tokens",
+                  sum((e["usage"] or {}).get("total_tokens",0) for e in charged),flush=True)
+        models.close()
+
+
+if __name__=="__main__":
+    main()
