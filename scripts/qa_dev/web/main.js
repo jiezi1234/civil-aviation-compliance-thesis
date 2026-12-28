@@ -114,6 +114,33 @@ function sourceDetails(t,c) {
   };
   return box;
 }
+const relationNames = {
+  REFINES_PROCEDURE:"细化程序",SPECIFIES_DEADLINE:"规定时限",REFERS_TO:"引用",
+  STATES:"规定动作",RESPONSIBLE:"责任主体",REGULATES_OBJECT:"规制对象",
+  REQUIRES_CONDITION:"适用条件",EXCEPT_WHEN:"例外情形",NOTIFIES:"通知对象",
+  TARGETS_PARTY:"适用对象",USES_MATERIAL:"使用材料",ENFORCED_BY:"执行主体"
+};
+function routes(paths) {
+  const box = node("details",undefined,"routes");
+  const curated = paths[0].source==="curated";
+  const count = curated ? paths[0].steps.length+" 跳" : paths.length+" 条";
+  box.append(node("summary",(curated?"人工对照路径":"Neo4j 候选路径")+" · "+count));
+  box.append(node("small",curated?"开发样例采用人工标注的关联，路径仍待复核。":
+        "候选关系来自开发图谱，可能存在漏抽或错配，请以原文核对。"));
+  for (const path of paths) {
+    const trail = node("ol");
+    trail.append(node("li",path.start));
+    for (const s of path.steps) {
+      const link = node("li");
+      const rel = node("small",relationNames[s.relation] || s.relation);
+      rel.title = s.relation;
+      link.append(rel,node("span",s.target));
+      trail.append(link);
+    }
+    box.append(trail);
+  }
+  return box;
+}
 function renderTurn(t) {
   const wrap = node("article",undefined,"turn");
   wrap.setAttribute("aria-label","第 " + t.revision + " 轮");
@@ -140,6 +167,7 @@ function renderTurn(t) {
     for (const c of t.citations) list.append(sourceDetails(t,c));
     wrap.append(list);
   }
+  if (t.paths.length) wrap.append(routes(t.paths));
   return wrap;
 }
 function factText(k,v) {

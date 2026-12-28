@@ -99,6 +99,15 @@ summary {cursor:pointer}
 mark {background:var(--mark);color:var(--ink)}
 .origin {display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;
   color:var(--sub);font-size:.86rem;margin-top:12px}
+.routes {margin-top:12px;color:var(--sub);font-size:.86rem}
+.routes summary {color:var(--brand);padding:5px 0;width:fit-content}
+.routes summary:hover {text-decoration:underline;text-underline-offset:4px}
+.routes ol {list-style:none;margin:10px 0 0;padding:10px 12px;background:var(--paper);
+  display:flex;flex-wrap:wrap;gap:7px 12px;color:var(--ink)}
+.routes li {display:flex;align-items:baseline;gap:9px;flex-wrap:wrap}
+.routes li small {background:var(--accent);color:var(--good);padding:0 8px;font-weight:600;border-radius:4px}
+.routes li small::after {content:"";display:inline-block;width:5px;height:5px;border:solid currentColor;
+  border-width:1px 1px 0 0;transform:rotate(45deg);margin:0 1px 2px 5px}
 aside {padding:28px 25px;border-left:1px solid var(--line);font-size:.89rem}
 .paneltop {justify-content:space-between;margin-bottom:22px}
 #scope p,.about p {margin:6px 0 10px;white-space:pre-line}
