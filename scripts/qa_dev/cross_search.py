@@ -1,0 +1,231 @@
+"""Budgeted simple-path traversal over the persisted clause relationships."""
+from collections import defaultdict
+from dataclasses import dataclass, field
+import re
+from time import monotonic
+
+from pydantic import BaseModel, ConfigDict, Field, StrictBool, field_validator, model_validator
+
+from .cross_index import KINDS, LABEL, NUMBER, item_markers, allows_next, article, normalized
+from .cross_store import GraphReader, LimitReached
+from .answer import FACT_NAMES
+
+MAX_STATES = 1024
+# Gazette titles often include the title of the amended instrument in nested book marks.
+ADDRESS = re.compile(rf"《((?:[^《》\n]|《[^《》\n]+》)+)》\s*({LABEL})")
+ITEM_SUFFIX = re.compile(rf"\s*(?:第?\s*[（(]\s*({NUMBER})\s*[）)]|第\s*({NUMBER}))\s*项")
+REMAINDER = re.compile(rf"\s*(?:之[一二三四五六七八九十]|(?:第\s*)?(?:[（(]|{NUMBER}[款项目])|、\s*第|至\s*第(?!{NUMBER}条))")
+
+
+class PathRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid",str_strip_whitespace=True)
+    start: str = Field(min_length=2,max_length=220)
+    end: str | None = Field(default=None,min_length=2,max_length=220)
+    focus: str = Field(default="",max_length=100)
+    hops: int = Field(default=2, ge=1,le=3,strict=True)
+    exact: StrictBool = True
+    max_paths: int = Field(default=5,ge=1,le=10,strict=True)
+    option: int = Field(default=1,ge=1,le=10,strict=True)
+    relations: list[str] = Field(default_factory=lambda:list(KINDS),min_length=1,max_length=3)
+    facts: dict[str,StrictBool] = Field(default_factory=dict)
+    timeout_ms: int = Field(default=4000,ge=100,le=5000,strict=True)
+
+    @field_validator("relations")
+    @classmethod
+    def allowed(cls, v):
+        if set(v)-set(KINDS) or len(set(v))!=len(v):
+            raise ValueError("Unknown or repeated relation")
+        return v
+
+    @field_validator("facts")
+    @classmethod
+    def known(cls,v):
+        if set(v)-(FACT_NAMES.keys()-{"scope_mismatch"}):
+            raise ValueError("Unexpected condition")
+        return v
+
+    @model_validator(mode="after")
+    def selection(self):
+        if self.option>self.max_paths:
+            raise ValueError("Option outside the candidate budget")
+        return self
+
+
+def address(catalog, text):
+    if text in catalog.members:
+        return [text]
+    m = ADDRESS.fullmatch(text)
+    if m:
+        return catalog.titles.get((normalized(m[1]),article(m[2])),[])
+    if re.fullmatch(LABEL,text):
+        return [uid for (_,number),uids in catalog.titles.items() if number==article(text) for uid in uids]
+    return []
+
+
+def read_suffix(text):
+    """Recognize one explicit item. Do not drop a paragraph, range or article extension."""
+    match = ITEM_SUFFIX.match(text)
+    stop = match.end() if match else 0
+    if REMAINDER.match(text,stop):
+        raise ValueError("Unsupported scope")
+    return text[:stop]
+
+
+def locate(catalog,text):
+    name = ADDRESS.match(text)
+    if not name or name.end()==len(text):
+        return address(catalog,text),""
+    tail = text[name.end():]
+    if read_suffix(tail)!=tail:
+        return [],""
+    return address(catalog,name[0]),tail
+
+
+def scope_range(catalog,uid,part):
+    if not part:
+        return None
+    item = ITEM_SUFFIX.fullmatch(part)
+    wanted = article("第"+(item[1] or item[2])+"条")
+    text = catalog.rows[uid]["body_text"]
+    items = item_markers(text)
+    ranges = [(m.start(),items[i+1].start() if i+1<len(items) else len(text))
+              for i,m in enumerate(items) if article("第"+m[1][1:-1]+"条")==wanted]
+    if len(ranges)!=1:
+        raise ValueError("Missing or ambiguous item")
+    return ranges[0]
+
+
+def title(row):
+    return f'《{row["title"]}》{row["label"]}'
+
+
+def signature(path):
+    return [e.key for e in path]
+
+
+@dataclass
+class Search:
+    status: str = "insufficient_path"
+    routes: list = field(default_factory=list)
+    missing: set = field(default_factory=set)
+    ambiguous: str = ""
+    reached: int = 0
+    queries: int = 0
+    loops: int = 0
+    out_of_scope: int = 0
+    rejected: int = 0
+    expanded: int = 0
+    total: int = 0
+
+    def metrics(self):
+        return dict(reached=self.reached,queries=self.queries,cycles=self.loops,
+                    scope_stops=self.out_of_scope,excluded_by_facts=self.rejected,
+                    expanded=self.expanded,total=self.total)
+
+
+def rank(catalog, path, focus):
+    """Search terms reorder existing routes only. No term ever creates a relationship."""
+    words = re.findall(r"[\u4e00-\u9fff]{2,}",focus)
+    pairs = {w[i:i+2] for w in words for i in range(len(w)-1)}
+    target = catalog.rows[path[-1].dst]["body_text"]
+    hit = sum(q in target for q in pairs)
+    return (-hit,len(path),tuple((e.evidence[0]["span"][0],e.dst,e.key) for e in path))
+
+
+class Explorer:
+    def __init__(self, catalog, settings, *, reader=None):
+        self.catalog = catalog
+        self.reader = reader if reader is not None else GraphReader(catalog,settings)
+
+    def search(self, request, *, prefix=()):
+        result = Search()
+        start = monotonic()
+        budget = request.timeout_ms/1000
+        try:
+            seeds,left = locate(self.catalog,request.start)
+            ends,right = locate(self.catalog,request.end) if request.end else ([],"")
+        except ValueError:
+            result.status = "unsupported_scope"
+            return result
+        if len(seeds)>1 or len(ends)>1:
+            result.status = "clarify"
+            result.ambiguous = "起点" if len(seeds)>1 else "终点"
+            return result
+        if not seeds or (request.end and not ends):
+            result.status = "empty"
+            return result
+        seed, = seeds
+        try:
+            source_item = scope_range(self.catalog,seed,left)
+            target_item = scope_range(self.catalog,ends[0],right) if ends else None
+        except ValueError:
+            result.status = "unsupported_scope"
+            return result
+        if seed in ends or seed not in self.catalog.outgoing:
+            return result
+        frontier = [(seed,(),frozenset([seed]))]
+        found = []
+        with self.reader.open(budget) as batch:
+            for level in range(1,request.hops+1):
+                if not frontier:
+                    break
+                if monotonic()-start>=budget:
+                    raise TimeoutError
+                edges = defaultdict(list)
+                for link in batch({uid for uid,_,_ in frontier},request.relations):
+                    edges[link.src].append(link)
+                result.queries += 1
+                further = []
+                for uid,trail,seen in frontier:
+                    for edge in edges[uid]:
+                        result.expanded += 1
+                        if result.expanded>MAX_STATES:
+                            raise LimitReached
+                        if monotonic()-start>=budget:
+                            raise TimeoutError
+                        if edge.kind not in request.relations:
+                            continue
+                        if len(prefix)>=level and prefix[level-1]!=edge.key:
+                            continue
+                        if edge.dst in seen:
+                            result.loops += 1
+                            continue
+                        start_offset = edge.evidence[0]["span"][0]
+                        if not trail and source_item and not source_item[0]<=start_offset<source_item[1]:
+                            result.out_of_scope += 1
+                            continue
+                        if edge.dst in ends and target_item and not any(
+                                p["unit_id"]==edge.dst and p["role"]=="被引项"
+                                and tuple(p["span"][:2])==target_item for p in edge.evidence):
+                            result.out_of_scope += 1
+                            continue
+                        if trail and not allows_next(trail[-1],self.catalog.rows[uid],
+                                                     start_offset):
+                            result.out_of_scope += 1
+                            continue
+                        if any(k in request.facts and request.facts[k]!=v for k,v in edge.requires):
+                            result.rejected += 1
+                            continue
+                        missing = {k for k,_ in edge.requires if k not in request.facts}
+                        if missing:
+                            result.missing.update(missing)
+                            continue
+                        extended = trail+(edge,)
+                        result.reached = level
+                        if (level==request.hops or not request.exact) and (not ends or edge.dst in ends):
+                            found.append(extended)
+                        if edge.dst not in ends and level<request.hops:
+                            further.append((edge.dst,extended,seen|{edge.dst}))
+                frontier = further
+        if monotonic()-start>=budget:
+            raise TimeoutError
+        found.sort(key=lambda p:rank(self.catalog,p,request.focus))
+        result.total = len(found)
+        result.routes = found[:request.max_paths]
+        if result.routes:
+            result.status = "source_only" if len(result.routes)>=request.option else "option_unavailable"
+        elif result.missing:
+            result.status = "clarify"
+        elif result.rejected:
+            result.status = "scope_mismatch"
+        return result

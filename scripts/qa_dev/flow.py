@@ -4,8 +4,10 @@ from typing import Literal,TypedDict
 from pydantic import BaseModel,Field,ConfigDict,StrictBool,field_validator
 from langgraph.graph import StateGraph, START, END
 
-from caac_source_graph import Invalid, ensure
-from . import answer,paths
+from caac_source_graph import Invalid
+from . import answer,paths,cross_route
+from .cross_reply import error as path_error
+from .cross_search import PathRequest
 from .provider import ProviderError
 
 
@@ -49,6 +51,7 @@ class State(TypedDict, total=False):
     selection: dict
     citations: list
     degraded: str
+    cross: dict
 
 
 def step(fn):
@@ -71,9 +74,21 @@ def step(fn):
     return run
 
 
-def pipeline(corpus, index, settings, models, graph_reader=paths.live_paths):
+def pipeline(corpus, index, settings, models, graph_reader=paths.live_paths, *, explorer=None):
+    def multi(req, parsed):
+        out = cross_route.single(explorer or cross_route.live(settings),req,parsed)
+        return dict(status=out["status"],intent="multi",cross=out)
+
     def parse(s):
         q = s["request"].question
+        req = s["request"]
+        if req.mode=="hybrid":
+            try:
+                address = cross_route.parse(q,req.hops)
+            except cross_route.InvalidRequest as exc:
+                return dict(status="clarify",intent="multi",cross=path_error("clarify") | dict(answer=str(exc)))
+            if address:
+                return multi(req,address)
         parsed = answer.parse(models,q)
         anchors,status = answer.anchor(q,corpus)
         if parsed["intent"]=="outside":
@@ -98,11 +113,11 @@ def pipeline(corpus, index, settings, models, graph_reader=paths.live_paths):
                 return dict(status="insufficient_path")
         else:
             seeds = vector_ids
+        if s["intent"]=="multi":
+            return multi(req,PathRequest(start=seeds[0],hops=req.hops,focus=req.question[:100]))
         try:
             found = graph_reader(settings,corpus,seeds,req)
-        except paths.Unavailable as e:
-            if s["intent"]=="multi":
-                return dict(status="insufficient_path",degraded=str(e))
+        except paths.Unavailable:
             return dict(chosen=vector_ids[:req.top_k],paths=[],degraded="graph_unavailable")
         ranked = paths.ranked_paths(found,s["intent"],s["terms"])
         # Re-rank only when a verified live path matches a question term.
@@ -111,24 +126,10 @@ def pipeline(corpus, index, settings, models, graph_reader=paths.live_paths):
                           for term in s["terms"] for edge in p["steps"])}
         scores = {h["unit_id"]:h["score"] for h in s["hits"]}
         ordered = sorted(vector_ids,key=lambda u:-(scores[u]+(0.04 if u in matches else 0)))
-        cross = []
-        if s["intent"]=="multi":
-            cross,blocked = paths.curated(corpus,seeds[0],req)
-            if blocked:
-                return dict(status="clarify",missing=sorted(blocked),paths=[])
-            if not cross:
-                return dict(status="insufficient_path",paths=[])
-            # Keep the entire longest reachable chain, never an orphaned endpoint.
-            chain = cross[0]
-            prefix = [chain["unit_id"]]+[item["target"] for item in chain["steps"]]
-            if len(prefix)>req.top_k:
-                return dict(status="insufficient_path",paths=[])
-            cross=[chain]
-            ordered = list(dict.fromkeys(prefix+ordered))
         chosen = ordered[:req.top_k]
         ranked = [p for p in ranked if p["unit_id"] in chosen]
         ranked.sort(key=lambda p:chosen.index(p["unit_id"]))
-        return dict(chosen=chosen, paths=(cross+ranked)[:req.max_paths])
+        return dict(chosen=chosen, paths=ranked[:req.max_paths])
 
     def hydrate(s):
         return dict(sources={f"E{i}":corpus.clause(uid) for i,uid in enumerate(s["chosen"],1)})
@@ -144,22 +145,10 @@ def pipeline(corpus, index, settings, models, graph_reader=paths.live_paths):
             cites = answer.include_anchor(s["request"].question,s["sources"],s["anchors"],cites)
         chosen = {c["unit_id"]:c for c in cites}
         display = []
-        if s["request"].mode=="hybrid" and s["intent"]=="multi" and status=="source_only":
-            chain = s["paths"][0]
-            order = [chain["unit_id"]] + [e["target"] for e in chain["steps"]]
-            if len(chosen)<2 or set(order[:len(chosen)]) != set(chosen):
-                return dict(status="insufficient_path",citations=[],paths=[])
-            steps = chain["steps"][:len(chosen)-1]
-            for link in steps:
-                for proof in link["evidence"]:
-                    a,b,text=proof["span"]
-                    ensure(chosen[proof["unit_id"]]["text"][a:b]==text, "Broken path evidence")
-            display = [dict(chain,steps=steps)]
-        else:
-            for p in s.get("paths",[]):
-                c=chosen.get(p["unit_id"])
-                if c and p["source"]=="neo4j" and c["start"]<=p["focus_start"]<c["end"]:
-                    display.append(dict(p, purpose="candidate_context"))
+        for p in s.get("paths",[]):
+            c=chosen.get(p["unit_id"])
+            if c and p["source"]=="neo4j" and c["start"]<=p["focus_start"]<c["end"]:
+                display.append(dict(p, purpose="candidate_context"))
         return dict(status=status,citations=cites,paths=display)
 
     builder = StateGraph(State)
@@ -174,6 +163,8 @@ def pipeline(corpus, index, settings, models, graph_reader=paths.live_paths):
 
 def ask(workflow,corpus,request):
     state = workflow.invoke(dict(request=request,trace=[]))
+    if "cross" in state:
+        return state["cross"] | dict(release_id=corpus.release,intent="multi",trace=state["trace"])
     status=state["status"]
     if status!="source_only":
         state["paths"]=[]

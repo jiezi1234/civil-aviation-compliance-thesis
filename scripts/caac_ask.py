@@ -18,7 +18,7 @@ def main():
     parser.add_argument("question",nargs="?")
     parser.add_argument("--live",action="store_true",help="Allow online DashScope calls")
     parser.add_argument("--mode",choices=["vector","hybrid"],default="hybrid")
-    parser.add_argument("--hops",type=int,choices=[1,2,3],default=2)
+    parser.add_argument("--hops",type=int,choices=[1,2,3])
     parser.add_argument("--facts",type=json.loads,default={})
     parser.add_argument("--json",action="store_true")
     args=parser.parse_args()
@@ -44,7 +44,8 @@ def main():
             return
         workflow=pipeline(corpus,idx,config,models)
         if args.command=="ask":
-            request=Question(question=args.question,hops=args.hops,mode=args.mode,facts=args.facts)
+            request=Question(question=args.question,mode=args.mode,facts=args.facts,
+                             **({"hops":args.hops} if args.hops else {}))
             out=ask(workflow,corpus,request)
             if args.json:
                 print(sg.pack(out))
@@ -53,8 +54,8 @@ def main():
                 for c in out.get("citations",[]):
                     print(c["ref"],c["url"])
                 for p in out.get("paths",[]):
-                    label=("Neo4j 候选上下文" if p["source"]=="neo4j" else "人工对照路径")
-                    print(label,corpus.samples[p["unit_id"]],
+                    label=("Neo4j 候选上下文" if p["source"]=="neo4j" else "Neo4j 跨条追溯")
+                    print(label,corpus.samples.get(p["unit_id"],p["unit_id"]),
                           " ".join(f'—{e["relation"]}→ {e["target"]}' for e in p["steps"]))
                 if out.get("degraded"):
                     print("降级",out["degraded"])
@@ -67,7 +68,7 @@ def main():
                 req=Question(**params,mode=mode)
                 result=ask(workflow,corpus,req)
                 report[key+"_"+mode]=dict(request=req.model_dump(),result=result)
-                print(key,mode,result["status"],[corpus.samples[x["unit_id"]] for x in result.get("citations",[])],
+                print(key,mode,result["status"],[x["label"] for x in result.get("citations",[])],
                       "paths",len(result.get("paths",[])),flush=True)
         for name,params in [("missing",{"facts":{}}),("depth1",{"hops":1})]:
             req=Question(**(QUESTIONS["path"]|params))

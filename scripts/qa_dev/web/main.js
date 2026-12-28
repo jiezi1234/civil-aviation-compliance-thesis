@@ -3,7 +3,9 @@ const $ = id => document.getElementById(id);
 const KEY = "caac.conversation";
 const names = {clarify:"待补充",source_only:"条文查证",insufficient_path:"路径不足",
   outside:"超出样本范围",empty:"未找到依据",scope_mismatch:"需重新核对条件",
-  invalid_evidence:"依据核验失败",unavailable:"服务不可用"};
+  invalid_evidence:"依据核验失败",unavailable:"服务不可用",graph_unavailable:"图谱暂不可用",
+  timeout:"查询超时",budget_exceeded:"超出查询范围",option_unavailable:"分支不可选",
+  unsupported_scope:"款项无法定位"};
 const modes = {local:"本地查证",replay:"模型回放",online:"在线检索"};
 let session, token = sessionStorage.getItem(KEY), busy = false, health, editing = false;
 const fields = {
@@ -48,7 +50,7 @@ function lock(value) {
   $("clear").disabled = busy || !session?.history.length;
   $("action").disabled = busy;
   $("browse").disabled = busy;
-  for (const b of document.querySelectorAll("#starters button,#quick button,#conditions select,#references button"))
+  for (const b of document.querySelectorAll("#starters button,#quick button,#quick select,#conditions select,#references button,#traceControls select"))
     b.disabled = value;
   if ($("apply")) $("apply").disabled = value || !editing;
 }
@@ -85,8 +87,11 @@ function reveal(box) {
 }
 function sourceDetails(t,c) {
   const box = node("details",undefined,"source");
+  box.dataset.ref = c.ref;
   const title = node("summary");
-  title.append(node("b",c.ref),node("span",c.title+" · "+c.label),node("span","查原文","hint"));
+  const label = node("span",c.title+" · "+c.label);
+  if (c.origin==="support") label.append(node("small","佐证","support"));
+  title.append(node("b",c.ref),label,node("span","查原文","hint"));
   const body = node("div",undefined,"sourceText");
   box.append(title,body);
   box.ontoggle = async () => {
@@ -101,7 +106,25 @@ function sourceDetails(t,c) {
       if (source.unit_id!==c.unit_id || chars.slice(start,end).join("")!==focus || focus!==c.focus)
         throw new Error("evidence mismatch");
       const text = node("p");
-      if (start===0 && end===chars.length) text.textContent = focus;
+      const anchors = t.paths.filter(path=>path.source==="neo4j_cross")
+        .flatMap(path=>path.steps.flatMap(step=>step.evidence))
+        .filter(e=>e.ref===c.ref).sort((a,b)=>a.start-b.start);
+      if (anchors.length) {
+        // The citation envelope may contain unrelated provisions between two anchors.
+        const ranges = [];
+        for (const a of anchors) {
+          if (!(start<=a.start && a.start<a.end && a.end<=end)) throw new Error("bad anchor");
+          const last = ranges.at(-1);
+          if (last && a.start<last.end) last.end = Math.max(last.end,a.end);
+          else ranges.push({start:a.start,end:a.end});
+        }
+        let at = 0;
+        for (const r of ranges) {
+          text.append(chars.slice(at,r.start).join(""),node("mark",chars.slice(r.start,r.end).join("")));
+          at = r.end;
+        }
+        text.append(chars.slice(at).join(""));
+      } else if (start===0 && end===chars.length) text.textContent = focus;
       else text.append(chars.slice(0,start).join(""),node("mark",focus),chars.slice(end).join(""));
       const info = node("div",undefined,"origin");
       let page = "";
@@ -118,6 +141,10 @@ function sourceDetails(t,c) {
         info.append(a);
       }
       body.replaceChildren(text,info);
+      if (source.flags?.length) {
+        const flags = Array.isArray(source.flags) ? source.flags.join("、") : source.flags;
+        body.prepend(node("small","解析标记 · "+flags,"warning"));
+      }
       box.dataset.loaded = "yes";
     } catch {
       body.replaceChildren(node("small","该轮引文未能核对。请刷新会话后重新查证。","warning"));
@@ -133,14 +160,47 @@ const relationNames = {
   REQUIRES_CONDITION:"适用条件",EXCEPT_WHEN:"例外情形",NOTIFIES:"通知对象",
   TARGETS_PARTY:"适用对象",USES_MATERIAL:"使用材料",ENFORCED_BY:"执行主体"
 };
-function routes(paths) {
+function hopEvidence(t,step,index) {
+  const detail = node("details",undefined,"hop");
+  const head = node("summary");
+  head.append(node("b","第 "+(index+1)+" 跳"),node("span",step.reason),
+    node("small",step.qualifier || relationNames[step.relation]));
+  detail.append(head);
+  const conditions = Object.entries(step.conditions).map(([k,v])=>factText(k,v));
+  if (conditions.length) detail.append(node("p","前提　"+conditions.join("，"),"gate"));
+  for (const proof of step.evidence) {
+    const c = t.citations.find(c=>c.ref===proof.ref);
+    const fragment = Array.from(c.focus).slice(proof.start-c.start,proof.end-c.start).join("");
+    const p = node("div",undefined,"proof");
+    const open = button(proof.ref+"　"+proof.role+" · 第 "+(proof.start+1)+"–"+proof.end+" 字",()=>{
+      const source = detail.closest(".turn").querySelector('.source[data-ref="'+proof.ref+'"]');
+      if (source.open) reveal(source);
+      else source.open = true;
+      source.querySelector("summary").focus({preventScroll:true});
+    },"jump");
+    open.title = "打开该轮原文";
+    p.append(open,node("p",fragment));
+    detail.append(p);
+  }
+  detail.ontoggle = ()=>reveal(detail);
+  return detail;
+}
+function routes(t) {
+  const paths = t.paths;
   const box = node("details",undefined,"routes");
-  box.ontoggle = () => reveal(box);
-  const curated = paths[0].source==="curated";
-  const count = curated ? paths[0].steps.length+" 跳" : paths.length+" 条";
-  box.append(node("summary",(curated?"人工对照路径":"Neo4j 候选路径")+" · "+count));
-  box.append(node("small",curated?"开发样例采用人工标注的关联，路径仍待复核。":
-        "候选关系来自开发图谱，可能存在漏抽或错配，请以原文核对。"));
+  const cross = paths[0].source==="neo4j_cross";
+  const label = cross ? "Neo4j 跨条路径 · "+paths[0].steps.length+" 跳" : "Neo4j 候选路径 · "+paths.length+" 条";
+  box.append(node("summary",label));
+  if (cross) {
+    box.classList.add("cross");
+    if (t.route==="cross") box.open = true;
+    const explicit = paths[0].steps.every(s=>s.relation==="REFERS_TO");
+    box.append(node("small",(explicit?"明文引用":"业务关联待复核")+" · 逐跳展开可核对原文与条件"));
+  } else {
+    box.append(node("small","候选关系来自开发图谱，可能存在漏抽或错配，请以原文核对。"));
+  }
+  // Opening a history entry must not move the active turn out of view on redraw.
+  if (!box.open) box.ontoggle = () => reveal(box);
   for (const path of paths) {
     const trail = node("ol");
     trail.append(node("li",path.start));
@@ -152,6 +212,15 @@ function routes(paths) {
       trail.append(link);
     }
     box.append(trail);
+    if (cross) {
+      path.steps.forEach((s,i)=>box.append(hopEvidence(t,s,i)));
+      const info = t.search;
+      const stats = ["Neo4j 查询 "+info.queries+" 次","检查 "+info.expanded+" 条关系"];
+      if (info.scope_stops) stats.push("款项范围外 "+info.scope_stops+" 条");
+      if (info.cycles) stats.push("跳过循环 "+info.cycles+" 次");
+      if (info.excluded_by_facts) stats.push("条件不符 "+info.excluded_by_facts+" 条");
+      box.append(node("small",stats.join(" · "),"stats"));
+    }
     if (path.fragment) {
       const context = node("li",undefined,"pathFocus");
       const chars = Array.from(path.fragment);
@@ -186,12 +255,13 @@ function renderTurn(t) {
   if (first && t.status==="scope_mismatch") wrap.append(node("p",first.focus,"provision"));
   if (t.route==="report_case" && t.citations.at(-1)?.label==="第十五条")
     wrap.append(node("p",t.citations.at(-1).focus,"provision"));
+  if (t.route==="cross" && t.paths.length) wrap.append(routes(t));
   if (first) {
     const list = node("div",undefined,"evidence");
     for (const c of t.citations) list.append(sourceDetails(t,c));
     wrap.append(list);
   }
-  if (t.paths.length) wrap.append(routes(t.paths));
+  if (t.route!=="cross" && t.paths.length) wrap.append(routes(t));
   return wrap;
 }
 function factText(k,v) {
@@ -248,13 +318,62 @@ function editFacts(ctx) {
   table.append(submit);
   return table;
 }
+function chooseOption(label,items,current,action) {
+  const select = node("select");
+  select.setAttribute("aria-label",label);
+  for (const [value,text] of items) {
+    const opt = node("option",text);
+    opt.value = value;
+    opt.selected = value===current;
+    select.append(opt);
+  }
+  select.onchange = ()=>{
+    const next = select.value;
+    select.value = current;
+    action(next);
+  };
+  return select;
+}
+function pathPanel(c) {
+  const path = c.path;
+  const box = node("section");
+  box.id = "traceControls";
+  box.append(node("h3","跨条追溯"));
+  const sendChange = msg=>send(msg,{action:"followup"});
+  const hops = [1,2,3].map(i=>[i,i+" 跳"]);
+  const filters = ["所有关系","仅看明文引用","仅看业务关联"];
+  const current = filters[path.relations.length===3 ? 0 : path.relations.length];
+  const depth = node("label",path.exact ? "从起点查" : "最多查");
+  depth.append(chooseOption("从起点查几跳",hops,path.hops,i=>sendChange("改为"+i+"跳")));
+  const kind = node("label","关系范围");
+  kind.append(chooseOption("关系范围",filters.map(f=>[f,f]),current,sendChange));
+  box.append(depth,kind);
+  if (path.end) box.append(node("small","指定终点　"+path.end));
+  if (path.focus) box.append(node("small","优先展示与“"+path.focus+"”相关的终点"));
+  if (c.prefix?.length) box.append(node("small","沿已选路径继续，保留前 "+c.prefix.length+" 跳"));
+  if (c.options?.length>1) {
+    const branches = c.options.map(a=>{
+      const chain = a.labels.slice(1).map(n=>n.split("》").at(-1)).join(" → ");
+      const repeated = c.options.some(b=>b!==a && b.labels.join("")===a.labels.join(""));
+      const offsets = repeated ? "　引用位置 "+a.positions.map(p=>p+1).join(" / ") : "";
+      return [a.option,"路径 "+a.option+"　"+chain+offsets];
+    });
+    $("quick").append(chooseOption("切换路径",branches,path.option,i=>sendChange("第"+i+"条路径")));
+  }
+  if (c.path_keys?.length && c.path_keys.length<3)
+    $("quick").append(button("继续追一跳",()=>sendChange("继续追一跳")));
+  if (matchMedia("(max-width:760px)").matches)
+    $("quick").append(button("调整范围",()=>{panel(true);depth.querySelector("select").focus();}));
+  return box;
+}
 function renderPanel(c) {
   $("scope").replaceChildren(node("small",c.root?"起始问题":"尚未开始"),
     node("p",c.root || "提问后，这里会显示已知条件、待补信息和可追问的条款。"));
   $("conditions").replaceChildren();
   $("references").replaceChildren();
   editing = false;
-  if (c.topic==="report") {
+  if (c.topic==="cross") $("scope").append(pathPanel(c));
+  if (c.topic==="report" || c.topic==="cross" && c.business) {
     $("conditions").append(editFacts(c));
     if (c.pending.length===1) {
       const key = c.pending[0];
@@ -264,9 +383,10 @@ function renderPanel(c) {
       }
     } else if (c.pending.length) {
       $("quick").append(button("补充事件条件",showConditions));
-    } else if (c.facts.emergency && c.facts.confirmed && c.facts.reportable && !c.facts.is_atc) {
+    } else if (c.topic==="report" && c.facts.emergency && c.facts.confirmed && c.facts.reportable && !c.facts.is_atc) {
       const compare = c.facts.domestic?"如果发生在境外呢？":"如果发生在境内呢？";
       $("quick").append(button(compare,()=>send(compare)),button("谁上传确认表？",()=>send("E2 中谁上传签字确认表？")));
+      if (c.path_keys?.length) $("quick").append(button("继续追一跳",()=>send("继续追一跳",{action:"followup"})));
     }
   }
   if (c.refs?.length) {
@@ -280,7 +400,8 @@ function renderPanel(c) {
     }
     $("references").append(list);
   }
-  $("range").textContent = health.clauses + " 条开发条款。外来物损伤示例另有 3 条同版原文可供回查。\n" +
+  $("range").textContent = "跨条追溯可从 "+health.cross.starts+" 条条文出发，沿 "+
+    health.cross.edges+" 条候选关系查询，最多 3 跳。单条检索覆盖 "+health.clauses+" 条开发样本。\n" +
     (health.live_models ? "在线模式会将检索问题和相关条文发送至百炼。" :
      "模型回放模式。没有缓存的新问题使用本地条号或关键词查找。");
 }

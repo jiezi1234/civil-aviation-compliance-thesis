@@ -280,12 +280,14 @@ def apply(session, plan):
     return dict(created)
 
 
-def connect(settings):
+def connect(settings, *, timeout=None):
     uri = settings["NEO4J_URI"]
     ensure(urlparse(uri).hostname in ("localhost","127.0.0.1","::1") and
            settings["NEO4J_DATABASE"]=="neo4j", "Use project-local Neo4j only")
+    limits = ({"connection_timeout":8} if timeout is None else
+              {"connection_timeout":min(timeout,8),"connection_acquisition_timeout":timeout})
     return GraphDatabase.driver(uri,auth=(settings["NEO4J_USERNAME"],settings["NEO4J_PASSWORD"]),
-                                connection_timeout=8,max_transaction_retry_time=0)
+                                max_transaction_retry_time=0,**limits)
 
 
 def readback(settings, plan):

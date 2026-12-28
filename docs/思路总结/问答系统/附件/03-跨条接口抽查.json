@@ -1,0 +1,281 @@
+{
+  "link_release": "861c97d110e9bd631b1936e91a9f7cd14476e2e46578bc739abf2277adf1a0dc",
+  "published": false,
+  "requests": 41,
+  "positive": [
+    {
+      "request": {
+        "start": "《公共航空危险品运输地面服务代理人备案管理办法》第十四条",
+        "hops": 1
+      },
+      "labels": [
+        "第十四条",
+        "第八十三条"
+      ],
+      "paths": 1,
+      "steps": 1,
+      "conditions_excluded": 0,
+      "scope_stops": 0,
+      "selected": [
+        "cl-278a577619123ff75620e6dc1d1ae72853208c7656c6c3fabc453c203d857dbd"
+      ],
+      "server_ms": [
+        12.39,
+        12.45,
+        12.56,
+        11.89,
+        18.49
+      ],
+      "median_ms": 12.45
+    },
+    {
+      "request": {
+        "start": "《公共航空危险品运输地面服务代理人备案管理办法》第十四条",
+        "hops": 2,
+        "focus": "备案材料"
+      },
+      "labels": [
+        "第十四条",
+        "第八十三条",
+        "第四十七条"
+      ],
+      "paths": 4,
+      "steps": 2,
+      "conditions_excluded": 0,
+      "scope_stops": 0,
+      "selected": [
+        "cl-278a577619123ff75620e6dc1d1ae72853208c7656c6c3fabc453c203d857dbd",
+        "cl-1363e2e74da59134c966ffda5d9cbf6105640900d2be85fec1a7b4ce34563d41"
+      ],
+      "server_ms": [
+        22.72,
+        26.43,
+        24.49,
+        22.92,
+        25.2
+      ],
+      "median_ms": 24.49
+    },
+    {
+      "request": {
+        "start": "《民用航空危险品运输管理规定》第八十三条第（三）项",
+        "hops": 1
+      },
+      "labels": [
+        "第八十三条",
+        "第四十七条"
+      ],
+      "paths": 1,
+      "steps": 1,
+      "conditions_excluded": 0,
+      "scope_stops": 3,
+      "selected": [
+        "cl-1363e2e74da59134c966ffda5d9cbf6105640900d2be85fec1a7b4ce34563d41"
+      ],
+      "server_ms": [
+        12.52,
+        16.23,
+        13.16,
+        13.84,
+        12.7
+      ],
+      "median_ms": 13.16
+    },
+    {
+      "request": {
+        "start": "《民用机场和民用航空器内禁止吸烟的规定》第十二条",
+        "hops": 3
+      },
+      "labels": [
+        "第十二条",
+        "第九条",
+        "第五条",
+        "第三条"
+      ],
+      "paths": 1,
+      "steps": 3,
+      "conditions_excluded": 0,
+      "scope_stops": 0,
+      "selected": [
+        "cl-f3627b16ba2464c11e8855eec75d0ee46a3c98f379f63d08cc279c3cc51f64ee",
+        "cl-e843fb5524d23a6e25d286cdf8b2453755ede80a6d549d17959b52b03461b451",
+        "cl-4062ecb70ebbcdf56f6cc8695252bcb67ddc47b65697302f837cea8423bddae9"
+      ],
+      "server_ms": [
+        19.16,
+        17.31,
+        19.21,
+        18.36,
+        17.39
+      ],
+      "median_ms": 18.36
+    },
+    {
+      "request": {
+        "start": "《运输机场运行安全管理规定》第七十六条",
+        "hops": 2,
+        "facts": {
+          "confirmed": true,
+          "reportable": true,
+          "emergency": true,
+          "is_atc": false,
+          "domestic": true
+        }
+      },
+      "labels": [
+        "第七十六条",
+        "第二十八条",
+        "第十四条"
+      ],
+      "paths": 1,
+      "steps": 2,
+      "conditions_excluded": 1,
+      "scope_stops": 0,
+      "selected": [
+        "cl-91c407d5cca0c6619201eb77f8b199f93a8c6986e1ab8e11bcc06d595411966d",
+        "cl-ed73ab8e7b872e57cf91f0bee4349e4c9fa11117fd6028d7376e3355ba857882"
+      ],
+      "server_ms": [
+        25.13,
+        26.55,
+        28.47,
+        26.15,
+        33.01
+      ],
+      "median_ms": 26.55
+    },
+    {
+      "request": {
+        "start": "《运输机场运行安全管理规定》第七十六条",
+        "hops": 3,
+        "facts": {
+          "confirmed": true,
+          "reportable": true,
+          "emergency": true,
+          "is_atc": false,
+          "domestic": true
+        }
+      },
+      "labels": [
+        "第七十六条",
+        "第二十八条",
+        "第十四条",
+        "第十七条"
+      ],
+      "paths": 1,
+      "steps": 3,
+      "conditions_excluded": 1,
+      "scope_stops": 0,
+      "selected": [
+        "cl-91c407d5cca0c6619201eb77f8b199f93a8c6986e1ab8e11bcc06d595411966d",
+        "cl-ed73ab8e7b872e57cf91f0bee4349e4c9fa11117fd6028d7376e3355ba857882",
+        "cl-1992ca491b2f50ba38a298bb1b40fdd8dd8ba99b07030b158535f75018db639c"
+      ],
+      "server_ms": [
+        26.67,
+        28.35,
+        26.92,
+        28.1,
+        28.86
+      ],
+      "median_ms": 28.1
+    },
+    {
+      "request": {
+        "start": "《运输机场运行安全管理规定》第七十六条",
+        "hops": 3,
+        "facts": {
+          "confirmed": true,
+          "reportable": true,
+          "emergency": false,
+          "is_atc": false,
+          "domestic": true
+        }
+      },
+      "labels": [
+        "第七十六条",
+        "第二十八条",
+        "第十五条",
+        "第十七条"
+      ],
+      "paths": 1,
+      "steps": 3,
+      "conditions_excluded": 1,
+      "scope_stops": 0,
+      "selected": [
+        "cl-91c407d5cca0c6619201eb77f8b199f93a8c6986e1ab8e11bcc06d595411966d",
+        "cl-5a1f37f7340f17214fc10ab30a03c171e4c3934a2b70fd77ff0db864add490ca",
+        "cl-b0019c747d3af69b6e9977a6ba9834fe3b89623e72281634e24230341e367c89"
+      ],
+      "server_ms": [
+        33.03,
+        26.31,
+        25.77,
+        28.22,
+        26
+      ],
+      "median_ms": 26.31
+    }
+  ],
+  "negative": [
+    {
+      "request": {
+        "start": "《公共航空危险品运输地面服务代理人备案管理办法》第十四条",
+        "hops": 3
+      },
+      "status": "insufficient_path"
+    },
+    {
+      "request": {
+        "start": "《公共航空危险品运输地面服务代理人备案管理办法》第十四条",
+        "hops": 2,
+        "relations": [
+          "SPECIFIES_DEADLINE"
+        ]
+      },
+      "status": "insufficient_path"
+    },
+    {
+      "request": {
+        "start": "第十四条",
+        "hops": 2
+      },
+      "status": "clarify"
+    },
+    {
+      "request": {
+        "start": "《运输机场运行安全管理规定》第七十六条",
+        "hops": 2
+      },
+      "status": "clarify"
+    },
+    {
+      "request": {
+        "start": "《运输机场运行安全管理规定》第七十六条",
+        "hops": 2,
+        "facts": {
+          "confirmed": true,
+          "reportable": false,
+          "emergency": true,
+          "is_atc": false,
+          "domestic": true
+        }
+      },
+      "status": "scope_mismatch"
+    },
+    {
+      "request": {
+        "start": "《运输机场运行安全管理规定》第七十六条",
+        "hops": 2,
+        "facts": {
+          "confirmed": true,
+          "reportable": true,
+          "emergency": true,
+          "is_atc": true,
+          "domestic": true
+        }
+      },
+      "status": "scope_mismatch"
+    }
+  ]
+}

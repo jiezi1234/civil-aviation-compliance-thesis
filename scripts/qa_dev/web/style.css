@@ -49,13 +49,13 @@ main {display:grid;grid-template-columns:minmax(0,1fr) 330px;grid-template-rows:
 #thread {padding:0 32px;scrollbar-gutter:stable both-edges}
 #thread:focus-visible {outline-offset:-3px}
 #thread>div,.dock {width:100%;max-width:764px;margin-inline:auto}
-#start {padding:clamp(32px,9vh,115px) 0 32px}
+#start {padding:clamp(24px,5vh,72px) 0 32px}
 #start h2 {font-size:1.65rem;margin-bottom:10px}
 #start p,#scope p,.about p,dialog p {color:var(--sub)}
 #starters {margin-top:30px;border-top:1px solid var(--line)}
-.starter {display:grid;grid-template-columns:max-content 1fr 18px;gap:18px;align-items:center;
+.starter {display:grid;grid-template-columns:5.4em 1fr 18px;gap:18px;align-items:center;
   width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);
-  border-radius:0;padding:20px 6px;font-size:.97rem;line-height:1.75}
+  border-radius:0;padding:15px 6px;font-size:.97rem;line-height:1.75}
 .starter b {font-size:.85rem;color:var(--brand)}
 .starter svg {color:var(--sub)}
 .dock {padding:6px 0 14px;width:min(764px,100% - 88px)}
@@ -75,6 +75,10 @@ footer {text-align:center;margin-top:9px;line-height:1.5}
 #notice {color:var(--bad)}
 #quick {display:flex;flex-wrap:wrap;gap:7px}
 #quick button {color:var(--brand);font-size:.85rem}
+#quick select {color:var(--brand);min-width:0;text-overflow:ellipsis}
+#traceControls label {display:flex;align-items:center;justify-content:space-between;gap:8px;margin-block:8px}
+#traceControls select {width:138px;color:var(--ink)}
+#traceControls small {display:block}
 #history {padding:22px 0 20px}
 .turn {padding:12px 0 22px;line-height:1.85}
 .turn+.turn {border-top:1px solid var(--line);padding-top:26px}
@@ -112,6 +116,24 @@ mark {background:var(--mark);color:var(--ink)}
 .routes li.pathFocus {display:block;flex-basis:100%;font-size:.84rem;color:var(--sub);white-space:pre-wrap}
 .routes li.pathFocus small {margin-right:8px;padding:0;background:none;color:inherit;font-weight:400}
 .routes li.pathFocus small::after {display:none}
+.support {display:inline-block;color:var(--good);margin-left:8px;font-size:.78rem}
+.cross>summary {font-weight:600}
+.cross ol {margin-bottom:4px;padding:12px 14px;font-size:.92rem}
+.cross .hop {border-bottom:1px solid var(--line)}
+.hop summary {display:flex;align-items:baseline;gap:12px;width:100%;padding:9px 2px;list-style:none}
+.hop summary::-webkit-details-marker {display:none}
+.hop summary b {white-space:nowrap;font-size:.83rem}
+.hop summary small {margin-left:auto;text-align:right}
+.hop summary:after {content:"";width:6px;height:6px;flex:none;align-self:center;
+  border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin-right:5px}
+.hop[open] summary:after {transform:rotate(225deg)}
+.proof {padding-left:13px;border-left:2px solid var(--line);margin:6px 0 13px 3px}
+.proof p {font-size:.94rem;color:var(--ink);white-space:pre-wrap}
+.jump {border:0;padding:2px 0;min-height:28px;font-size:.82rem;text-align:left;color:var(--brand)}
+.jump::after {content:"查原文";margin-left:10px;text-decoration:underline;text-underline-offset:3px}
+.sourceText small.warning {display:block;margin-bottom:6px}
+.gate {color:var(--good);margin-bottom:8px}
+.stats {display:block;margin-top:9px;font-size:.77rem}
 aside {padding:28px 25px;border-left:1px solid var(--line);font-size:.89rem}
 .paneltop {justify-content:space-between;margin-bottom:22px}
 #scope p,.about p {margin:6px 0 10px;white-space:pre-line}
@@ -135,6 +157,11 @@ dialog {border:0;background:var(--surface);color:var(--ink);border-radius:14px;
 dialog p {margin:14px 0 20px}
 dialog button {margin-right:12px}
 dialog::backdrop {background:rgb(9 28 43/.45)}
+@media(min-width:961px) and (max-height:790px) {
+  #start {padding:21px 0 14px}
+  #starters {margin-top:16px}
+  .starter {padding-block:11px}
+}
 @media(max-width:960px) {
   main {grid-template-columns:minmax(0,1fr) 283px}
   #thread {padding-inline:20px;scrollbar-gutter:auto}
@@ -161,6 +188,11 @@ dialog::backdrop {background:rgb(9 28 43/.45)}
   #starters {margin-top:20px}
   .starter {grid-template-columns:1fr 18px;gap:3px 12px;padding:13px 1px;font-size:.93rem}
   .starter b {grid-column:1/-1}
+  .hop summary {gap:8px}
+  .hop summary small {display:none}
+  .cross ol {font-size:.85rem;gap:6px 10px}
+  #quick {max-height:19dvh;overflow:auto}
+  #quick select {width:100%}
   .message {max-width:96%}
   .dock {padding-bottom:max(7px,env(safe-area-inset-bottom))}
   footer {font-size:.75rem;text-align:left}

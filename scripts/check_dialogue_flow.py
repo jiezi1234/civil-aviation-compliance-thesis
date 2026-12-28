@@ -78,7 +78,7 @@ class Conversation(unittest.TestCase):
     def test_multi_choice_then_point_and_reask(self):
         self.complete()
         out = self.say("那由谁负责？")
-        self.assertEqual(len(out["choices"]),3)
+        self.assertEqual(len(out["choices"]),5)
         out = self.say("E2")
         self.assertEqual(out["citations"][0]["origin"],"context")
         self.assertNotIn("waiting_question",self.ctx)

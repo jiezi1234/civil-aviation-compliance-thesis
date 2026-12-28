@@ -3,7 +3,8 @@ from caac_source_graph import Invalid
 from . import facts, followup, local_lookup, references, reports
 from .answer import FACT_NAMES, MESSAGES
 from .flow import Question
-from .routing import decide
+from .routing import NEW, decide
+from . import cross_route, cross_reply
 
 
 def _point(sources, previous, turn, plan):
@@ -37,9 +38,9 @@ def _answer(sources, previous, turn, plan, run):
                                             "如需查认定依据，请指定文件或条款。原条件未更改。")
     if plan.kind == "unclear" or len(plan.message) < 2 and plan.kind == "new":
         return previous, references.result("clarify", "请说明要问的事件、条款或具体条件。")
-    fresh = plan.kind in {"report_new","new"}
+    fresh = plan.kind in {"report_new","cross_new","new"}
     current = {} if fresh else previous
-    topic = "report" if plan.kind.startswith("report") else "query"
+    topic = plan.kind.split("_")[0] if plan.kind.startswith(("report_","cross_")) else "query"
     root = plan.message if fresh else current["root"]
     delta = plan.delta
     if delta.conflicts or delta.ambiguous:
@@ -49,9 +50,31 @@ def _answer(sources, previous, turn, plan, run):
         else:
             message = "有多项条件或没有明确的待答项，请说明具体是哪一项。"
         frame = current or dict(root=root,topic=topic,facts={},basis={},refs=[],pending=[])
+        if plan.path:
+            frame.update(path=plan.path.model_dump(),business=True)
         return frame, references.result("clarify", message, conflicts=sorted(delta.conflicts))
     values, basis = facts.merge(current, delta, turn.revision+1)
-    if topic == "report":
+    if topic == "cross":
+        if plan.kind=="cross_ref":
+            handle,problem = references.choose(current,turn)
+            if problem:
+                return current,problem
+            row = references.read(sources,handle)
+            request = cross_route.PathRequest(start=row["unit_id"],hops=cross_route.depth(plan.message,1))
+            root = f'从《{row["title"]}》{row["label"]}追溯{request.hops}跳'
+            prefix = []
+        else:
+            request,prefix = (plan.path,[]) if fresh else cross_route.adjust(current,plan.change)
+        if delta.values and not fresh:
+            # A correction can invalidate the selected branch. Re-run from the start.
+            request = request.model_copy(update={"option":1})
+            prefix = []
+        out = cross_reply.query(sources.explorer,request.model_copy(update={"facts":values}),prefix=prefix)
+        if (plan.change and plan.change[0] in {"branch","extend"} and current.get("path_keys")
+                and out["status"] in {"insufficient_path","option_unavailable"}):
+            out["answer"] += "仍保留上次选中的路径。"
+            return current,out
+    elif topic == "report":
         out = reports.resolve(sources, values)
     else:
         # Preserve the original query and the single-turn evidence budget. No transcript in prompts.
@@ -59,11 +82,24 @@ def _answer(sources, previous, turn, plan, run):
         if (out.get("model_mode") == "replay" and out["status"] == "unavailable"
                 and any(t.get("error") == "cache_miss" for t in out.get("trace",[]))):
             out = local_lookup.lookup(sources.base, root)
-    if out["status"] in {"outside","unavailable","invalid_evidence","empty"}:
+    if out["status"]=="invalid_evidence":
+        return _forget_links(current),out
+    if out["status"] in {"outside","unavailable","empty"}:
         return current, out
     refs = references.handles(sources, out.get("citations", []))
     waiting = [k for k in out.get("missing", []) if k in reports.PROMPTS]
     frame = dict(root=root, topic=topic, facts=values, basis=basis, pending=waiting, refs=refs)
+    if topic=="report" and out.get("path_keys"):
+        # A later “继续追一跳” may extend this verified case to the reporting channel.
+        seed = out["paths"][0]["unit_id"]
+        frame.update(path=cross_route.PathRequest(start=seed,hops=len(out["path_keys"])).model_dump(exclude={"facts"}),
+                     path_keys=out["path_keys"])
+    if topic == "cross":
+        frame.update(path=request.model_dump(exclude={"facts"}),prefix=prefix,
+                     path_keys=out.get("path_keys",[]),
+                     options=[{k:a[k] for k in ("option","labels","positions")} for a in out.get("alternatives",[])],
+                     business=bool(waiting or values or any(c["origin"]=="support"
+                                                          for c in out.get("citations",[]))))
     if plan.hypothetical:
         # A comparison has its own browsable history. It never replaces the active case.
         out["comparison"] = values
@@ -72,19 +108,29 @@ def _answer(sources, previous, turn, plan, run):
     return frame, out
 
 
+def _forget_links(context):
+    return {k:v for k,v in context.items()
+            if k not in ("refs","focus","waiting_question","path_keys","options","prefix")}
+
+
 def transition(sources, previous, turn, run):
     """Pure turn boundary. The caller commits only after all reference checks succeed."""
-    plan = decide(previous, turn)
+    action = "clarify"
     try:
+        plan = decide(previous, turn)
+        action = plan.kind
         current, reply = _answer(sources, previous, turn, plan, run)
+    except cross_route.InvalidRequest as exc:
+        current = {} if turn.action=="new" or NEW.match(turn.message) else previous
+        reply = references.result("clarify",str(exc))
     except (Invalid, OSError, KeyError):
         # Do not expose old quotes after source drift. Keep facts for a later retry.
-        current = {k:v for k,v in previous.items() if k not in ("refs","focus","waiting_question")}
+        current = _forget_links(previous)
         reply = references.result("invalid_evidence", MESSAGES["invalid_evidence"])
     reply.setdefault("model_mode","local")
     reply.setdefault("citations",[])
     reply.setdefault("paths",[])
-    reply["action"] = plan.kind
+    reply["action"] = action
     reply["authority"] = "development"
     reply["published"] = False
     return current, reply

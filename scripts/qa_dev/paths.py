@@ -1,12 +1,12 @@
-"""Read-only graph adapter and an explicitly separate, curated cross-clause adapter."""
+"""Read-only Neo4j adapter for within-clause candidate actions and roles."""
 from neo4j import READ_ACCESS, Query
 from neo4j.exceptions import Neo4jError, DriverError
-from caac_source_graph import ensure, Invalid
+from caac_source_graph import ensure
 import caac_neo4j_import as imp
-import caac_qa_paths as fixture
+from .cross_index import KINDS
 
 ROLES = imp.BUSINESS_RELS - {"HAS_VERSION","CONTAINS","STATES"}
-CROSS = {row[1] for row in fixture.RULES}
+CROSS = set(KINDS)
 RELATIONS = sorted(ROLES | CROSS | {"STATES"})
 
 # No question text or model output is interpolated in Cypher.
@@ -71,33 +71,6 @@ def live_paths(settings, corpus, seeds, request):
         raise Unavailable(type(exc).__name__) from None
     ensure({r["unit_id"] for r in result}==set(uids),"Graph snapshot incomplete")
     return result
-
-
-def curated(corpus, seed, request):
-    """Never follow an unconfirmed factual premise or invent links from a citation hint."""
-    names = {r["unit_id"]:k for k,r in corpus.records.items()}
-    key = names.get(seed)
-    paths, blocked = [], set()
-    if key is None:
-        return paths,blocked
-    for dest in corpus.records:
-        if dest == key:
-            continue
-        for chain in fixture.search(corpus.records,corpus.edges,key,dest,request.hops):
-            if not all(edge["kind"] in request.relations for edge in chain):
-                continue
-            needs = {name:True for e in chain for name in e["needs"]}
-            if dest in ("deadline","channel"):
-                needs.update(emergency=True,is_atc=False)
-            missing = [k for k,want in needs.items() if request.facts.get(k) is None]
-            if missing or any(request.facts.get(k) is not val for k,val in needs.items()):
-                blocked.update(missing or ["scope_mismatch"])
-                continue
-            steps = [dict(relation=e["kind"],target=corpus.records[e["end"]]["unit_id"],
-                          evidence=[dict(unit_id=p["unit_id"],span=p["span"]) for p in e["evidence"]])
-                     for e in chain]
-            paths.append(dict(source="curated",unit_id=seed,review="pending",steps=steps))
-    return sorted(paths,key=lambda p:-len(p["steps"])), blocked
 
 
 def ranked_paths(paths, intent, terms):

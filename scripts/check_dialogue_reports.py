@@ -5,11 +5,12 @@ import unittest
 import caac_qa_paths as fixture
 import caac_source_graph as sg
 from qa_dev import reports, references
+from check_cross_support import development
 
 
 def dev_sources():
     with closing(sg.readonly()) as db:
-        records, edges = fixture.evidence(db)
+        records, _ = fixture.evidence(db)
     by_uid = {r["unit_id"]:r for r in records.values()}
 
     def clause(uid):
@@ -19,7 +20,7 @@ def dev_sources():
         return sg.cite(row)
 
     return reports.DialogueSources(SimpleNamespace(
-        release="original", records=records, edges=edges, clause=clause))
+        release="original", records=records, rows=by_uid, clause=clause),development())
 
 
 class ReportEvidence(unittest.TestCase):
@@ -61,8 +62,8 @@ class ReportEvidence(unittest.TestCase):
         for domestic, wanted in [(True, "12"), (False, "24")]:
             out = reports.resolve(self.sources, fixture.FIX|{"domestic":domestic})
             self.assertIn(f"事件发生后{wanted}小时内", out["answer"])
-            self.assertEqual([c["label"] for c in out["citations"]], ["第七十六条","第二十八条","第十四条"])
-            self.assertEqual(out["paths"][0]["source"],"curated")
+            self.assertEqual([c["label"] for c in out["citations"]], ["第七十六条","第二十八条","第十四条","第二十七条","第十七条"])
+            self.assertEqual(out["paths"][0]["source"],"neo4j_cross")
             self.assertEqual(len(out["paths"][0]["steps"]),2)
             self.assertFalse(out["published"])
             references.handles(self.sources,out["citations"])
@@ -79,6 +80,8 @@ class ReportEvidence(unittest.TestCase):
 
     def test_changed_path_evidence_refused(self):
         data = dev_sources()
-        data.base.edges[0]["evidence"][0]["span"][0] += 1
-        with self.assertRaises(sg.Invalid):
-            reports.resolve(data, fixture.FIX)
+        data.explorer.reader.failure = sg.Invalid("Changed proof")
+        out = reports.resolve(data, fixture.FIX)
+        self.assertEqual(out["status"],"invalid_evidence")
+        self.assertEqual(out["paths"],[])
+        self.assertNotIn("12小时",out["answer"])

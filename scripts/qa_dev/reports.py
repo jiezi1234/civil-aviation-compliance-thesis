@@ -2,7 +2,10 @@
 from contextlib import closing
 import json
 
-import caac_qa_paths as fixture
+import re
+
+from .cross_reply import query
+from .cross_search import PathRequest
 import caac_source_graph as sg
 from .corpus import RESERVE, separated
 from .references import excerpt, result
@@ -27,14 +30,17 @@ PROMPTS = {
 
 
 class DialogueSources:
-    def __init__(self, base):
+    def __init__(self, base, explorer):
+        self.explorer = explorer
         self.base = base
-        self.release = sg.digest(sg.pack(["dialogue-v1", base.release, EXTRA]))
+        self.release = sg.digest(sg.pack(["dialogue-v2", base.release, EXTRA, explorer.catalog.release]))
         self.extra_ids = {uid:k for k,(_,uid,_) in EXTRA.items()}
 
     def clause(self, uid):
         key = self.extra_ids.get(uid)
         if not key:
+            if uid in self.explorer.catalog.members and uid not in getattr(self.base,"rows",{}):
+                return self.explorer.catalog.clause(uid)
             return self.base.clause(uid)
         parent, _, sha = EXTRA[key]
         reference = self.base.records[parent]
@@ -104,28 +110,32 @@ def resolve(sources, facts):
         out["citations"] = [excerpt(row, "E1", text.index(marker), origin="development_case")]
         return result("scope_mismatch", "涉及空管特殊情形，普通报送路径已停止。"
                       "请先核对第十四条第（三）项中的受理范围。") | out
-    base = sources.base
-    trail = fixture.route(base.records, base.edges, "start", "period", facts, depth=2)
-    sg.ensure(trail["status"] == "development_only" and trail["official"] is False
-              and trail["ordered"] == ["start","form","deadline"], "Unverified report path")
-    out = quote(sources, trail["ordered"])
-    rows = list(out["sources"].values())
-    steps = []
-    for i, edge in enumerate(trail["steps"]):
-        fixture.verify_edge(base.records, edge)
-        proof = []
-        for row, item in zip(rows[i:i+2], edge["evidence"], strict=True):
-            sg.ensure(row["unit_id"] == item["unit_id"], "Report endpoint changed")
-            sg.span(row["span"][2], *item["span"])
-            proof.append(dict(unit_id=row["unit_id"], span=item["span"]))
-        steps.append(dict(relation=edge["kind"], target=rows[i+1]["unit_id"], evidence=proof))
-    sg.ensure(len(steps)==2 and rows[-1]["unit_id"]==trail["citation"]["unit_id"],
-              "Incomplete report path")
-    sg.span(rows[-1]["span"][2], *trail["citation"]["span"])
+    # Locate the event by its source phrase. The result must be the same source
+    # already shown in the clarification turns, even if graph coverage grows.
+    starts = {link.src for link in sources.explorer.catalog.links.values()
+              if link.rule=="event_form" and "外来物损伤航空器事件" in link.evidence[0]["span"][2]}
+    sg.ensure(starts=={sources.by_name("start")["unit_id"]},"No unique report event")
+    request = PathRequest(start=next(iter(starts)),hops=2,facts=facts,
+                          relations=["REFINES_PROCEDURE","SPECIFIES_DEADLINE"])
+    out = query(sources.explorer,request)
+    out["route"] = "report_case"
+    if out["status"]!="source_only":
+        return out
+    steps = out["paths"][0]["steps"]
+    sg.ensure(out["search"]["total"]==1 and [s["rule"] for s in steps]==["event_form","system_time"],
+              "Ambiguous reporting path")
+    due = steps[-1]["evidence"][1]
     location = "境内" if facts["domestic"] else "境外"
-    response = result("source_only", f"按本轮提供的{location}紧急事件条件，开发样例在 E3 中定位到"
-                      f"“{trail['answer']}”这一填报时限。请结合完整原文核对。"
-                      "E2 涉及签字确认表，E3 涉及民用航空安全信息报告表。")
-    response["paths"] = [dict(source="curated", review="pending",
-                              unit_id=rows[0]["unit_id"], steps=steps)]
-    return response | out
+    matches = re.findall(r"(\d+\s*小时内)（事件发生在我国"+location+r"）",due["span"][2])
+    sg.ensure(len(matches)==1 and "事件发生后" in due["span"][2],"Ambiguous time reference")
+    form = steps[0]["evidence"][1]
+    uploads = re.findall(r"由[^，。；\n]{2,26}上传签字的《[^》]+》",form["span"][2])
+    calls = re.findall(r"事发相关单位应当立即通过电话向[^，；。\n]{2,40}报告事件信息",
+                       out["citations"][2]["focus"])
+    sg.ensure(len(uploads)==len(calls)==1 and form["ref"]=="E2" and due["ref"]=="E3",
+              "Missing or ambiguous report roles")
+    out["answer"] = (f"按本轮提供的{location}紧急事件条件，E3 的民用航空安全信息报告表填报时限为"
+                     f"事件发生后{matches[0]}。签字确认表是另一份材料。\n"
+                     f"E2 原文“{uploads[0]}”。\nE3 原文“{calls[0]}”。\n"
+                     "跨文件关联仍待复核，不能据此认定个案适用性。")
+    return out

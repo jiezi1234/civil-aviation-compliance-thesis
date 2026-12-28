@@ -13,10 +13,11 @@ from qa_dev.references import excerpt
 
 
 def app(path=":memory:"):
-    corpus = dev_sources().base
+    sources = dev_sources()
+    corpus = sources.base
     corpus.rows = {r["unit_id"]:r for r in corpus.records.values()}
     corpus.pieces = {}
-    return make_app(corpus,None,{},session_path=path)
+    return make_app(corpus,None,{},session_path=path,explorer=sources.explorer)
 
 
 def start(http):
@@ -53,7 +54,7 @@ class DialogueHTTP(unittest.TestCase):
         self.assertEqual(response.url.path,"/chat")
         self.assertIn("民航合规问答", response.text)
         self.assertIn("frame-ancestors 'none'",response.headers["content-security-policy"])
-        self.assertEqual(len(h.get("/chat/examples").json()),4)
+        self.assertEqual(len(h.get("/chat/examples").json()),6)
         self.assertIn("javascript",h.get("/chat/main.js").headers["content-type"])
         self.assertIn("text/css",h.get("/chat/style.css").headers["content-type"])
         self.assertEqual(h.get("/chat/dialogue.sqlite3").status_code,404)
@@ -95,7 +96,7 @@ class DialogueHTTP(unittest.TestCase):
         self.assertEqual(len(session["history"]),6)
         self.assertEqual(session["context"]["focus"],"E3")
         self.assertTrue(session["context"]["facts"]["emergency"])
-        self.assertEqual(session["history"][-2]["paths"][0]["source"],"curated")
+        self.assertEqual(session["history"][-2]["paths"][0]["source"],"neo4j_cross")
         self.assertEqual(session["history"][-2]["paths"][0]["steps"][1]["target"],"E3 第十四条")
 
     def test_e1_tracks_the_right_turn(self):

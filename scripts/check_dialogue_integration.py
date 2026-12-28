@@ -79,7 +79,7 @@ class Integration(unittest.TestCase):
         self.assertEqual(snap["release_id"],self.h.get("/health").json()["dialogue_release"])
         self.turn("是")
         snap, _ = self.turn("已确认，符合报告标准，紧急事件，不涉及空管")
-        self.assertEqual(snap["history"][-1]["paths"][0]["source"],"curated")
+        self.assertEqual(snap["history"][-1]["paths"][0]["source"],"neo4j_cross")
         for n,label in [(1,"第七十五条"),(3,"第七十六条")]:
             r = self.h.get(f"/sessions/turns/{n}/sources/E1",headers=self.auth).json()
             self.assertEqual(r["source"]["label"],label)

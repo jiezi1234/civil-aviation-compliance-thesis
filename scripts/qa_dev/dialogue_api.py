@@ -34,7 +34,8 @@ def record(turn, reply):
     item = dict(revision=turn.revision+1, message=turn.message)
     if turn.facts:
         item["submitted_facts"] = turn.facts
-    for k in ("answer","status","action","comparison","missing","model_mode","degraded","choices","route"):
+    for k in ("answer","status","action","comparison","missing","model_mode","degraded","choices","route",
+              "search","link_release"):
         if k in reply:
             item[k] = reply[k]
     item["citations"] = []
@@ -44,12 +45,20 @@ def record(turn, reply):
         labels[c["unit_id"]] = f'{c["ref"]} {c["label"]}'
         quote = {k:c[k] for k in ("ref","unit_id","title","label","focus","url","origin","start","end")}
         quote.update({k:row[k] for k in ("doc_version_id","body_sha256","file_sha256")})
+        quote["flags"] = row.get("flags",[])
         item["citations"].append(quote)
     item["paths"] = []
     for path in reply["paths"]:
         links = [dict(relation=step["relation"],target=labels.get(step["target"],step["target"]))
                  for step in path["steps"]]
         trail = dict(source=path["source"], start=labels[path["unit_id"]], steps=links)
+        if path["source"]=="neo4j_cross":
+            for step,link in zip(path["steps"],links,strict=True):
+                link.update({k:step[k] for k in ("rule","reason","conditions","qualifier","assertion")})
+                # Keep offsets only. The client derives excerpts from the verified citation.
+                link["evidence"] = [dict(ref=p["ref"],role=p["role"],start=p["span"][0],end=p["span"][1])
+                                    for p in step["evidence"]]
+            trail.update(review=path["review"])
         if path["source"] == "neo4j":
             pos = path["focus_start"]
             body = next(c["text"] for c in reply["citations"] if c["unit_id"] == path["unit_id"])

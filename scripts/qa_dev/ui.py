@@ -35,6 +35,9 @@ def attach(app):
     @app.get("/chat/examples", summary="多轮起始问题")
     def starters():
         return [dict(title="事件报告", message="境内运输机场的维修单位发现一架航空器疑似受到外来物损伤。"
-                     "现有信息能确定必须在 12 小时内向监管局提交报告表吗？")] + [
-            dict(title=title,message=QUESTIONS[key]["question"]) for key,title in
-            (("actor","演练责任"),("logic","旅客服务"),("gap","调查配合"))]
+                     "现有信息能确定必须在 12 小时内向监管局提交报告表吗？"),
+            dict(title="演练责任",message=QUESTIONS["actor"]["question"]),
+            dict(title="跨文件追溯",message="《公共航空危险品运输地面服务代理人备案管理办法》第十四条追溯两跳，关注备案材料"),
+            dict(title="款项限定",message="从《民用机场和民用航空器内禁止吸烟的规定》第十二条追溯三跳。"),
+            dict(title="旅客服务",message=QUESTIONS["logic"]["question"]),
+            dict(title="调查配合",message=QUESTIONS["gap"]["question"])]

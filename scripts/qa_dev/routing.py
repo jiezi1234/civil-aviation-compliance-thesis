@@ -4,8 +4,10 @@ import re
 
 from .facts import BOOLEAN, HYPOTHETICAL, Changes, extract
 from .references import LABEL, ORDINAL, REFERENCE, looks_like_source
+from . import cross_route
+from .cross_search import PathRequest
 
-NEW = re.compile(r"^(?:另(?:外)?(?:问|一个问题)|换个(?:话题|问题)|换一?件事|新问题|重新提问|新案例|(?:这是)?另(?:外)?一(?:起|架|件)|第二起)[，,:：。\s]*")
+NEW = re.compile(r"^(?:另(?:外)?(?:问|一个问题)|换个(?:话题|问题)|换一?件事|新话题|新问题|重新提问|新案例|(?:这是)?另(?:外)?一(?:起|架|件)|第二起)[，,:：。\s]*")
 REPORT = re.compile(r"外来物.{0,16}损伤|损伤.{0,16}外来物")
 REPORT_FOCUS = re.compile(r"报告|填报|报送|提交|时限|小时|紧急|确认表")
 FOLLOW = re.compile(r"^(?:那|那么|这(?:条|个|种|项|里|些|时)|该(?:条|项|规定|单位|事件)|前述|它|他|她|上述|刚才|上面|还有|其中|具体|继续|再说)")
@@ -23,6 +25,8 @@ class Plan:
     message: str
     delta: Changes
     hypothetical: bool = False
+    path: PathRequest | None = None
+    change: tuple | None = None
 
 
 def decide(context, turn):
@@ -42,6 +46,19 @@ def decide(context, turn):
     has_ref = turn.ref or REFERENCE.search(text) or (
         active.get("refs") and not explicit and not has_label and ORDINAL.search(text)
         and re.search(r"依据|引用|条款|来源|证据|文件",text))
+    if turn.action!="source" and cross_route.FROM_REF.fullmatch(text):
+        if not active.get("refs"):
+            raise cross_route.InvalidRequest("当前没有可追溯的引用，请指定文件全名与条号。")
+        return Plan("cross_ref",message,delta)
+    if turn.action!="source" and not has_ref:
+        change = cross_route.command(message)
+        if change:
+            if active.get("topic")!="cross" and not (active.get("topic")=="report" and active.get("path_keys")):
+                raise cross_route.InvalidRequest("请先指定《文件全名》第几条，开始跨条追溯。")
+            return Plan("cross_continue",message,delta,change=change)
+        request = cross_route.parse(message)
+        if request:
+            return Plan("cross_new",message,extract(turn),path=request)
     if not force_new and (turn.action == "source" or looks_like_source(message)
                           or (same_label and not explicit and looks_like_source(re.sub(LABEL, "", message)))):
         return Plan("source", message, Changes())
@@ -58,6 +75,8 @@ def decide(context, turn):
     wants_more = (turn.action == "followup" or same_label or FOLLOW.match(text)
                   or SHORT.fullmatch(text) or text in VAGUE)
     is_update = bool(delta.values or delta.ambiguous or text in BOOLEAN)
+    if active.get("topic")=="cross" and is_update and active.get("business"):
+        return Plan("cross_continue",message,delta,bool(HYPOTHETICAL.search(text)))
     if active.get("topic") == "report":
         if not is_update and re.search(r"怎么认定|如何认定|怎样认定|如何判断|是否属于|是否符合|怎么判断",text):
             return Plan("clarify_criteria", message, delta)

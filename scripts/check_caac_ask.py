@@ -137,9 +137,9 @@ class Integration(unittest.TestCase):
     def test_two_hop_and_negative_cases(self):
         result=self.http.get("/examples/path").json()
         self.assertEqual(result["status"],"source_only")
-        self.assertEqual(result["paths"][0]["source"],"curated")
+        self.assertEqual(result["paths"][0]["source"],"neo4j_cross")
         self.assertEqual(len(result["paths"][0]["steps"]),2)
-        self.assertEqual(result["citations"][0]["origin"],"question")
+        self.assertEqual(result["citations"][0]["origin"],"cross")
         for patch,status in [({"hops":1},"insufficient_path"),({"facts":{}},"clarify"),
                              ({"top_k":1},"insufficient_path"),({"relations":[]},"insufficient_path")]:
             self.assertEqual(self.http.post("/ask",json=QUESTIONS["path"]|patch).json()["status"],status)

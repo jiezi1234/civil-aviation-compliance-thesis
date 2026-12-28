@@ -1,0 +1,68 @@
+{
+  "by_rule": {
+    "event_form": 1,
+    "form_channel": 2,
+    "internal": 1084,
+    "named": 21,
+    "system_time": 2
+  },
+  "by_type": {
+    "REFERS_TO": 1105,
+    "REFINES_PROCEDURE": 3,
+    "SPECIFIES_DEADLINE": 2
+  },
+  "carriers": 244,
+  "clauses": 13762,
+  "edges": 1110,
+  "excluded": {
+    "article_missing_or_ambiguous": 6,
+    "missing_in_carrier": 33,
+    "self": 1,
+    "title_missing_or_ambiguous": 64,
+    "unparsed_scope": 66,
+    "version_code_unconfirmed": 27
+  },
+  "files_checked": 118,
+  "inventory": {
+    "explicit_only": [
+      {
+        "cross_carrier_paths": 21,
+        "cycle_stops": 0,
+        "hops": 1,
+        "paths": 1105,
+        "scope_stops": 0,
+        "unique_pairs": 999,
+        "unique_starts": 702
+      },
+      {
+        "cross_carrier_paths": 12,
+        "cycle_stops": 20,
+        "hops": 2,
+        "paths": 190,
+        "scope_stops": 12,
+        "unique_pairs": 128,
+        "unique_starts": 81
+      },
+      {
+        "cross_carrier_paths": 0,
+        "cycle_stops": 17,
+        "hops": 3,
+        "paths": 64,
+        "scope_stops": 0,
+        "unique_pairs": 33,
+        "unique_starts": 15
+      }
+    ],
+    "graph_batches": 23,
+    "links_read": 1110,
+    "max_outgoing": 16,
+    "proofs_checked": 2274
+  },
+  "linked_and_support": 1447,
+  "published": false,
+  "release_id": "861c97d110e9bd631b1936e91a9f7cd14476e2e46578bc739abf2277adf1a0dc",
+  "sources": 237,
+  "starts": 706,
+  "tag": "caac-clause-links-v1",
+  "verified": true
+}

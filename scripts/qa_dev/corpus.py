@@ -4,7 +4,7 @@ import json
 
 import caac_holdout as families
 import caac_neo4j_import as imp
-import caac_qa_paths as fixture
+from caac_qa_paths import VERSIONS as PANEL
 import caac_source_graph as sg
 from caac_source_graph import ensure
 
@@ -31,9 +31,13 @@ class Corpus:
         manifest = json.loads(imp.AUDIT.read_bytes())
         with closing(sg.readonly()) as db:
             ensure(sg.logical_sha(db) == imp.SOURCE_SHA, "Source graph changed")
-            self.records, self.edges = fixture.evidence(db)
-            for edge in self.edges:
-                fixture.verify_edge(self.records, edge)
+            # Keep the eight comparison documents in the same retrieval experiment.
+            # Their hand-labelled paths never enter the service or the index release.
+            self.records = {}
+            for name,(uid,sha) in PANEL.items():
+                row = sg.get_clause(db,uid)
+                ensure(row["body_sha256"]==sha,"Comparison source changed")
+                self.records[name] = row
             for tag in "GHN":
                 payload = json.loads((imp.INPUT / (tag + "-候选子图.json")).read_bytes())
                 for node in payload["graph"]["nodes"]:
@@ -64,7 +68,7 @@ class Corpus:
         ensure(len(self.pieces)==98 and {x["unit_id"] for x in self.pieces.values()}==self.rows.keys(),
                "Missing or unexpected development material")
         self.release = sg.digest(sg.pack([imp.SOURCE_SHA, self.plan.inputs, self.pieces,
-                                         self.edges, MODEL, WIDTH, sg.file_sha(RESERVE)]))
+                                         MODEL, WIDTH, sg.file_sha(RESERVE)]))
 
     def clause(self, uid):
         ensure(uid in self.rows, "Clause outside development scope")

@@ -3,7 +3,7 @@ const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
 const {chromium} = require("playwright");
-const origin = "http://127.0.0.1:18781";
+const origin = process.argv.includes("--preview") ? "http://127.0.0.1:18783" : "http://127.0.0.1:18781";
 const images = path.resolve(__dirname, "../图片");
 const capture = process.argv.includes("--screens");
 
@@ -56,10 +56,12 @@ async function scenario(browser, width, height, colorScheme) {
     assert.match(await latest.innerText(),/空管/);
     await say("否",4);
     assert.match(await latest.innerText(),/事件发生后12小时内/);
-    await latest.locator(".routes summary").click();
+    await latest.locator(".routes > summary").click();
     await page.waitForFunction(()=>document.querySelector(".routes[open] ol").getBoundingClientRect().bottom
        <=document.querySelector(".dock").getBoundingClientRect().top+1);
-    assert.match(await latest.locator(".routes").innerText(),/人工对照路径.*2 跳/);
+    assert.match(await latest.locator(".routes").innerText(),/Neo4j 跨条路径.*2 跳/);
+    assert.equal(await latest.locator(".hop").count(),2);
+    assert.equal(await latest.locator(".support").count(),2);
     await snap("02-补齐条件后的两跳路径");
     await say("如果改成境外呢？",5);
     assert.match(await latest.innerText(), /事件发生后24小时内/);
