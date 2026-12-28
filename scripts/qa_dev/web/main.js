@@ -63,6 +63,48 @@ function panel(open) {
   document.querySelector(".workspace").inert = open;
   if (open) $("close").focus();
 }
+function sourceDetails(t,c) {
+  const box = node("details",undefined,"source");
+  const title = node("summary");
+  title.append(node("b",c.ref),node("span",c.title+" · "+c.label),node("span","查原文","hint"));
+  const body = node("div",undefined,"sourceText");
+  box.append(title,body);
+  box.ontoggle = async () => {
+    title.lastChild.textContent = box.open ? "收起" : "查原文";
+    if (!box.open || box.dataset.loaded) return;
+    box.dataset.loaded = "busy";
+    body.replaceChildren(node("small","正在核对原文和文件版本…"));
+    try {
+      const {source,start,end,focus} = await api("/sessions/turns/"+t.revision+"/sources/"+c.ref);
+      const chars = Array.from(source.span[2]);
+      if (source.unit_id!==c.unit_id || chars.slice(start,end).join("")!==focus || focus!==c.focus)
+        throw new Error("evidence mismatch");
+      const text = node("p");
+      if (start===0 && end===chars.length) text.textContent = focus;
+      else text.append(chars.slice(0,start).join(""),node("mark",focus),chars.slice(end).join(""));
+      const info = node("div",undefined,"origin");
+      let page = "";
+      if (source.page_start) {
+        const range = source.page_end && source.page_end!==source.page_start ? "–"+source.page_end : "";
+        page = " · 第 "+source.page_start+range+" 页";
+      }
+      info.append(node("small","原文已核对"+page+" · 文件摘要 "+source.file_sha256.slice(0,10)));
+      if (/^https?:\/\//i.test(source.url)) {
+        const a = node("a","打开来源文件");
+        a.href = source.url;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        info.append(a);
+      }
+      body.replaceChildren(text,info);
+      box.dataset.loaded = "yes";
+    } catch {
+      body.replaceChildren(node("small","该轮引文未能核对。请刷新会话后重新查证。","warning"));
+      delete box.dataset.loaded;
+    }
+  };
+  return box;
+}
 function renderTurn(t) {
   const wrap = node("article",undefined,"turn");
   wrap.setAttribute("aria-label","第 " + t.revision + " 轮");
@@ -75,9 +117,18 @@ function renderTurn(t) {
     content = t.citations.map(c=>c.focus).join("\n");
   wrap.append(node("p",t.message,"message"),meta,node("p",content,"answer"));
   if (t.degraded) wrap.append(node("small","图谱服务暂时不可用，本轮未完成图谱增强。","warning"));
-  for (const c of t.citations) {
-    wrap.append(node("p",c.ref + "　" + c.title + " · " + c.label,"refname"));
-    if (t.status!=="source_only" || t.route) wrap.append(node("p",c.focus,"answer"));
+  const first = t.citations[0];
+  if (first && t.route==="report_case" && t.status==="clarify" && first.label==="第七十五条")
+    wrap.append(node("p",first.focus,"provision"));
+  if (first && t.route==="local_lookup" && t.status==="source_only")
+    wrap.append(node("p",first.focus,"provision"));
+  if (first && t.status==="scope_mismatch") wrap.append(node("p",first.focus,"provision"));
+  if (t.route==="report_case" && t.citations.at(-1)?.label==="第十五条")
+    wrap.append(node("p",t.citations.at(-1).focus,"provision"));
+  if (first) {
+    const list = node("div",undefined,"evidence");
+    for (const c of t.citations) list.append(sourceDetails(t,c));
+    wrap.append(list);
   }
   return wrap;
 }
