@@ -7,6 +7,7 @@ from fastapi.responses import JSONResponse
 from fastapi.security import HTTPBearer
 from pydantic import BaseModel, ConfigDict, Field
 
+import caac_source_graph as sg
 from .dialogue import transition
 from .facts import Turn
 from .sessions import SessionError, Sessions
@@ -20,15 +21,40 @@ class Revision(BaseModel):
 def record(turn, reply):
     """Minimal UI history. Never persist complete model, retrieval or prompt payloads."""
     item = dict(revision=turn.revision+1, message=turn.message)
-    for k in ("answer","status","action","comparison","missing","model_mode","degraded"):
+    for k in ("answer","status","action","comparison","missing","model_mode","degraded","choices","route"):
         if k in reply:
             item[k] = reply[k]
-    item["citations"] = [
-        {k:c[k] for k in ("ref","unit_id","title","label","focus","url","origin","start","end")}
-        for c in reply["citations"]]
-    item["paths"] = [dict(source=p["source"], relations=[s["relation"] for s in p["steps"]])
-                     for p in reply["paths"]]
+    item["citations"] = []
+    labels = {}
+    for c in reply["citations"]:
+        row = reply["sources"][c["ref"]]
+        labels[c["unit_id"]] = f'{c["ref"]} {c["label"]}'
+        quote = {k:c[k] for k in ("ref","unit_id","title","label","focus","url","origin","start","end")}
+        quote.update({k:row[k] for k in ("doc_version_id","body_sha256","file_sha256")})
+        item["citations"].append(quote)
+    item["paths"] = []
+    for path in reply["paths"]:
+        links = [dict(relation=step["relation"],target=labels.get(step["target"],step["target"]))
+                 for step in path["steps"]]
+        item["paths"].append(dict(source=path["source"], start=labels[path["unit_id"]], steps=links))
     return item
+
+
+def history_source(sources, session, revision, ref):
+    """Resolve the historical reference at its own turn, even if E1 has since been reused."""
+    found = [c for turn in session.history if turn["revision"] == revision
+             for c in turn["citations"] if c["ref"] == ref]
+    if len(found) != 1:
+        raise HTTPException(404, "该轮没有这条引用，或记录已移出会话。")
+    c = found[0]
+    try:
+        row = sources.clause(c["unit_id"])
+        if any(row[k] != c[k] for k in ("unit_id","doc_version_id","body_sha256","file_sha256")):
+            raise HTTPException(409, "历史引用的资料版本已变化。")
+        sg.span(row["span"][2],c["start"],c["end"],c["focus"])
+    except (sg.Invalid, OSError, KeyError):
+        raise HTTPException(409, "历史引文核对失败，请重新检索。") from None
+    return dict(source=row, start=c["start"], end=c["end"], focus=c["focus"])
 
 
 def mount(app, sources, path, exclusive, run):
@@ -77,6 +103,10 @@ def mount(app, sources, path, exclusive, run):
     @router.get("/current", summary="恢复当前上下文与最近对话")
     def current(key=Depends(token)):
         return store.read(key).public()
+
+    @router.get("/turns/{revision}/sources/{ref}", summary="按历史轮次回查当时的依据")
+    def history(revision:int, ref:str, key=Depends(token)):
+        return history_source(sources, store.read(key), revision, ref)
 
     @router.post("/turns", summary="提问、补充条件、追问或回查引用")
     def respond(turn:Turn, key=Depends(token)):

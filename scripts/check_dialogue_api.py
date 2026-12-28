@@ -82,3 +82,16 @@ class DialogueHTTP(unittest.TestCase):
         self.assertEqual(session["context"]["focus"],"E3")
         self.assertTrue(session["context"]["facts"]["emergency"])
         self.assertEqual(session["history"][-2]["paths"][0]["source"],"curated")
+        self.assertEqual(session["history"][-2]["paths"][0]["steps"][1]["target"],"E3 第十四条")
+
+    def test_e1_tracks_the_right_turn(self):
+        h = self.http
+        send(h,self.auth,0,ROOT).raise_for_status()
+        send(h,self.auth,1,"已确认，符合报告标准，紧急事件，不涉及空管").raise_for_status()
+        for n,label in [(1,"第七十五条"),(2,"第七十六条")]:
+            link = f"/sessions/turns/{n}/sources/E1"
+            self.assertEqual(h.get(link,headers=start(h)).status_code,404)
+            source = h.get(link,headers=self.auth).json()
+            self.assertEqual(source["source"]["label"],label)
+            self.assertEqual(source["source"]["span"][2][source["start"]:source["end"]],source["focus"])
+        self.assertEqual(h.get("/sessions/current",headers=self.auth).json()["revision"],2)
