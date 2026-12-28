@@ -1,0 +1,91 @@
+{
+  "G": {
+    "file": "G-候选子图.json",
+    "sha256": "a323787abc668e1d2d6555161f8fc37dc5ca37cb9dd41705c90036cad7e20423",
+    "nodes": 170,
+    "edges": 185,
+    "evidence": 347,
+    "types": {
+      "Actor": 24,
+      "ClauseVersion": 19,
+      "Condition": 37,
+      "Document": 19,
+      "DocumentVersion": 19,
+      "Material": 6,
+      "RegulatedObject": 2,
+      "Requirement": 44
+    },
+    "relations": {
+      "HAS_VERSION": 19,
+      "RESPONSIBLE": 33,
+      "REQUIRES_CONDITION": 42,
+      "CONTAINS": 19,
+      "USES_MATERIAL": 6,
+      "STATES": 44,
+      "ENFORCED_BY": 5,
+      "NOTIFIES": 4,
+      "EXCEPT_WHEN": 4,
+      "TARGETS_PARTY": 7,
+      "REGULATES_OBJECT": 2
+    },
+    "review": "pending"
+  },
+  "H": {
+    "file": "H-候选子图.json",
+    "sha256": "3692c276661005b6326e84c79d9f3dd058c39687f59af849fc9c1f6ee32e9936",
+    "nodes": 254,
+    "edges": 302,
+    "evidence": 525,
+    "types": {
+      "Actor": 40,
+      "ClauseVersion": 24,
+      "Condition": 32,
+      "Document": 24,
+      "DocumentVersion": 24,
+      "Material": 27,
+      "RegulatedObject": 6,
+      "Requirement": 77
+    },
+    "relations": {
+      "HAS_VERSION": 24,
+      "REQUIRES_CONDITION": 54,
+      "STATES": 77,
+      "RESPONSIBLE": 58,
+      "USES_MATERIAL": 29,
+      "CONTAINS": 24,
+      "NOTIFIES": 19,
+      "REGULATES_OBJECT": 9,
+      "ENFORCED_BY": 6,
+      "TARGETS_PARTY": 2
+    },
+    "review": "pending"
+  },
+  "N": {
+    "file": "N-候选子图.json",
+    "sha256": "a0618efea131067aa766b01f379dae57ddd647f5f6adc7e193f6d981ec24e03a",
+    "nodes": 160,
+    "edges": 189,
+    "evidence": 339,
+    "types": {
+      "Actor": 21,
+      "ClauseVersion": 19,
+      "Condition": 25,
+      "Document": 19,
+      "DocumentVersion": 19,
+      "Material": 4,
+      "Requirement": 53
+    },
+    "relations": {
+      "REQUIRES_CONDITION": 41,
+      "STATES": 53,
+      "ENFORCED_BY": 10,
+      "HAS_VERSION": 19,
+      "RESPONSIBLE": 27,
+      "TARGETS_PARTY": 9,
+      "EXCEPT_WHEN": 6,
+      "USES_MATERIAL": 5,
+      "CONTAINS": 19
+    },
+    "review": "pending"
+  }
+}
