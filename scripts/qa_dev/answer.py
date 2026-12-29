@@ -84,7 +84,12 @@ ASSESS = """你核对民航条文原句，只返回一个 JSON 对象。问题�
 citations 只允许使用给定句子编号，最多 6 个编号、分属至多 3 条条文。先选条文再选句子。"""
 
 
-def select_development(models, question, sources, *, details=False):
+SCOPE_CHECK = """
+本轮需要核实个案。先在同一文件内对照相同事项的不同主体、办理阶段、地点和证件类别。如果某项未说明的条件会改变办理机关、时限或要求，先问这一项。选项须有原文支持，不能用时间数值或处理结论代替条件。不要因为只有一个候选看似相关就推定用户属于该情形。
+如有“用户补充查询范围为”，保留原问题中的文件、事项、单位和提问目标，结合补充选择相应情形。不要回答补充短语的定义，不要只给申请条件来回答有效期。引文需包含所问分支、起算点、限制和例外。不同条文或同一条内同时有数个上限时查全约束。用户已经说明的条件不要再问。"""
+
+
+def select_development(models, question, sources, *, details=False, compare_scope=False):
     """Use the same verified spans for complete and partial answers."""
     def checked(prompt):
         proposal = select(models, question, sources, instruction=prompt)
@@ -94,14 +99,15 @@ def select_development(models, question, sources, *, details=False):
         if partial:
             status = "partial"
         return (status, cites, proposal) if details else (status, cites)
+    instruction = ASSESS + SCOPE_CHECK if compare_scope else ASSESS
     try:
-        return checked(ASSESS)
+        return checked(instruction)
     except TooManyClauses:
         # Only reselect after a verified cardinality error, at most once within the existing request budget.
         reminder = ("上次引用的条文超过三条。请重新从同一批候选中选择，优先选择直接回答问题的一条。"
                     "句子编号中最多有三种条文前缀，如 E1.1 和 E1.2 属于同一条。"
                     "不要省略必要条件，仍按上述四种情况选择。")
-        return checked(ASSESS + reminder)
+        return checked(instruction + reminder)
 
 
 def verify(selection, sources):

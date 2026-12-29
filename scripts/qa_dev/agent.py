@@ -6,7 +6,8 @@ from typing import TypedDict
 from langgraph.graph import END, START, StateGraph
 
 import caac_source_graph as sg
-from . import answer, clarification, cross_reply, decision, followup, local_lookup, paths, references, reports
+from . import (answer, clarification, contrasts, cross_reply, decision, followup, local_lookup,
+               paths, references, reports, scope)
 from .agent_planner import Action, Planner
 from .agent_contract import observed_hits
 from .agent_tools import Toolset, clause_ids, excerpt_of
@@ -40,6 +41,7 @@ class TurnAgent:
         self.last_observation = {}
         self.fallback = False
         self.chat_timed_out = False
+        self.compare_scope = False
 
     def stop(self,status,detail=None):
         if status in answer.MESSAGES:
@@ -119,6 +121,22 @@ class TurnAgent:
                     t.anchors = anchors
                     self.planner.enabled = False
                     return
+                if (req.mode=="hybrid" and (req._scope or scope.individual(q))
+                        and not CROSS_INTENT.search(q) and not re.search("多份文件|跨文件|跨法规|多步流程",q)):
+                    # The planner sees snippets only. Don't let an early one-result choice
+                    # discard the very branch that would change the answer to a case.
+                    self.compare_scope = True
+                    self.intent = "condition"
+                    t.anchors = anchors
+                    if req._scope and (version := req._scope.get("version")):
+                        allowed = [u for u in anchors or t.base.rows
+                                   if t.base.rows[u].get("doc_version_id")==version]
+                        if not allowed:
+                            self.stop("invalid_evidence")
+                            return
+                        t.anchors = allowed
+                    self.planner.enabled = False
+                    return
             # An explicit full citation can be resolved in the linked sources even when
             # there is no matching vector in the smaller shared retrieval experiment.
             mentions = list(ADDRESS.finditer(q))
@@ -170,6 +188,8 @@ class TurnAgent:
 
     def ranked(self):
         t = self.t
+        if self.compare_scope:
+            return contrasts.readings(t.req.question,t.hits,t.req.top_k,t.req._scope)
         ids = [h["unit_id"] for h in t.hits]
         if not t.roles:
             return ids[:t.req.top_k]
@@ -243,7 +263,7 @@ class TurnAgent:
             if not self.located and not t.graph_calls:
                 return self._locate_or_expand()
             return [FIND],self._graph_action()
-        if t.req.mode=="vector" or t.lookup_mode=="lexical" or self.fallback:
+        if self.compare_scope or t.req.mode=="vector" or t.lookup_mode=="lexical" or self.fallback:
             return [GET],self._read_action(self.ranked())
         # For ordinary questions the first passages may already suffice. A model can also request
         # related clauses directly from the discovered hits, or resolve role candidates first.
@@ -285,6 +305,11 @@ class TurnAgent:
                 ids = proposed.args.get("clause_version_ids")
                 if not ids or proposed.args.get("evidence_ids") or not set(ids)<=set(self.selected):
                     self.planner.errors.append("unusable_selection")
+                    proposed = Action(GET,dict(clause_version_ids=self.selected))
+                elif (hasattr(t.base,"pilot") and t.req.mode=="hybrid" and t.hits
+                      and (first := t.hits[0]["unit_id"]) in self.selected and first not in ids
+                      and len(ids)<t.req.top_k and contrasts.named_measure(t.req.question,t.hits[0])):
+                    self.selected = [first,*ids]
                     proposed = Action(GET,dict(clause_version_ids=self.selected))
                 else:
                     self.selected = ids
@@ -446,11 +471,16 @@ class TurnAgent:
             if self.kind=="query" and not t.path:
                 return self.answer_from_path(out)
             return reports.from_path(out,t.req.facts) if self.kind=="report" else out
+        sources = {f"E{i}":t.read[uid] for i,uid in enumerate(self.selected,1)}
+        if self.compare_scope and not t.req._scope:
+            pending = contrasts.discover(t.req.question,sources)
+            if pending:
+                return decision.ask(pending) | dict(model_mode="local")
         if t.lookup_mode=="lexical" or self.chat_timed_out:
             return local_lookup.lookup(t.base,t.req.question,selected=t.read,timeout=self.chat_timed_out)
-        sources = {f"E{i}":t.read[uid] for i,uid in enumerate(self.selected,1)}
         try:
-            out = decision.assess(t.models,t.req.question,sources,development=hasattr(t.base,"pilot"))
+            out = decision.assess(t.models,t.req.question,sources,development=hasattr(t.base,"pilot"),
+                                  compare_scope=self.compare_scope)
         except ProviderError as exc:
             if str(exc)!="chat_timeout" or not hasattr(t.base,"pilot") or t.req.mode!="hybrid":
                 raise
@@ -458,6 +488,15 @@ class TurnAgent:
         cites = out["citations"]
         if not cites:
             return out
+        if t.req._scope and not contrasts.covers(t.req._scope, sources, cites):
+            return decision.gap("no_direct_evidence")
+        if out["status"]=="source_only" and hasattr(t.base,"pilot") and t.req.mode=="hybrid":
+            complete = contrasts.include_limits(t.req.question,sources,cites)
+            if not complete:
+                return decision.gap("no_direct_evidence")
+            if complete!=cites:
+                cites = complete
+                out.update(citations=cites,answer=answer.compose(out["status"],cites,[]))
         if self.intent=="multi" and out["status"]=="source_only":
             cites = answer.include_anchor(t.req.question,sources,t.anchors,cites)
             out.update(citations=cites,answer=answer.compose(out["status"],cites,[]))

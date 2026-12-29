@@ -1,0 +1,767 @@
+{
+  "C01": {
+    "accept": [
+      true,
+      true
+    ],
+    "note": "确认申请人任职部门，原文对应地区空管局人员的递交对象。",
+    "sha256": "8ee2be92d7e946e0f4c47d35e574228a36465ec059e3ad827aca928b1a3537d3",
+    "supports": [
+      [],
+      [
+        true
+      ]
+    ]
+  },
+  "C02": {
+    "accept": [
+      true,
+      true
+    ],
+    "note": "询问预报代码，补充 FC 后引用对应的有效时间及有效时段。",
+    "sha256": "21a2921393c63722ef08014abfdd316864bfc7f124cc7bbabae05e52a604b0f0",
+    "supports": [
+      [],
+      [
+        true
+      ]
+    ]
+  },
+  "C03": {
+    "accept": [
+      true,
+      true
+    ],
+    "note": "区分材料报送和完成审核，保留地区管理机关及预计启用日这个基准。",
+    "sha256": "feeb3a75fe080ceed64072500a108aa166d36ac3200205a6a935be1209495593",
+    "supports": [
+      [],
+      [
+        true
+      ]
+    ]
+  },
+  "C04": {
+    "accept": [
+      true,
+      true
+    ],
+    "note": "区分临时和长期证。并列原句同时保留临时证的自然日上限和任务时限。",
+    "sha256": "5e59908b3a94338ea2610ef6cff89e57e738321766f1037c0cf411b5e0a19c91",
+    "supports": [
+      [],
+      [
+        true
+      ]
+    ]
+  },
+  "C05": {
+    "accept": [
+      true,
+      true
+    ],
+    "note": "先问发生地，未从国内承运人推断境内。引用境外紧急事件的系统填报项。",
+    "sha256": "92e5c39772efac1a72b5c5dc52f74beeee26615a74aeb63057d0f7aee5f77a0d",
+    "supports": [
+      [],
+      [
+        true
+      ]
+    ]
+  },
+  "C06": {
+    "accept": [
+      true,
+      true
+    ],
+    "note": "先区分暂停和退出，保留暂停申请的工作日单位和申请对象。",
+    "sha256": "658b8b282d093eb2749070236e3848ac6e471ed24811b1a098386623a7f539a8",
+    "supports": [
+      [],
+      [
+        true
+      ]
+    ]
+  },
+  "C07": {
+    "accept": [
+      true,
+      true
+    ],
+    "note": "培训类别影响总学时。提高培训的总数与分项来自同一条。",
+    "sha256": "cdeea088739ec5c907a307af5600346ee11f765f51844c34b305420fa0561e6b",
+    "supports": [
+      [],
+      [
+        true
+      ]
+    ]
+  },
+  "C08": {
+    "accept": [
+      true,
+      true
+    ],
+    "note": "问清调查例外后按普通记录查保存期限，未切换主题。",
+    "sha256": "e1187df26c4cb17c279ce36dc24e7bb6cf1bef6facb8df14cd7742fc5ce3142c",
+    "supports": [
+      [],
+      [
+        true
+      ]
+    ]
+  },
+  "C09": {
+    "accept": [
+      true,
+      true
+    ],
+    "note": "核对机场类别，选中通用机场后保留按飞行需要确定观测时次的限定。",
+    "sha256": "abc42c11045261eb698d40a16075dc5d7d47229576af1d325c34edd009f2fa19",
+    "supports": [
+      [],
+      [
+        true
+      ]
+    ]
+  },
+  "C10": {
+    "accept": [
+      true,
+      true
+    ],
+    "note": "区分理论考试和技能考核。技能考核的有效期取自对应证件。",
+    "sha256": "eb869e63f22bd917179b3cb0009d511af6ee7cf3d0b1ef33c551039a4788f4c6",
+    "supports": [
+      [],
+      [
+        true
+      ]
+    ]
+  },
+  "C11": {
+    "accept": [
+      true,
+      true
+    ],
+    "note": "作出决定与颁证分开。原文保留批准设立前提和决定日起算点。",
+    "sha256": "5e561a96f6bacb14f8ca7bc740d63f04d2db3e8929a567864998d58c3a8e4599",
+    "supports": [
+      [],
+      [
+        true
+      ]
+    ]
+  },
+  "C12": {
+    "accept": [
+      true,
+      true
+    ],
+    "note": "询问具体资质，引用机型签署的有效期，未用人员执照的期限代替。",
+    "sha256": "192bf135a1b9896c3a58190a07b666d6775df348af3df1615b22905432a9a887",
+    "supports": [
+      [],
+      [
+        true
+      ]
+    ]
+  },
+  "C13": {
+    "accept": [
+      true,
+      true
+    ],
+    "note": "按课程类别追问。原文保留例外指向以及整体课程自颁发日起的日历月单位。",
+    "sha256": "14c07192b028827f0301b9e5798d3e1b8f3384885169cedfaa88e4b6da06e793",
+    "supports": [
+      [],
+      [
+        true
+      ]
+    ]
+  },
+  "C14": {
+    "accept": [
+      true,
+      true
+    ],
+    "note": "区分提出申请与组织听证。引文保留申请人获告知后的工作日要求。",
+    "sha256": "ec3041d41d87282bb5931af49ea44f9a567e78df7c1393152d4991ec416077f9",
+    "supports": [
+      [],
+      [
+        true
+      ]
+    ]
+  },
+  "D01": {
+    "accept": [
+      true,
+      true
+    ],
+    "note": "保留最初条号，追问文件名后精确回查专家库文件第六条，整条与快照相同。",
+    "sha256": "3d2dda330f93334fc16091ea8930e7c74272eab5bddcb7b30235809ef9a71f27",
+    "supports": [
+      [],
+      [
+        true
+      ]
+    ]
+  },
+  "D02": {
+    "accept": [
+      true,
+      true
+    ],
+    "note": "保留最初条号，追问文件名后精确回查航行通告文件第四条，整条与快照相同。",
+    "sha256": "4e37a8705ac2ff7826589fb9fd9a29624275d9ad9195318dab08fced8b1f4824",
+    "supports": [
+      [],
+      [
+        true
+      ]
+    ]
+  },
+  "D03": {
+    "accept": [
+      true,
+      true
+    ],
+    "note": "保留最初条号，追问文件名后精确回查设备检验机构办法第十一条，整条与快照相同。",
+    "sha256": "0d216e4001bee300bc56809aba21403de08f0f27b4b996d019e30a05cf86a085",
+    "supports": [
+      [],
+      [
+        true
+      ]
+    ]
+  },
+  "D04": {
+    "accept": [
+      true,
+      true
+    ],
+    "note": "保留最初条号，追问文件名后精确回查行政赔偿办法第四十条，整条与快照相同。",
+    "sha256": "da21f5bfb756dbfab2a19d051b97378ad3a52703a37c806f2baee93919110b30",
+    "supports": [
+      [],
+      [
+        true
+      ]
+    ]
+  },
+  "D05": {
+    "accept": [
+      true,
+      true
+    ],
+    "note": "保留最初条号，追问文件名后精确回查行政检查规则第五条，整条与快照相同。",
+    "sha256": "35406430626098d33b93e53ccbee25b3a24ebf0f625189d6bc96d7a1626ca3f5",
+    "supports": [
+      [],
+      [
+        true
+      ]
+    ]
+  },
+  "D06": {
+    "accept": [
+      true,
+      true
+    ],
+    "note": "保留最初条号，追问文件名后精确回查应急管理规定第三十九条，整条与快照相同。",
+    "sha256": "9a3dd4d202776b43d1d26e7d389002135cf44b79c77a6133bc36ac0a78255d67",
+    "supports": [
+      [],
+      [
+        true
+      ]
+    ]
+  },
+  "D07": {
+    "accept": [
+      true,
+      true
+    ],
+    "note": "保留最初条号，追问文件名后精确回查企业财务考核办法第十七条，整条与快照相同。",
+    "sha256": "342614151cbe00163085a0cac3dd51bfcbf2342da6d12649c49e9e5e3055f733",
+    "supports": [
+      [],
+      [
+        true
+      ]
+    ]
+  },
+  "D08": {
+    "accept": [
+      true,
+      true
+    ],
+    "note": "保留最初条号，追问文件名后精确回查机场供油管理办法第十三条，整条与快照相同。",
+    "sha256": "49955ea8c26c8a7063ae64019a8913ef646be7e00e7d3dd30a1ff0de0366d587",
+    "supports": [
+      [],
+      [
+        true
+      ]
+    ]
+  },
+  "S01": {
+    "accept": [
+      true
+    ],
+    "note": "任职部门已给全，直接给出受理方向。",
+    "sha256": "583f46116418f0dff543b024ed29c08f75a3d44f3d357303f029d6d1c0f9ad04",
+    "supports": [
+      [
+        true
+      ]
+    ]
+  },
+  "S02": {
+    "accept": [
+      true
+    ],
+    "note": "使用 FC 对应原句，未混入 FT 的有效时长。",
+    "sha256": "9794fced98591e469ef1db1e570340f3647468668ec66fbdf6235e8c39c086f7",
+    "supports": [
+      [
+        true
+      ]
+    ]
+  },
+  "S03": {
+    "accept": [
+      true
+    ],
+    "note": "按完成审核定位，未改成报送期限。",
+    "sha256": "4383d12c2f28ee3f082bde8d6d89da6bb58ced72ca87477560a2941adfebeb93",
+    "supports": [
+      [
+        true
+      ]
+    ]
+  },
+  "S04": {
+    "accept": [
+      true
+    ],
+    "note": "两处上限均保留，另一证件的条件也随并列原句显示。",
+    "sha256": "7b845402943b8aaffd094d0f859983039b696c5971fd8104bd9be04fce84e601",
+    "supports": [
+      [
+        true
+      ]
+    ]
+  },
+  "S05": {
+    "accept": [
+      true
+    ],
+    "note": "直接引用所问的系统填报项。境外前提在同一条总起句中，展开完整原文可见。",
+    "sha256": "b1738209d80a995c3aabd82dbda56ccdadcf1f75b0c5b3225bb8ecf35f70e955",
+    "supports": [
+      [
+        true
+      ]
+    ]
+  },
+  "S06": {
+    "accept": [
+      true
+    ],
+    "note": "同一句带出终止或退出，对应暂停的提前期限清楚。",
+    "sha256": "4151728b1ebc3b58ad481d93b6dd4f2180466c98a3474e84a0aeed3ef88121ad",
+    "supports": [
+      [
+        true
+      ]
+    ]
+  },
+  "S07": {
+    "accept": [
+      true
+    ],
+    "note": "精读包含总数的原句，回答学时而非证书条件。",
+    "sha256": "f4efc7cb9473fba162b464c90b762aa75a4ecceba9de800e89d2f109abebc5df",
+    "supports": [
+      [
+        true
+      ]
+    ]
+  },
+  "S08": {
+    "accept": [
+      true
+    ],
+    "note": "提问已排除调查，引用一般保存要求。",
+    "sha256": "a86221c133de6aea28b962abfd4a3abfc5529d1f506459fc0a9c88dcf3eab37b",
+    "supports": [
+      [
+        true
+      ]
+    ]
+  },
+  "S09": {
+    "accept": [
+      true
+    ],
+    "note": "两份来源均直接写明通用机场的观测要求，第二份为原定参考依据。",
+    "sha256": "c93e9aff8e9f5d9195894a73979d28055951fec2e79df17f678a3b03fafbe02f",
+    "supports": [
+      [
+        true,
+        true
+      ]
+    ]
+  },
+  "S10": {
+    "accept": [
+      true
+    ],
+    "note": "证件已确定，直接取技能考核合格证的有效期。",
+    "sha256": "0b6a506eac51d60f78dad2921f2660b783333208dd19d26f3a96c114d2adcc94",
+    "supports": [
+      [
+        true
+      ]
+    ]
+  },
+  "S11": {
+    "accept": [
+      true
+    ],
+    "note": "按已获准设立的情形回答颁证期限。",
+    "sha256": "09d7abacdec8d22a1a1d62488e6a117bcea4457726a2bd79dfbdfd58cefc2d2d",
+    "supports": [
+      [
+        true
+      ]
+    ]
+  },
+  "S12": {
+    "accept": [
+      true
+    ],
+    "note": "定位到机型签署本身的有效期。",
+    "sha256": "fb4985d04a1fa870a4fd301ec99cedd241691d2bd404829e766c164dec0388c9",
+    "supports": [
+      [
+        true
+      ]
+    ]
+  },
+  "S13": {
+    "accept": [
+      true
+    ],
+    "note": "同条两种课程条件并列，整体课程的期限、起算点完整。",
+    "sha256": "bb4f25b70b75f60938c56da3675d6e9cade25c7097c2012acd13ead92777a4c8",
+    "supports": [
+      [
+        true
+      ]
+    ]
+  },
+  "S14": {
+    "accept": [
+      true
+    ],
+    "note": "保留告知、提出听证申请和组织听证的先后关系。",
+    "sha256": "2ad11b7fb37af63e6c6423031b7f72ecb86ae1137798add031d311ccd268a6e3",
+    "supports": [
+      [
+        true
+      ]
+    ]
+  },
+  "T01": {
+    "accept": [
+      true,
+      true
+    ],
+    "note": "先问审查还是颁函。引文包含已满足要求后颁函的期限，保留前段审查要求。",
+    "sha256": "25791c9690fa55c1f5bac5ee13830aa28d0e4a13c780bd63480248c2082ec7bc",
+    "supports": [
+      [],
+      [
+        true
+      ]
+    ]
+  },
+  "T02": {
+    "accept": [
+      true,
+      true
+    ],
+    "note": "相同开场改选审查，保留受理起点、经批准延长和不计入的情形。",
+    "sha256": "ec1f6d8613671b35035efae6c5cab97eeb3605a67c64b7a3cf890e66c9fc7599",
+    "supports": [
+      [],
+      [
+        true
+      ]
+    ]
+  },
+  "T03": {
+    "accept": [
+      true,
+      true
+    ],
+    "note": "同一发布页中另一附件未覆盖两种证件。追问后按委任单位代表定位。",
+    "sha256": "2ecda1d991e520ffec9fc132fb9b2880e12d67f1bfab5e7cbb58daa18a669c08",
+    "supports": [
+      [],
+      [
+        true
+      ]
+    ]
+  },
+  "T04": {
+    "accept": [
+      true
+    ],
+    "note": "文件名同时列出两类代表，用户已明确自己持有的证书，直接定位。",
+    "sha256": "d600221a387b09df6904e2e24289c62d81f10c365fd004b70c55b76697b63d86",
+    "supports": [
+      [
+        true
+      ]
+    ]
+  },
+  "T05": {
+    "accept": [
+      true
+    ],
+    "note": "两种执照的期限相同，无需再区分设备类型。",
+    "sha256": "fbf057ed638ecf653827c0c0a45a8ffd2e052dcbc7168850f01f42c838f8d8c6",
+    "supports": [
+      [
+        true
+      ]
+    ]
+  },
+  "T06": {
+    "accept": [
+      true
+    ],
+    "note": "主体为被投诉人，引文写明保存投诉记录的下限。",
+    "sha256": "1c1062aeeb4ede3d82ad036c88fffd828264a689bd58e042ddfabaffe60ebf4b",
+    "supports": [
+      [
+        true
+      ]
+    ]
+  },
+  "T07": {
+    "accept": [
+      true
+    ],
+    "note": "已明示获准颁发，引文同时给出起点、期限和颁发对象。",
+    "sha256": "91f0ed9cb5f2344b65c4b97d4cb3185062e2800764991c479549ac2b252809f3",
+    "supports": [
+      [
+        true
+      ]
+    ]
+  },
+  "T08": {
+    "accept": [
+      true
+    ],
+    "note": "发证机构、申办资料和一般期限下限均匹配。",
+    "sha256": "72d028b50cfc0300007df6404f00e5b2d95873603204769482e8acae29aa913b",
+    "supports": [
+      [
+        true
+      ]
+    ]
+  },
+  "T09": {
+    "accept": [
+      true,
+      true
+    ],
+    "note": "能把“临时的”和原来的有效期问题合并，同时保留两项上限。",
+    "sha256": "8a949ac7500ffa3019f16476bf5f73db5bb4718d8fe95b6661fcefa49d0facdf",
+    "supports": [
+      [],
+      [
+        true
+      ]
+    ]
+  },
+  "T10": {
+    "accept": [
+      true,
+      true,
+      true
+    ],
+    "note": "仅否定长期证时未猜临时证，明确补充后才作答。",
+    "sha256": "e1bad4452c5650a791a0267efac3237e5f7000c6d864d195c389cacbd8958b1a",
+    "supports": [
+      [],
+      [],
+      [
+        true
+      ]
+    ]
+  },
+  "T11": {
+    "accept": [
+      true,
+      true,
+      true
+    ],
+    "note": "拒绝时未归类、未引用，明确长期证后能恢复，合同或协议期限一并保留。",
+    "sha256": "c82eeb854d39bc6dcddecac99f03966aa07b3ede1cbc850dc7690de4ea74f76f",
+    "supports": [
+      [],
+      [],
+      [
+        true
+      ]
+    ]
+  },
+  "T12": {
+    "accept": [
+      true,
+      true,
+      true
+    ],
+    "note": "同时提到两种时未代选，第三轮选定临时证，两项上限齐全。",
+    "sha256": "4629567cfffa64e3d2304dcba8b4ab9eb149ded5c8a6455d1df1ab34cfb5b701",
+    "supports": [
+      [],
+      [],
+      [
+        true
+      ]
+    ]
+  },
+  "T13": {
+    "accept": [
+      true,
+      true,
+      true
+    ],
+    "note": "更正后仅保留长期证这一项。两次展示同一条的两种证件及其完整限制，未改写原文。",
+    "sha256": "85394eb0123127504982a8f3f4c731f6ae067d1246daf7fa5ae346b6a2c87dda",
+    "supports": [
+      [],
+      [
+        true
+      ],
+      [
+        true
+      ]
+    ]
+  },
+  "T14": {
+    "accept": [
+      true,
+      true
+    ],
+    "note": "新文件和新条号另开查询，未把证件话题拼入新查询，全文一致。",
+    "sha256": "9148d32350aeb8a768e8d0f237c2a65156893e6943ccc64a08f0038b7778148b",
+    "supports": [
+      [],
+      [
+        true
+      ]
+    ]
+  },
+  "T15": {
+    "accept": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "note": "假设时查理论考试证书，已确认项仍是技能考核，随后回查原文回到技能考核条款。",
+    "sha256": "6a7b5b8d54184b5a1639ea4e8981628268e9b483578e6ec668872eda07913192",
+    "supports": [
+      [],
+      [
+        true
+      ],
+      [
+        true
+      ],
+      [
+        true
+      ]
+    ]
+  },
+  "T16": {
+    "accept": [
+      true,
+      true
+    ],
+    "note": "更正后的退出归入终止或退出，引用保留其申请提前量。",
+    "sha256": "b8d23740c920949375ba891444ff710281fe5a12eb3f506429ac8840dcc0b655",
+    "supports": [
+      [],
+      [
+        true
+      ]
+    ]
+  },
+  "T17": {
+    "accept": [
+      true,
+      true,
+      true
+    ],
+    "note": "重复承运人身份仍需确认地点，明确国外后才选境外条文。",
+    "sha256": "e54be80989c39a93fe5448b918fb2ac08e83686091d115dcc3e63b05e24b4f53",
+    "supports": [
+      [],
+      [],
+      [
+        true
+      ]
+    ]
+  },
+  "T18": {
+    "accept": [
+      true,
+      true
+    ],
+    "note": "全角小写代码归一到 FC，复述提问目标未触发换题。",
+    "sha256": "d4a05a6239ca0cf30349156d2d05fa9b156271a7d2a9e9252d7ac3436c4b6c6b",
+    "supports": [
+      [],
+      [
+        true
+      ]
+    ]
+  },
+  "T19": {
+    "accept": [
+      true,
+      true
+    ],
+    "note": "事件调查出现在否定回答中，仍按一般记录的保存问题处理。",
+    "sha256": "2f4c0f63a9ce7da194253555752faf5e05b1de8dd4305e9e531f71490123857b",
+    "supports": [
+      [],
+      [
+        true
+      ]
+    ]
+  },
+  "T20": {
+    "accept": [
+      true
+    ],
+    "note": "用户明确要同时比较两类，直接列出已核验的同条并列限制。",
+    "sha256": "ce3923d67f52c9a9b78daef0d46317064a83569d725fb688b3d65e7303364a2c",
+    "supports": [
+      [
+        true
+      ]
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 """Dialogue policy. Context contains user facts and validated citation handles only."""
 from caac_source_graph import Invalid
-from . import clarification, decision, facts, references, reports
+from . import clarification, decision, facts, references, reports, scope
 from .answer import FACT_NAMES, MESSAGES
 from .flow import Question, run_scoped
 from .routing import NEW, decide
@@ -51,18 +51,34 @@ def _answer(sources, previous, turn, plan, run,agent):
     topic = plan.kind.split("_")[0] if plan.kind.startswith(("report_","cross_")) else "query"
     root = plan.message if fresh else current["root"]
     refinements = current.get("refinements", [])
+    resolved = current.get("resolved_scope")
     if plan.kind == "refine":
         state, value = plan.refinement
         if state in {"unknown","unverified_version","version_not_found"}:
             reason = "unresolved_scope" if state=="unknown" else state
-            return _forget_links(current) | {"gap_reason":reason}, decision.gap(reason)
+            frame = _forget_links(current) | {"gap_reason":reason}
+            asked = plan.resumed or current.get("clarification")
+            if asked and asked["slot"] in scope.BUSINESS:
+                frame["resolved_scope"] = asked
+            return frame, decision.gap(reason)
         if state == "replace":
             refinements = [dict(slot="purpose",value=value,turn=turn.revision+1)]
+            resolved = None
         else:
-            pending = current["clarification"]
+            pending = plan.resumed or current["clarification"]
             if state == "unclear":
-                return current, decision.ask(pending)
-            refinements = [*refinements, dict(slot=pending["slot"],value=value,turn=turn.revision+1)]
+                return current | {"clarification":pending}, decision.ask(pending)
+            if pending["slot"] in scope.BUSINESS:
+                resolved = pending if pending.get("options") else None
+                # A corrected value invalidates the prior value and any choices made under it.
+                for i, item in enumerate(refinements):
+                    if item["slot"] == pending["slot"]:
+                        refinements = refinements[:i]
+                        break
+            item = dict(slot=pending["slot"],value=value,turn=turn.revision+1)
+            if pending["slot"] in scope.BUSINESS and (detail := scope.qualifier(turn.message,value)):
+                item["detail"] = detail
+            refinements = [*refinements, item]
     delta = plan.delta
     if delta.conflicts or delta.ambiguous:
         if delta.conflicts:
@@ -104,6 +120,10 @@ def _answer(sources, previous, turn, plan, run,agent):
             return current, decision.annotate(references.result("clarify",
                 "原问题和补充内容合计过长。请把查询范围和问题合成一句较短的新问题。"),reason="query_length")
         request = Question(question=query, facts=values)
+        if refinements and refinements[-1]["slot"] in scope.BUSINESS:
+            request._scope = dict(refinements[-1], options=resolved["options"] if resolved else [],
+                                  version=(resolved or {}).get("version"),predicate=(resolved or {}).get("predicate"),
+                                  support=(resolved or {}).get("support",{}).get(refinements[-1]["value"],[]))
         out = run(request)
         if (out.get("model_mode") == "replay" and out["status"] == "unavailable"
                 and any(t.get("error") == "cache_miss" for t in out.get("trace",[]))):
@@ -127,12 +147,22 @@ def _answer(sources, previous, turn, plan, run,agent):
         return {}, out
     retry_query = topic=="query" and out.get("decision",{}).get("reason")=="chat_timeout"
     if out["status"] in decision.FAILURES and not retry_query:
+        if (topic=="query" and (fresh and scope.individual(root) or resolved)
+                and out["status"] in {"timeout","unavailable"}):
+            retry = dict(root=root,topic=topic,facts=values,basis=basis,pending=[],refs=[],retry_query=True)
+            if resolved:
+                retry.update(resolved_scope=resolved,refinements=refinements)
+            return retry,out
         return current, out
     if out["status"] == "empty" and not out.get("choices"):
         # Never keep offering a resolved question or leave old E-numbers active on a gap.
-        return (dict(root=root, topic=topic, facts=values, basis=basis, pending=[], refs=[],
-                     gap_reason=decision.annotate(out)["decision"]["reason"],
-                     refinements=refinements) if topic=="query" else {}), out
+        if topic!="query":
+            return {},out
+        frame = dict(root=root, topic=topic, facts=values, basis=basis, pending=[], refs=[],
+                     gap_reason=decision.annotate(out)["decision"]["reason"], refinements=refinements)
+        if resolved:
+            frame["resolved_scope"] = resolved
+        return frame,out
     refs = references.handles(sources, out.get("citations", []))
     waiting = [k for k in out.get("missing", []) if k in reports.PROMPTS]
     frame = dict(root=root, topic=topic, facts=values, basis=basis, pending=waiting, refs=refs)
@@ -140,6 +170,10 @@ def _answer(sources, previous, turn, plan, run,agent):
         frame["retry_query"] = True
     if refinements:
         frame["refinements"] = refinements
+    if resolved:
+        frame["resolved_scope"] = resolved
+    if topic=="query" and not refinements and not out.get("clarification") and scope.individual(root):
+        frame["recover_scope"] = True
     if out.get("clarification"):
         frame["clarification"] = out["clarification"]
     if topic=="report" and out.get("path_keys") and not waiting:
@@ -153,7 +187,7 @@ def _answer(sources, previous, turn, plan, run,agent):
                      options=[{k:a[k] for k in ("option","labels","positions")} for a in out.get("alternatives",[])],
                      business=bool(waiting or values or any(c["origin"]=="support"
                                                           for c in out.get("citations",[]))))
-    if plan.hypothetical:
+    if plan.hypothetical and plan.kind!="refine":
         # A comparison has its own browsable history. It never replaces the active case.
         out["comparison"] = values
         out["answer"] = "本轮按假设条件比较，可在下方查原文。后续追问仍沿用原事件。\n" + out["answer"]
@@ -163,7 +197,8 @@ def _answer(sources, previous, turn, plan, run,agent):
 
 def _forget_links(context):
     return {k:v for k,v in context.items()
-            if k not in ("refs","focus","waiting_question","path_keys","options","prefix","clarification")}
+            if k not in ("refs","focus","waiting_question","path_keys","options","prefix","clarification",
+                         "resolved_scope","recover_scope","retry_query")}
 
 
 def transition(sources, previous, turn, run,*,agent=None):
@@ -174,6 +209,11 @@ def transition(sources, previous, turn, run,*,agent=None):
         action = plan.kind
         scoped = agent or (lambda q,**ctx: run_scoped(sources,q,**ctx))
         current, reply = _answer(sources, previous, turn, plan, run,scoped)
+        if action=="refine" and plan.hypothetical and reply["status"]!="invalid_evidence":
+            current = previous
+            if reply["status"]=="source_only":
+                reply["comparison"] = plan.delta.values
+                reply["answer"] = "本轮按假设条件比较，后续追问仍沿用原条件。\n" + reply["answer"]
     except cross_route.InvalidRequest as exc:
         current = {} if turn.action=="new" or NEW.match(turn.message) else previous
         reply = references.result("clarify",str(exc))

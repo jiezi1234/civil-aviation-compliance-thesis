@@ -393,8 +393,16 @@ function renderTurn(t) {
     content = t.citations.map(c=>"["+c.ref+"] "+c.focus).join("\n");
   if (t.action==="followup" && t.citations.length)
     content = t.citations.map(c=>c.focus).join("\n");
-    if (t.decision?.conditional)
-      content = "原文按不同情形列出要求，尚未判定你的情况适用哪一项。\n"+content;
+  if (t.decision?.conditional)
+    content = "原文按不同情形列出要求，尚未判定你的情况适用哪一项。\n"+content;
+  // Show only a confirmed refinement from this exact turn. Historical answers
+  // must never acquire the condition from a later correction.
+  const chosen = session.context.refinements?.find(item=>item.turn===t.revision);
+  if (t.comparison && t.status==="source_only" && !content.includes("假设"))
+    content = "本轮只作假设比较，后续追问仍沿用原条件。\n"+content;
+  else if (chosen && t.status==="source_only" && t.action==="refine" &&
+           !["document","version","purpose"].includes(chosen.slot))
+    content = "本轮核对范围为“"+chosen.value+"”。\n"+content;
   const submitted = Object.entries(t.submitted_facts || {}).map(([k,v])=>factText(k,v));
   wrap.append(node("p",[t.message,...submitted].join("\n"),"message"),meta,node("p",content,"answer"));
   if (t.degraded && t.degraded!=="selection_unavailable") {
@@ -525,8 +533,10 @@ function pathPanel(c) {
 function renderPanel(c) {
   $("scope").replaceChildren(node("small",c.root?"起始问题":"尚未开始"),
     node("p",c.root || "提问后，这里会显示已知条件、待补信息和可追问的条款。"));
-  for (const r of c.refinements || [])
+  for (const r of c.refinements || []) {
     $("scope").append(node("small","第 "+r.turn+" 轮补充"),node("p",r.value));
+    if (r.detail) $("scope").append(node("small",r.detail));
+  }
   if (c.clarification) {
     const q = c.clarification;
     $("scope").append(node("small","待确认"),node("p",q.question));

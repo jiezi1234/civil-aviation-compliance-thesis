@@ -3,6 +3,7 @@ import re
 import unicodedata
 
 from .cross_index import LABEL, article, normalized
+from . import scope
 
 # Options here denote search goals, never findings about a flight or a passenger.
 GOALS = (
@@ -41,7 +42,8 @@ EDITION = re.compile(r"\(((?:19|20)\d{2})年[^()]{0,24}\)$")
 YEAR_LABEL = re.compile(r"((?:19|20)\d{2})年?版(?:本)?")
 CURRENT = re.compile(r"现行|目前有效|现时有效|现在有效|当前有效|最新|是否有效|还有效|已废止|已失效")
 DOC_SLOTS = {"document","version"}
-REQUEST_PREFIX = re.compile(r"^(?:请问|请|麻烦|能否|帮忙|帮我|给我|我想|我要|想要|想|问的是|查的是|说的是|"
+REQUEST_PREFIX = re.compile(r"^(?:请问|请|麻烦|能否|帮忙|帮我|给我|我(?:们)?(?:指|说|问|查)的是|"
+                            r"我的意思是|文件名(?:叫|是)|我想|我要|想要|想|问的是|查的是|说的是|"
                             r"指的是|查看|查阅|查一下|查找|查询|查查|查|看一下|看看|看下|看|提供|给出|打开|显示|"
                             r"按照|根据|依据|关于|了解|知道|是)+")
 NUMBER = re.compile(r"(?:我想|我)?(?:选|选择|查|看|想看|要)?第?([一二三四五六七八九1-9])(?:个|项|种|方面|个方向)?(?:吧|的)?")
@@ -229,6 +231,8 @@ def resolve(pending, message, *, explicit=False):
     if UNSURE.fullmatch(text) or (pending["slot"]=="event" and
             re.search(r"不确定|不清楚|不知道|尚未确认|无法确认|未核实|只知道.{0,10}异常", text)):
         return "unknown", ""
+    if pending.get("predicate") and text in GENERIC:
+        return scope.business_reply(pending,text) or ("unclear","")
     if text in GENERIC:
         return "unclear", ""
     ordinal = NUMBER.fullmatch(text)
@@ -261,6 +265,22 @@ def resolve(pending, message, *, explicit=False):
         return None
     if not text or len(text) > 180 or "《" in text or re.search(LABEL, text):
         return None
+    if pending["slot"]!="purpose":
+        if text in options:
+            return "refine",text
+        if scope.COMMANDS.search(text) or scope.NEW_GOAL.match(text):
+            return None
+        reply = scope.business_reply(pending, text)
+        if reply:
+            return reply
+        if scope.INTERROGATIVE.search(text):
+            return None
+        if pending.get("version"):
+            # A user can give a new goal instead of picking. Neither a vague reply
+            # nor an arbitrary free-text "followup" is a verified alternative.
+            if explicit or EXTRA.match(text) or scope.SUPPLEMENT.match(text) or len(text)<=8 or "只问" in text:
+                return "unclear",""
+            return None
     corrected = CORRECTION.sub("",text)
     if corrected and corrected != text:
         text = raw = corrected
@@ -287,6 +307,8 @@ def resolve(pending, message, *, explicit=False):
     if re.search(r"不是|不想|不要|不查|不问|并非|不关注", text) and matches:
         return "unclear",""
     if (explicit or EXTRA.match(text) and len(text) <= 32) and len(text) >= 2:
+        if pending["slot"]!="purpose" and not explicit:
+            return "unclear",""
         return "refine", raw
     return None
 
@@ -320,4 +342,6 @@ def refined_query(root, refinements, base=None):
                 text = item["value"] + text
         else:
             text = text.rstrip("。?？ ") + "。用户补充查询范围为" + item["value"] + "。"
+            if item.get("detail"):
+                text += "用户另有时间限制说明“" + item["detail"] + "”。"
     return text

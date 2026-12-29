@@ -60,6 +60,10 @@ BOOLEAN = {"是":True, "是的":True, "对":True, "对的":True, "否":False, "�
            "不是的":False, "不确定":None, "不知道":None, "不清楚":None}
 QUESTION = re.compile(r"是否|能否|有没有|是不是|可否|算不算|属不属于|符合不符合|怎么|如何|什么|为何|哪些|怎样|请问|想知道|请解释")
 HYPOTHETICAL = re.compile(r"如果|假如|假设|要是|假定")
+# In “国内承运人在境外发生…”, only the second location describes the event.
+MODIFIES_ACTOR = re.compile(
+    r"^(?:的)?(?:公共航空运输企业|(?:航空|货物|旅客|航空运输)?承运人|航空公司|航司|运营人|经营人|"
+    r"申请人|企业|航空运输企业|航空器运营人|航空器所有人|航线|航班|航空运输市场|法人|代理人)")
 
 
 @dataclass
@@ -85,6 +89,8 @@ def extract(turn, pending=()):
         for key, pattern in PATTERNS.items():
             for match in pattern.finditer(part):
                 before, after = part[:match.start()], part[match.end():]
+                if key=="domestic" and MODIFIES_ACTOR.match(after):
+                    continue
                 if match.lastgroup != "unknown":
                     if (QUESTION.search(before) or "还是" in part or "或是" in part
                             or after.startswith(("吗","了没","与否","有没有","了吗","没有"))

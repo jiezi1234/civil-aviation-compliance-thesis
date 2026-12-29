@@ -121,14 +121,15 @@ def conditional_overview(question, sources, cites, pending):
     return out
 
 
-def assess(models, question, sources, *, development):
+def assess(models, question, sources, *, development, compare_scope=False):
     """The model supplies IDs and type hints. Only the backend can authorize a follow-up."""
     if development:
         pending = clarification.event_question(question, sources)
         if pending:
             return ask(pending, "missing_event")
     if development and getattr(models, "live", False):
-        status, cites, proposal = answer.select_development(models, question, sources, details=True)
+        status, cites, proposal = answer.select_development(models, question, sources, details=True,
+                                                             compare_scope=compare_scope)
     else:
         proposal = answer.select(models, question, sources)
         status, cites = answer.verify(proposal, sources)

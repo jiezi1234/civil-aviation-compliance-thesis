@@ -1,0 +1,220 @@
+{
+  "baseline": {
+    "C": {
+      "first": 5,
+      "passed": 1,
+      "refine_action": 2,
+      "second": 1,
+      "sessions": 14
+    },
+    "D": {
+      "first": 8,
+      "passed": 6,
+      "refine_action": 8,
+      "second": 6,
+      "sessions": 8
+    },
+    "S": {
+      "first": 10,
+      "passed": 10,
+      "sessions": 14
+    }
+  },
+  "final": {
+    "C": {
+      "bad_evidence": 0,
+      "citations": 14,
+      "continued": 14,
+      "failed": [],
+      "first": 14,
+      "passed": 14,
+      "second": 14,
+      "sessions": 14,
+      "turns": 28
+    },
+    "D": {
+      "bad_evidence": 0,
+      "citations": 8,
+      "continued": 8,
+      "failed": [],
+      "first": 8,
+      "passed": 8,
+      "second": 8,
+      "sessions": 8,
+      "turns": 16
+    },
+    "S": {
+      "bad_evidence": 0,
+      "citations": 15,
+      "failed": [],
+      "first": 14,
+      "passed": 14,
+      "sessions": 14,
+      "turns": 14
+    },
+    "T": {
+      "bad_evidence": 0,
+      "citations": 23,
+      "failed": [],
+      "first": 20,
+      "passed": 20,
+      "sessions": 20,
+      "turns": 41
+    }
+  },
+  "runs": {
+    "v1-dialogue": {
+      "bad_evidence": 0,
+      "calls": 69,
+      "citations": 20,
+      "code": "b3d27cddfd02cded64174ae530e20e74542431d7e56cc3dea4656083cc9bded6",
+      "failed": [
+        "C07",
+        "C08"
+      ],
+      "first": 22,
+      "passed": 20,
+      "sessions": 22,
+      "turns": 44
+    },
+    "v2-control": {
+      "bad_evidence": 0,
+      "calls": 56,
+      "citations": 14,
+      "code": "23f74722249162745b8224d27026f0432c8ca03fc0fea9d2cce9cfa07fa13825",
+      "failed": [
+        "S07"
+      ],
+      "first": 13,
+      "passed": 13,
+      "sessions": 14,
+      "turns": 14
+    },
+    "v2-dialogue": {
+      "bad_evidence": 0,
+      "calls": 66,
+      "citations": 22,
+      "code": "23f74722249162745b8224d27026f0432c8ca03fc0fea9d2cce9cfa07fa13825",
+      "failed": [],
+      "first": 22,
+      "passed": 22,
+      "sessions": 22,
+      "turns": 44
+    },
+    "v3-transfer": {
+      "bad_evidence": 0,
+      "calls": 62,
+      "citations": 25,
+      "code": "35ffecb1e7b7bb8ade0889cd8d7142c8b2e50000ce17dbd9a550461b688b9952",
+      "failed": [
+        "T01",
+        "T02",
+        "T03",
+        "T13"
+      ],
+      "first": 17,
+      "passed": 16,
+      "sessions": 20,
+      "turns": 41
+    },
+    "v4-control": {
+      "bad_evidence": 0,
+      "calls": 56,
+      "citations": 14,
+      "code": "6989b5d541f56aaaa11f5af016a851519da4fb4d292b62f0603034cebabe4cb9",
+      "failed": [
+        "S07"
+      ],
+      "first": 13,
+      "passed": 13,
+      "sessions": 14,
+      "turns": 14
+    },
+    "v4-dialogue": {
+      "bad_evidence": 0,
+      "calls": 67,
+      "citations": 23,
+      "code": "6989b5d541f56aaaa11f5af016a851519da4fb4d292b62f0603034cebabe4cb9",
+      "failed": [
+        "C11"
+      ],
+      "first": 21,
+      "passed": 21,
+      "sessions": 22,
+      "turns": 44
+    },
+    "v4-transfer": {
+      "bad_evidence": 0,
+      "calls": 58,
+      "citations": 23,
+      "code": "6989b5d541f56aaaa11f5af016a851519da4fb4d292b62f0603034cebabe4cb9",
+      "failed": [],
+      "first": 20,
+      "passed": 20,
+      "sessions": 20,
+      "turns": 41
+    },
+    "v5-control": {
+      "bad_evidence": 0,
+      "calls": 56,
+      "citations": 15,
+      "code": "77ec68cdb2b3838a409d27887bac4635801786ed29a8d80c4e0acfc9ea4a4fb7",
+      "failed": [],
+      "first": 14,
+      "passed": 14,
+      "sessions": 14,
+      "turns": 14
+    },
+    "v5-dialogue": {
+      "bad_evidence": 0,
+      "calls": 66,
+      "citations": 22,
+      "code": "77ec68cdb2b3838a409d27887bac4635801786ed29a8d80c4e0acfc9ea4a4fb7",
+      "failed": [],
+      "first": 22,
+      "passed": 22,
+      "sessions": 22,
+      "turns": 44
+    },
+    "v5-transfer": {
+      "bad_evidence": 0,
+      "calls": 58,
+      "citations": 23,
+      "code": "77ec68cdb2b3838a409d27887bac4635801786ed29a8d80c4e0acfc9ea4a4fb7",
+      "failed": [],
+      "first": 20,
+      "passed": 20,
+      "sessions": 20,
+      "turns": 41
+    }
+  },
+  "total": {
+    "bad_evidence": 0,
+    "citations": 60,
+    "failed": [],
+    "first": 56,
+    "passed": 56,
+    "sessions": 56,
+    "turns": 99
+  },
+  "transfer": {
+    "改写与边界": {
+      "bad_evidence": 0,
+      "citations": 15,
+      "failed": [],
+      "first": 12,
+      "passed": 12,
+      "sessions": 12,
+      "turns": 30
+    },
+    "新文件": {
+      "bad_evidence": 0,
+      "citations": 8,
+      "failed": [],
+      "first": 8,
+      "passed": 8,
+      "sessions": 8,
+      "turns": 11
+    }
+  }
+}

@@ -4,7 +4,7 @@ import re
 
 from .facts import BOOLEAN, HYPOTHETICAL, Changes, extract
 from .references import LABEL, ORDINAL, REFERENCE, looks_like_source
-from . import clarification, cross_route
+from . import clarification, cross_route, scope
 from .cross_search import PathRequest
 
 NEW = re.compile(r"^(?:另(?:外)?(?:问|一个问题)|换个(?:话题|问题)|换一?件事|新话题|新问题|重新提问|新案例|(?:这是)?另(?:外)?一(?:起|架|件)|第二起)[，,:：。\s]*")
@@ -32,6 +32,7 @@ class Plan:
     path: PathRequest | None = None
     change: tuple | None = None
     refinement: tuple | None = None
+    resumed: dict | None = None
 
 
 def decide(context, turn):
@@ -55,11 +56,26 @@ def decide(context, turn):
     pending = active.get("clarification")
     if active and turn.action!="source" and not turn.ref and not REFERENCE.search(text) and not report:
         refinement = None if changed else clarification.switch_goal(active,message)
-        if not refinement and pending and (not changed or pending["slot"] in clarification.DOC_SLOTS
-                                           or text in pending["options"]):
-            refinement = clarification.resolve(pending, message, explicit=turn.action=="followup")
+        if not refinement and pending and (clarification.NUMBER.fullmatch(text) or not looks_like_source(message)):
+            answer = scope.reply_text(root,message) if pending["slot"] in scope.BUSINESS else message
+            if (not changed or pending["slot"] in clarification.DOC_SLOTS or text in pending["options"]
+                    or pending.get("predicate") and pending["predicate"] in answer
+                    and not scope.INTERROGATIVE.search(answer)):
+                refinement = clarification.resolve(pending, answer, explicit=turn.action=="followup")
+        resumed = None
+        predicate = active.get("resolved_scope",{}).get("predicate")
+        if (not refinement and not explicit and not has_label and not looks_like_source(message)
+                and (not changed or predicate and predicate in message)):
+            carry = scope.continuation(active,message)
+            if carry:
+                refinement,resumed = carry
         if refinement:
-            return Plan("refine",message,Changes(),refinement=refinement)
+            changes = Changes()
+            choice = resumed or pending
+            if choice and choice["slot"]=="location" and refinement[0]=="refine":
+                changes = extract(turn.model_copy(update={"message":refinement[1]}))
+            return Plan("refine",message,changes,bool(HYPOTHETICAL.search(text)),
+                        refinement=refinement,resumed=resumed)
     has_ref = turn.ref or REFERENCE.search(text) or (
         active.get("refs") and not explicit and not has_label and ORDINAL.search(text)
         and re.search(r"依据|引用|条款|来源|证据|文件",text))

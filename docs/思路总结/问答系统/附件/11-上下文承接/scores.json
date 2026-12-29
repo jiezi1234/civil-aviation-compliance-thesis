@@ -1,0 +1,3485 @@
+{
+  "v1-dialogue": {
+    "C01": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C02": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C03": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C04": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C05": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C06": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C07": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": false,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [
+          "提高培训总计40学时"
+        ],
+        "ok": false,
+        "review": null
+      }
+    ],
+    "C08": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": false,
+        "citations": 0,
+        "context": false,
+        "evidence": true,
+        "missing": [
+          "设备运行数据和操作情况",
+          "记录至少保存30天"
+        ],
+        "ok": false,
+        "review": null
+      }
+    ],
+    "C09": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C10": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C11": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C12": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C13": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C14": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "D01": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "D02": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "D03": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "D04": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "D05": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "D06": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "D07": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "D08": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ]
+  },
+  "v2-control": {
+    "S01": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "S02": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "S03": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "S04": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "S05": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "S06": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "S07": [
+      {
+        "answer_check": false,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [
+          "提高培训总计40学时"
+        ],
+        "ok": false,
+        "review": null
+      }
+    ],
+    "S08": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "S09": [
+      {
+        "answer_check": true,
+        "citations": 2,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "S10": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "S11": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "S12": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "S13": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "S14": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ]
+  },
+  "v2-dialogue": {
+    "C01": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C02": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C03": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C04": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C05": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C06": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C07": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C08": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C09": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C10": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C11": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C12": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C13": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C14": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "D01": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "D02": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "D03": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "D04": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "D05": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "D06": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "D07": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "D08": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ]
+  },
+  "v3-transfer": {
+    "T01": [
+      {
+        "answer_check": false,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": false,
+        "review": null
+      },
+      {
+        "answer_check": false,
+        "citations": 2,
+        "context": false,
+        "evidence": true,
+        "missing": [
+          "确认申请人满足相关要求后",
+          "十日内颁发批准函"
+        ],
+        "ok": false,
+        "review": null
+      }
+    ],
+    "T02": [
+      {
+        "answer_check": false,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": false,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T03": [
+      {
+        "answer_check": false,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": false,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T04": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T05": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T06": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T07": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T08": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T09": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T10": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T11": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T12": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T13": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": false,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [
+          "临时通行证有效期不得超过申办人员执行工作任务的时限"
+        ],
+        "ok": false,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T14": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T15": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T16": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T17": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T18": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T19": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T20": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ]
+  },
+  "v4-control": {
+    "S01": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "S02": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "S03": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "S04": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "S05": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "S06": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "S07": [
+      {
+        "answer_check": false,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [
+          "提高培训总计40学时"
+        ],
+        "ok": false,
+        "review": null
+      }
+    ],
+    "S08": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "S09": [
+      {
+        "answer_check": true,
+        "citations": 2,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "S10": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "S11": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "S12": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "S13": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "S14": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ]
+  },
+  "v4-dialogue": {
+    "C01": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C02": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C03": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C04": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C05": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C06": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C07": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C08": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C09": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C10": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C11": [
+      {
+        "answer_check": false,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": false,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C12": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C13": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "C14": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "D01": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "D02": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "D03": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "D04": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "D05": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "D06": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "D07": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "D08": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ]
+  },
+  "v4-transfer": {
+    "T01": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T02": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T03": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T04": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T05": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T06": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T07": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T08": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T09": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T10": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T11": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T12": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T13": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T14": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T15": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T16": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T17": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T18": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T19": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ],
+    "T20": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": null
+      }
+    ]
+  },
+  "v5-control": {
+    "S01": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "S02": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "S03": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "S04": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "S05": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "S06": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "S07": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "S08": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "S09": [
+      {
+        "answer_check": true,
+        "citations": 2,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "S10": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "S11": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "S12": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "S13": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "S14": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ]
+  },
+  "v5-dialogue": {
+    "C01": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "C02": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "C03": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "C04": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "C05": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "C06": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "C07": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "C08": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "C09": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "C10": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "C11": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "C12": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "C13": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "C14": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "D01": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "D02": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "D03": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "D04": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "D05": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "D06": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "D07": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "D08": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ]
+  },
+  "v5-transfer": {
+    "T01": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "T02": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "T03": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "T04": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "T05": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "T06": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "T07": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "T08": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "T09": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "T10": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "T11": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "T12": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "T13": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "T14": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "T15": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "T16": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "T17": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "T18": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "T19": [
+      {
+        "answer_check": true,
+        "citations": 0,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      },
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ],
+    "T20": [
+      {
+        "answer_check": true,
+        "citations": 1,
+        "context": true,
+        "evidence": true,
+        "missing": [],
+        "ok": true,
+        "review": true
+      }
+    ]
+  }
+}

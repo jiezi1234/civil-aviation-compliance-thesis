@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="650" viewBox="0 0 1260 650" role="img" aria-labelledby="caption desc">
+<title id="caption">假设比较没有改写已确认的证件类别</title>
+<desc id="desc">T15 的四轮测试先询问合格证种类，再确认技能考核合格证。第三轮假设换成理论考试合格证，第四轮回查原文仍引用技能考核合格证对应的第十五条。</desc>
+<style>
+text{font-family:"Microsoft YaHei","PingFang SC",sans-serif;fill:#142e43;font-size:21px}
+.title{font-weight:700;font-size:33px}.meta{font-size:18px;fill:#496276}
+.head{font-weight:bold;fill:#174b68;font-size:19px}.key{font-weight:600;fill:#075c83}
+.state{fill:#076456;font-weight:600}.hyp{fill:#95411a;font-weight:600}
+.rule{stroke:#cbdbe3;stroke-width:1.5}
+</style>
+<rect width="1260" height="650" fill="white"/>
+<text class="title" x="46" y="63">假设比较后，回查原文仍沿用已确认的证件</text>
+<text class="meta" x="46" y="104">补充验证 T15　·　《民用航空电信人员执照管理规则》　·　四轮会话记录</text>
+<rect x="44" y="140" width="1172" height="54" fill="#e8f2f7"/>
+<g class="header">
+ <text x="70" y="175" class="head">轮次</text><text x="168" y="175" class="head">用户说了什么</text>
+ <text x="609" y="175" class="head">本轮核对</text><text x="953" y="175" class="head">下一轮保留</text>
+</g>
+<rect x="44" y="386" width="868" height="96" fill="#fff3e9"/>
+<rect x="912" y="290" width="304" height="288" fill="#edf8f4"/>
+<path class="rule" d="M44 194H1216M44 290H1216M44 386H1216M44 482H1216M44 578H1216"/>
+<path fill="none" stroke="#398772" stroke-width="2.4" d="M936 344V518m-6-9 6 9 6-9"/>
+<circle cx="936" cy="339" r="5" fill="#217460"/>
+<circle cx="936" cy="435" r="5" fill="#edf8f4" stroke="#217460" stroke-width="2.4"/>
+<text x="73" y="249" class="key">01</text>
+<text x="168" y="236">考试考核合格证有效期是几年？</text>
+<text x="168" y="265" class="meta">原问题已指明文件，省略文件名展示</text>
+<text x="609" y="249">先问清合格证类别</text>
+<text x="958" y="249" class="meta">证件类别待确认</text>
+<text x="73" y="346" class="key">02</text>
+<text x="168" y="346">技能考核合格证</text>
+<text x="609" y="346">技能考核合格证 · 第十五条</text>
+<text x="958" y="346" class="state">技能考核合格证</text>
+<text x="73" y="442" class="hyp">03</text>
+<text x="168" y="442">如果改成理论考试合格证呢？</text>
+<text x="609" y="430" class="hyp">理论考试合格证 · 第十一条</text>
+<text x="609" y="458" class="meta">只在这一轮比较</text>
+<text x="958" y="442" class="state">技能考核合格证</text>
+<text x="73" y="538" class="key">04</text>
+<text x="168" y="538">请给我原文</text>
+<text x="609" y="538">回到第十五条全文</text>
+<text x="958" y="538" class="state">技能考核合格证</text>
+<text x="46" y="622" class="meta">同一会话中，明确更正会替换旧条件。这里的第三轮只提出假设，原条件和引用仍然可用。</text>
+</svg>

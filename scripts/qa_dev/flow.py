@@ -2,7 +2,7 @@
 from types import SimpleNamespace
 from typing import Literal
 
-from pydantic import BaseModel, Field, ConfigDict, StrictBool, field_validator
+from pydantic import BaseModel, Field, ConfigDict, PrivateAttr, StrictBool, field_validator
 
 from . import agent, cross_route, facts, paths, reports, routing
 from .agent_tools import Toolset
@@ -11,6 +11,8 @@ from .corpus import Corpus
 
 class Question(BaseModel):
     model_config = ConfigDict(extra="forbid",str_strip_whitespace=True)
+    # Filled by the dialogue controller only. Never accept a client-supplied scope or ID.
+    _scope: dict | None = PrivateAttr(default=None)
     question: str = Field(min_length=2,max_length=500)
     mode: Literal["vector","hybrid"] = "hybrid"
     hops: int = Field(default=2,ge=1,le=3,strict=True)

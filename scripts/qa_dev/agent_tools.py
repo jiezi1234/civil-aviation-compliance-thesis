@@ -63,6 +63,18 @@ def matched_snippet(body, query):
     return body[best:best+180]
 
 
+def piece_window(body, piece, *, expanded):
+    """For short clauses keep the lead and the matched item together.
+
+    The embedding includes the lead, which may identify the entity and total.
+    The entire short clause fits in the planner's 105-character preview. Never
+    splice distant pieces or change the eventual citation's offsets.
+    """
+    if expanded and len(body)<=105:
+        return body
+    return body[piece["start"]:piece["end"]]
+
+
 def item_at(text,start,end):
     """Only attach an item if a single explicit numbered item contains the entire quote."""
     marks = item_markers(text)
@@ -235,7 +247,7 @@ class Toolset:
                 piece = self.base.pieces[chunk]
                 sg.ensure(piece["unit_id"]==uid and piece["body_sha256"]==row["body_sha256"]
                           and piece["doc_version_id"]==row["doc_version_id"],"Chunk drift")
-                body = body[piece["start"]:piece["end"]]
+                body = piece_window(body,piece,expanded=expanded)
             snippet = matched_snippet(body, args.query) if expanded else body[:180]
             ranks = {k:hit[k] for k in ("vector","keyword") if k in hit}
             hits.append(dict(clause_version_id=uid,unit_id=uid,article_no=row["label"],document_title=row["title"],
