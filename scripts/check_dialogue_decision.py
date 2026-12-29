@@ -114,6 +114,45 @@ class Refinements(unittest.TestCase):
         self.assertEqual(out["agent"]["stop"],"empty")
         self.assertFalse(self.ctx.get("clarification") or out.get("sources") or out.get("citations"))
 
+    def test_retry_preserves_only_explicit_choices_after_a_timeout_and_a_source_read(self):
+        self.model = Scripted(ProviderError("chat_timeout"),HIT)
+        self.say(FLIGHT)
+        out = self.say("事后报告")
+        self.assertEqual(out["decision"]["reason"],"chat_timeout")
+        self.assertTrue(out["choices"] and self.ctx["retry_query"])
+        self.assertNotIn("clarification",self.ctx)
+        original = self.calls[-1].question
+        self.assertIn("事后报告",original)
+        read = self.say("E1 原文")
+        self.assertEqual(read["citations"][0]["unit_id"],out["citations"][0]["unit_id"])
+        retried = self.say("重试本题",action="followup")
+        self.assertEqual(retried["status"],"source_only")
+        self.assertEqual(self.calls[-1].question,original)
+        self.assertNotIn("retry_query",self.ctx)
+
+    def test_switching_topic_discards_retry_state(self):
+        self.model = Scripted(ProviderError("chat_timeout"),HIT)
+        self.say("登记由谁办理？")
+        self.assertTrue(self.ctx.get("retry_query"))
+        out = self.say("航班延误怎么办？")
+        self.assertEqual(out["action"],"new")
+        self.assertNotIn("retry_query",self.ctx)
+        self.assertFalse(self.ctx.get("refs"))
+
+    def test_timeout_without_a_candidate_retains_the_query_but_no_obsolete_reference(self):
+        self.say("登记由谁办理？")
+        self.assertTrue(self.ctx["refs"])
+        def timeout(q):
+            return dict(status="unavailable",answer="模型响应超时",citations=[],
+                        decision=dict(action="error",reason="chat_timeout",partial=False))
+        self.ctx,_ = dialogue.transition(self.sources,self.ctx,
+            Turn(revision=self.n,message="注销如何办理？",action="new"),timeout,agent=self.run_agent)
+        self.n += 1
+        self.assertTrue(self.ctx["retry_query"])
+        self.assertFalse(self.ctx.get("refs"))
+        self.assertEqual(self.say("重试本题")["status"],"source_only")
+        self.assertEqual(self.calls[-1].question,"注销如何办理？")
+
     def test_limit_distinct_followups_but_keep_verified_partial(self):
         self.model = Scripted(CHOICE, CHOICE|dict(slot="operation",options=["登记","注销"],
                                   status="partial",unanswered="怎么处理",citations=["E1.1"]))

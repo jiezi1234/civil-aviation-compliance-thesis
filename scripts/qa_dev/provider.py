@@ -1,4 +1,5 @@
 """Bounded model access. Only the fixed public demo and its index can persist responses."""
+import asyncio
 import json
 import math
 import os
@@ -12,6 +13,7 @@ from .corpus import WORK, MODEL, WIDTH
 CHAT = "qwen-plus"
 FLASH = "deepseek-flash"
 CHAT_MODELS = {"dashscope":CHAT,"deepseek":FLASH}
+FLASH_SECONDS = 15
 
 
 class ProviderError(Exception):
@@ -46,11 +48,19 @@ class Models:
         self.calls = []
         self.client = None
         self.deepseek = None
+        self.runner = None
+        self.chat_timeout = False
 
     def close(self):
         if self.client:
             self.client.close()
-        if self.deepseek:
+        if self.runner:
+            try:
+                self.runner.run(self.deepseek.close())
+            finally:
+                self.runner.close()
+                self.runner = self.deepseek = None
+        elif self.deepseek:
             self.deepseek.close()
 
     def _client(self,stage):
@@ -58,10 +68,11 @@ class Models:
         # Never send embedding credentials or request bodies to the chat endpoint.
         if stage!="embedding" and self.chat_model==FLASH:
             if not self.deepseek:
-                from openai import OpenAI, DefaultHttpxClient
-                self.deepseek = OpenAI(api_key=deepseek_key(self.settings),
-                    base_url="https://api.deepseek.com",timeout=30,max_retries=0,
-                    http_client=DefaultHttpxClient(trust_env=False,follow_redirects=False,timeout=30))
+                from openai import AsyncOpenAI, DefaultAsyncHttpxClient
+                self.deepseek = AsyncOpenAI(api_key=deepseek_key(self.settings),
+                    base_url="https://api.deepseek.com",timeout=FLASH_SECONDS,max_retries=0,
+                    http_client=DefaultAsyncHttpxClient(trust_env=False,follow_redirects=False,timeout=FLASH_SECONDS))
+                self.runner = asyncio.Runner()
             return self.deepseek
         if not self.client:
             from openai import OpenAI
@@ -73,6 +84,17 @@ class Models:
                 raise ProviderError("unconfigured")
             self.client = OpenAI(api_key=c["DASHSCOPE_API_KEY"],base_url=url,timeout=30,max_retries=0)
         return self.client
+
+    def _complete(self, client, args):
+        if not self.runner:
+            return client.chat.completions.create(**args)
+
+        async def request():
+            # A streaming keep-alive can indefinitely restart a socket's read timer.
+            # Cancel and close the in-flight request, never retry a possibly billed call.
+            async with asyncio.timeout(FLASH_SECONDS):
+                return await client.chat.completions.create(**args)
+        return self.runner.run(request())
 
     def stats(self):
         """Only counts, model names and successful phases are visible in conversation history."""
@@ -93,6 +115,8 @@ class Models:
             return saved["value"]
         if not self.live:
             raise ProviderError("cache_miss")
+        if stage!="embedding" and self.chat_timeout:
+            raise ProviderError("chat_timeout")
         if sum(not e["cached"] for e in self.calls) >= self.limit:
             raise ProviderError("call_limit")
         log = dict(stage=stage, cached=False, usage=None, request=key)
@@ -106,7 +130,7 @@ class Models:
                 value = [v.embedding for v in rows]
                 check_vectors(value, len(args["input"]))
             elif stage=="agent":
-                reply = client.chat.completions.create(**args)
+                reply = self._complete(client,args)
                 choice = reply.choices[0]
                 calls = choice.message.tool_calls or []
                 # The planner can only propose a function. Free text never becomes evidence.
@@ -120,7 +144,7 @@ class Models:
                 if not isinstance(value["arguments"],dict):
                     raise ProviderError("invalid_tool_arguments")
             else:
-                reply = client.chat.completions.create(**args)
+                reply = self._complete(client,args)
                 ensure(reply.choices[0].finish_reason=="stop", "Incomplete response")
                 value = json.loads(reply.choices[0].message.content)
                 ensure(isinstance(value, dict), "Bad response")
@@ -128,6 +152,10 @@ class Models:
         except ProviderError:
             raise
         except Exception as exc:
+            if (stage!="embedding" and self.chat_model==FLASH and
+                    (isinstance(exc,TimeoutError) or type(exc).__name__=="APITimeoutError")):
+                self.chat_timeout = True
+                raise ProviderError("chat_timeout") from None
             status = getattr(exc, "status_code", None)
             raise ProviderError(type(exc).__name__ + ("_"+str(status) if status else "")) from None
         if self.cache:

@@ -1,9 +1,10 @@
 """Provider boundaries and opt-in live API tests with mocked requests. No network needed."""
+import asyncio
 import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
-from unittest.mock import Mock, patch
+from unittest.mock import AsyncMock, Mock, patch
 
 from fastapi.testclient import TestClient
 
@@ -44,16 +45,72 @@ class ProviderTests(unittest.TestCase):
     def test_provider_keys_are_never_exchanged(self):
         config = {"DEEPSEEK_API_KEY":"private-one","DASHSCOPE_API_KEY":"private-two",
                   "DASHSCOPE_BASE_URL":"https://dashscope.aliyuncs.com/compatible-mode/v1"}
-        with patch("openai.OpenAI") as api,patch("openai.DefaultHttpxClient"):
+        with patch("openai.OpenAI") as api, patch("openai.AsyncOpenAI") as flash, \
+                patch("openai.DefaultAsyncHttpxClient") as transport:
+            flash.return_value.close = AsyncMock()
             m = Models(config,live=True,provider="deepseek")
             m._client("agent")
             m._client("embedding")
-            one,two = api.call_args_list
+            one,two = flash.call_args,api.call_args
             self.assertEqual(one.kwargs["api_key"],"private-one")
             self.assertEqual(one.kwargs["base_url"],"https://api.deepseek.com")
+            self.assertEqual(one.kwargs["max_retries"],0)
+            self.assertFalse(transport.call_args.kwargs["trust_env"])
+            self.assertFalse(transport.call_args.kwargs["follow_redirects"])
             self.assertEqual(two.kwargs["api_key"],"private-two")
             self.assertEqual(two.kwargs["base_url"],config["DASHSCOPE_BASE_URL"])
+            m.close()
+            flash.return_value.close.assert_awaited_once()
         self.assertEqual(Models(config).chat_model,CHAT)
+
+    def test_cancel_slow_flash_without_resending_or_hiding_a_failed_request(self):
+        closed = []
+
+        async def slow(**kwargs):
+            try:
+                await asyncio.Event().wait()
+            finally:
+                closed.append(True)
+
+        with patch("qa_dev.provider.FLASH_SECONDS",.03), patch("openai.AsyncOpenAI") as flash, \
+                patch("openai.DefaultAsyncHttpxClient"):
+            service = flash.return_value
+            service.chat.completions.create = AsyncMock(side_effect=slow)
+            service.close = AsyncMock()
+            m = Models({"DEEPSEEK_API_KEY":"test"},live=True,provider="deepseek",cache=False)
+            try:
+                with self.assertRaisesRegex(ProviderError,"chat_timeout"):
+                    m.chat("parse","JSON",{})
+                with self.assertRaisesRegex(ProviderError,"chat_timeout"):
+                    m.decide([],functions([GET]))
+                service.chat.completions.create.assert_awaited_once()
+                self.assertEqual(closed,[True])
+                self.assertEqual(m.stats()["failed"],1)
+            finally:
+                m.close()
+            service.close.assert_awaited_once()
+            self.assertIsNone(m.runner)
+
+    def test_flash_uses_one_loop_for_successive_chat_calls_and_close(self):
+        loops = []
+
+        async def reply(**kwargs):
+            loops.append(asyncio.get_running_loop())
+            return Mock(choices=[Mock(finish_reason="stop",message=Mock(content='{"terms":[]}'))],usage=None)
+
+        with patch("openai.AsyncOpenAI") as flash, patch("openai.DefaultAsyncHttpxClient"):
+            service = flash.return_value
+            service.chat.completions.create = AsyncMock(side_effect=reply)
+            service.close = AsyncMock(side_effect=reply)
+            m = Models({"DEEPSEEK_API_KEY":"test"},live=True,provider="deepseek",cache=False)
+            try:
+                for stage in ["parse","select"]:
+                    self.assertEqual(m.chat(stage,"JSON",{}),{"terms":[]})
+                self.assertEqual(m.stats()["chat_stages"],["parse","select"])
+            finally:
+                m.close()
+            self.assertEqual(len(loops),3)
+            self.assertTrue(all(loop is loops[0] and loop.is_closed() for loop in loops))
 
     def test_replay_never_contacts_or_reads_online_key(self):
         with TemporaryDirectory() as tmp,patch("qa_dev.provider.deepseek_key") as get_key:

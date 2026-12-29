@@ -38,6 +38,7 @@ class TurnAgent:
         self.path_started = None
         self.last_observation = {}
         self.fallback = False
+        self.chat_timed_out = False
 
     def stop(self,status,detail=None):
         if status in answer.MESSAGES:
@@ -108,6 +109,15 @@ class TurnAgent:
                     self.reply = decision.ask(pending)
                     self.reply["model_mode"] = "local"
                     return
+                if req.mode=="hybrid" and len(anchors)==1 and local_lookup.original_request(q):
+                    t.anchors,t.force_lexical = anchors,True
+                    return
+                if req.mode=="hybrid" and clarification.needs_event_check(q) and not CROSS_INTENT.search(q):
+                    # Read the candidate conditions first. The selector is still needed
+                    # if the verified passages contain no distinguishable alternatives.
+                    t.anchors = anchors
+                    self.planner.enabled = False
+                    return
             # An explicit full citation can be resolved in the linked sources even when
             # there is no matching vector in the smaller shared retrieval experiment.
             mentions = list(ADDRESS.finditer(q))
@@ -129,9 +139,15 @@ class TurnAgent:
                 parsed = answer.parse(t.models,q)
             except ProviderError as exc:
                 offline_library = hasattr(t.base,"pilot") and req.mode=="hybrid"
-                if not (t.allow_local or offline_library) or str(exc)!="cache_miss":
+                self.chat_timed_out = (offline_library and str(exc)=="chat_timeout"
+                                       and not CROSS_INTENT.search(q))
+                if not self.chat_timed_out and (not (t.allow_local or offline_library) or str(exc)!="cache_miss"):
                     raise
                 parsed = dict(intent="lookup",terms=[])
+                if self.chat_timed_out:
+                    t.anchors = anchors
+                    self.planner.enabled = False
+                    return
                 t.force_lexical = offline_library
             self.intent,self.terms = parsed["intent"],parsed["terms"]
             if self.intent=="outside":
@@ -336,7 +352,10 @@ class TurnAgent:
         if a.name==SEARCH:
             self.searched = True
             if not t.hits and not self.graph_required and not self.readings and not self.address:
-                self.stop("clarify" if status=="ambiguous" else "empty")
+                if self.chat_timed_out:
+                    self.reply = local_lookup.lookup(t.base,t.req.question,selected={},timeout=True)
+                else:
+                    self.stop("clarify" if status=="ambiguous" else "empty")
         elif a.name==LOOKUP:
             self.located = True
             if self.graph_required or self.address:
@@ -414,10 +433,15 @@ class TurnAgent:
             if self.kind=="query" and not t.path:
                 return self.answer_from_path(out)
             return reports.from_path(out,t.req.facts) if self.kind=="report" else out
-        if t.lookup_mode=="lexical":
-            return local_lookup.lookup(t.base,t.req.question,selected=t.read)
+        if t.lookup_mode=="lexical" or self.chat_timed_out:
+            return local_lookup.lookup(t.base,t.req.question,selected=t.read,timeout=self.chat_timed_out)
         sources = {f"E{i}":t.read[uid] for i,uid in enumerate(self.selected,1)}
-        out = decision.assess(t.models,t.req.question,sources,development=hasattr(t.base,"pilot"))
+        try:
+            out = decision.assess(t.models,t.req.question,sources,development=hasattr(t.base,"pilot"))
+        except ProviderError as exc:
+            if str(exc)!="chat_timeout" or not hasattr(t.base,"pilot") or t.req.mode!="hybrid":
+                raise
+            return local_lookup.lookup(t.base,t.req.question,selected=t.read,timeout=True)
         cites = out["citations"]
         if not cites:
             return out

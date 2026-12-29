@@ -1,7 +1,16 @@
 """When replay has no model result, offer local text matches for the user to inspect."""
 import re
 
-from . import answer, decision, references
+from . import answer, clarification, decision, references
+
+
+def original_request(question):
+    """A unique address permits a local full-text read, never a substantive conclusion."""
+    q = clarification.normalized(question)
+    if not re.search(clarification.LABEL,q):
+        return False
+    rest = re.sub(clarification.LABEL,"",clarification.NAMES.sub("",q))
+    return not rest.strip("。，,?!！？") or references.looks_like_source(rest)
 
 
 def _terms(text):
@@ -26,13 +35,12 @@ def candidates(base,question):
     return [uid for _,uid in sorted(candidates)[:3]],exact,None
 
 
-def lookup(base, question, *, selected=None):
+def lookup(base, question, *, selected=None, timeout=False):
     if selected is not None and hasattr(base,"match_address"):
         # The checked FTS5 hits are authoritative here. Do not search a second,
         # smaller set or replace them with unverified substring matches.
         named,state = answer.anchor(question,base)
-        exact = bool(named and len(named) == 1 and set(named) == set(selected) and
-                     re.search(references.LABEL, question))
+        exact = bool(named and len(named)==1 and set(named)==set(selected) and original_request(question))
         candidates_list = list(selected)
     else:
         candidates_list,exact,state = candidates(base,question)
@@ -40,6 +48,9 @@ def lookup(base, question, *, selected=None):
         return references.result(state,answer.MESSAGES[state],model_mode="local")
     terms = _terms(question)
     if not candidates_list:
+        if timeout:
+            return decision.annotate(references.result("unavailable",
+                "在线模型未在时限内完成判断，本次未能提供已核验的条文。请稍后重试。"),reason="chat_timeout")
         return references.result("empty", "开发样本中没有找到匹配度足够的原文。"
                                  "可以补充文件名、中文条号或动作关键词。", model_mode="local")
     status = "source_only" if exact else "clarify"
@@ -58,7 +69,12 @@ def lookup(base, question, *, selected=None):
         out["citations"].append(c)
     if not exact:
         out["choices"] = [{k:c[k] for k in ("ref","title","label")} for c in out["citations"]]
-        if hasattr(base,"match_address"):
+        if timeout:
+            out["status"] = "unavailable"
+            out["answer"] = ("在线模型未在时限内完成判断。以下候选条文已核对原文，尚未确认能否回答问题。"
+                             "可以点编号查原文，或稍后重试本题。")
+            decision.annotate(out,reason="chat_timeout")
+        elif hasattr(base,"match_address"):
             # Lexical candidates are browsable, not evidence that a user fact is missing.
             out["status"] = "empty"
             out["answer"] = ("本轮仅使用本地关键词检索，未核实哪些原句能直接回答问题。"

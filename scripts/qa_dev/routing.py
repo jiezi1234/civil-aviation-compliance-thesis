@@ -42,6 +42,8 @@ def decide(context, turn):
     active = {} if force_new else context
     text = re.sub(r"[\s！？?!。]", "", message)
     root = active.get("root", "")
+    if active.get("retry_query") and text=="重试本题" and turn.action!="source" and not turn.ref:
+        return Plan("retry_query",message,Changes())
     delta = extract(turn, active.get("pending", []))
     report = bool(REPORT.search(message) and REPORT_FOCUS.search(message))
     explicit = bool(re.search(r"《[^》]+》", message))

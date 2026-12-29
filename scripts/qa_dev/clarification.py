@@ -108,12 +108,16 @@ ALTERNATIVES = re.compile(
     r"[，,]?(?:或者|或)(?P<right>[\u3400-\u9fff]{2,21})时[，,](?:机长|机组|驾驶员|飞行员)")
 
 
+def needs_event_check(question):
+    return bool(OPEN.search(question)
+                and re.search(r"机长|机组|驾驶员|飞行员", question)
+                and re.search(r"异常|故障|不正常|出了问题", question)
+                and not re.search(r"失效|失灵|停止运转|关车|发动机停车|失火|起火|不工作|已停止|损坏|原文|条文|手册|检查单|步骤|按钮|开关", question))
+
+
 def event_question(question, sources):
     """Find an explicit choice in a verified sentence instead of assuming an abnormality is a failure."""
-    if (not re.search(r"机长|机组|驾驶员|飞行员", question)
-            or not re.search(r"异常|故障|不正常|出了问题", question)
-            or re.search(r"失效|失灵|停止运转|关车|发动机停车|失火|起火|不工作|已停止|损坏|原文|条文|手册|检查单|步骤|按钮|开关", question)
-            or not OPEN.search(question)):
+    if not needs_event_check(question):
         return None
     pairs = set()
     for row in sources.values():

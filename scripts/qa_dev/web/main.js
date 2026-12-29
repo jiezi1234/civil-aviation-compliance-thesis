@@ -10,7 +10,7 @@ const modes = {local:"本地查证",replay:"模型回放",online:"在线检索"}
 const reasons = {ambiguous_goal:"确认问题方向", ambiguous_document:"确认文件", missing_scope:"确认适用范围",
   missing_fact:"待补充条件", missing_event:"确认事件情况", conflicting_facts:"条件冲突", choose_reference:"选择引用",
   conflicting_sources:"依据待核对", no_candidates:"未检索到依据", document_not_found:"未定位到条文",
-  keyword_only:"仅有关键词候选",
+  keyword_only:"仅有关键词候选", chat_timeout:"模型响应超时",
   no_direct_evidence:"依据不足", unresolved_scope:"适用范围未确定", selection_unavailable:"选句服务不可用"};
 function resultLabel(t) {
   const choice = t.decision;
@@ -475,6 +475,8 @@ function renderPanel(c) {
     for (const label of q.options)
       $("quick").append(button(label,()=>send(label,{action:"followup"})));
   }
+  if (c.retry_query)
+    $("quick").append(button("重试本题",()=>send("重试本题",{action:"followup"})));
   $("question").placeholder = c.clarification ?
     (c.clarification.slot==="document" ? "直接回复文件名，或选择新话题…" : "点选上方选项，或直接补充查询范围…") :
     "输入民航问题、文件名或需要核对的条号…";

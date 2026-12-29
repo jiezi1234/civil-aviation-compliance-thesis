@@ -124,7 +124,8 @@ def _answer(sources, previous, turn, plan, run,agent):
         return _forget_links(current),out
     if out["status"] == "outside":
         return {}, out
-    if out["status"] in decision.FAILURES:
+    retry_query = topic=="query" and out.get("decision",{}).get("reason")=="chat_timeout"
+    if out["status"] in decision.FAILURES and not retry_query:
         return current, out
     if out["status"] == "empty" and not out.get("choices"):
         # Never keep offering a resolved question or leave old E-numbers active on a gap.
@@ -134,6 +135,8 @@ def _answer(sources, previous, turn, plan, run,agent):
     refs = references.handles(sources, out.get("citations", []))
     waiting = [k for k in out.get("missing", []) if k in reports.PROMPTS]
     frame = dict(root=root, topic=topic, facts=values, basis=basis, pending=waiting, refs=refs)
+    if retry_query:
+        frame["retry_query"] = True
     if refinements:
         frame["refinements"] = refinements
     if out.get("clarification"):

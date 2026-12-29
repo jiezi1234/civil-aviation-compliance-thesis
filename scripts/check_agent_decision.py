@@ -42,6 +42,8 @@ def fixture():
         "c": sample("c","第一条","甲方移交档案。"),
     }
     rows["c"]["title"] = "归档规则"
+    for row in rows.values():
+        row["body_text"] = row["span"][2]
     base = DevelopmentCorpus.__new__(DevelopmentCorpus)
     base.release,base.pilot,base.rows,base.pieces = "fixture",True,rows,{}
     base.clause = rows.__getitem__
@@ -104,6 +106,34 @@ class EvidenceDecisions(unittest.TestCase):
         self.assertEqual(out["decision"]["action"],"insufficient_evidence")
         self.assertEqual(len(out["choices"]),3)
         self.assertNotIn("clarification",out)
+
+    def test_timeout_before_planning_keeps_checked_clauses_without_claiming_an_answer(self):
+        class Timeout(Scripted):
+            def chat(self, stage, prompt, data):
+                self.calls.append((stage,data["question"]))
+                raise ProviderError("chat_timeout")
+        model = Timeout()
+        out = run_scoped(self.sources,Question(question="谁办理登记？"),models=model,index=self.index,
+                         reader=lambda *args:[])
+        self.assertEqual(out["status"],"unavailable")
+        self.assertEqual(out["decision"],dict(action="error",reason="chat_timeout",partial=False))
+        self.assertNotIn("clarification",out)
+        self.assertTrue(out["choices"] and out["citations"])
+        self.assertEqual([stage for stage,_ in model.calls],["parse","embed"])
+        self.index.search = lambda vector: []
+        out = run_scoped(self.sources,Question(question="收费多少？"),models=model,index=self.index,
+                         reader=lambda *args:[])
+        self.assertEqual(out["decision"]["reason"],"chat_timeout")
+        self.assertEqual(out["citations"],[])
+
+    def test_exact_original_is_local_but_a_question_on_the_article_requires_selection(self):
+        out = self.run_query(question="《归档规则》第一条的原文是什么？")
+        self.assertEqual(out["status"],"source_only")
+        self.assertEqual(out["citations"][0]["unit_id"],"c")
+        self.assertEqual(self.model.calls,[])
+        out = self.run_query(dict(status="empty",citations=[]),question="《归档规则》第一条原文如何规定收费标准？")
+        self.assertEqual(out["decision"]["reason"],"no_direct_evidence")
+        self.assertGreater(len(self.model.calls),0)
 
     def test_conflict_hint_has_priority_over_suggested_quote(self):
         out = self.run_query(HIT | dict(reason="conflicting_sources"))
