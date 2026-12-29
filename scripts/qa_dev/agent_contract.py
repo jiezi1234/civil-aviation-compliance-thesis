@@ -66,3 +66,24 @@ def observed_hits(hits):
     """Use the same bounded text for model observations and entity name validation."""
     return [dict(clause_version_id=h["unit_id"],title=h["document_title"],
                  article=h["article_no"],snippet=h["snippet"][:105]) for h in hits[:5]]
+
+
+def schema_issue(schema, error):
+    """Never copy rejected values, unknown field names or the exception text into a session."""
+    issues = error.errors(include_url=False,include_input=False,include_context=False)
+    first = issues[0]
+    kind = first["type"]
+    if kind in {"missing","extra_forbidden","literal_error","value_error"}:
+        code = {"missing":"missing_field","extra_forbidden":"unexpected_field",
+                "literal_error":"invalid_choice","value_error":"invalid_combination"}[kind]
+    elif kind in {"too_long","too_short","greater_than_equal","less_than_equal",
+                  "string_too_long","string_too_short"}:
+        code = "out_of_range"
+    elif kind.endswith("_type"):
+        code = "wrong_type"
+    else:
+        code = "invalid_format"
+    info = dict(code=code)
+    if first["loc"] and first["loc"][0] in schema.model_fields:
+        info["field"] = first["loc"][0]
+    return info

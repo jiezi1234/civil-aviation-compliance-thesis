@@ -8,6 +8,7 @@ from langgraph.graph import END, START, StateGraph
 import caac_source_graph as sg
 from . import answer, clarification, cross_reply, decision, followup, local_lookup, paths, references, reports
 from .agent_planner import Action, Planner
+from .agent_contract import observed_hits
 from .agent_tools import Toolset, clause_ids, excerpt_of
 from .cross_business import TRIGGER
 from .cross_route import INTENT as CROSS_INTENT
@@ -299,7 +300,15 @@ class TurnAgent:
         a = self.last_action
         self.last_observation = self.t.invoke(a.name,a.args,by=a.by)
         if len(self.planner.errors)>self.reported_errors:
-            self.t.trace[-1]["guard"] = self.planner.errors[-1]
+            step = self.t.trace[-1]
+            step["guard"] = self.planner.errors[-1]
+            # Schema rejection happens before a tool is invoked. A dispatcher rejection
+            # is already a separate step, so point to that step instead of counting it twice.
+            if self.planner.rejected:
+                step["guard_detail"] = self.planner.rejected
+                self.planner.rejected = None
+            elif step["guard"] in {"invalid_args","unresolved_mention"} and len(self.t.trace)>1:
+                step["replaces"] = self.t.trace[-2]["order"]
             self.reported_errors = len(self.planner.errors)
 
     def choose_seed(self):
@@ -332,8 +341,12 @@ class TurnAgent:
             self.planner.errors.append("invalid_args")
             self.planner.enabled = False
             return
-        if status in {"invalid_args","invalid_evidence","budget_exceeded","timeout"}:
-            self.stop("invalid_evidence" if status=="invalid_args" else status)
+        if status=="invalid_args":
+            self.stop("invalid_evidence","本轮工具参数未通过核验，无法完成查证。")
+            decision.annotate(self.reply,reason="tool_rejected")
+            return
+        if status in {"invalid_evidence","budget_exceeded","timeout"}:
+            self.stop(status)
             return
         if status=="unavailable":
             if data.get("error")=="graph_unavailable":
@@ -478,6 +491,10 @@ class TurnAgent:
         if t.degraded:
             out["degraded"] = t.degraded
         sources = {e["by"] for e in t.trace}
+        if (self.kind=="query" and self.planner.attempts and t.hits and t.trace
+                and t.trace[0]["tool"]==SEARCH and t.trace[0]["status"]=="ok"):
+            # Only catalog IDs from the bounded planner view. These do not grant reading rights.
+            t.trace[0]["candidate_ids"] = [h["clause_version_id"] for h in observed_hits(t.hits)]
         mode = "model" if "model" in sources else "replay" if "replay" in sources else "policy"
         out["agent"] = dict(request_id=t.request_id,release_id=t.release,as_of=t.as_of,mode=mode,
                             tools=t.trace,remaining=t.remaining(),planner_errors=self.planner.errors,
@@ -486,7 +503,8 @@ class TurnAgent:
         if isinstance(t.models,Models) and t.models.live:
             out["agent"]["inference"] = t.models.stats()
         out["trace"] = [dict(stage=e["tool"],ms=e["elapsed_ms"],outcome=e["status"],
-                             **({"error":e["error"]} if "error" in e else {})) for e in t.trace]
+                             **{k:e[k] for k in ("error","diagnostic","guard","guard_detail","replaces")
+                                if k in e}) for e in t.trace]
         if self.plan_note:
             out["trace"].append(self.plan_note)
         # Unselected retrieval snippets must not disclose a deadline behind a pending fact gate.

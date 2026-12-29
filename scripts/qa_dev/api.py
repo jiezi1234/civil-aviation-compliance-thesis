@@ -42,7 +42,7 @@ def make_app(corpus,index,settings,*,live=False,provider="dashscope",reader=live
                     cross=explorer.catalog.describe(),live_models=live,published=False,
                     chat_model=CHAT_MODELS[provider] if live else None,embedding_model=MODEL,
                     agent=dict(engine="LangGraph",tools=list(REGISTRY),read_only=True,
-                               decision_policy="evidence-v1"))
+                               decision_policy="evidence-v1",tool_diagnostics="v1"))
 
     @app.get("/agent/tools", summary="问答 Agent 使用的只读工具及参数定义")
     def contracts():

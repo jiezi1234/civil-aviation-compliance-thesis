@@ -97,12 +97,14 @@ class Models:
         return self.runner.run(request())
 
     def stats(self):
-        """Only counts, model names and successful phases are visible in conversation history."""
+        """Separate a received but unusable reply from a failed network/API request."""
         online = [c for c in self.calls if not c["cached"]]
         finished = [c["stage"] for c in online if c["usage"] is not None]
+        rejected = [c["stage"] for c in online if c.get("received") and c["usage"] is None]
         return dict(chat_model=self.chat_model,embedding_model=MODEL,
                     chat_stages=[s for s in finished if s!="embedding"],
-                    embeddings=finished.count("embedding"),failed=len(online)-len(finished))
+                    embeddings=finished.count("embedding"),rejected_stages=rejected,
+                    failed=len(online)-len(finished)-len(rejected))
 
     def _request(self, stage, args):
         key = digest(pack([stage,args]))
@@ -123,20 +125,27 @@ class Models:
         self.calls.append(log)
         try:
             client = self._client(stage)
+            reply = client.embeddings.create(**args) if stage=="embedding" else self._complete(client,args)
+            log["received"] = True
             if stage == "embedding":
-                reply = client.embeddings.create(**args)
                 rows = sorted(reply.data, key=lambda x:x.index)
                 ensure([v.index for v in rows]==list(range(len(args["input"]))), "Embedding order")
                 value = [v.embedding for v in rows]
                 check_vectors(value, len(args["input"]))
             elif stage=="agent":
-                reply = self._complete(client,args)
+                if not reply.choices:
+                    raise ProviderError("missing_tool_call")
                 choice = reply.choices[0]
                 calls = choice.message.tool_calls or []
                 # The planner can only propose a function. Free text never becomes evidence.
-                if (choice.finish_reason not in {"stop","tool_calls"} or len(calls)!=1
-                        or calls[0].type!="function"):
-                    raise ProviderError("expected_one_tool")
+                if choice.finish_reason not in {"stop","tool_calls"}:
+                    raise ProviderError("incomplete_tool_response")
+                if not calls:
+                    raise ProviderError("missing_tool_call")
+                if len(calls)>1:
+                    raise ProviderError("multiple_tool_calls")
+                if calls[0].type!="function":
+                    raise ProviderError("invalid_tool_type")
                 function = calls[0].function
                 if not function.arguments or len(function.arguments)>4096:
                     raise ProviderError("invalid_tool_arguments")
@@ -144,7 +153,6 @@ class Models:
                 if not isinstance(value["arguments"],dict):
                     raise ProviderError("invalid_tool_arguments")
             else:
-                reply = self._complete(client,args)
                 ensure(reply.choices[0].finish_reason=="stop", "Incomplete response")
                 value = json.loads(reply.choices[0].message.content)
                 ensure(isinstance(value, dict), "Bad response")

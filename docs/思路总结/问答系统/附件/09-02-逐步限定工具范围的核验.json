@@ -1,0 +1,827 @@
+{
+  "cases": 10,
+  "chat_calls": 21,
+  "checked_on": "2026-12-29T16:05:27+08:00",
+  "embeddings": 8,
+  "failed_calls": 1,
+  "model": "deepseek-flash",
+  "passed": 18,
+  "policy": "evidence-v1",
+  "release": "f13c8f4dbc0f2996d8fc9035fd9978b250a2a2219d96ccd6e579be943a1f7f06",
+  "results": [
+    {
+      "case": "追问并回查",
+      "chat_calls": 0,
+      "citations": [],
+      "clarification": {
+        "options": [
+          "机组处置",
+          "事后报告",
+          "旅客应对"
+        ],
+        "question": "你想了解机组处置、事后报告，还是旅客应对？",
+        "slot": "purpose"
+      },
+      "decision": {
+        "action": "clarify",
+        "partial": false,
+        "reason": "ambiguous_goal"
+      },
+      "embeddings": 0,
+      "expected": "ambiguous_goal",
+      "failed_calls": 0,
+      "fallback": false,
+      "hops": 0,
+      "passed": true,
+      "question": "飞机在飞行中发生发动机异常怎么办",
+      "route": "new",
+      "status": "clarify",
+      "tools": [],
+      "turn": 1
+    },
+    {
+      "case": "追问并回查",
+      "chat_calls": 0,
+      "citations": [],
+      "clarification": {
+        "options": [
+          "发动机失效",
+          "为防止可能的损坏而停止发动机运转",
+          "尚未确认"
+        ],
+        "question": "仅凭目前的描述还不能确定适用条件。你要核对的是“发动机失效”还是“为防止可能的损坏而停止发动机运转”的情形？也可以选择“尚未确认”。",
+        "slot": "event"
+      },
+      "decision": {
+        "action": "clarify",
+        "partial": false,
+        "reason": "missing_event"
+      },
+      "embeddings": 1,
+      "expected": "missing_event",
+      "failed_calls": 0,
+      "fallback": false,
+      "hops": 0,
+      "passed": true,
+      "question": "机组处置",
+      "route": "refine",
+      "status": "clarify",
+      "tools": [
+        {
+          "backend": "chroma+fts5",
+          "by": "policy",
+          "count": 20,
+          "order": 1,
+          "status": "ok",
+          "tool": "search_clauses"
+        },
+        {
+          "backend": "sqlite",
+          "by": "policy",
+          "count": 5,
+          "order": 2,
+          "status": "ok",
+          "tool": "get_clauses"
+        }
+      ],
+      "turn": 2
+    },
+    {
+      "case": "追问并回查",
+      "chat_calls": 4,
+      "citations": [
+        {
+          "end": 354,
+          "label": "第121.561条",
+          "ref": "E1",
+          "start": 0,
+          "title": "大型飞机公共航空运输承运人运行合格审定规则"
+        }
+      ],
+      "decision": {
+        "action": "answer",
+        "partial": false,
+        "reason": "verified_source"
+      },
+      "embeddings": 1,
+      "expected": "verified_source",
+      "failed_calls": 0,
+      "fallback": false,
+      "hops": 0,
+      "passed": true,
+      "question": "发动机失效",
+      "route": "refine",
+      "status": "source_only",
+      "tools": [
+        {
+          "backend": "chroma+fts5",
+          "by": "policy",
+          "candidate_ids": [
+            "caac-mhgz-20240415_223517:F001:a0444818c6c8:U00220",
+            "caac-mhgz-20240415_223517:F001:a0444818c6c8:U00060",
+            "caac-mhgz-20230331_217934:F001:a00a4d8cd246:U00484",
+            "caac-mhgz-20171221_48126:F001:5ce5140fa23a:U00573",
+            "caac-mhgz-20230331_217934:F001:a00a4d8cd246:U00483"
+          ],
+          "count": 20,
+          "order": 1,
+          "status": "ok",
+          "tool": "search_clauses"
+        },
+        {
+          "backend": "entity_index+neo4j",
+          "by": "model",
+          "count": 10,
+          "entity_matches": {
+            "ambiguous": 2,
+            "empty": 1,
+            "ok": 0
+          },
+          "order": 2,
+          "roles": 0,
+          "status": "ambiguous",
+          "tool": "lookup_entities"
+        },
+        {
+          "backend": "sqlite",
+          "by": "model",
+          "count": 3,
+          "order": 3,
+          "status": "ok",
+          "tool": "get_clauses"
+        }
+      ],
+      "turn": 3
+    },
+    {
+      "case": "追问并回查",
+      "chat_calls": 0,
+      "citations": [
+        {
+          "end": 475,
+          "label": "第121.561条",
+          "ref": "E1",
+          "start": 0,
+          "title": "大型飞机公共航空运输承运人运行合格审定规则"
+        }
+      ],
+      "decision": {
+        "action": "answer",
+        "partial": false,
+        "reason": "verified_source"
+      },
+      "embeddings": 0,
+      "expected": "verified_source",
+      "failed_calls": 0,
+      "fallback": false,
+      "hops": 0,
+      "passed": true,
+      "question": "E1 原文",
+      "route": "source",
+      "status": "source_only",
+      "tools": [
+        {
+          "backend": "sqlite",
+          "by": "policy",
+          "count": 1,
+          "order": 1,
+          "status": "ok",
+          "tool": "get_clauses"
+        }
+      ],
+      "turn": 4
+    },
+    {
+      "case": "未知条件",
+      "chat_calls": 0,
+      "citations": [],
+      "clarification": {
+        "options": [
+          "机组处置",
+          "事后报告",
+          "旅客应对"
+        ],
+        "question": "你想了解机组处置、事后报告，还是旅客应对？",
+        "slot": "purpose"
+      },
+      "decision": {
+        "action": "clarify",
+        "partial": false,
+        "reason": "ambiguous_goal"
+      },
+      "embeddings": 0,
+      "expected": "ambiguous_goal",
+      "failed_calls": 0,
+      "fallback": false,
+      "hops": 0,
+      "passed": true,
+      "question": "飞机在飞行中发生发动机异常怎么办",
+      "route": "new",
+      "status": "clarify",
+      "tools": [],
+      "turn": 1
+    },
+    {
+      "case": "未知条件",
+      "chat_calls": 0,
+      "citations": [],
+      "decision": {
+        "action": "insufficient_evidence",
+        "partial": false,
+        "reason": "unresolved_scope"
+      },
+      "embeddings": 0,
+      "expected": "unresolved_scope",
+      "failed_calls": 0,
+      "fallback": false,
+      "hops": 0,
+      "passed": true,
+      "question": "我不清楚",
+      "route": "refine",
+      "status": "empty",
+      "tools": [],
+      "turn": 2
+    },
+    {
+      "case": "序号选择",
+      "chat_calls": 0,
+      "citations": [],
+      "clarification": {
+        "options": [
+          "退票或改签",
+          "餐食和住宿",
+          "信息告知"
+        ],
+        "question": "你想了解退票或改签、餐食和住宿，还是信息告知？",
+        "slot": "purpose"
+      },
+      "decision": {
+        "action": "clarify",
+        "partial": false,
+        "reason": "ambiguous_goal"
+      },
+      "embeddings": 0,
+      "expected": "ambiguous_goal",
+      "failed_calls": 0,
+      "fallback": false,
+      "hops": 0,
+      "passed": true,
+      "question": "航班延误怎么办",
+      "route": "new",
+      "status": "clarify",
+      "tools": [],
+      "turn": 1
+    },
+    {
+      "case": "序号选择",
+      "chat_calls": 3,
+      "citations": [
+        {
+          "end": 281,
+          "label": "第二十九条",
+          "ref": "E1",
+          "start": 0,
+          "title": "航班正常管理规定"
+        }
+      ],
+      "decision": {
+        "action": "answer",
+        "partial": false,
+        "reason": "verified_source"
+      },
+      "embeddings": 1,
+      "expected": "verified_source",
+      "failed_calls": 0,
+      "fallback": false,
+      "hops": 0,
+      "passed": true,
+      "question": "第二个",
+      "route": "refine",
+      "status": "source_only",
+      "tools": [
+        {
+          "backend": "chroma+fts5",
+          "by": "policy",
+          "candidate_ids": [
+            "caac-mhgz-20170621_44917:F000:cc7ea6138897:U00029",
+            "caac-mhgz-20170621_44917:F000:cc7ea6138897:U00039",
+            "caac-mhgz-20170621_44917:F000:cc7ea6138897:U00041",
+            "caac-flfg-20251227_229597:F000:a9e95890633a:U00155",
+            "caac-gfxwj-20231221_222394:F001:95018994d122:U00045"
+          ],
+          "count": 20,
+          "order": 1,
+          "status": "ok",
+          "tool": "search_clauses"
+        },
+        {
+          "backend": "sqlite",
+          "by": "model",
+          "count": 1,
+          "order": 2,
+          "status": "ok",
+          "tool": "get_clauses"
+        }
+      ],
+      "turn": 2
+    },
+    {
+      "case": "同号条文",
+      "chat_calls": 0,
+      "citations": [],
+      "clarification": {
+        "options": [],
+        "question": "多份文件都有第二十九条。你想查哪份文件？可以直接回复文件名。",
+        "slot": "document"
+      },
+      "decision": {
+        "action": "clarify",
+        "partial": false,
+        "reason": "ambiguous_document"
+      },
+      "embeddings": 0,
+      "expected": "ambiguous_document",
+      "failed_calls": 0,
+      "fallback": false,
+      "hops": 0,
+      "passed": true,
+      "question": "第二十九条的原文是什么？",
+      "route": "new",
+      "status": "clarify",
+      "tools": [],
+      "turn": 1
+    },
+    {
+      "case": "同号条文",
+      "chat_calls": 0,
+      "citations": [
+        {
+          "end": 281,
+          "label": "第二十九条",
+          "ref": "E1",
+          "start": 0,
+          "title": "航班正常管理规定"
+        }
+      ],
+      "decision": {
+        "action": "answer",
+        "partial": false,
+        "reason": "verified_source"
+      },
+      "embeddings": 0,
+      "expected": "verified_source",
+      "failed_calls": 0,
+      "fallback": false,
+      "hops": 0,
+      "passed": true,
+      "question": "航班正常管理规定",
+      "route": "refine",
+      "status": "source_only",
+      "tools": [
+        {
+          "backend": "fts5",
+          "by": "policy",
+          "count": 1,
+          "order": 1,
+          "status": "ok",
+          "tool": "search_clauses"
+        },
+        {
+          "backend": "sqlite",
+          "by": "policy",
+          "count": 1,
+          "order": 2,
+          "status": "ok",
+          "tool": "get_clauses"
+        }
+      ],
+      "turn": 2
+    },
+    {
+      "case": "明确问题",
+      "chat_calls": 3,
+      "citations": [
+        {
+          "end": 57,
+          "label": "第二十四条",
+          "ref": "E1",
+          "start": 0,
+          "title": "运输机场残损航空器搬移管理办法"
+        }
+      ],
+      "decision": {
+        "action": "answer",
+        "partial": false,
+        "reason": "verified_source"
+      },
+      "embeddings": 1,
+      "expected": "verified_source",
+      "failed_calls": 0,
+      "fallback": false,
+      "hops": 0,
+      "passed": true,
+      "question": "残损航空器搬移综合性演练由谁组织，至少多久组织一次？",
+      "route": "new",
+      "status": "source_only",
+      "tools": [
+        {
+          "backend": "chroma+fts5",
+          "by": "policy",
+          "candidate_ids": [
+            "caac-gfxwj-20241231_226279:F001:a56a98eba507:U00025",
+            "caac-gfxwj-20241231_226279:F001:a56a98eba507:U00013",
+            "caac-gfxwj-20241231_226279:F001:a56a98eba507:U00010",
+            "caac-gfxwj-20241231_226279:F001:a56a98eba507:U00031",
+            "caac-gfxwj-20241231_226279:F001:a56a98eba507:U00012"
+          ],
+          "count": 20,
+          "order": 1,
+          "status": "ok",
+          "tool": "search_clauses"
+        },
+        {
+          "backend": "sqlite",
+          "by": "model",
+          "count": 1,
+          "order": 2,
+          "status": "ok",
+          "tool": "get_clauses"
+        }
+      ],
+      "turn": 1
+    },
+    {
+      "case": "部分查证",
+      "chat_calls": 2,
+      "citations": [
+        {
+          "end": 57,
+          "label": "第二十四条",
+          "ref": "E1",
+          "start": 0,
+          "title": "运输机场残损航空器搬移管理办法"
+        }
+      ],
+      "decision": {
+        "action": "insufficient_evidence",
+        "partial": true,
+        "reason": "partial_evidence"
+      },
+      "embeddings": 1,
+      "expected": "partial_evidence",
+      "failed_calls": 1,
+      "fallback": true,
+      "hops": 0,
+      "passed": true,
+      "question": "残损航空器搬移综合性演练由谁组织？每位参演人员的法定餐费补贴是多少元？",
+      "route": "new",
+      "status": "partial",
+      "tools": [
+        {
+          "backend": "chroma+fts5",
+          "by": "policy",
+          "candidate_ids": [
+            "caac-gfxwj-20241231_226279:F001:a56a98eba507:U00025",
+            "caac-gfxwj-20241231_226279:F001:a56a98eba507:U00013",
+            "caac-gfxwj-20241231_226279:F001:a56a98eba507:U00031",
+            "caac-gfxwj-20241231_226279:F001:a56a98eba507:U00010",
+            "caac-gfxwj-20241231_226279:F001:a56a98eba507:U00024"
+          ],
+          "count": 20,
+          "order": 1,
+          "status": "ok",
+          "tool": "search_clauses"
+        },
+        {
+          "backend": "entity_index+neo4j",
+          "by": "policy",
+          "count": 6,
+          "entity_matches": {
+            "ambiguous": 1,
+            "empty": 4,
+            "ok": 1
+          },
+          "guard": "expected_one_tool",
+          "order": 2,
+          "roles": 7,
+          "status": "ambiguous",
+          "tool": "lookup_entities"
+        },
+        {
+          "backend": "sqlite",
+          "by": "policy",
+          "count": 5,
+          "order": 3,
+          "status": "ok",
+          "tool": "get_clauses"
+        }
+      ],
+      "turn": 1,
+      "unanswered": "每位参演人员的法定餐费补贴是多少元"
+    },
+    {
+      "case": "无直接依据",
+      "chat_calls": 3,
+      "citations": [],
+      "decision": {
+        "action": "insufficient_evidence",
+        "partial": false,
+        "reason": "no_direct_evidence"
+      },
+      "embeddings": 1,
+      "expected": "no_direct_evidence",
+      "failed_calls": 0,
+      "fallback": false,
+      "hops": 0,
+      "passed": true,
+      "question": "《航班正常管理规定》第二十九条有没有规定航班延误时必须给旅客发蓝色抱枕？",
+      "route": "new",
+      "status": "empty",
+      "tools": [
+        {
+          "backend": "chroma+fts5",
+          "by": "policy",
+          "candidate_ids": [
+            "caac-mhgz-20170621_44917:F000:cc7ea6138897:U00029"
+          ],
+          "count": 1,
+          "order": 1,
+          "status": "ok",
+          "tool": "search_clauses"
+        },
+        {
+          "backend": "sqlite",
+          "by": "model",
+          "count": 1,
+          "order": 2,
+          "status": "ok",
+          "tool": "get_clauses"
+        }
+      ],
+      "turn": 1
+    },
+    {
+      "case": "缺少文件",
+      "chat_calls": 0,
+      "citations": [],
+      "decision": {
+        "action": "insufficient_evidence",
+        "partial": false,
+        "reason": "document_not_found"
+      },
+      "embeddings": 0,
+      "expected": "document_not_found",
+      "failed_calls": 0,
+      "fallback": false,
+      "hops": 0,
+      "passed": true,
+      "question": "《不存在的民航飞行模拟规则》第九百九十九条原文",
+      "route": "new",
+      "status": "empty",
+      "tools": [],
+      "turn": 1
+    },
+    {
+      "case": "报告条件",
+      "chat_calls": 3,
+      "citations": [
+        {
+          "end": 98,
+          "label": "第七十六条",
+          "ref": "E1",
+          "start": 55,
+          "title": "运输机场运行安全管理规定"
+        },
+        {
+          "end": 104,
+          "label": "第二十八条",
+          "ref": "E2",
+          "start": 29,
+          "title": "运输机场外来物防范管理办法"
+        },
+        {
+          "end": 339,
+          "label": "第二十七条",
+          "ref": "E3",
+          "start": 18,
+          "title": "运输机场外来物防范管理办法"
+        }
+      ],
+      "decision": {
+        "action": "clarify",
+        "partial": true,
+        "reason": "missing_fact"
+      },
+      "embeddings": 1,
+      "expected": "missing_fact",
+      "failed_calls": 0,
+      "fallback": false,
+      "hops": 1,
+      "missing": [
+        "emergency"
+      ],
+      "passed": true,
+      "question": "境内机场已确认外来物损伤航空器事件，符合报告标准，谁上传签字确认表，报告表何时填报？",
+      "route": "report_new",
+      "status": "clarify",
+      "tools": [
+        {
+          "backend": "chroma+fts5",
+          "by": "policy",
+          "count": 20,
+          "order": 1,
+          "status": "ok",
+          "tool": "search_clauses"
+        },
+        {
+          "backend": "entity_index",
+          "by": "model",
+          "count": 1,
+          "entity_matches": {
+            "ambiguous": 0,
+            "empty": 2,
+            "ok": 1
+          },
+          "order": 2,
+          "roles": 0,
+          "status": "partial",
+          "tool": "lookup_entities"
+        },
+        {
+          "backend": "neo4j",
+          "by": "model",
+          "count": 1,
+          "order": 3,
+          "status": "ok",
+          "tool": "find_clause_paths"
+        },
+        {
+          "backend": "sqlite",
+          "by": "model",
+          "count": 3,
+          "order": 4,
+          "status": "ok",
+          "tool": "get_clauses"
+        }
+      ],
+      "turn": 1
+    },
+    {
+      "case": "报告条件",
+      "chat_calls": 3,
+      "citations": [
+        {
+          "end": 98,
+          "label": "第七十六条",
+          "ref": "E1",
+          "start": 55,
+          "title": "运输机场运行安全管理规定"
+        },
+        {
+          "end": 104,
+          "label": "第二十八条",
+          "ref": "E2",
+          "start": 29,
+          "title": "运输机场外来物防范管理办法"
+        },
+        {
+          "end": 201,
+          "label": "第十四条",
+          "ref": "E3",
+          "start": 5,
+          "title": "交通运输部关于修改《民用航空安全信息管理规定》的决定"
+        },
+        {
+          "end": 339,
+          "label": "第二十七条",
+          "ref": "E4",
+          "start": 18,
+          "title": "运输机场外来物防范管理办法"
+        },
+        {
+          "end": 34,
+          "label": "第十七条",
+          "ref": "E5",
+          "start": 5,
+          "title": "交通运输部关于修改《民用航空安全信息管理规定》的决定"
+        }
+      ],
+      "decision": {
+        "action": "answer",
+        "partial": false,
+        "reason": "verified_source"
+      },
+      "embeddings": 1,
+      "expected": "verified_source",
+      "failed_calls": 0,
+      "fallback": false,
+      "hops": 2,
+      "passed": true,
+      "question": "属于紧急事件，空管单位不是事发相关单位。",
+      "route": "report_continue",
+      "status": "source_only",
+      "tools": [
+        {
+          "backend": "chroma+fts5",
+          "by": "policy",
+          "count": 20,
+          "order": 1,
+          "status": "ok",
+          "tool": "search_clauses"
+        },
+        {
+          "backend": "entity_index",
+          "by": "model",
+          "count": 1,
+          "entity_matches": {
+            "ambiguous": 0,
+            "empty": 2,
+            "ok": 1
+          },
+          "order": 2,
+          "roles": 0,
+          "status": "partial",
+          "tool": "lookup_entities"
+        },
+        {
+          "backend": "neo4j",
+          "by": "model",
+          "count": 1,
+          "order": 3,
+          "status": "ok",
+          "tool": "find_clause_paths"
+        },
+        {
+          "backend": "sqlite",
+          "by": "model",
+          "count": 5,
+          "order": 4,
+          "status": "ok",
+          "tool": "get_clauses"
+        }
+      ],
+      "turn": 2
+    },
+    {
+      "case": "切换话题",
+      "chat_calls": 0,
+      "citations": [],
+      "clarification": {
+        "options": [
+          "机组处置",
+          "事后报告",
+          "旅客应对"
+        ],
+        "question": "你想了解机组处置、事后报告，还是旅客应对？",
+        "slot": "purpose"
+      },
+      "decision": {
+        "action": "clarify",
+        "partial": false,
+        "reason": "ambiguous_goal"
+      },
+      "embeddings": 0,
+      "expected": "ambiguous_goal",
+      "failed_calls": 0,
+      "fallback": false,
+      "hops": 0,
+      "passed": true,
+      "question": "飞机在飞行中发生发动机异常怎么办",
+      "route": "new",
+      "status": "clarify",
+      "tools": [],
+      "turn": 1
+    },
+    {
+      "case": "切换话题",
+      "chat_calls": 0,
+      "citations": [],
+      "clarification": {
+        "options": [
+          "退票或改签",
+          "餐食和住宿",
+          "信息告知"
+        ],
+        "question": "你想了解退票或改签、餐食和住宿，还是信息告知？",
+        "slot": "purpose"
+      },
+      "decision": {
+        "action": "clarify",
+        "partial": false,
+        "reason": "ambiguous_goal"
+      },
+      "embeddings": 0,
+      "expected": "ambiguous_goal",
+      "failed_calls": 0,
+      "fallback": false,
+      "hops": 0,
+      "passed": true,
+      "question": "换个话题，航班延误怎么办",
+      "route": "new",
+      "status": "clarify",
+      "tools": [],
+      "turn": 2
+    }
+  ],
+  "turns": 18
+}

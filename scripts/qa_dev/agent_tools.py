@@ -7,7 +7,7 @@ from pydantic import ValidationError
 
 import caac_source_graph as sg
 from . import local_lookup, paths
-from .agent_contract import REGISTRY, observed_hits
+from .agent_contract import REGISTRY, observed_hits, schema_issue
 from .cross_business import TRIGGER
 from .cross_index import KINDS, item_markers, normalized
 from .cross_search import PathRequest, locate, title
@@ -21,10 +21,14 @@ from .sessions import CHINA
 class Rejected(Exception):
     """A proposed action falls outside this request. No side effects."""
 
+    def __init__(self, code, **metadata):
+        super().__init__(code)
+        self.issue = dict(code=code,**metadata)
 
-def require(condition):
+
+def require(condition, code, **counts):
     if not condition:
-        raise Rejected
+        raise Rejected(code,**counts)
 
 
 def in_scope(row,as_of):
@@ -130,14 +134,20 @@ class Toolset:
         method,info = "none",{}
         try:
             self.check()
-            require(isinstance(name,str) and name in REGISTRY and isinstance(arguments,dict))
-            require(self.req.mode!="vector" or name in {"search_clauses","get_clauses"})
-            args = REGISTRY[name][0].model_validate(arguments)
+            require(isinstance(name,str) and name in REGISTRY,"tool_not_allowed")
+            require(isinstance(arguments,dict),"arguments_not_object")
+            require(self.req.mode!="vector" or name in {"search_clauses","get_clauses"},"tool_not_allowed")
+            schema = REGISTRY[name][0]
+            try:
+                args = schema.model_validate(arguments)
+            except ValidationError as exc:
+                raise Rejected(**schema_issue(schema,exc)) from None
             data = getattr(self,name)(args)
             method = data.get("backend","none")
             info = data.pop("_trace",{})
             self.check()
-        except (Rejected,ValidationError):
+        except Rejected as exc:
+            info = dict(diagnostic=exc.issue)
             data = dict(status="invalid_args")
         except ProviderError as exc:
             data = dict(status="unavailable",error=str(exc))
@@ -154,6 +164,8 @@ class Toolset:
                      status=data["status"],backend=method,elapsed_ms=elapsed,**info)
         if "error" in data:
             event["error"] = data["error"]
+        if "diagnostic" in info:
+            data["diagnostic"] = info["diagnostic"]
         self.trace.append(event)
         return dict(data,request_id=self.request_id,release_id=self.release,as_of=self.as_of,
                     elapsed_ms=elapsed,remaining=self.remaining())
@@ -204,7 +216,7 @@ class Toolset:
 
     def search_clauses(self,args):
         # Both experiment arms use the original question. The pilot remains reproducible.
-        require(args.query==self.req.question)
+        require(args.query==self.req.question,"query_changed")
         expanded = isinstance(self.index, DevelopmentIndex)
         candidates, backend, trace = (self._development_search(args) if expanded else self._pilot_search(args))
         hits,seen = [],set()
@@ -291,8 +303,9 @@ class Toolset:
         # A model may resolve a full name introduced by the preceding tool, e.g. a
         # form's official title. Match only the same passages the planner could see.
         observed = [text for h in observed_hits(self.hits) for text in (h["title"],h["snippet"])]
-        require(all(m in self.req.question or m in self.mentions or m in self.trusted_labels
-                    or any(m in text for text in observed) for m in args.mentions))
+        rejected = sum(not (m in self.req.question or m in self.mentions or m in self.trusted_labels
+                            or any(m in text for text in observed)) for m in args.mentions)
+        require(not rejected,"mention_not_observed",rejected=rejected,total=len(args.mentions))
         groups = []
         for mention in args.mentions:
             matches = self._matches(mention,args.entity_types)
@@ -313,24 +326,30 @@ class Toolset:
         status = ("ambiguous" if "ambiguous" in statuses else "empty" if statuses=={"empty"} and not self.roles else
                   "partial" if "empty" in statuses and self.roles else
                   "partial" if len(statuses)>1 else "ok")
+        # Role edges belong to the retrieved articles. They do not establish an entity match.
+        counts = {state:sum(g["match_status"]==state for g in groups) for state in ("ok","ambiguous","empty")}
         return dict(status=status,backend=backend,entities=groups,
-                    _trace=dict(count=sum(len(g["candidates"]) for g in groups),roles=len(self.roles)))
+                    _trace=dict(count=sum(len(g["candidates"]) for g in groups),roles=len(self.roles),
+                                entity_matches=counts))
 
     def find_clause_paths(self,args):
         uid = args.start_clause_version_id
-        require(self.explorer is not None and uid in self.seeds and (not self.root or uid==self.root))
+        require(self.explorer is not None,"path_unavailable")
+        require(uid in self.seeds,"unconfirmed_seed")
+        require(not self.root or uid==self.root,"root_changed")
         depth = args.max_hops if "max_hops" in args.model_fields_set else self.max_hops
         capacity = self.max_paths-self.path_count
         count = args.max_paths if "max_paths" in args.model_fields_set else capacity
         relations = args.relation_types or self.allowed
-        require(relations and set(relations)<=set(self.allowed) and depth<=self.max_hops)
-        require(0<count<=capacity and depth>=len(self.prefix))
+        require(relations and set(relations)<=set(self.allowed),"relations_out_of_scope")
+        require(len(self.prefix)<=depth<=self.max_hops,"depth_out_of_scope")
+        require(0<count<=capacity,"paths_out_of_scope")
         if self.path:
             matches,_ = locate(self.explorer.catalog,self.path.start)
-            require(matches==[uid] and count>=self.path.option)
-            require(depth==self.path.hops and set(relations)==set(self.allowed))
+            require(matches==[uid] and count>=self.path.option,"path_mismatch")
+            require(depth==self.path.hops and set(relations)==set(self.allowed),"path_mismatch")
         require(not self.last_plan or depth>self.last_plan.hops or
-                (depth==self.last_plan.hops and set(relations)>set(self.last_plan.relations)))
+                (depth==self.last_plan.hops and set(relations)>set(self.last_plan.relations)),"path_not_extended")
         self.root = uid
         ms = min(self.remaining()["time_ms"],self.path.timeout_ms if self.path else 4000)
         if ms<100:
@@ -408,5 +427,8 @@ class Toolset:
                                  source_locator=dict(url=row["url"],page=row.get("page_start"))))
         self.read.update(rows)
         status = "empty" if not rows else "partial" if unresolved else "ok"
+        info = dict(count=len(rows),proofs=len(evidence))
+        if unresolved:
+            info["diagnostic"] = dict(code="ungranted_ids",rejected=len(unresolved))
         return dict(status=status,backend="sqlite",clauses=clauses,evidence=evidence,unresolved_ids=unresolved,
-                    _trace=dict(count=len(rows),proofs=len(evidence)))
+                    _trace=info)

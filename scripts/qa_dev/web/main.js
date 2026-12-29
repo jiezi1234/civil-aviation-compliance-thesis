@@ -9,6 +9,7 @@ const names = {clarify:"待补充",source_only:"条文查证",insufficient_path:
 const modes = {local:"本地查证",replay:"模型回放",online:"在线检索"};
 const reasons = {ambiguous_goal:"确认问题方向", ambiguous_document:"确认文件", missing_scope:"确认适用范围",
   ambiguous_version:"确认法规版本", version_not_found:"未定位到所选版本", unverified_version:"版本效力待核对",
+  tool_rejected:"工具参数未通过核验",
   missing_fact:"待补充条件", missing_event:"确认事件情况", conflicting_facts:"条件冲突", choose_reference:"选择引用",
   conflicting_sources:"依据待核对", no_candidates:"未检索到依据", document_not_found:"未定位到条文",
   keyword_only:"仅有关键词候选", chat_timeout:"模型响应超时",
@@ -30,8 +31,36 @@ const safeguards = {
   wrong_seed:"模型选择的起点无法核对事件前提，已按规则重新定位起点。",
   incomplete_evidence_request:"模型选择的证据与整条路径不符，已按完整路径核对。",
   unusable_selection:"模型选取的编号超出候选范围，已改用本轮检索结果。",
+  invalid_args:"上一步的参数未通过核验，这一步改由规则处理。",
+  unresolved_mention:"上一步未定位到指定的事件，这一步按原问题重新核对。",
+  expected_one_tool:"模型未给出唯一的工具提议，已按规则处理。",
+  missing_tool_call:"模型返回内容中没有工具调用，已按规则处理。",
+  multiple_tool_calls:"模型在同一步提出多次调用，已按规则改为单步处理。",
+  invalid_tool_type:"模型提议的调用类型不受支持，已按规则处理。",
+  incomplete_tool_response:"模型的工具提议未完整返回，已按规则处理。",
+  invalid_tool_arguments:"模型返回的工具参数格式有误，已按规则处理。",
+  JSONDecodeError:"模型返回的参数无法解析，已按规则处理。",
+  planner_unavailable:"模型暂时无法选择工具，已按规则处理。",
+  chat_timeout:"模型选择工具时超时，已按规则处理。",
   cache_miss:"本轮没有匹配的模型决策，后续由本地规则选择工具。"
 };
+const issueNames = {
+  tool_not_allowed:"工具不在本步可用范围内", arguments_not_object:"工具参数不是对象",
+  missing_field:"缺少必填参数", unexpected_field:"包含未定义的参数", invalid_choice:"参数选项无效",
+  wrong_type:"参数类型有误", invalid_combination:"参数重复或组合无效", out_of_range:"参数长度或数值超出范围",
+  invalid_format:"参数格式有误", query_changed:"检索问题与原问题不一致", path_unavailable:"当前没有可用的图谱路径工具",
+  unconfirmed_seed:"起点未经本轮确认", root_changed:"继续追溯时更换了起点", relations_out_of_scope:"关系类型超出本轮范围",
+  depth_out_of_scope:"跳数超出本轮范围", paths_out_of_scope:"路径条数超出本轮范围", path_mismatch:"路径与本轮请求不符",
+  path_not_extended:"重复查找同一条路径，未扩大深度或关系范围", ungranted_ids:"请求包含本轮未授权的编号"
+};
+function describeIssue(issue) {
+  if (issue.code==="mention_not_observed")
+    return "共 "+issue.total+" 项，其中 "+issue.rejected+" 项无法在问题、已确认名称或展示的候选原文中逐字核对。未执行本次实体查询。";
+  if (issue.code==="tool_not_allowed" && issue.available?.length)
+    return "本步只允许"+issue.available.map(k=>toolNames[k]).join("、")+"。";
+  const field = issue.field ? "（"+issue.field+"）" : "";
+  return (issueNames[issue.code] || "参数校验未通过")+field+"。";
+}
 let session, token = sessionStorage.getItem(KEY), busy = false, health, editing = false;
 const fields = {
   domestic:["事发地点","境内","境外"],
@@ -264,7 +293,8 @@ function readout(step) {
   const status = {empty:"无匹配",ambiguous:"存在同名候选",partial:"部分匹配",invalid_args:"参数被拒绝",
     unavailable:"服务不可用",timeout:"已超时",budget_exceeded:"达到上限",invalid_evidence:"校验失败"};
   const parts = [];
-  if (step.status!=="ok") parts.push(status[step.status] || names[step.status] || step.status);
+    if (step.status!=="ok" && !step.entity_matches)
+      parts.push(status[step.status] || names[step.status] || step.status);
   if (step.tool==="search_clauses") {
     if (step.backend==="chroma+fts5") {
       parts.push("向量 "+step.vector_count+" 条","关键词 "+step.keyword_count+" 条",
@@ -273,7 +303,13 @@ function readout(step) {
     if (n) parts.push(n+" 条候选");
   }
   if (step.tool==="lookup_entities") {
-    if (n) parts.push(n+" 个候选");
+      const m = step.entity_matches;
+      if (m) {
+        if (m.ok) parts.push(m.ok+" 项唯一匹配");
+        if (m.ambiguous) parts.push(m.ambiguous+" 项有多个候选");
+        if (m.empty) parts.push(m.empty+" 项未匹配到实体");
+      }
+      if (n && !m) parts.push(n+" 个候选");
     if (step.roles) parts.push(step.roles+" 条角色关系");
   }
   if (step.tool==="find_clause_paths" && step.max_hops) {
@@ -298,8 +334,20 @@ function toolLog(a) {
     const who = step.by==="model" && a.inference ? modelName(a.inference.chat_model) : decisions[step.by];
     const by = node("small",who+" · "+backends[step.backend]+" · "+step.elapsed_ms+" ms");
     row.append(task,result,by);
-    if (step.guard) {
-      row.append(node("p",safeguards[step.guard] || "此次模型提议不可用，已改用本地规则。","guard"));
+    if (step.candidate_ids?.length) {
+      const ids = node("details",undefined,"candidate-ids");
+      ids.append(node("summary","供选择的 "+step.candidate_ids.length+" 个候选编号"));
+      for (const id of step.candidate_ids) ids.append(node("code",id));
+      row.append(ids);
+    }
+    if (step.diagnostic) row.append(node("p",describeIssue(step.diagnostic),"guard"));
+    if (step.guard_detail) {
+      const attempted = toolNames[step.guard_detail.tool] || "未知工具";
+      row.append(node("p","模型提议未执行（"+attempted+"）。"+describeIssue(step.guard_detail)+"本步由规则接手。","guard"));
+    } else if (step.guard) {
+      const reason = step.replaces && step.guard==="invalid_args" ?
+        "第 "+step.replaces+" 步参数未通过核验，本步由规则接手。" : safeguards[step.guard];
+      row.append(node("p",reason || "此次模型提议不可用，已改用本地规则。","guard"));
     }
     list.append(row);
   }
@@ -312,6 +360,10 @@ function toolLog(a) {
     }).filter(Boolean);
     if (counts.length) box.append(node("small",modelName(data.chat_model)+" · "+counts.join(" · ")));
     if (data.embeddings) box.append(node("small",data.embedding_model+" · 生成检索向量 "+data.embeddings+" 次"));
+    if (data.rejected_stages?.length) {
+      const stepNames = data.rejected_stages.map(s=>s==="embedding" ? "生成检索向量" : phases[s] || "模型输出");
+      box.append(node("small",stepNames.join("、")+"有返回，但未通过格式核验。","warning"));
+    }
     if (data.failed) box.append(node("small",data.failed+" 次在线请求未完成。","warning"));
     box.append(node("small","本轮用时 "+(a.elapsed_ms/1000).toFixed(2)+" 秒"));
   }
@@ -327,8 +379,10 @@ function renderTurn(t) {
   let strategy = t.agent?.tools.length ?
     [...new Set(t.agent.tools.map(step=>decisions[step.by]))].join(" + ") : modes[t.model_mode];
   const inference = t.agent?.inference;
-  if (inference?.chat_stages.length) {
-    strategy = modelName(inference.chat_model)+" 实时 · "+inference.chat_stages.length+" 次模型调用";
+  const returned = (inference?.chat_stages.length || 0)
+    + (inference?.rejected_stages?.filter(s=>s!=="embedding").length || 0);
+  if (returned) {
+    strategy = modelName(inference.chat_model)+" 实时 · "+returned+" 次模型调用";
   } else if (inference?.failed) {
     strategy = "在线调用未完成";
   }

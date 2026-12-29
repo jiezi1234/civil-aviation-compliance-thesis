@@ -99,6 +99,9 @@ footer {text-align:center;margin-top:9px;line-height:1.5}
 .tool-log b,.observed {color:var(--ink)}
 .tool-log code {display:inline-block;margin-left:10px;color:var(--sub);font-size:.8rem}
 .tool-log li small,.guard {grid-column:2/-1}
+.tool-log .candidate-ids {grid-column:2/-1;min-width:0}
+.tool-log .candidate-ids code {display:block;margin:0;overflow-wrap:anywhere;font-size:.76rem}
+.tool-log .observed {overflow-wrap:anywhere;min-width:0}
 .tool-log>small {display:block}
 .guard {color:var(--bad);margin-top:3px}
 .provision {white-space:pre-wrap;background:var(--paper);padding:10px 14px;margin-top:12px;font-size:.94rem}

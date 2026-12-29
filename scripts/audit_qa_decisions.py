@@ -104,8 +104,21 @@ def run(port, *, addresses=False):
                 first = citations[0] if citations else None
                 agent = entry.get("agent",{})
                 stats = agent.get("inference",{})
+                summaries = []
+                for step in agent.get("tools",[]):
+                    safe = {k:step[k] for k in ("order","tool","by","status","backend","count","roles","guard",
+                            "diagnostic","guard_detail","replaces","entity_matches","candidate_ids") if k in step}
+                    if "candidate_ids" in safe:
+                        ids = safe["candidate_ids"]
+                        checked &= len(ids)==len(set(ids)) and len(ids)<=5 and step["tool"]=="search_clauses"
+                    if step["status"]=="invalid_args":
+                        checked &= bool(step.get("diagnostic",{}).get("code")) and step["backend"]=="none"
+                    if step.get("guard")=="invalid_proposal":
+                        checked &= bool(step.get("guard_detail",{}).get("code"))
+                    summaries.append(safe)
                 if addresses:
-                    checked &= not (stats.get("chat_stages") or stats.get("embeddings") or stats.get("failed"))
+                    checked &= not (stats.get("chat_stages") or stats.get("embeddings") or stats.get("failed")
+                                    or stats.get("rejected_stages"))
                     if label:
                         checked &= len(citations)==1 and citations[0]["title"]==EXPECTED_TITLES[case]
                     if expected=="ambiguous_version":
@@ -116,9 +129,10 @@ def run(port, *, addresses=False):
                 result = dict(case=case,turn=n+1,question=text,expected=expected,passed=bool(checked),
                               decision=choice,status=entry["status"],route=entry["action"],
                               failed_calls=stats.get("failed",0),
+                              rejected_stages=stats.get("rejected_stages",[]),
                               chat_calls=len(stats.get("chat_stages",[])),embeddings=stats.get("embeddings",0),
                               fallback=agent.get("fallback",False),hops=agent.get("graph_hops",0),
-                              tools=[dict(tool=s["tool"],status=s["status"]) for s in agent.get("tools",[])],
+                              tools=summaries,
                               citations=[{k:c[k] for k in ("ref","title","label","start","end")} for c in citations])
                 for k in ("clarification","missing","unanswered"):
                     if k in entry:
@@ -130,6 +144,7 @@ def run(port, *, addresses=False):
     entries = report["results"]
     report.update(cases=len(cases), turns=len(entries), passed=sum(r["passed"] for r in entries),
                   failed_calls=sum(r.get("failed_calls",0) for r in entries),
+                  rejected_responses=sum(len(r.get("rejected_stages",[])) for r in entries),
                   chat_calls=sum(r.get("chat_calls",0) for r in entries),
                   embeddings=sum(r.get("embeddings",0) for r in entries))
     return report

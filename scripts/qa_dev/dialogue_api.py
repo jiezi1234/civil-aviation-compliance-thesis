@@ -40,7 +40,8 @@ def record(turn, reply):
                                           "stop","graph_hops","validity")}
         item["agent"]["tools"] = [
             {k:e[k] for k in ("order","tool","by","status","backend","elapsed_ms","count","roles","proofs",
-                              "hops","max_hops","queries","guard","vector_count","keyword_count","overlap")
+                              "hops","max_hops","queries","guard","vector_count","keyword_count","overlap",
+                              "guard_detail","diagnostic","replaces","entity_matches","candidate_ids")
                              if k in e} for e in a["tools"]]
         item["agent"]["fallback"] = bool(a["planner_errors"])
         if "inference" in a:
