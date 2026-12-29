@@ -3,7 +3,6 @@ from functools import lru_cache
 import re
 
 from .cross_index import Catalog, KINDS, LABEL
-from .cross_reply import error, query
 from .cross_search import ADDRESS, Explorer, PathRequest, read_suffix
 
 
@@ -127,18 +126,3 @@ def adjust(previous, change):
             data.update(relations=value,option=1)
             prefix = []
     return PathRequest(**data),prefix
-
-
-def single(explorer, request, parsed):
-    allowed = [r for r in parsed.relations if r in request.relations]
-    if "hops" in request.model_fields_set and parsed.hops>request.hops and not parsed.exact:
-        parsed = parsed.model_copy(update={"hops":request.hops})
-    if (not allowed or request.top_k<2 or
-            ("hops" in request.model_fields_set and parsed.hops>request.hops)):
-        return error("insufficient_path")
-    plan = parsed.model_copy(update=dict(relations=allowed,max_paths=request.max_paths,facts=request.facts))
-    out = query(explorer,plan,max_evidence=request.top_k)
-    if out["status"]=="source_only" and "报告时限" in request.question:
-        if not any(s["relation"]=="SPECIFIES_DEADLINE" for s in out["paths"][0]["steps"]):
-            return error("insufficient_path")
-    return out

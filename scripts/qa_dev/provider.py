@@ -64,12 +64,28 @@ class Models:
                 ensure([v.index for v in rows]==list(range(len(args["input"]))), "Embedding order")
                 value = [v.embedding for v in rows]
                 check_vectors(value, len(args["input"]))
+            elif stage=="agent":
+                reply = self.client.chat.completions.create(**args)
+                choice = reply.choices[0]
+                calls = choice.message.tool_calls or []
+                # The planner can only propose a function. Free text never becomes evidence.
+                if (choice.finish_reason not in {"stop","tool_calls"} or len(calls)!=1
+                        or calls[0].type!="function"):
+                    raise ProviderError("expected_one_tool")
+                function = calls[0].function
+                if not function.arguments or len(function.arguments)>4096:
+                    raise ProviderError("invalid_tool_arguments")
+                value = dict(name=function.name,arguments=json.loads(function.arguments))
+                if not isinstance(value["arguments"],dict):
+                    raise ProviderError("invalid_tool_arguments")
             else:
                 reply = self.client.chat.completions.create(**args)
                 ensure(reply.choices[0].finish_reason=="stop", "Incomplete response")
                 value = json.loads(reply.choices[0].message.content)
                 ensure(isinstance(value, dict), "Bad response")
             log["usage"] = reply.usage.model_dump(exclude_none=True) if reply.usage else {}
+        except ProviderError:
+            raise
         except Exception as exc:
             status = getattr(exc, "status_code", None)
             raise ProviderError(type(exc).__name__ + ("_"+str(status) if status else "")) from None
@@ -92,3 +108,9 @@ class Models:
         return self._request(stage,dict(model=CHAT,temperature=0,max_tokens=650,
                     extra_body={"enable_thinking":False}, response_format={"type":"json_object"},
                     messages=messages))
+
+    def decide(self, messages, tools):
+        """One real function call at a time. A cached decision is revalidated like a live one."""
+        return self._request("agent",dict(model=CHAT,temperature=0,max_tokens=480,
+                             extra_body={"enable_thinking":False},messages=messages,
+                             tools=tools,tool_choice="auto"))

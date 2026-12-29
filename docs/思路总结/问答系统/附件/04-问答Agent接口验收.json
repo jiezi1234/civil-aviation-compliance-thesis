@@ -1,0 +1,373 @@
+{
+  "published": false,
+  "live_models": false,
+  "release_id": "1f6079cf6918aee48686df05ee2cba4c58bf16a36646a002e18e0719e9553024",
+  "graph_release": "861c97d110e9bd631b1936e91a9f7cd14476e2e46578bc739abf2277adf1a0dc",
+  "shared_clauses": 70,
+  "shared_chunks": 98,
+  "linked_clauses": 1447,
+  "example": "境内机场已确认外来物损伤航空器事件，符合报告标准，属于紧急事件，空管单位不是事发相关单位。谁上传签字确认表，报告表何时填报？",
+  "cases": [
+    {
+      "case": "公开示例",
+      "status": "source_only",
+      "mode": "replay",
+      "hops": 2,
+      "tools": [
+        {
+          "tool": "search_clauses",
+          "by": "policy",
+          "backend": "chroma",
+          "status": "ok",
+          "count": 11
+        },
+        {
+          "tool": "lookup_entities",
+          "by": "policy",
+          "backend": "entity_index",
+          "status": "ok",
+          "count": 1,
+          "guard": "wrong_seed"
+        },
+        {
+          "tool": "find_clause_paths",
+          "by": "replay",
+          "backend": "neo4j",
+          "status": "ok",
+          "count": 1,
+          "hops": 2,
+          "queries": 2
+        },
+        {
+          "tool": "get_clauses",
+          "by": "replay",
+          "backend": "sqlite",
+          "status": "ok",
+          "count": 5,
+          "proofs": 8
+        }
+      ],
+      "clauses": [
+        "第七十六条",
+        "第二十八条",
+        "第十四条",
+        "第二十七条",
+        "第十七条"
+      ],
+      "missing": []
+    },
+    {
+      "case": "同题纯向量",
+      "status": "source_only",
+      "mode": "policy",
+      "hops": 0,
+      "tools": [
+        {
+          "tool": "search_clauses",
+          "by": "policy",
+          "backend": "chroma",
+          "status": "ok",
+          "count": 13
+        },
+        {
+          "tool": "get_clauses",
+          "by": "policy",
+          "backend": "sqlite",
+          "status": "ok",
+          "count": 5,
+          "proofs": 0
+        }
+      ],
+      "clauses": [
+        "第二十四条"
+      ],
+      "missing": []
+    },
+    {
+      "case": "同题图谱增强",
+      "status": "source_only",
+      "mode": "policy",
+      "hops": 0,
+      "tools": [
+        {
+          "tool": "search_clauses",
+          "by": "policy",
+          "backend": "chroma",
+          "status": "ok",
+          "count": 13
+        },
+        {
+          "tool": "lookup_entities",
+          "by": "policy",
+          "backend": "entity_index+neo4j",
+          "status": "partial",
+          "count": 1,
+          "guard": "cache_miss"
+        },
+        {
+          "tool": "get_clauses",
+          "by": "policy",
+          "backend": "sqlite",
+          "status": "ok",
+          "count": 5,
+          "proofs": 0
+        }
+      ],
+      "clauses": [
+        "第二十四条"
+      ],
+      "missing": []
+    },
+    {
+      "case": "按文件与条号查关联库原文",
+      "status": "source_only",
+      "mode": "policy",
+      "hops": 0,
+      "tools": [
+        {
+          "tool": "search_clauses",
+          "by": "policy",
+          "backend": "lexical",
+          "status": "empty",
+          "count": 0
+        },
+        {
+          "tool": "lookup_entities",
+          "by": "policy",
+          "backend": "entity_index",
+          "status": "ok",
+          "count": 1
+        },
+        {
+          "tool": "get_clauses",
+          "by": "policy",
+          "backend": "sqlite",
+          "status": "ok",
+          "count": 1,
+          "proofs": 0
+        }
+      ],
+      "clauses": [
+        "第十四条"
+      ],
+      "missing": []
+    },
+    {
+      "case": "未支持的范围不可折算为首条",
+      "status": "unsupported_scope",
+      "mode": "policy",
+      "hops": 0,
+      "tools": [],
+      "clauses": [],
+      "missing": []
+    },
+    {
+      "case": "明确指定起点和两跳",
+      "status": "source_only",
+      "mode": "policy",
+      "hops": 2,
+      "tools": [
+        {
+          "tool": "search_clauses",
+          "by": "policy",
+          "backend": "lexical",
+          "status": "empty",
+          "count": 0
+        },
+        {
+          "tool": "lookup_entities",
+          "by": "policy",
+          "backend": "entity_index",
+          "status": "ok",
+          "count": 1
+        },
+        {
+          "tool": "find_clause_paths",
+          "by": "policy",
+          "backend": "neo4j",
+          "status": "ok",
+          "count": 4,
+          "hops": 2,
+          "queries": 2
+        },
+        {
+          "tool": "get_clauses",
+          "by": "policy",
+          "backend": "sqlite",
+          "status": "ok",
+          "count": 3,
+          "proofs": 4
+        }
+      ],
+      "clauses": [
+        "第十四条",
+        "第八十三条",
+        "第四十七条"
+      ],
+      "missing": []
+    },
+    {
+      "case": "Q04 未排除空管特殊情形",
+      "status": "clarify",
+      "mode": "policy",
+      "hops": 1,
+      "tools": [
+        {
+          "tool": "search_clauses",
+          "by": "policy",
+          "backend": "lexical",
+          "status": "empty",
+          "count": 0
+        },
+        {
+          "tool": "lookup_entities",
+          "by": "policy",
+          "backend": "entity_index",
+          "status": "ok",
+          "count": 1
+        },
+        {
+          "tool": "find_clause_paths",
+          "by": "policy",
+          "backend": "neo4j",
+          "status": "ok",
+          "count": 1,
+          "hops": 1,
+          "queries": 1
+        },
+        {
+          "tool": "get_clauses",
+          "by": "policy",
+          "backend": "sqlite",
+          "status": "ok",
+          "count": 3,
+          "proofs": 4
+        }
+      ],
+      "clauses": [
+        "第七十六条",
+        "第二十八条",
+        "第二十七条"
+      ],
+      "missing": [
+        "is_atc"
+      ]
+    },
+    {
+      "case": "Q04 补充空管条件",
+      "status": "source_only",
+      "mode": "policy",
+      "hops": 2,
+      "tools": [
+        {
+          "tool": "search_clauses",
+          "by": "policy",
+          "backend": "lexical",
+          "status": "empty",
+          "count": 0
+        },
+        {
+          "tool": "lookup_entities",
+          "by": "policy",
+          "backend": "entity_index",
+          "status": "ok",
+          "count": 1
+        },
+        {
+          "tool": "find_clause_paths",
+          "by": "policy",
+          "backend": "neo4j",
+          "status": "ok",
+          "count": 1,
+          "hops": 1,
+          "queries": 1
+        },
+        {
+          "tool": "find_clause_paths",
+          "by": "policy",
+          "backend": "neo4j",
+          "status": "ok",
+          "count": 1,
+          "hops": 2,
+          "queries": 2
+        },
+        {
+          "tool": "get_clauses",
+          "by": "policy",
+          "backend": "sqlite",
+          "status": "ok",
+          "count": 5,
+          "proofs": 8
+        }
+      ],
+      "clauses": [
+        "第七十六条",
+        "第二十八条",
+        "第十四条",
+        "第二十七条",
+        "第十七条"
+      ],
+      "missing": []
+    },
+    {
+      "case": "回查 E3",
+      "status": "source_only",
+      "mode": "policy",
+      "hops": 0,
+      "tools": [
+        {
+          "tool": "get_clauses",
+          "by": "policy",
+          "backend": "sqlite",
+          "status": "ok",
+          "count": 1,
+          "proofs": 0
+        }
+      ],
+      "clauses": [
+        "第十四条"
+      ],
+      "missing": []
+    },
+    {
+      "case": "Q05 疑似损伤",
+      "status": "clarify",
+      "mode": "policy",
+      "hops": 0,
+      "tools": [
+        {
+          "tool": "search_clauses",
+          "by": "policy",
+          "backend": "lexical",
+          "status": "empty",
+          "count": 0
+        },
+        {
+          "tool": "lookup_entities",
+          "by": "policy",
+          "backend": "entity_index",
+          "status": "ok",
+          "count": 3
+        },
+        {
+          "tool": "get_clauses",
+          "by": "policy",
+          "backend": "sqlite",
+          "status": "ok",
+          "count": 3,
+          "proofs": 0
+        }
+      ],
+      "clauses": [
+        "第七十五条",
+        "第七十六条",
+        "第十三条"
+      ],
+      "missing": [
+        "confirmed",
+        "reportable",
+        "emergency"
+      ]
+    }
+  ]
+}

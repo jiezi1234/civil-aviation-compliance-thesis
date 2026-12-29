@@ -64,12 +64,63 @@ def materialize(chain, fetched, max_evidence):
         citations.append(excerpt(row,ref,a,b,origin="cross" if uid in order else "support"))
     steps = []
     for n,link in enumerate(chain,1):
-        evidence = [dict(p,ref=refs[p["unit_id"]]) for p in link.evidence]
+        evidence = [dict(p,ref=refs[p["unit_id"]],evidence_id=f"{link.key}:{i}")
+                    for i,p in enumerate(link.evidence,1)]
         steps.append(dict(step_no=n,source=link.src,target=link.dst,relation=link.kind,
                           rule=link.rule,assertion=link.key,reason=link.reason,conditions=dict(link.requires),
-                          qualifier=link.qualifier,evidence=evidence))
+                          qualifier=link.qualifier,evidence=evidence,
+                          evidence_ids=[p["evidence_id"] for p in evidence]))
     trace = dict(source="neo4j_cross",review="pending",unit_id=order[0],steps=steps)
     return dict(citations=citations,sources=sources,paths=[trace],model_mode="local",route="cross")
+
+
+def present(catalog,search,request,max_evidence,started,*,fetched=None):
+    """Present an existing search. The agent supplies only sources read by get_clauses."""
+    info = dict(link_release=catalog.release, search=search.metrics())
+    if search.status!="source_only":
+        data = error(search.status)
+        if search.ambiguous:
+            data["answer"] = search.ambiguous+"存在多个同号条款，请指定完整文件名与条号。"
+        elif search.status=="clarify" and search.missing:
+            data["missing"] = sorted(search.missing)
+            data["answer"] = "请先确认"+"、".join(FACT_NAMES[k] for k in data["missing"])+"。"
+        elif search.status=="insufficient_path" and search.reached:
+            data["answer"] += f"本次实际可达 {search.reached} 跳。"
+        return data | info
+    supplied = fetched is not None
+    fetched = {} if not supplied else fetched
+    choices = []
+    for i,chain in enumerate(search.routes,1):
+        if not supplied or i==request.option:
+            if supplied:
+                sg.ensure(all(p["unit_id"] in fetched for e in chain for p in e.evidence),
+                          "Selected path has unread support")
+            verify(catalog,chain,fetched)
+        # Unselected alternatives display only graph-verified labels and pointers.
+        labels = catalog.rows if supplied else fetched
+        path_names = [title(labels[chain[0].src])]+[title(labels[e.dst]) for e in chain]
+        choices.append(dict(option=i,labels=path_names,relations=[e.kind for e in chain],
+                            positions=[e.evidence[0]["span"][0] for e in chain],
+                            quotes=[e.evidence[0]["span"][2] for e in chain]))
+    chain = search.routes[request.option-1]
+    assembled = materialize(chain,fetched,max_evidence)
+    explicit = all(e.kind=="REFERS_TO" for e in chain)
+    label = "明文引用" if explicit else "待复核业务关联"
+    last = fetched[chain[-1].dst]
+    shown = f"列出前 {len(choices)} 条，" if search.total>len(choices) else ""
+    choice = f"找到 {search.total} 条路径，{shown}当前为第 {request.option} 条。" if search.total>1 else ""
+    scope = "".join(chain[-1].qualifier.split())
+    text = choice + f"沿 {len(chain)} 跳{label}到达{title(last)}{scope}。"
+    if explicit:
+        text += "引用仅表明条文间的指向，终点规定是否适用仍需核对。"
+    else:
+        text += "关联由事件、材料或系统名称匹配得到，请逐跳核对条件和原文。"
+    if any(e.qualifier for e in chain):
+        text += "含款项限定，请按原文限定范围阅读。"
+    if any(row.get("flags") for row in assembled["sources"].values()):
+        text += "部分条文带有解析复核标记。"
+    info["search"]["elapsed_ms"] = round((monotonic()-started)*1000,2)
+    return result("source_only",text,alternatives=choices,path_keys=signature(chain)) | assembled | info
 
 
 def query(explorer, request, *, prefix=(), max_evidence=5):
@@ -77,43 +128,7 @@ def query(explorer, request, *, prefix=(), max_evidence=5):
     try:
         catalog = explorer.catalog
         search = explorer.search(request,prefix=prefix)
-        info = dict(link_release=catalog.release, search=search.metrics())
-        if search.status!="source_only":
-            data = error(search.status)
-            if search.ambiguous:
-                data["answer"] = search.ambiguous+"存在多个同号条款，请指定完整文件名与条号。"
-            elif search.status=="clarify" and search.missing:
-                data["missing"] = sorted(search.missing)
-                data["answer"] = "请先确认"+"、".join(FACT_NAMES[k] for k in data["missing"])+"。"
-            elif search.status=="insufficient_path" and search.reached:
-                data["answer"] += f"本次实际可达 {search.reached} 跳。"
-            return data | info
-        fetched, choices = {}, []
-        for i,chain in enumerate(search.routes,1):
-            verify(catalog,chain,fetched)
-            path_names = [title(fetched[chain[0].src])]+[title(fetched[e.dst]) for e in chain]
-            choices.append(dict(option=i,labels=path_names,relations=[e.kind for e in chain],
-                                positions=[e.evidence[0]["span"][0] for e in chain],
-                                quotes=[e.evidence[0]["span"][2] for e in chain]))
-        chain = search.routes[request.option-1]
-        assembled = materialize(chain,fetched,max_evidence)
-        explicit = all(e.kind=="REFERS_TO" for e in chain)
-        label = "明文引用" if explicit else "待复核业务关联"
-        last = fetched[chain[-1].dst]
-        shown = f"列出前 {len(choices)} 条，" if search.total>len(choices) else ""
-        choice = f"找到 {search.total} 条路径，{shown}当前为第 {request.option} 条。" if search.total>1 else ""
-        scope = "".join(chain[-1].qualifier.split())
-        text = choice + f"沿 {len(chain)} 跳{label}到达{title(last)}{scope}。"
-        if explicit:
-            text += "引用仅表明条文间的指向，终点规定是否适用仍需核对。"
-        else:
-            text += "关联由事件、材料或系统名称匹配得到，请逐跳核对条件和原文。"
-        if any(e.qualifier for e in chain):
-            text += "含款项限定，请按原文限定范围阅读。"
-        if any(row.get("flags") for row in assembled["sources"].values()):
-            text += "部分条文带有解析复核标记。"
-        info["search"]["elapsed_ms"] = round((monotonic()-started)*1000,2)
-        return result("source_only",text,alternatives=choices,path_keys=signature(chain)) | assembled | info
+        return present(catalog,search,request,max_evidence,started)
     except Offline:
         return error("graph_unavailable")
     except TimeoutError:

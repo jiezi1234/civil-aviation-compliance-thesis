@@ -7,6 +7,17 @@ const names = {clarify:"待补充",source_only:"条文查证",insufficient_path:
   timeout:"查询超时",budget_exceeded:"超出查询范围",option_unavailable:"分支不可选",
   unsupported_scope:"款项无法定位"};
 const modes = {local:"本地查证",replay:"模型回放",online:"在线检索"};
+const decisions = {policy:"本地规则",model:"在线模型",replay:"模型回放"};
+const toolNames = {search_clauses:"检索条款",lookup_entities:"定位实体",
+  find_clause_paths:"查图谱路径",get_clauses:"核验原文"};
+const backends = {chroma:"Chroma",lexical:"本地关键词",entity_index:"实体索引",
+  "entity_index+neo4j":"实体索引与 Neo4j",neo4j:"Neo4j",sqlite:"SQLite",none:"未完成"};
+const safeguards = {
+  wrong_seed:"模型选择的起点无法核对事件前提，已按规则重新定位起点。",
+  incomplete_evidence_request:"模型选择的证据与整条路径不符，已按完整路径核对。",
+  unusable_selection:"模型选取的编号超出候选范围，已改用本轮检索结果。",
+  cache_miss:"本轮没有匹配的模型决策，后续由本地规则选择工具。"
+};
 let session, token = sessionStorage.getItem(KEY), busy = false, health, editing = false;
 const fields = {
   domestic:["事发地点","境内","境外"],
@@ -234,11 +245,56 @@ function routes(t) {
   }
   return box;
 }
+function readout(step) {
+  const n = step.count;
+  const status = {empty:"无匹配",ambiguous:"待确认",partial:"部分匹配",invalid_args:"参数被拒绝",
+    unavailable:"服务不可用",timeout:"已超时",budget_exceeded:"达到上限",invalid_evidence:"校验失败"};
+  const parts = [];
+  if (step.status!=="ok") parts.push(status[step.status] || names[step.status] || step.status);
+  if (step.tool==="search_clauses" && n) parts.push(n+" 条候选");
+  if (step.tool==="lookup_entities") {
+    if (n) parts.push(n+" 个候选");
+    if (step.roles) parts.push(step.roles+" 条角色关系");
+  }
+  if (step.tool==="find_clause_paths" && step.max_hops) {
+    parts.push("到达 "+step.hops+" 跳",n+" 条路径");
+  }
+  if (step.tool==="get_clauses" && n) {
+    parts.push(n+" 条原文");
+    if (step.proofs) parts.push(step.proofs+" 处证据");
+  }
+  return parts.join(" · ");
+}
+function toolLog(a) {
+  const box = node("details",undefined,"tool-log");
+  const label = "Agent 工具记录 · "+a.tools.length+" 次调用";
+  box.append(node("summary",label));
+  const list = node("ol");
+  for (const step of a.tools) {
+    const row = node("li");
+    const task = node("div");
+    task.append(node("b",toolNames[step.tool] || "未知工具"),node("code",step.tool));
+    const result = node("div",readout(step),"observed");
+    const by = node("small",decisions[step.by]+" · "+backends[step.backend]+" · "+step.elapsed_ms+" ms");
+    row.append(task,result,by);
+    if (step.guard) {
+      row.append(node("p",safeguards[step.guard] || "此次模型提议不可用，已改用本地规则。","guard"));
+    }
+    list.append(row);
+  }
+  box.append(list);
+  if (a.mode==="replay") box.append(node("small","回放的是模型选择，工具会重新查库。"));
+  box.append(node("small","查询日期 "+a.as_of+" · 开发版本 "+a.release_id.slice(0,8)+" · 条款有效期未核定"));
+  box.ontoggle = ()=>reveal(box);
+  return box;
+}
 function renderTurn(t) {
   const wrap = node("article",undefined,"turn");
   wrap.setAttribute("aria-label","第 " + t.revision + " 轮");
   const meta = node("div",names[t.status] || "查证结果","meta" + (t.status==="source_only"?"":" warning"));
-  meta.append(node("small","第 " + t.revision + " 轮 · " + modes[t.model_mode]));
+  const strategy = t.agent?.tools.length ?
+    [...new Set(t.agent.tools.map(step=>decisions[step.by]))].join(" + ") : modes[t.model_mode];
+  meta.append(node("small","第 " + t.revision + " 轮 · " + strategy));
   let content = t.answer;
   if (t.citations.length && t.status==="source_only" && (t.action==="source" || t.model_mode!=="local"))
     content = t.citations.map(c=>c.focus).join("\n");
@@ -246,7 +302,9 @@ function renderTurn(t) {
     content = t.citations.map(c=>c.focus).join("\n");
   const submitted = Object.entries(t.submitted_facts || {}).map(([k,v])=>factText(k,v));
   wrap.append(node("p",[t.message,...submitted].join("\n"),"message"),meta,node("p",content,"answer"));
-  if (t.degraded) wrap.append(node("small","图谱服务暂时不可用，本轮未完成图谱增强。","warning"));
+  if (t.degraded && t.degraded!=="selection_unavailable") wrap.append(node("small",t.degraded==="insufficient_path" ?
+    "图谱路径不足，仅展示原文。" : "图谱服务暂时不可用，本轮未完成图谱增强。","warning"));
+  if (t.agent?.tools.length) wrap.append(toolLog(t.agent));
   const first = t.citations[0];
   if (first && t.route==="report_case" && t.status==="clarify" && first.label==="第七十五条")
     wrap.append(node("p",first.focus,"provision"));
@@ -403,7 +461,7 @@ function renderPanel(c) {
   $("range").textContent = "跨条追溯可从 "+health.cross.starts+" 条条文出发，沿 "+
     health.cross.edges+" 条候选关系查询，最多 3 跳。单条检索覆盖 "+health.clauses+" 条开发样本。\n" +
     (health.live_models ? "在线模式会将检索问题和相关条文发送至百炼。" :
-     "模型回放模式。没有缓存的新问题使用本地条号或关键词查找。");
+     "在线模型已关闭。公开示例可回放模型决策，其他问题按本地规则检索。");
 }
 function render() {
   const items = session.history;
@@ -504,7 +562,7 @@ async function init() {
   try {
     const [state, starters] = await Promise.all([api("/health"),api("/chat/examples")]);
     health = state;
-    $("mode").textContent = "开发样本 · " + (state.live_models?"在线模式":"模型回放");
+    $("mode").textContent = "开发样本 · " + (state.live_models?"在线模式":"在线模型已关闭");
     await connect();
     for (const s of starters) {
       const b = button("",()=>send(s.message,{action:"new"}),"starter");

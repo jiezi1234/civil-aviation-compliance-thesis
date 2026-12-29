@@ -34,6 +34,14 @@ def record(turn, reply):
     item = dict(revision=turn.revision+1, message=turn.message)
     if turn.facts:
         item["submitted_facts"] = turn.facts
+    if "agent" in reply:
+        a = reply["agent"]
+        item["agent"] = {k:a[k] for k in ("request_id","release_id","as_of","mode","elapsed_ms",
+                                          "stop","graph_hops","validity")}
+        item["agent"]["tools"] = [
+            {k:e[k] for k in ("order","tool","by","status","backend","elapsed_ms","count","roles","proofs",
+                              "hops","max_hops","queries","guard") if k in e} for e in a["tools"]]
+        item["agent"]["fallback"] = bool(a["planner_errors"])
     for k in ("answer","status","action","comparison","missing","model_mode","degraded","choices","route",
               "search","link_release"):
         if k in reply:
@@ -56,7 +64,8 @@ def record(turn, reply):
             for step,link in zip(path["steps"],links,strict=True):
                 link.update({k:step[k] for k in ("rule","reason","conditions","qualifier","assertion")})
                 # Keep offsets only. The client derives excerpts from the verified citation.
-                link["evidence"] = [dict(ref=p["ref"],role=p["role"],start=p["span"][0],end=p["span"][1])
+                link["evidence"] = [dict(ref=p["ref"],role=p["role"],start=p["span"][0],end=p["span"][1],
+                                         evidence_id=p["evidence_id"])
                                     for p in step["evidence"]]
             trail.update(review=path["review"])
         if path["source"] == "neo4j":
@@ -139,7 +148,9 @@ def mount(app, sources, path, exclusive, run):
     def respond(turn:Turn, key=Depends(token)):
         with exclusive():
             before = store.read(key,turn.revision)
-            context, reply = transition(sources, before.context, turn, run)
+            def agent(request,**ctx):
+                return run(request,as_of=before.as_of,**ctx)
+            context, reply = transition(sources, before.context, turn, agent,agent=agent)
             after = store.advance(key,before.revision,context,record(turn,reply))
             return dict(session=after.public(), reply=reply)
 

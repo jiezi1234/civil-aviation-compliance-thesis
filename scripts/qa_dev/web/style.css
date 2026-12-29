@@ -89,6 +89,18 @@ footer {text-align:center;margin-top:9px;line-height:1.5}
 .meta small {font-weight:400}
 .warning {color:var(--bad)}
 .answer {white-space:pre-wrap;max-width:74ch}
+.tool-log {color:var(--sub);font-size:.86rem;margin-top:12px;line-height:1.6}
+.tool-log summary {width:fit-content;padding:5px 0;color:var(--brand)}
+.tool-log summary:hover {text-decoration:underline;text-underline-offset:4px}
+.tool-log ol {list-style:none;padding:0;margin:6px 0 10px;counter-reset:step}
+.tool-log li {counter-increment:step;display:grid;align-items:baseline;grid-template-columns:22px minmax(0,1fr) auto;
+  column-gap:10px;padding:9px 0;border-top:1px solid var(--line)}
+.tool-log li::before {content:counter(step,decimal-leading-zero);color:var(--sub);grid-row:1/3}
+.tool-log b,.observed {color:var(--ink)}
+.tool-log code {display:inline-block;margin-left:10px;color:var(--sub);font-size:.8rem}
+.tool-log li small,.guard {grid-column:2/-1}
+.tool-log>small {display:block}
+.guard {color:var(--bad);margin-top:3px}
 .provision {white-space:pre-wrap;background:var(--paper);padding:10px 14px;margin-top:12px;font-size:.94rem}
 .evidence {margin-top:15px;border-top:1px solid var(--line)}
 .source {border-bottom:1px solid var(--line)}
@@ -171,6 +183,9 @@ dialog::backdrop {background:rgb(9 28 43/.45)}
   .actions small {display:none}
 }
 @media(max-width:760px) {
+  .tool-log li {grid-template-columns:22px minmax(0,1fr)}
+  .tool-log .observed {grid-column:2}
+  .tool-log code {font-size:.75rem;margin-left:6px}
   main {display:block;position:relative}
   .workspace {height:100%}
   #toggle,#close {display:inline-block}

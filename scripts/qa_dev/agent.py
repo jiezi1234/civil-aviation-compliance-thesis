@@ -1,0 +1,490 @@
+"""Bounded LangGraph controller. Plan again after every observation, never execute model text."""
+import re
+from time import monotonic
+from typing import TypedDict
+
+from langgraph.graph import END, START, StateGraph
+
+import caac_source_graph as sg
+from . import answer, cross_reply, followup, local_lookup, paths, references, reports
+from .agent_planner import Action, Planner
+from .agent_tools import Toolset, clause_ids, excerpt_of
+from .cross_business import TRIGGER
+from .cross_search import ADDRESS, read_suffix
+from .cross_store import LimitReached
+from .provider import ProviderError
+
+SEARCH,LOOKUP,FIND,GET = "search_clauses","lookup_entities","find_clause_paths","get_clauses"
+EVENT = "外来物损伤航空器事件"
+
+
+class TurnAgent:
+    def __init__(self,tools:Toolset,*,kind="query",handle=None):
+        self.t,self.kind,self.handle = tools,kind,handle
+        self.planner = Planner()
+        self.intent,self.terms = "lookup",[]
+        self.reply = None
+        self.readings = []
+        self.procedure_only = False
+        self.selected = []
+        self.seed = None
+        self.searched = self.located = self.finished = False
+        self.graph_required = False
+        self.address = None
+        self.plan_note = None
+        self.reported_errors = 0
+        self.last_action = None
+        self.path_started = None
+        self.last_observation = {}
+        self.fallback = False
+
+    def stop(self,status,detail=None):
+        if status in answer.MESSAGES:
+            self.reply = references.result(status,detail or answer.MESSAGES[status])
+        else:
+            self.reply = cross_reply.error(status)
+            if detail:
+                self.reply["answer"] = detail
+
+    def _scoped_readings(self):
+        t = self.t
+        self.procedure_only = self.graph_required = self.located = False
+        self.readings = reports.required_readings(t.req.facts)
+        labels = {"notice":"事件通报","category":"事件分类","start":"确认条件",
+                  "ordinary":"非紧急报告","deadline":"空管特殊情形"}
+        t.trusted_labels = {labels[k]:t.sources.unit(k) for k in self.readings}
+        t.mentions = list(t.trusted_labels)
+
+    def prepare(self):
+        t,req = self.t,self.t.req
+        q = req.question
+        if self.handle:
+            t.granted.add(self.handle["unit_id"])
+            self.selected = [self.handle["unit_id"]]
+            return
+        if t.path:
+            self.intent,self.graph_required = "multi",True
+            t.mentions = [t.path.start]
+            if req.top_k<2 or not t.allowed or ("hops" in req.model_fields_set and t.path.hops>req.hops):
+                self.stop("insufficient_path")
+                return
+        elif self.kind=="report":
+            self.intent,self.terms = "multi",[EVENT]
+            # The event and the report threshold suffice for the form procedure. The
+            # missing jurisdiction or ATC condition gates only the later timing link.
+            self.procedure_only = bool("确认表" in q and req.facts.get("confirmed")
+                    and req.facts.get("reportable") and reports.pending(req.facts)
+                    and "REFINES_PROCEDURE" in t.allowed and req.top_k>=3)
+            if self.procedure_only:
+                self.graph_required = True
+                t.max_hops,t.allowed,t.mentions = 1,["REFINES_PROCEDURE"],[EVENT]
+            elif reports.required_readings(req.facts):
+                self._scoped_readings()
+            else:
+                self.graph_required = True
+                t.allowed = [r for r in t.allowed if r in {"REFINES_PROCEDURE","SPECIFIES_DEADLINE"}]
+                t.max_hops = min(2,t.max_hops)
+                t.mentions = [EVENT]
+                if t.max_hops<2 or len(t.allowed)!=2:
+                    self.stop("insufficient_path")
+                    return
+        elif self.kind=="local":
+            self.intent = "lookup"
+            t.force_lexical = True
+        else:
+            # An explicit full citation can be resolved in the linked sources even when
+            # there is no matching vector in the smaller shared retrieval experiment.
+            mentions = list(ADDRESS.finditer(q))
+            if (req.mode=="hybrid" and t.explorer and len(mentions)==1 and len(mentions[0][0])<=220
+                    and answer.anchor(q,t.base)[1]=="empty"):
+                match = mentions[0]
+                try:
+                    suffix = read_suffix(q[match.end():])
+                except ValueError:
+                    suffix = "unsupported"
+                if suffix or len(re.findall(references.LABEL,q))!=1:
+                    self.stop("unsupported_scope")
+                    return
+                self.address = match[0]
+                t.mentions = [self.address]
+                t.allow_local = True
+                return
+            try:
+                parsed = answer.parse(t.models,q)
+            except ProviderError as exc:
+                if not t.allow_local or str(exc)!="cache_miss":
+                    raise
+                parsed = dict(intent="lookup",terms=[])
+            self.intent,self.terms = parsed["intent"],parsed["terms"]
+            if self.intent=="outside":
+                self.stop("outside")
+                return
+            anchors,problem = answer.anchor(q,t.base)
+            if problem:
+                self.stop(problem)
+                return
+            if self.intent!="multi":
+                t.anchors = anchors
+            self.graph_required = req.mode=="hybrid" and self.intent=="multi"
+            t.check_roles = not self.graph_required and req.mode=="hybrid"
+            t.mentions = self.terms or [q[:240]]
+        self.planner.begin(t)
+
+    def ranked(self):
+        t = self.t
+        ids = [h["unit_id"] for h in t.hits]
+        if not t.roles:
+            return ids[:t.req.top_k]
+        matched = {p["unit_id"] for p in t.roles
+                   if any(term in edge["target"] or edge["target"] in term
+                          for term in self.terms for edge in p["steps"])}
+        scores = {h["unit_id"]:h["score"] for h in t.hits}
+        return sorted(ids,key=lambda u:-(scores[u]+(0.04 if u in matched else 0)))[:t.req.top_k]
+
+    def _read_action(self,ids):
+        if not ids:
+            self.stop("empty")
+            return
+        if len(ids)>self.t.req.top_k:
+            self.stop("budget_exceeded")
+            return
+        self.selected = list(ids)
+        return Action(GET,dict(clause_version_ids=self.selected))
+
+    def _graph_action(self):
+        t = self.t
+        if not self.seed or not t.allowed or not t.remaining()["paths"]:
+            self.stop("insufficient_path")
+            return
+        depth = t.max_hops
+        # Seek a complete procedure first. Reconsider the depth if its observation lacks timing.
+        if self.kind=="report" and not t.graph_calls and t.max_paths>1:
+            depth = 1
+        return Action(FIND,dict(start_clause_version_id=self.seed,max_hops=depth,
+                                max_paths=t.remaining()["paths"],relation_types=t.allowed))
+
+    def _locate_or_expand(self):
+        """An unambiguous trigger in the recall set can be used without a second index read."""
+        t = self.t
+        names = [LOOKUP]
+        if not t.path and t.allowed and t.explorer:
+            seeds = [h["unit_id"] for h in t.hits if h["unit_id"] in t.explorer.catalog.outgoing]
+            if self.kind=="report":
+                seeds = [uid for uid in seeds if any(m["event"]==EVENT for m in
+                         TRIGGER.finditer(excerpt_of(t.base.rows[uid])))]
+            if len(seeds)==1:
+                self.seed = seeds[0]
+                names.append(FIND)
+        return names,Action(LOOKUP,dict(mentions=t.mentions))
+
+    def actions(self):
+        """Mandatory checks bound the decision space. The model can stop at text or request graph context."""
+        t = self.t
+        if self.handle:
+            return [GET],self._read_action(self.selected)
+        if not self.searched:
+            return [SEARCH],Action(SEARCH,dict(query=t.req.question))
+        if self.address:
+            if not self.located:
+                return [LOOKUP],Action(LOOKUP,dict(mentions=t.mentions,entity_types=["Clause"]))
+            return [GET],self._read_action([self.seed])
+        if self.readings:
+            if not self.located:
+                return [LOOKUP],Action(LOOKUP,dict(mentions=t.mentions))
+            return [GET],self._read_action(list(t.trusted_labels.values()))
+        if t.last_search and t.last_search.status=="source_only":
+            chain = t.last_search.routes[t.last_plan.option-1]
+            missing_time = not self.procedure_only and (self.kind=="report" or "报告时限" in t.req.question)
+            if missing_time and not any(e.kind=="SPECIFIES_DEADLINE" for e in chain):
+                if t.last_plan.hops<t.max_hops and t.remaining()["paths"]:
+                    return [FIND],self._graph_action()
+                self.stop("insufficient_path")
+                return [],None
+            return [GET],self._read_action(clause_ids(chain))
+        if self.graph_required:
+            if not self.located and not t.graph_calls:
+                return self._locate_or_expand()
+            return [FIND],self._graph_action()
+        if t.req.mode=="vector" or t.lookup_mode=="lexical" or self.fallback:
+            return [GET],self._read_action(self.ranked())
+        # For ordinary questions the first passages may already suffice. A model can also request
+        # related clauses directly from the discovered hits, or resolve role candidates first.
+        names = [GET] if self.located else [GET,LOOKUP]
+        if t.allowed and t.explorer and any(u in t.explorer.catalog.outgoing for u in t.seeds):
+            names.append(FIND)
+        default = (self._read_action(self.ranked()) if self.located or (self.intent=="lookup" and not self.terms)
+                   else Action(LOOKUP,dict(mentions=t.mentions)))
+        return names,default
+
+    def decide(self):
+        t = self.t
+        t.check()
+        if not t.remaining()["calls"]:
+            raise LimitReached
+        names,default = self.actions()
+        if self.reply:
+            return
+        proposed = default
+        # A shared first retrieval, source-only followups and fact gates are backend operations.
+        if (self.searched and not self.handle and not self.address and not self.readings and not t.path
+                and t.lookup_mode!="lexical" and not self.fallback):
+            proposed = self.planner.choose(t,names,default)
+        if proposed.name==GET:
+            if not self.selected:
+                self.selected = self.ranked()
+            if t.last_search and t.last_search.status=="source_only":
+                # An answer must include *all* supports even if the model omitted an ID.
+                expected = self.selected
+                chain = t.last_search.routes[t.last_plan.option-1]
+                proofs = [f"{e.key}:{i}" for e in chain for i in range(1,len(e.evidence)+1)]
+                if (set(proposed.args.get("clause_version_ids",[]))!=set(expected)
+                        or not set(proposed.args.get("evidence_ids",[]))<=set(proofs)):
+                    self.planner.errors.append("incomplete_evidence_request")
+                    proposed = Action(GET,dict(clause_version_ids=expected))
+                # IDs derived from the observed graph, never from the user's question.
+                proposed.args["evidence_ids"] = proofs
+            elif proposed.by!="policy":
+                ids = proposed.args.get("clause_version_ids")
+                if not ids or proposed.args.get("evidence_ids") or not set(ids)<=set(self.selected):
+                    self.planner.errors.append("unusable_selection")
+                    proposed = Action(GET,dict(clause_version_ids=self.selected))
+                else:
+                    self.selected = ids
+        if proposed.name==FIND:
+            if self.seed and proposed.args.get("start_clause_version_id")!=self.seed:
+                self.planner.errors.append("wrong_seed")
+                proposed = default
+            if proposed.name==FIND and not self.path_started:
+                self.path_started = monotonic()
+        self.last_action = proposed
+
+    def execute(self):
+        a = self.last_action
+        self.last_observation = self.t.invoke(a.name,a.args,by=a.by)
+        if len(self.planner.errors)>self.reported_errors:
+            self.t.trace[-1]["guard"] = self.planner.errors[-1]
+            self.reported_errors = len(self.planner.errors)
+
+    def choose_seed(self):
+        t = self.t
+        if t.path or self.address or self.kind=="report":
+            needed = t.path.start if t.path else self.address or EVENT
+            groups = [g for g in t.results if g["mention"]==needed or
+                      (self.kind=="report" and any(c["entity_type"]=="Event" for c in g["candidates"]))]
+            if len(groups)!=1 or groups[0]["match_status"]!="ok":
+                if not groups and self.last_action.by!="policy":
+                    self.located = False
+                    self.planner.enabled = False
+                    self.planner.errors.append("unresolved_mention")
+                    return
+                status = "clarify" if groups and groups[0]["match_status"]=="ambiguous" else "empty"
+                self.reply = cross_reply.error(status)
+                return
+            self.seed = groups[0]["candidates"][0]["seed_clause_version_ids"][0]
+        else:
+            unique = [c["seed_clause_version_ids"][0] for g in t.results if g["match_status"]=="ok"
+                      for c in g["candidates"]]
+            ids = list(dict.fromkeys(unique+[h["unit_id"] for h in t.hits]))
+            self.seed = next((u for u in ids if u in t.explorer.catalog.outgoing),None) if t.explorer else None
+
+    def observe(self):
+        t,a,data = self.t,self.last_action,self.last_observation
+        status = data["status"]
+        if status=="invalid_args" and a.by!="policy":
+            self.planner.errors.append("invalid_args")
+            self.planner.enabled = False
+            return
+        if status in {"invalid_args","invalid_evidence","budget_exceeded","timeout"}:
+            self.stop("invalid_evidence" if status=="invalid_args" else status)
+            return
+        if status=="unavailable":
+            if data.get("error")=="graph_unavailable":
+                if self.procedure_only:
+                    t.degraded = "graph_unavailable"
+                    self._scoped_readings()
+                elif self.graph_required:
+                    self.stop("graph_unavailable")
+                else:
+                    self.fallback = True
+                    t.degraded = "graph_unavailable"
+                return
+            self.stop("unavailable")
+            return
+        self.planner.observe(a,data)
+        if a.name==SEARCH:
+            self.searched = True
+            if not t.hits and not self.graph_required and not self.readings and not self.address:
+                self.stop("clarify" if status=="ambiguous" else "empty")
+        elif a.name==LOOKUP:
+            self.located = True
+            if self.graph_required or self.address:
+                self.choose_seed()
+        elif a.name==FIND:
+            self.seed = t.root
+            if t.last_search.status!="source_only":
+                if self.procedure_only:
+                    t.degraded = "insufficient_path"
+                    self._scoped_readings()
+                    return
+                # A model can select only a subset of the permitted relations. If that did
+                # not connect the requested concepts, let it widen the query at the same root.
+                if (self.kind=="report" and t.last_search.status=="insufficient_path"
+                        and set(t.last_plan.relations)<set(t.allowed) and t.remaining()["paths"]):
+                    return
+                if self.graph_required:
+                    self.reply = self.present()
+                else:
+                    self.fallback = True
+                    t.degraded = "insufficient_path"
+        elif a.name==GET:
+            if status!="ok" or set(self.selected)!=set(t.read):
+                self.stop("invalid_evidence")
+            else:
+                self.finished = True
+
+    def present(self):
+        t = self.t
+        return cross_reply.present(t.explorer.catalog,t.last_search,t.last_plan,t.req.top_k,
+                                   self.path_started,fetched=t.read)
+
+    def answer_from_path(self,out):
+        """For a natural question, a graph path alone is not a response to the user's question."""
+        t = self.t
+        try:
+            choice = answer.select(t.models,t.req.question,out["sources"])
+        except ProviderError:
+            # Preserve the verified path, without inventing the missing answer.
+            return out | dict(status="clarify",degraded="selection_unavailable",
+                              answer="已找到条文之间的关联。暂时无法选取回答问题的原句，请核对下方原文。")
+        status,cites = answer.verify(choice,out["sources"])
+        if status!="source_only":
+            return out | dict(status="clarify",answer="候选路径尚不能回答本题，请核对具体条款或补充适用条件。")
+        # Keep the selected sentence and the complete path evidence under the same E-number.
+        by_ref = {c["ref"]:c for c in cites}
+        for i,base in enumerate(out["citations"]):
+            ref = base["ref"]
+            if ref in by_ref:
+                selected = by_ref[ref]
+                out["citations"][i] = references.excerpt(
+                    out["sources"][ref],ref,min(base["start"],selected["start"]),
+                    max(base["end"],selected["end"]),origin=base["origin"])
+        out["answer"] = answer.compose(status,cites,[])+"\n"+out["answer"]
+        return out
+
+    def render(self):
+        t = self.t
+        t.check()
+        if self.handle:
+            return self._reference()
+        if self.address:
+            row = t.read[self.seed]
+            out = references.result("source_only","已按文件名和条号核对关联库中的原文。",
+                                    model_mode="local",route="local_lookup")
+            return out | dict(sources={"E1":row},citations=[references.excerpt(row,"E1",origin="local_lookup")])
+        if self.readings:
+            return reports.scoped_answer({k:t.read[t.sources.unit(k)] for k in self.readings},t.req.facts)
+        if t.last_search and t.last_search.status=="source_only":
+            out = self.present()
+            if self.procedure_only:
+                return reports.from_procedure(out,t.req.facts)
+            if self.kind=="query" and not t.path:
+                return self.answer_from_path(out)
+            return reports.from_path(out,t.req.facts) if self.kind=="report" else out
+        if t.lookup_mode=="lexical":
+            return local_lookup.lookup(t.base,t.req.question,selected=t.read)
+        sources = {f"E{i}":t.read[uid] for i,uid in enumerate(self.selected,1)}
+        selection = answer.select(t.models,t.req.question,sources)
+        status,cites = answer.verify(selection,sources)
+        if self.intent=="multi" and status=="source_only":
+            cites = answer.include_anchor(t.req.question,sources,t.anchors,cites)
+        chosen = {c["unit_id"]:c for c in cites}
+        display = []
+        ranked = paths.ranked_paths(t.roles,self.intent,self.terms)
+        for p in sorted(ranked,key=lambda p:self.selected.index(p["unit_id"]) if p["unit_id"] in self.selected else 99):
+            c = chosen.get(p["unit_id"])
+            if c and p["source"]=="neo4j" and c["start"]<=p["focus_start"]<c["end"]:
+                display.append(dict(p,purpose="candidate_context"))
+        return dict(status=status,answer=answer.compose(status,cites,[]),sources=sources,citations=cites,
+                    chosen=self.selected,paths=display[:t.req.max_paths])
+
+    def _reference(self):
+        t = self.t
+        class Checked:
+            def clause(_,uid):
+                return t.read[uid]
+        if self.kind=="source":
+            return references.original(Checked(),self.handle)
+        return followup.query(Checked(),self.handle,t.req.question)
+
+    def output(self):
+        t = self.t
+        out = self.reply
+        out.setdefault("citations",[])
+        out.setdefault("paths",[])
+        out.setdefault("model_mode","online" if getattr(t.models,"live",False) else "replay")
+        if self.kind in {"source","followup"}:
+            out["model_mode"] = "local"
+        if t.degraded:
+            out["degraded"] = t.degraded
+        sources = {e["by"] for e in t.trace}
+        mode = "model" if "model" in sources else "replay" if "replay" in sources else "policy"
+        out["agent"] = dict(request_id=t.request_id,release_id=t.release,as_of=t.as_of,mode=mode,
+                            tools=t.trace,remaining=t.remaining(),planner_errors=self.planner.errors,
+                            elapsed_ms=round((monotonic()-t.started)*1000,2),stop=out["status"],
+                            validity="unknown",graph_hops=t.depth)
+        out["trace"] = [dict(stage=e["tool"],ms=e["elapsed_ms"],outcome=e["status"],
+                             **({"error":e["error"]} if "error" in e else {})) for e in t.trace]
+        if self.plan_note:
+            out["trace"].append(self.plan_note)
+        # Unselected retrieval snippets must not disclose a deadline behind a pending fact gate.
+        show_hits = (self.kind=="query" and out["status"]=="source_only"
+                     and not self.graph_required and not self.address)
+        return out | dict(authority="development",published=False,intent=self.intent,terms=self.terms,
+                          release_id=t.release,hits=t.hits if show_hits else [])
+
+
+class State(TypedDict):
+    turn: TurnAgent
+
+
+def guarded(method):
+    def node(state):
+        turn = state["turn"]
+        try:
+            if method=="render":
+                turn.reply = turn.render()
+                turn.t.check()
+            else:
+                getattr(turn,method)()
+        except ProviderError as exc:
+            turn.plan_note = dict(stage=method,error=str(exc),outcome="unavailable")
+            turn.stop("unavailable")
+        except LimitReached:
+            turn.stop("budget_exceeded")
+        except TimeoutError:
+            turn.stop("timeout")
+        except (sg.Invalid,OSError,KeyError,ValueError):
+            turn.stop("invalid_evidence")
+        return {"turn":turn}
+    return node
+
+
+def build():
+    graph = StateGraph(State)
+    for name in ("prepare","decide","execute","observe","render"):
+        graph.add_node(name,guarded(name))
+    graph.add_edge(START,"prepare")
+    for node,next_step in (("prepare","decide"),("decide","execute"),("execute","observe")):
+        graph.add_conditional_edges(node,lambda s,n=next_step: END if s["turn"].reply else n,[END,next_step])
+    graph.add_conditional_edges("observe",lambda s: END if s["turn"].reply else
+                                "render" if s["turn"].finished else "decide",[END,"render","decide"])
+    graph.add_edge("render",END)
+    return graph.compile()
+
+
+ENGINE = build()
+
+
+def run(turn):
+    state = ENGINE.invoke({"turn":turn},config={"recursion_limit":3*turn.t.limit+6})
+    return state["turn"].output()

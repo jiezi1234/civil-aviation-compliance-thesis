@@ -11,10 +11,10 @@ def _terms(text):
                for i in range(len(s)-1))
 
 
-def lookup(base, question):
+def candidates(base,question):
     named, state = answer.anchor(question, base)
     if state in {"empty","clarify"}:
-        return references.result(state, answer.MESSAGES[state], model_mode="local")
+        return [],False,state
     exact = bool(named and re.search(references.LABEL, question))
     terms = _terms(question)
     candidates = []
@@ -23,16 +23,24 @@ def lookup(base, question):
         matches = {t for t in terms if t in row["body_text"]}
         if exact or (not terms and named) or (len(matches)>=3 and len(matches)*3>=len(terms)):
             candidates.append((-len(matches),uid))
-    if not candidates:
+    return [uid for _,uid in sorted(candidates)[:3]],exact,None
+
+
+def lookup(base, question, *, selected=None):
+    candidates_list,exact,state = candidates(base,question)
+    if state:
+        return references.result(state,answer.MESSAGES[state],model_mode="local")
+    terms = _terms(question)
+    if not candidates_list:
         return references.result("empty", "开发样本中没有找到匹配度足够的原文。"
                                  "可以补充文件名、中文条号或动作关键词。", model_mode="local")
     status = "source_only" if exact else "clarify"
     out = references.result(status, "已按指定条号定位到原文。" if exact else
                             "本地按关键词找到以下候选条款。请选择一条继续核对，尚未判断是否适用。",
                             sources={}, model_mode="local", route="local_lookup")
-    for i, (_, uid) in enumerate(sorted(candidates)[:3], 1):
+    for i,uid in enumerate(candidates_list if selected is None else list(selected),1):
         ref = f"E{i}"
-        row = out["sources"][ref] = base.clause(uid)
+        row = out["sources"][ref] = base.clause(uid) if selected is None else selected[uid]
         c = references.excerpt(row, ref, origin="local_lookup")
         if not exact and terms:
             matches = list(answer.segments({ref:row}).values())

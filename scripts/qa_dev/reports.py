@@ -1,11 +1,8 @@
 """Versioned evidence for the project's Q05 reporting dialogue. Development use only."""
 from contextlib import closing
 import json
-
 import re
 
-from .cross_reply import query
-from .cross_search import PathRequest
 import caac_source_graph as sg
 from .corpus import RESERVE, separated
 from .references import excerpt, result
@@ -51,15 +48,18 @@ class DialogueSources:
                   ("doc_version_id","file_sha256","source_id")), "Dialogue source drift")
         return dict(sg.cite(row), sample_id="dialogue/" + key)
 
+    def unit(self,key):
+        return EXTRA[key][1] if key in EXTRA else self.base.records[key]["unit_id"]
+
     def by_name(self, key):
-        return self.clause(EXTRA[key][1] if key in EXTRA else self.base.records[key]["unit_id"])
+        return self.clause(self.unit(key))
 
 
 def quote(sources, keys):
     rows, quotes = {}, []
     for i, key in enumerate(keys, 1):
         ref = f"E{i}"
-        row = rows[ref] = sources.by_name(key)
+        row = rows[ref] = sources[key]
         quotes.append(excerpt(row, ref, origin="development_case"))
     return dict(sources=rows, citations=quotes, model_mode="local", route="report_case")
 
@@ -73,7 +73,7 @@ def pending(facts):
     return [name for name in required if name not in facts]
 
 
-def partial(sources, facts):
+def _partial(sources, facts):
     """Show what the evidence can support, without a deadline until the gate is met."""
     missing = pending(facts)
     if facts.get("confirmed") is False or facts.get("reportable") is False:
@@ -93,9 +93,21 @@ def partial(sources, facts):
     return result("clarify", "".join(parts), missing=missing) | quote(sources, keys)
 
 
-def resolve(sources, facts):
-    """Recompute on every correction. Never reuse a result from a different set of facts."""
-    waiting = partial(sources, facts)
+def required_readings(facts):
+    """Only scoped local readings are permitted before all reporting facts are known."""
+    if facts.get("confirmed") is False or facts.get("reportable") is False:
+        return ["start"]
+    missing = pending(facts)
+    if missing:
+        keys = ["notice","start"] if facts.get("confirmed") is not True else ["start"]
+        return keys+(["category"] if "emergency" in missing else [])
+    if not facts["emergency"]:
+        return ["start","ordinary"]
+    return ["deadline"] if facts["is_atc"] else []
+
+
+def scoped_answer(sources, facts):
+    waiting = _partial(sources, facts)
     if waiting is not None:
         return waiting
     if facts["emergency"] is False:
@@ -110,14 +122,29 @@ def resolve(sources, facts):
         out["citations"] = [excerpt(row, "E1", text.index(marker), origin="development_case")]
         return result("scope_mismatch", "涉及空管特殊情形，普通报送路径已停止。"
                       "请先核对第十四条第（三）项中的受理范围。") | out
-    # Locate the event by its source phrase. The result must be the same source
-    # already shown in the clarification turns, even if graph coverage grows.
-    starts = {link.src for link in sources.explorer.catalog.links.values()
-              if link.rule=="event_form" and "外来物损伤航空器事件" in link.evidence[0]["span"][2]}
-    sg.ensure(starts=={sources.by_name("start")["unit_id"]},"No unique report event")
-    request = PathRequest(start=next(iter(starts)),hops=2,facts=facts,
-                          relations=["REFINES_PROCEDURE","SPECIFIES_DEADLINE"])
-    out = query(sources.explorer,request)
+    raise sg.Invalid("Missing report case readings")
+
+
+def upload_quote(step):
+    form = step["evidence"][1]
+    uploads = re.findall(r"由[^，。；\n]{2,26}上传签字的《[^》]+》",form["span"][2])
+    sg.ensure(len(uploads)==1 and form["ref"]=="E2","Missing or ambiguous upload role")
+    return uploads[0]
+
+
+def from_procedure(out,facts):
+    """Give the verified part of a compound answer before asking about the timing branch."""
+    missing = pending(facts)
+    steps = out["paths"][0]["steps"]
+    sg.ensure(missing and out["search"]["total"]==1 and [s["rule"] for s in steps]==["event_form"],
+              "Incomplete or ambiguous procedure")
+    return out | dict(status="clarify",route="report_case",missing=missing,
+                      answer=f"签字确认表的上传主体可查 E2 原文“{upload_quote(steps[0])}”。\n"
+                      "现有条件还不能确定报告表填报时限。"+"".join(PROMPTS[k] for k in missing))
+
+
+def from_path(out,facts):
+    """Render only identifiers and excerpts verified by the agent's last get_clauses call."""
     out["route"] = "report_case"
     if out["status"]!="source_only":
         return out
@@ -128,14 +155,23 @@ def resolve(sources, facts):
     location = "境内" if facts["domestic"] else "境外"
     matches = re.findall(r"(\d+\s*小时内)（事件发生在我国"+location+r"）",due["span"][2])
     sg.ensure(len(matches)==1 and "事件发生后" in due["span"][2],"Ambiguous time reference")
-    form = steps[0]["evidence"][1]
-    uploads = re.findall(r"由[^，。；\n]{2,26}上传签字的《[^》]+》",form["span"][2])
+    upload = upload_quote(steps[0])
     calls = re.findall(r"事发相关单位应当立即通过电话向[^，；。\n]{2,40}报告事件信息",
                        out["citations"][2]["focus"])
-    sg.ensure(len(uploads)==len(calls)==1 and form["ref"]=="E2" and due["ref"]=="E3",
+    sg.ensure(len(calls)==1 and due["ref"]=="E3",
               "Missing or ambiguous report roles")
     out["answer"] = (f"按本轮提供的{location}紧急事件条件，E3 的民用航空安全信息报告表填报时限为"
                      f"事件发生后{matches[0]}。签字确认表是另一份材料。\n"
-                     f"E2 原文“{uploads[0]}”。\nE3 原文“{calls[0]}”。\n"
+                     f"E2 原文“{upload}”。\nE3 原文“{calls[0]}”。\n"
                      "跨文件关联仍待复核，不能据此认定个案适用性。")
     return out
+
+
+def resolve(sources,facts):
+    """Use the same agent when running a case without the HTTP service."""
+    from .flow import Question, run_scoped
+    return run_scoped(sources,Question(question="外来物损伤航空器事件如何报告？",facts=facts),kind="report")
+
+
+def partial(sources,facts):
+    return resolve(sources,facts) if pending(facts) or facts.get("confirmed") is False or facts.get("reportable") is False else None

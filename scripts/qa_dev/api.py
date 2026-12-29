@@ -7,6 +7,7 @@ from starlette.middleware.trustedhost import TrustedHostMiddleware
 from caac_source_graph import Invalid
 from .provider import Models
 from .demo import QUESTIONS
+from .agent_contract import REGISTRY, functions
 from .flow import Question, ask, pipeline
 from .paths import live_paths
 from .reports import DialogueSources
@@ -18,7 +19,7 @@ from .cross_search import PathRequest
 
 
 def make_app(corpus,index,settings,*,live=False,reader=live_paths,session_path=":memory:",explorer=None):
-    app = FastAPI(title="民航条款查证｜开发联调",version="0.3",
+    app = FastAPI(title="民航合规问答 Agent｜开发联调",version="0.5",
                   description="只返回带原文位置的开发样本和候选路径，未核准为合规结论。")
     app.add_middleware(TrustedHostMiddleware,allowed_hosts=["127.0.0.1","localhost","testserver"])
     slot = Lock()
@@ -29,7 +30,14 @@ def make_app(corpus,index,settings,*,live=False,reader=live_paths,session_path="
     def health():
         return dict(release_id=corpus.release,dialogue_release=sources.release,
                     clauses=len(corpus.rows),pieces=len(corpus.pieces),
-                    cross=explorer.catalog.describe(),live_models=live,published=False)
+                    cross=explorer.catalog.describe(),live_models=live,published=False,
+                    agent=dict(engine="LangGraph",tools=list(REGISTRY),read_only=True))
+
+    @app.get("/agent/tools", summary="问答 Agent 使用的只读工具及参数定义")
+    def contracts():
+        # No endpoint is exposed for executing a tool outside the current turn.
+        return dict(tools=functions(REGISTRY),read_only=True,release_id=sources.release,
+                    published=False,validity="unknown")
 
     @app.get("/examples")
     def examples():
@@ -53,11 +61,11 @@ def make_app(corpus,index,settings,*,live=False,reader=live_paths,session_path="
         finally:
             slot.release()
 
-    def run(request,online):
-        models = Models(settings,live=online,cache=not online,limit=3)
+    def run(request,online,**context):
+        models = Models(settings,live=online,cache=not online,limit=9)
         try:
-            graph=pipeline(corpus,index,settings,models,graph_reader=reader,explorer=explorer)
-            data=ask(graph,corpus,request)
+            graph=pipeline(corpus,index,settings,models,graph_reader=reader,sources=sources)
+            data=ask(graph,corpus,request,**context)
             data.setdefault("model_mode","online" if online else "replay")
             return data
         finally:
@@ -80,6 +88,6 @@ def make_app(corpus,index,settings,*,live=False,reader=live_paths,session_path="
         with exclusive():
             return run(Question(**QUESTIONS[key]),False)
 
-    mount(app, sources, session_path, exclusive, lambda request: run(request,live))
+    mount(app, sources, session_path, exclusive, lambda request,**ctx: run(request,live,local=True,**ctx))
     attach(app)
     return app

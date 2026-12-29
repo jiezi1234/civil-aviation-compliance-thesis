@@ -1,14 +1,12 @@
-"""Development workflow. No approved-fact or publication channel."""
-from time import perf_counter
-from typing import Literal,TypedDict
-from pydantic import BaseModel,Field,ConfigDict,StrictBool,field_validator
-from langgraph.graph import StateGraph, START, END
+"""One QA agent for the HTTP, dialogue and CLI entry points."""
+from types import SimpleNamespace
+from typing import Literal
 
-from caac_source_graph import Invalid
-from . import answer,paths,cross_route
-from .cross_reply import error as path_error
-from .cross_search import PathRequest
-from .provider import ProviderError
+from pydantic import BaseModel, Field, ConfigDict, StrictBool, field_validator
+
+from . import agent, cross_route, facts, paths, reports, routing
+from .agent_tools import Toolset
+from .corpus import Corpus
 
 
 class Question(BaseModel):
@@ -36,140 +34,48 @@ class Question(BaseModel):
         return v
 
 
-class State(TypedDict, total=False):
-    request: Question
-    status: str
-    trace: list
-    intent: str
-    terms: list
-    anchors: list
-    hits: list
-    chosen: list
-    paths: list
-    missing: list
-    sources: dict
-    selection: dict
-    citations: list
-    degraded: str
-    cross: dict
-
-
-def step(fn):
-    def run(state):
-        if state.get("status"):
-            return {}
-        start = perf_counter()
-        error = None
+def run_scoped(sources,request,*,kind="query",index=None,settings=None,models=None,
+               reader=paths.live_paths,as_of=None,path=None,prefix=(),handle=None,local=True):
+    """Server-owned bindings never come from a model tool call or an HTTP question field."""
+    problem = None
+    if kind=="query" and request.mode=="hybrid":
         try:
-            patch = fn(state)
-        except ProviderError as e:
-            patch,error = {"status":"unavailable"},str(e)
-        except (Invalid,OSError,KeyError,ValueError) as e:
-            patch,error = {"status":"invalid_evidence"},type(e).__name__
-        timing = dict(stage=fn.__name__,ms=round((perf_counter()-start)*1000,2),
-                      outcome=patch.get("status") or patch.get("degraded") or "ok")
-        if error:
-            timing["error"]=error
-        return {**patch,"trace":state.get("trace",[])+[timing]}
-    return run
+            path = cross_route.parse(request.question,request.hops)
+        except cross_route.InvalidRequest as exc:
+            problem = str(exc)
+        if path:
+            kind = "cross"
+            if "hops" in request.model_fields_set and path.hops>request.hops and not path.exact:
+                path = path.model_copy(update={"hops":request.hops})
+            path = path.model_copy(update={"max_paths":request.max_paths})
+        elif routing.REPORT.search(request.question) and routing.REPORT_FOCUS.search(request.question):
+            delta = facts.extract(facts.Turn(revision=0,message=request.question,facts=request.facts))
+            if delta.conflicts:
+                problem = "同一问题给出了相互冲突的事件条件，请先核实。"
+            else:
+                kind = "report"
+                request = request.model_copy(update={"facts":facts.merge({},delta,1)[0]})
+    tools = Toolset(sources,index,settings or {},models,request,reader=reader,as_of=as_of,
+                    path=path,prefix=prefix,allow_local=(local or kind in {"cross","report"}))
+    turn = agent.TurnAgent(tools,kind=kind,handle=handle)
+    if problem:
+        turn.stop("clarify",problem)
+        return turn.output()
+    return agent.run(turn)
 
 
-def pipeline(corpus, index, settings, models, graph_reader=paths.live_paths, *, explorer=None):
-    def multi(req, parsed):
-        out = cross_route.single(explorer or cross_route.live(settings),req,parsed)
-        return dict(status=out["status"],intent="multi",cross=out)
+def pipeline(corpus,index,settings,models,graph_reader=paths.live_paths,*,explorer=None,sources=None):
+    if sources is None:
+        if explorer is None and isinstance(corpus,Corpus):
+            explorer = cross_route.live(settings)
+        sources = (reports.DialogueSources(corpus,explorer) if explorer else
+                   SimpleNamespace(release=corpus.release,base=corpus,explorer=None,clause=corpus.clause))
 
-    def parse(s):
-        q = s["request"].question
-        req = s["request"]
-        if req.mode=="hybrid":
-            try:
-                address = cross_route.parse(q,req.hops)
-            except cross_route.InvalidRequest as exc:
-                return dict(status="clarify",intent="multi",cross=path_error("clarify") | dict(answer=str(exc)))
-            if address:
-                return multi(req,address)
-        parsed = answer.parse(models,q)
-        anchors,status = answer.anchor(q,corpus)
-        if parsed["intent"]=="outside":
-            status="outside"
-        return dict(**parsed,anchors=anchors,status=status)
-
-    def vector(s):
-        vector = models.embed([s["request"].question])[0]
-        hits = index.search(vector)
-        if s["anchors"] and s["intent"] != "multi":
-            hits = [hit for hit in hits if hit["unit_id"] in s["anchors"]]
-        return dict(hits=hits,status=None if hits else "empty")
-
-    def expand(s):
-        req = s["request"]
-        vector_ids = [hit["unit_id"] for hit in s["hits"]]
-        if req.mode=="vector":
-            return dict(chosen=vector_ids[:req.top_k],paths=[])
-        if s["intent"]=="multi" and s["anchors"]:
-            seeds = [k for k in vector_ids if k in s["anchors"]]
-            if not seeds:
-                return dict(status="insufficient_path")
-        else:
-            seeds = vector_ids
-        if s["intent"]=="multi":
-            return multi(req,PathRequest(start=seeds[0],hops=req.hops,focus=req.question[:100]))
-        try:
-            found = graph_reader(settings,corpus,seeds,req)
-        except paths.Unavailable:
-            return dict(chosen=vector_ids[:req.top_k],paths=[],degraded="graph_unavailable")
-        ranked = paths.ranked_paths(found,s["intent"],s["terms"])
-        # Re-rank only when a verified live path matches a question term.
-        matches = {p["unit_id"] for p in ranked
-                   if any(term in edge["target"] or edge["target"] in term
-                          for term in s["terms"] for edge in p["steps"])}
-        scores = {h["unit_id"]:h["score"] for h in s["hits"]}
-        ordered = sorted(vector_ids,key=lambda u:-(scores[u]+(0.04 if u in matches else 0)))
-        chosen = ordered[:req.top_k]
-        ranked = [p for p in ranked if p["unit_id"] in chosen]
-        ranked.sort(key=lambda p:chosen.index(p["unit_id"]))
-        return dict(chosen=chosen, paths=ranked[:req.max_paths])
-
-    def hydrate(s):
-        return dict(sources={f"E{i}":corpus.clause(uid) for i,uid in enumerate(s["chosen"],1)})
-
-    def select(s):
-        return dict(selection=answer.select(models,s["request"].question,s["sources"]))
-
-    def verify(s):
-        status,cites = answer.verify(s["selection"],s["sources"])
-        # A uniquely named starting clause is user-provided scope. Keep it distinct
-        # from model-selected evidence in both experiment arms. Never fill in a hop.
-        if s["intent"]=="multi" and status=="source_only":
-            cites = answer.include_anchor(s["request"].question,s["sources"],s["anchors"],cites)
-        chosen = {c["unit_id"]:c for c in cites}
-        display = []
-        for p in s.get("paths",[]):
-            c=chosen.get(p["unit_id"])
-            if c and p["source"]=="neo4j" and c["start"]<=p["focus_start"]<c["end"]:
-                display.append(dict(p, purpose="candidate_context"))
-        return dict(status=status,citations=cites,paths=display)
-
-    builder = StateGraph(State)
-    previous = START
-    for fn in [parse,vector,expand,hydrate,select,verify]:
-        builder.add_node(fn.__name__,step(fn))
-        builder.add_edge(previous,fn.__name__)
-        previous=fn.__name__
-    builder.add_edge(previous,END)
-    return builder.compile()
+    def execute(request,*,local=False,**context):
+        return run_scoped(sources,request,index=index,settings=settings,models=models,
+                          reader=graph_reader,local=local,**context)
+    return execute
 
 
-def ask(workflow,corpus,request):
-    state = workflow.invoke(dict(request=request,trace=[]))
-    if "cross" in state:
-        return state["cross"] | dict(release_id=corpus.release,intent="multi",trace=state["trace"])
-    status=state["status"]
-    if status!="source_only":
-        state["paths"]=[]
-    citations=state.get("citations",[])
-    return dict(authority="development",published=False,release_id=corpus.release,
-                status=status,answer=answer.compose(status,citations,state.get("missing",[])),
-                **{k:state[k] for k in ("trace","intent","terms","missing","degraded","paths",
-                                         "hits","chosen","sources","citations") if k in state})
+def ask(workflow,corpus,request,**context):
+    return workflow(request,**context)

@@ -14,7 +14,7 @@ from qa_dev.demo import QUESTIONS
 
 def main():
     parser=ArgumentParser(description=__doc__)
-    parser.add_argument("command",choices=["build","demo","ask","serve"])
+    parser.add_argument("command",choices=["build","demo","agent-demo","ask","serve"])
     parser.add_argument("question",nargs="?")
     parser.add_argument("--live",action="store_true",help="Allow online DashScope calls")
     parser.add_argument("--mode",choices=["vector","hybrid"],default="hybrid")
@@ -24,11 +24,14 @@ def main():
     args=parser.parse_args()
     if args.command=="ask" and not args.question:
         parser.error("A question is required")
+    if args.command=="agent-demo" and (args.question or args.facts or args.hops or args.mode!="hybrid"):
+        parser.error("agent-demo runs the fixed public example only")
     if os.name!="nt":
         os.umask(0o077)
     config=dotenv_values(sg.ROOT/".env")
     corpus=Corpus()
-    models=Models(config,live=args.live,cache=args.command!="ask" or not args.live)
+    models=Models(config,live=args.live,cache=args.command!="ask" or not args.live,
+                  limit=7 if args.command=="agent-demo" else 9 if args.command=="ask" else 30)
     try:
         idx=Index(corpus)
         if args.command=="build":
@@ -43,6 +46,19 @@ def main():
                         access_log=False)
             return
         workflow=pipeline(corpus,idx,config,models)
+        if args.command=="agent-demo":
+            out=ask(workflow,corpus,Question(**QUESTIONS["agent"]))
+            if args.json:
+                print(sg.pack(out))
+            else:
+                print(out["status"],out["answer"])
+                for step in out["agent"]["tools"]:
+                    print(step["order"],step["by"],step["tool"],step["backend"],step["status"],
+                          step.get("hops",""),step.get("count",""))
+                print("planner",out["agent"]["mode"],out["agent"]["planner_errors"])
+            if out["status"]!="source_only" or out["agent"]["graph_hops"]!=2:
+                raise SystemExit("Incomplete agent demo")
+            return
         if args.command=="ask":
             request=Question(question=args.question,mode=args.mode,facts=args.facts,
                              **({"hops":args.hops} if args.hops else {}))
@@ -64,6 +80,9 @@ def main():
             return
         report={}
         for key,params in QUESTIONS.items():
+            if key=="agent":
+                # This example has its own tool-choice test, outside the paired experiment.
+                continue
             for mode in ("vector","hybrid"):
                 req=Question(**params,mode=mode)
                 result=ask(workflow,corpus,req)
@@ -80,7 +99,7 @@ def main():
         if any(p["result"]["status"] in {"invalid_evidence","unavailable"} for p in report.values()):
             raise SystemExit("Check failed stages in "+target.name)
     finally:
-        if args.command!="ask":
+        if args.command!="ask" and not (args.command=="agent-demo" and args.json):
             charged=[e for e in models.calls if not e["cached"]]
             print("model requests",len(charged),"tokens",
                   sum((e["usage"] or {}).get("total_tokens",0) for e in charged),flush=True)
