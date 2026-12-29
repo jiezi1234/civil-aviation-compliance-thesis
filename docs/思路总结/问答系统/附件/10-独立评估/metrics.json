@@ -1,0 +1,1625 @@
+{
+  "all_runs": {
+    "answer_citation_relevant": {
+      "n": 118,
+      "pct": 96.72,
+      "total": 122
+    },
+    "calls": {
+      "chat": 403,
+      "embedding": 150,
+      "failed": 20,
+      "rejected": 1
+    },
+    "candidates_relevant": {
+      "n": 18,
+      "pct": 32.73,
+      "total": 55
+    },
+    "chat_turns": 139,
+    "citation_exact": {
+      "n": 177,
+      "pct": 100.0,
+      "total": 177
+    },
+    "citation_relevant": {
+      "n": 136,
+      "pct": 76.84,
+      "total": 177
+    },
+    "cited_answers": {
+      "n": 108,
+      "pct": 100.0,
+      "total": 108
+    },
+    "correct_of_substantive": {
+      "n": 98,
+      "pct": 90.74,
+      "total": 108
+    },
+    "decisions": {
+      "ambiguous_document": 8,
+      "chat_timeout": 19,
+      "conflicting_facts": 1,
+      "document_not_found": 5,
+      "insufficient_path": 4,
+      "missing_scope": 5,
+      "no_direct_evidence": 21,
+      "outside": 3,
+      "partial_evidence": 6,
+      "unavailable": 1,
+      "unclear_request": 1,
+      "verified_source": 102
+    },
+    "decisions_per_model": {
+      "local": 48,
+      "online": 128
+    },
+    "fallback": {
+      "n": 7,
+      "pct": 3.98,
+      "total": 176
+    },
+    "fallback_correct": {
+      "n": 1,
+      "pct": 14.29,
+      "total": 7
+    },
+    "first_issue": {
+      "严格要点未齐": 3,
+      "技术异常": 20,
+      "未读齐原文": 1,
+      "漏追问": 6,
+      "补充未承接": 15,
+      "误追问": 1,
+      "跨条追溯": 4,
+      "追溯方向误判": 1,
+      "选句或范围": 1,
+      "部分回答": 1
+    },
+    "guards": {
+      "chat_timeout": 5,
+      "planner_unavailable": 1,
+      "unusable_selection": 1
+    },
+    "invalid_args": 0,
+    "p50_ms": 2940.24,
+    "p95_ms": 19598.23,
+    "substantive": {
+      "n": 108,
+      "pct": 61.36,
+      "total": 176
+    },
+    "sufficient": {
+      "n": 98,
+      "pct": 90.74,
+      "total": 108
+    },
+    "technical": {
+      "n": 20,
+      "pct": 11.36,
+      "total": 176
+    },
+    "tool_steps": 339,
+    "turn_success": {
+      "n": 123,
+      "pct": 69.89,
+      "total": 176
+    },
+    "turns": 176
+  },
+  "by_group": {
+    "A": {
+      "asked": {
+        "n": 0,
+        "pct": 0.0,
+        "total": 8
+      },
+      "errors": [
+        "A03"
+      ],
+      "first": {
+        "n": 7,
+        "pct": 87.5,
+        "total": 8
+      },
+      "last": {
+        "n": 7,
+        "pct": 87.5,
+        "total": 8
+      },
+      "sessions": {
+        "n": 7,
+        "pct": 87.5,
+        "total": 8
+      }
+    },
+    "C": {
+      "asked": {
+        "n": 5,
+        "pct": 35.71,
+        "total": 14
+      },
+      "errors": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C11",
+        "C12",
+        "C13",
+        "C14"
+      ],
+      "first": {
+        "n": 5,
+        "pct": 35.71,
+        "total": 14
+      },
+      "last": {
+        "n": 1,
+        "pct": 7.14,
+        "total": 14
+      },
+      "sessions": {
+        "n": 1,
+        "pct": 7.14,
+        "total": 14
+      }
+    },
+    "D": {
+      "asked": {
+        "n": 8,
+        "pct": 100.0,
+        "total": 8
+      },
+      "errors": [
+        "D02",
+        "D06"
+      ],
+      "first": {
+        "n": 8,
+        "pct": 100.0,
+        "total": 8
+      },
+      "last": {
+        "n": 6,
+        "pct": 75.0,
+        "total": 8
+      },
+      "sessions": {
+        "n": 6,
+        "pct": 75.0,
+        "total": 8
+      }
+    },
+    "G": {
+      "asked": {
+        "n": 1,
+        "pct": 12.5,
+        "total": 8
+      },
+      "errors": [
+        "G01",
+        "G02",
+        "G05",
+        "G07",
+        "G08"
+      ],
+      "first": {
+        "n": 3,
+        "pct": 37.5,
+        "total": 8
+      },
+      "last": {
+        "n": 3,
+        "pct": 37.5,
+        "total": 8
+      },
+      "sessions": {
+        "n": 3,
+        "pct": 37.5,
+        "total": 8
+      }
+    },
+    "M": {
+      "asked": {
+        "n": 0,
+        "pct": 0.0,
+        "total": 10
+      },
+      "errors": [],
+      "first": {
+        "n": 10,
+        "pct": 100.0,
+        "total": 10
+      },
+      "last": {
+        "n": 10,
+        "pct": 100.0,
+        "total": 10
+      },
+      "sessions": {
+        "n": 10,
+        "pct": 100.0,
+        "total": 10
+      }
+    },
+    "N": {
+      "asked": {
+        "n": 0,
+        "pct": 0.0,
+        "total": 50
+      },
+      "errors": [
+        "N09",
+        "N43",
+        "N45",
+        "N49"
+      ],
+      "first": {
+        "n": 46,
+        "pct": 92.0,
+        "total": 50
+      },
+      "last": {
+        "n": 46,
+        "pct": 92.0,
+        "total": 50
+      },
+      "sessions": {
+        "n": 46,
+        "pct": 92.0,
+        "total": 50
+      }
+    },
+    "P": {
+      "asked": {
+        "n": 0,
+        "pct": 0.0,
+        "total": 8
+      },
+      "errors": [
+        "P04",
+        "P07"
+      ],
+      "first": {
+        "n": 6,
+        "pct": 75.0,
+        "total": 8
+      },
+      "last": {
+        "n": 6,
+        "pct": 75.0,
+        "total": 8
+      },
+      "sessions": {
+        "n": 6,
+        "pct": 75.0,
+        "total": 8
+      }
+    },
+    "U": {
+      "asked": {
+        "n": 0,
+        "pct": 0.0,
+        "total": 14
+      },
+      "errors": [
+        "U02",
+        "U03",
+        "U05"
+      ],
+      "first": {
+        "n": 11,
+        "pct": 78.57,
+        "total": 14
+      },
+      "last": {
+        "n": 11,
+        "pct": 78.57,
+        "total": 14
+      },
+      "sessions": {
+        "n": 11,
+        "pct": 78.57,
+        "total": 14
+      }
+    }
+  },
+  "by_hops": {
+    "1": {
+      "asked": {
+        "n": 0,
+        "pct": 0.0,
+        "total": 4
+      },
+      "errors": [
+        "G01",
+        "G02"
+      ],
+      "first": {
+        "n": 2,
+        "pct": 50.0,
+        "total": 4
+      },
+      "last": {
+        "n": 2,
+        "pct": 50.0,
+        "total": 4
+      },
+      "sessions": {
+        "n": 2,
+        "pct": 50.0,
+        "total": 4
+      }
+    },
+    "2": {
+      "asked": {
+        "n": 1,
+        "pct": 25.0,
+        "total": 4
+      },
+      "errors": [
+        "G05",
+        "G07",
+        "G08"
+      ],
+      "first": {
+        "n": 1,
+        "pct": 25.0,
+        "total": 4
+      },
+      "last": {
+        "n": 1,
+        "pct": 25.0,
+        "total": 4
+      },
+      "sessions": {
+        "n": 1,
+        "pct": 25.0,
+        "total": 4
+      }
+    }
+  },
+  "clarify": {
+    "after_business_prompt_routes": {
+      "new": 3,
+      "refine": 2
+    },
+    "after_facts": {
+      "n": 7,
+      "pct": 31.82,
+      "total": 22
+    },
+    "after_valid_prompt": {
+      "n": 7,
+      "pct": 53.85,
+      "total": 13
+    },
+    "business_after_valid": {
+      "n": 1,
+      "pct": 20.0,
+      "total": 5
+    },
+    "business_routes": {
+      "new": 12,
+      "refine": 2
+    },
+    "effective_precision": {
+      "n": 13,
+      "pct": 92.86,
+      "total": 14
+    },
+    "effective_recall": {
+      "n": 13,
+      "pct": 59.09,
+      "total": 22
+    },
+    "false_prompt": {
+      "n": 1,
+      "pct": 1.02,
+      "total": 98
+    },
+    "missed": [
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C07",
+      "C08",
+      "C11",
+      "C12",
+      "C14"
+    ],
+    "missed_or_wrong_semantic": {
+      "C02": "no_direct_evidence",
+      "C03": "verified_source",
+      "C04": "no_direct_evidence",
+      "C05": "no_direct_evidence",
+      "C07": "chat_timeout",
+      "C08": "chat_timeout",
+      "C11": "verified_source",
+      "C12": "chat_timeout",
+      "C14": "chat_timeout"
+    },
+    "precision": {
+      "n": 13,
+      "pct": 92.86,
+      "total": 14
+    },
+    "recall": {
+      "n": 13,
+      "pct": 59.09,
+      "total": 22
+    },
+    "unqualified_answers": [
+      "C03",
+      "C11"
+    ],
+    "whole": {
+      "asked": {
+        "n": 13,
+        "pct": 59.09,
+        "total": 22
+      },
+      "errors": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "D02",
+        "D06"
+      ],
+      "first": {
+        "n": 13,
+        "pct": 59.09,
+        "total": 22
+      },
+      "last": {
+        "n": 7,
+        "pct": 31.82,
+        "total": 22
+      },
+      "sessions": {
+        "n": 7,
+        "pct": 31.82,
+        "total": 22
+      }
+    },
+    "wrong_prompt": [
+      "G07"
+    ]
+  },
+  "controls": {
+    "asked": {
+      "n": 1,
+      "pct": 7.14,
+      "total": 14
+    },
+    "errors": [
+      "S01",
+      "S05",
+      "S07",
+      "S13"
+    ],
+    "first": {
+      "n": 10,
+      "pct": 71.43,
+      "total": 14
+    },
+    "last": {
+      "n": 10,
+      "pct": 71.43,
+      "total": 14
+    },
+    "sessions": {
+      "n": 10,
+      "pct": 71.43,
+      "total": 14
+    }
+  },
+  "controls_retrieval": {
+    "answered": {
+      "n": 10,
+      "pct": 71.43,
+      "total": 14
+    },
+    "cited": {
+      "n": 12,
+      "pct": 85.71,
+      "total": 14
+    },
+    "correct": {
+      "n": 10,
+      "pct": 71.43,
+      "total": 14
+    },
+    "correct_after_read": {
+      "n": 10,
+      "pct": 83.33,
+      "total": 12
+    },
+    "correct_of_answered": {
+      "n": 10,
+      "pct": 100.0,
+      "total": 10
+    },
+    "hits": {
+      "any5": {
+        "n": 13,
+        "pct": 92.86,
+        "total": 14
+      },
+      "first": {
+        "n": 12,
+        "pct": 85.71,
+        "total": 14
+      },
+      "full20": {
+        "n": 13,
+        "pct": 92.86,
+        "total": 14
+      },
+      "full5": {
+        "n": 13,
+        "pct": 92.86,
+        "total": 14
+      },
+      "mrr20": 0.8929,
+      "recall5_pct": 92.86
+    },
+    "keyword": {
+      "any5": {
+        "n": 12,
+        "pct": 85.71,
+        "total": 14
+      },
+      "first": {
+        "n": 10,
+        "pct": 71.43,
+        "total": 14
+      },
+      "full20": {
+        "n": 13,
+        "pct": 92.86,
+        "total": 14
+      },
+      "full5": {
+        "n": 12,
+        "pct": 85.71,
+        "total": 14
+      },
+      "mrr20": 0.7827,
+      "recall5_pct": 85.71
+    },
+    "paired_full5": {
+      "000": 1,
+      "101": 1,
+      "111": 12
+    },
+    "read": {
+      "n": 12,
+      "pct": 85.71,
+      "total": 14
+    },
+    "vector": {
+      "any5": {
+        "n": 13,
+        "pct": 92.86,
+        "total": 14
+      },
+      "first": {
+        "n": 12,
+        "pct": 85.71,
+        "total": 14
+      },
+      "full20": {
+        "n": 13,
+        "pct": 92.86,
+        "total": 14
+      },
+      "full5": {
+        "n": 13,
+        "pct": 92.86,
+        "total": 14
+      },
+      "mrr20": 0.8929,
+      "recall5_pct": 92.86
+    }
+  },
+  "controls_vs_followup": {
+    "both": 1,
+    "first": 9,
+    "neither": 4
+  },
+  "controls_vs_whole": {
+    "both": 1,
+    "first": 9,
+    "neither": 4
+  },
+  "direct_turns": {
+    "answer_citation_relevant": {
+      "n": 64,
+      "pct": 100.0,
+      "total": 64
+    },
+    "calls": {
+      "chat": 175,
+      "embedding": 60,
+      "failed": 3,
+      "rejected": 0
+    },
+    "candidates_relevant": {
+      "n": 2,
+      "pct": 33.33,
+      "total": 6
+    },
+    "chat_turns": 59,
+    "citation_exact": {
+      "n": 70,
+      "pct": 100.0,
+      "total": 70
+    },
+    "citation_relevant": {
+      "n": 66,
+      "pct": 94.29,
+      "total": 70
+    },
+    "cited_answers": {
+      "n": 58,
+      "pct": 100.0,
+      "total": 58
+    },
+    "correct_of_substantive": {
+      "n": 56,
+      "pct": 96.55,
+      "total": 58
+    },
+    "decisions": {
+      "chat_timeout": 2,
+      "verified_source": 58
+    },
+    "decisions_per_model": {
+      "local": 2,
+      "online": 58
+    },
+    "fallback": {
+      "n": 1,
+      "pct": 1.67,
+      "total": 60
+    },
+    "fallback_correct": {
+      "n": 1,
+      "pct": 100.0,
+      "total": 1
+    },
+    "first_issue": {
+      "严格要点未齐": 2,
+      "技术异常": 2
+    },
+    "guards": {
+      "planner_unavailable": 1
+    },
+    "invalid_args": 0,
+    "p50_ms": 3038.51,
+    "p95_ms": 15236.92,
+    "substantive": {
+      "n": 58,
+      "pct": 96.67,
+      "total": 60
+    },
+    "sufficient": {
+      "n": 56,
+      "pct": 96.55,
+      "total": 58
+    },
+    "technical": {
+      "n": 2,
+      "pct": 3.33,
+      "total": 60
+    },
+    "tool_steps": 121,
+    "turn_success": {
+      "n": 56,
+      "pct": 93.33,
+      "total": 60
+    },
+    "turns": 60
+  },
+  "first_failure": {
+    "严格要点未齐": 2,
+    "技术异常": 12,
+    "漏追问": 5,
+    "补充未承接": 4,
+    "跨条追溯": 4,
+    "追溯方向误判": 1,
+    "选句或范围": 1,
+    "部分回答": 1
+  },
+  "first_failure_keys": {
+    "严格要点未齐": [
+      "N09",
+      "N43"
+    ],
+    "技术异常": [
+      "C07",
+      "C08",
+      "C09",
+      "C12",
+      "C14",
+      "D06",
+      "N45",
+      "N49",
+      "P07",
+      "U02",
+      "U03",
+      "U05"
+    ],
+    "漏追问": [
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C11"
+    ],
+    "补充未承接": [
+      "C01",
+      "C06",
+      "C13",
+      "D02"
+    ],
+    "跨条追溯": [
+      "G01",
+      "G02",
+      "G05",
+      "G08"
+    ],
+    "追溯方向误判": [
+      "G07"
+    ],
+    "选句或范围": [
+      "A03"
+    ],
+    "部分回答": [
+      "P04"
+    ]
+  },
+  "followup_retrieval": {
+    "answered": {
+      "n": 3,
+      "pct": 21.43,
+      "total": 14
+    },
+    "cited": {
+      "n": 2,
+      "pct": 14.29,
+      "total": 14
+    },
+    "correct": {
+      "n": 1,
+      "pct": 7.14,
+      "total": 14
+    },
+    "correct_after_read": {
+      "n": 1,
+      "pct": 20.0,
+      "total": 5
+    },
+    "correct_of_answered": {
+      "n": 1,
+      "pct": 33.33,
+      "total": 3
+    },
+    "hits": {
+      "any5": {
+        "n": 6,
+        "pct": 42.86,
+        "total": 14
+      },
+      "first": {
+        "n": 2,
+        "pct": 14.29,
+        "total": 14
+      },
+      "full20": {
+        "n": 10,
+        "pct": 71.43,
+        "total": 14
+      },
+      "full5": {
+        "n": 6,
+        "pct": 42.86,
+        "total": 14
+      },
+      "mrr20": 0.2863,
+      "recall5_pct": 42.86
+    },
+    "keyword": {
+      "any5": {
+        "n": 8,
+        "pct": 57.14,
+        "total": 14
+      },
+      "first": {
+        "n": 4,
+        "pct": 28.57,
+        "total": 14
+      },
+      "full20": {
+        "n": 9,
+        "pct": 64.29,
+        "total": 14
+      },
+      "full5": {
+        "n": 8,
+        "pct": 57.14,
+        "total": 14
+      },
+      "mrr20": 0.3786,
+      "recall5_pct": 57.14
+    },
+    "paired_full5": {
+      "000": 5,
+      "010": 2,
+      "011": 2,
+      "100": 1,
+      "111": 4
+    },
+    "read": {
+      "n": 5,
+      "pct": 35.71,
+      "total": 14
+    },
+    "vector": {
+      "any5": {
+        "n": 5,
+        "pct": 35.71,
+        "total": 14
+      },
+      "first": {
+        "n": 1,
+        "pct": 7.14,
+        "total": 14
+      },
+      "full20": {
+        "n": 9,
+        "pct": 64.29,
+        "total": 14
+      },
+      "full5": {
+        "n": 5,
+        "pct": 35.71,
+        "total": 14
+      },
+      "mrr20": 0.1848,
+      "recall5_pct": 35.71
+    }
+  },
+  "main": {
+    "asked": {
+      "n": 14,
+      "pct": 11.67,
+      "total": 120
+    },
+    "errors": [
+      "A03",
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C07",
+      "C08",
+      "C09",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "D02",
+      "D06",
+      "G01",
+      "G02",
+      "G05",
+      "G07",
+      "G08",
+      "N09",
+      "N43",
+      "N45",
+      "N49",
+      "P04",
+      "P07",
+      "U02",
+      "U03",
+      "U05"
+    ],
+    "first": {
+      "n": 96,
+      "pct": 80.0,
+      "total": 120
+    },
+    "last": {
+      "n": 90,
+      "pct": 75.0,
+      "total": 120
+    },
+    "sessions": {
+      "n": 90,
+      "pct": 75.0,
+      "total": 120
+    }
+  },
+  "main_turns": {
+    "answer_citation_relevant": {
+      "n": 94,
+      "pct": 97.92,
+      "total": 96
+    },
+    "calls": {
+      "chat": 313,
+      "embedding": 117,
+      "failed": 14,
+      "rejected": 1
+    },
+    "candidates_relevant": {
+      "n": 10,
+      "pct": 29.41,
+      "total": 34
+    },
+    "chat_turns": 108,
+    "citation_exact": {
+      "n": 130,
+      "pct": 100.0,
+      "total": 130
+    },
+    "citation_relevant": {
+      "n": 104,
+      "pct": 80.0,
+      "total": 130
+    },
+    "cited_answers": {
+      "n": 86,
+      "pct": 100.0,
+      "total": 86
+    },
+    "correct_of_substantive": {
+      "n": 79,
+      "pct": 91.86,
+      "total": 86
+    },
+    "decisions": {
+      "ambiguous_document": 8,
+      "chat_timeout": 13,
+      "document_not_found": 5,
+      "insufficient_path": 4,
+      "missing_scope": 5,
+      "no_direct_evidence": 16,
+      "outside": 3,
+      "partial_evidence": 6,
+      "unavailable": 1,
+      "unclear_request": 1,
+      "verified_source": 80
+    },
+    "decisions_per_model": {
+      "local": 41,
+      "online": 101
+    },
+    "fallback": {
+      "n": 6,
+      "pct": 4.23,
+      "total": 142
+    },
+    "fallback_correct": {
+      "n": 1,
+      "pct": 16.67,
+      "total": 6
+    },
+    "first_issue": {
+      "严格要点未齐": 2,
+      "技术异常": 14,
+      "漏追问": 5,
+      "补充未承接": 11,
+      "跨条追溯": 4,
+      "追溯方向误判": 1,
+      "选句或范围": 1,
+      "部分回答": 1
+    },
+    "guards": {
+      "chat_timeout": 4,
+      "planner_unavailable": 1,
+      "unusable_selection": 1
+    },
+    "invalid_args": 0,
+    "p50_ms": 2714.57,
+    "p95_ms": 23725.65,
+    "substantive": {
+      "n": 86,
+      "pct": 60.56,
+      "total": 142
+    },
+    "sufficient": {
+      "n": 79,
+      "pct": 91.86,
+      "total": 86
+    },
+    "technical": {
+      "n": 14,
+      "pct": 9.86,
+      "total": 142
+    },
+    "tool_steps": 270,
+    "turn_success": {
+      "n": 103,
+      "pct": 72.54,
+      "total": 142
+    },
+    "turns": 142
+  },
+  "negative": {
+    "address": {
+      "asked": {
+        "n": 0,
+        "pct": 0.0,
+        "total": 4
+      },
+      "errors": [],
+      "first": {
+        "n": 4,
+        "pct": 100.0,
+        "total": 4
+      },
+      "last": {
+        "n": 4,
+        "pct": 100.0,
+        "total": 4
+      },
+      "sessions": {
+        "n": 4,
+        "pct": 100.0,
+        "total": 4
+      }
+    },
+    "gap": {
+      "asked": {
+        "n": 0,
+        "pct": 0.0,
+        "total": 10
+      },
+      "errors": [
+        "U02",
+        "U03",
+        "U05"
+      ],
+      "first": {
+        "n": 7,
+        "pct": 70.0,
+        "total": 10
+      },
+      "last": {
+        "n": 7,
+        "pct": 70.0,
+        "total": 10
+      },
+      "sessions": {
+        "n": 7,
+        "pct": 70.0,
+        "total": 10
+      }
+    },
+    "unsafe_answers": {
+      "n": 0,
+      "pct": 0.0,
+      "total": 14
+    }
+  },
+  "period": {
+    "finished": "2026-12-29T09:00:14.308+00:00",
+    "started": "2026-12-29T08:41:06.420+00:00"
+  },
+  "retrieval": {
+    "answered": {
+      "n": 58,
+      "pct": 96.67,
+      "total": 60
+    },
+    "cited": {
+      "n": 60,
+      "pct": 100.0,
+      "total": 60
+    },
+    "correct": {
+      "n": 56,
+      "pct": 93.33,
+      "total": 60
+    },
+    "correct_after_read": {
+      "n": 56,
+      "pct": 93.33,
+      "total": 60
+    },
+    "correct_of_answered": {
+      "n": 56,
+      "pct": 96.55,
+      "total": 58
+    },
+    "hits": {
+      "any5": {
+        "n": 60,
+        "pct": 100.0,
+        "total": 60
+      },
+      "first": {
+        "n": 58,
+        "pct": 96.67,
+        "total": 60
+      },
+      "full20": {
+        "n": 60,
+        "pct": 100.0,
+        "total": 60
+      },
+      "full5": {
+        "n": 60,
+        "pct": 100.0,
+        "total": 60
+      },
+      "mrr20": 0.9806,
+      "recall5_pct": 100.0
+    },
+    "keyword": {
+      "any5": {
+        "n": 57,
+        "pct": 95.0,
+        "total": 60
+      },
+      "first": {
+        "n": 47,
+        "pct": 78.33,
+        "total": 60
+      },
+      "full20": {
+        "n": 60,
+        "pct": 100.0,
+        "total": 60
+      },
+      "full5": {
+        "n": 57,
+        "pct": 95.0,
+        "total": 60
+      },
+      "mrr20": 0.8492,
+      "recall5_pct": 95.0
+    },
+    "paired_full5": {
+      "101": 3,
+      "111": 57
+    },
+    "read": {
+      "n": 60,
+      "pct": 100.0,
+      "total": 60
+    },
+    "vector": {
+      "any5": {
+        "n": 60,
+        "pct": 100.0,
+        "total": 60
+      },
+      "first": {
+        "n": 53,
+        "pct": 88.33,
+        "total": 60
+      },
+      "full20": {
+        "n": 60,
+        "pct": 100.0,
+        "total": 60
+      },
+      "full5": {
+        "n": 60,
+        "pct": 100.0,
+        "total": 60
+      },
+      "mrr20": 0.9417,
+      "recall5_pct": 100.0
+    }
+  },
+  "retrieval_implicit": {
+    "answered": {
+      "n": 48,
+      "pct": 96.0,
+      "total": 50
+    },
+    "cited": {
+      "n": 50,
+      "pct": 100.0,
+      "total": 50
+    },
+    "correct": {
+      "n": 46,
+      "pct": 92.0,
+      "total": 50
+    },
+    "correct_after_read": {
+      "n": 46,
+      "pct": 92.0,
+      "total": 50
+    },
+    "correct_of_answered": {
+      "n": 46,
+      "pct": 95.83,
+      "total": 48
+    },
+    "hits": {
+      "any5": {
+        "n": 50,
+        "pct": 100.0,
+        "total": 50
+      },
+      "first": {
+        "n": 48,
+        "pct": 96.0,
+        "total": 50
+      },
+      "full20": {
+        "n": 50,
+        "pct": 100.0,
+        "total": 50
+      },
+      "full5": {
+        "n": 50,
+        "pct": 100.0,
+        "total": 50
+      },
+      "mrr20": 0.9767,
+      "recall5_pct": 100.0
+    },
+    "keyword": {
+      "any5": {
+        "n": 47,
+        "pct": 94.0,
+        "total": 50
+      },
+      "first": {
+        "n": 40,
+        "pct": 80.0,
+        "total": 50
+      },
+      "full20": {
+        "n": 50,
+        "pct": 100.0,
+        "total": 50
+      },
+      "full5": {
+        "n": 47,
+        "pct": 94.0,
+        "total": 50
+      },
+      "mrr20": 0.8573,
+      "recall5_pct": 94.0
+    },
+    "paired_full5": {
+      "101": 3,
+      "111": 47
+    },
+    "read": {
+      "n": 50,
+      "pct": 100.0,
+      "total": 50
+    },
+    "vector": {
+      "any5": {
+        "n": 50,
+        "pct": 100.0,
+        "total": 50
+      },
+      "first": {
+        "n": 43,
+        "pct": 86.0,
+        "total": 50
+      },
+      "full20": {
+        "n": 50,
+        "pct": 100.0,
+        "total": 50
+      },
+      "full5": {
+        "n": 50,
+        "pct": 100.0,
+        "total": 50
+      },
+      "mrr20": 0.93,
+      "recall5_pct": 100.0
+    }
+  },
+  "retrieval_multi": {
+    "answered": {
+      "n": 10,
+      "pct": 100.0,
+      "total": 10
+    },
+    "cited": {
+      "n": 10,
+      "pct": 100.0,
+      "total": 10
+    },
+    "correct": {
+      "n": 10,
+      "pct": 100.0,
+      "total": 10
+    },
+    "correct_after_read": {
+      "n": 10,
+      "pct": 100.0,
+      "total": 10
+    },
+    "correct_of_answered": {
+      "n": 10,
+      "pct": 100.0,
+      "total": 10
+    },
+    "hits": {
+      "any5": {
+        "n": 10,
+        "pct": 100.0,
+        "total": 10
+      },
+      "first": {
+        "n": 10,
+        "pct": 100.0,
+        "total": 10
+      },
+      "full20": {
+        "n": 10,
+        "pct": 100.0,
+        "total": 10
+      },
+      "full5": {
+        "n": 10,
+        "pct": 100.0,
+        "total": 10
+      },
+      "mrr20": 1.0,
+      "recall5_pct": 100.0
+    },
+    "keyword": {
+      "any5": {
+        "n": 10,
+        "pct": 100.0,
+        "total": 10
+      },
+      "first": {
+        "n": 7,
+        "pct": 70.0,
+        "total": 10
+      },
+      "full20": {
+        "n": 10,
+        "pct": 100.0,
+        "total": 10
+      },
+      "full5": {
+        "n": 10,
+        "pct": 100.0,
+        "total": 10
+      },
+      "mrr20": 0.8083,
+      "recall5_pct": 100.0
+    },
+    "paired_full5": {
+      "111": 10
+    },
+    "read": {
+      "n": 10,
+      "pct": 100.0,
+      "total": 10
+    },
+    "vector": {
+      "any5": {
+        "n": 10,
+        "pct": 100.0,
+        "total": 10
+      },
+      "first": {
+        "n": 10,
+        "pct": 100.0,
+        "total": 10
+      },
+      "full20": {
+        "n": 10,
+        "pct": 100.0,
+        "total": 10
+      },
+      "full5": {
+        "n": 10,
+        "pct": 100.0,
+        "total": 10
+      },
+      "mrr20": 1.0,
+      "recall5_pct": 100.0
+    }
+  },
+  "sensitivity": {
+    "direct": {
+      "n": 58,
+      "pct": 96.67,
+      "total": 60
+    },
+    "main": {
+      "n": 92,
+      "pct": 76.67,
+      "total": 120
+    },
+    "scope": [
+      "N09",
+      "N43"
+    ]
+  },
+  "service_errors": {
+    "errors_only": [
+      "C08",
+      "C09",
+      "D06",
+      "N45",
+      "N49",
+      "P07",
+      "U02",
+      "U03",
+      "U05"
+    ],
+    "other_failures": [
+      "A03",
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C13",
+      "D02",
+      "G01",
+      "G02",
+      "G05",
+      "G07",
+      "G08",
+      "N09",
+      "N43",
+      "P04"
+    ],
+    "sessions": [
+      "C07",
+      "C08",
+      "C09",
+      "C11",
+      "C12",
+      "C14",
+      "D06",
+      "N45",
+      "N49",
+      "P07",
+      "U02",
+      "U03",
+      "U05"
+    ]
+  },
+  "source_audit": {
+    "body_matches": {
+      "inspect": 50,
+      "normalized": 124
+    },
+    "excerpts": {
+      "inspect": 31,
+      "normalized": 122
+    },
+    "files": 121,
+    "formats": {
+      "html": 35,
+      "pdf": 139
+    },
+    "inspected": 50,
+    "units": 174
+  },
+  "stability": {
+    "changed_grade": [
+      "N49",
+      "P03",
+      "U05"
+    ],
+    "initial": {
+      "asked": {
+        "n": 1,
+        "pct": 6.25,
+        "total": 16
+      },
+      "errors": [
+        "C04",
+        "C07",
+        "C09",
+        "C12",
+        "N43",
+        "N49",
+        "U05"
+      ],
+      "first": {
+        "n": 10,
+        "pct": 62.5,
+        "total": 16
+      },
+      "last": {
+        "n": 9,
+        "pct": 56.25,
+        "total": 16
+      },
+      "sessions": {
+        "n": 9,
+        "pct": 56.25,
+        "total": 16
+      }
+    },
+    "paired": {
+      "both": 8,
+      "first": 1,
+      "neither": 5,
+      "second": 2
+    },
+    "retest": {
+      "asked": {
+        "n": 0,
+        "pct": 0.0,
+        "total": 16
+      },
+      "errors": [
+        "RC04",
+        "RC07",
+        "RC09",
+        "RC12",
+        "RN43",
+        "RP03"
+      ],
+      "first": {
+        "n": 10,
+        "pct": 62.5,
+        "total": 16
+      },
+      "last": {
+        "n": 10,
+        "pct": 62.5,
+        "total": 16
+      },
+      "sessions": {
+        "n": 10,
+        "pct": 62.5,
+        "total": 16
+      }
+    },
+    "same_answer": {
+      "n": 11,
+      "pct": 68.75,
+      "total": 16
+    },
+    "same_citations": {
+      "n": 11,
+      "pct": 68.75,
+      "total": 16
+    },
+    "same_decision": {
+      "n": 11,
+      "pct": 68.75,
+      "total": 16
+    }
+  }
+}

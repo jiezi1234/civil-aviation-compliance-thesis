@@ -1,0 +1,9 @@
+{
+  "frozen": "2026-12-29T08:40:47.521+00:00",
+  "note": "首次启动时，创建会话成功的 HTTP 201 被测量脚本当成错误。未发送题目。仅调整测量器对创建、删除和普通请求的成功状态码检查，原封存记录及启动头保留。",
+  "prior_run_sha256": "303a552db23d9116a2cd458f471ae3b815ab4bb2a61cac18a2a238353244a05e",
+  "question_turns_before_fix": 0,
+  "run_sha256": "8c306e4c21d467c5cc66d5750cea22f7af81dc467283be5f14133186ad18aa72",
+  "start_only_sha256": "c0c106ccb78037675e8b9370fe81e12c758568b882861761325dbcd05433a0bd",
+  "unchanged_schedule": "926dd8594f720d6d60b83961d38ce3ebeb44aaaf0735f5f1f52d932273ad92f7"
+}

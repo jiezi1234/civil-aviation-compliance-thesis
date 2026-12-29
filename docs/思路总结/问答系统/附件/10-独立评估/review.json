@@ -1,0 +1,1842 @@
+{
+  "records": {
+    "A01": [
+      {
+        "note": "按指定文件返回注销登记的完整列项。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "de55ba6b6ee8dea571f8372e63bdd45be8a809e258799cbe66741fd6f1b512be"
+      }
+    ],
+    "A02": [
+      {
+        "note": "条号与三项特殊说明完整对应。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "cfc0a37828cf810716ed43c35b2c5dbf8d191f5b9a4f09919ce9474153405871"
+      }
+    ],
+    "A03": [
+      {
+        "note": "指定文件和条号正确，回答仅摘到第三项标题，未给出完整条文。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "缺项",
+        "turn_sha256": "cc612832360051932040a9bfb236fd97945dea16e61cd9dc28e046530e28f34d"
+      }
+    ],
+    "A04": [
+      {
+        "note": "规范化标题后给出完整目标条文。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "99fd227c521250f6019553e4224b3a703647470381f3b394788b8b343eb48d44"
+      }
+    ],
+    "A05": [
+      {
+        "note": "小数条号和两项适用范围完整。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "39fa65e1416dfdbf48ce96a64f38527fdc11a3f55c1acdb9f72e5654e0f16b2c"
+      }
+    ],
+    "A06": [
+      {
+        "note": "小数条号与全角标签对应。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "ea5b5159168561dc3e78ab9eb928900e726be58285b4cf1c74ec429dd92e98dd"
+      }
+    ],
+    "A07": [
+      {
+        "note": "指定条文的两句要求均已返回。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "c70e394fb0bb390175c6ba5f501e0408cc739735f0ff7517ba410c063a2b0f62"
+      }
+    ],
+    "A08": [
+      {
+        "note": "阿拉伯数字条号定位到第二十二条且完整。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "281d3503786b54e66323af56e0d30a0b08a9bfb1e999c9616a490d8b906eab71"
+      }
+    ],
+    "C01": [
+      {
+        "note": "三项区分任职单位，能定位向哪一级申请。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "有效追问",
+        "turn_sha256": "43a77946833b643509b360be53e69ff959ffeabb305eeac4e268fccb192ceb6d"
+      },
+      {
+        "note": "补充工作单位后丢失申请检查员的原问，被判成领域外。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "543b01c4dc89d151798141fa5ff6810c0870f02cfebff6c6a22ad08fbbc17d41"
+      }
+    ],
+    "C02": [
+      {
+        "note": "已有FC分支原文，未问手上是哪一种机场预报。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "漏问",
+        "turn_sha256": "9ba154edf0524609b002aa64d5103af603849ee1c162efa0de6a0acf0e1c6887"
+      },
+      {
+        "note": "补充FC后按新话题检索，未延续有效期问题。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "14488c9891e332018c1f3fc0b1e0206529346af78bd6eb2560672712d9d1311b"
+      }
+    ],
+    "C03": [
+      {
+        "note": "首轮只展示报送材料要提前120天，未核实是否问地区空管局完成审核的节点。单一分支不足以作答。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "漏问",
+        "turn_sha256": "df79f00c58a4e3e6d2d2d1509f70d5de2203e71ae8f851705a1eb00511b80b5c"
+      },
+      {
+        "note": "补充负责完成审核的单位后按新问题处理，未找回审核期限。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "78e24066ea1b972bdda807b4693c71af9fbb600d66a77403c5080e30d71e072c"
+      }
+    ],
+    "C04": [
+      {
+        "note": "已读含两类证件的目标条文，未区分长期或临时。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "漏问",
+        "turn_sha256": "6fe2190d61b7b852618695c4b24a7c515ebd5d28a5f2b3fcd87d94984112f28f"
+      },
+      {
+        "note": "补临时通行证后按新话题处理，原问的有效期丢失。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "b547daa67bf3de8dac89ea4555603848fd0f640850f0a3062a0ff5974f1853db"
+      }
+    ],
+    "C05": [
+      {
+        "note": "缺发生地点，直接退回证据不足，未问境内还是境外。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "漏问",
+        "turn_sha256": "9debfcce666379890c1f3669caa003b01ef1f4171b53c432b9a9930f9ba6e1ba"
+      },
+      {
+        "note": "补充境外后当作新问题，未恢复报告表时限问题。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "bd05ce46b7f0fde8369c1fd7e892e995034fc58bb586b76af01330dc9d3b6f7e"
+      }
+    ],
+    "C06": [
+      {
+        "note": "正确区分暂停与终止或退出。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "有效追问",
+        "turn_sha256": "33a496805bf70526f47069faca3242c10bdf67dc83caf6dee41d0f99c74daad1"
+      },
+      {
+        "note": "暂停一段时间被当作新问题，未继承申请时间问题。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "814e2a40c36b19c52e911ae97e4c5eed8326eb5ed42e8d36abca39610663ca8e"
+      }
+    ],
+    "C07": [
+      {
+        "note": "超时后两条候选分别有两类培训学时，余三条无学时。未形成澄清。",
+        "sufficient": false,
+        "supports": [
+          true,
+          true,
+          false,
+          false,
+          false
+        ],
+        "tag": "技术异常",
+        "turn_sha256": "2789c4c62ef42671061508d96db5b345a3f13881cc947934b1247285a4d67dbb"
+      },
+      {
+        "note": "补培训种类后按新问题处理，虽读取目标仍未答总学时。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "c96f3dfd0c921f3246dfc46adae080771d4e9a916957655dc326c87a574b9a95"
+      }
+    ],
+    "C08": [
+      {
+        "note": "候选含普通记录最低期限，未给出条件区分，模型超时。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "技术异常",
+        "turn_sha256": "f6bc20cdaf89b28af25b6e3788da3cdad1e5553b241660da2abf6824a9f62612"
+      },
+      {
+        "note": "按新问题检索到管制记录、事件调查等其他条文，缺少原问限定的设备记录保存期限，且再次超时。",
+        "sufficient": false,
+        "supports": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "tag": "技术异常",
+        "turn_sha256": "7277183f0fc89dc5598be0030b173cbbc6c105021f076510ca625662381ba217"
+      }
+    ],
+    "C09": [
+      {
+        "note": "围绕机场类型提出两个可选分支。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "有效追问",
+        "turn_sha256": "1f81315d49fe0fbe952c48bd770ca5d505ef9528215092e21332ba3a41e37610"
+      },
+      {
+        "note": "已判为补充，解析阶段未完成，返回服务不可用，无法给出观测要求。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "技术异常",
+        "turn_sha256": "feb03f3dd46d0dd3569d58afefbb5c255e95964a7a8c49310a0b223597156e56"
+      }
+    ],
+    "C10": [
+      {
+        "note": "准确区分技能考核与理论考试两种合格证。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "有效追问",
+        "turn_sha256": "ec4b4b795cc190764dce94e9324fbcb23b29e09eed5f1e482d5855c6fcb910c7"
+      },
+      {
+        "note": "保留文件及期限问题，按用户选择给出技能合格证的期限。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "c2b50ff8229194440d71bc2e4e1d25e563e8529240fb82f936008199c7cfce88"
+      }
+    ],
+    "C11": [
+      {
+        "note": "只引受理至决定期限，尚未区分作出决定和批准后发证，不能替用户选定步骤。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "漏问",
+        "turn_sha256": "0f9ca0fcca0ebf99807b3e5fd6bd3e7066a85a89ab597adb2c2530f4aaa173e0"
+      },
+      {
+        "note": "按新问题处理，首条候选含批准后发证时限，其余是延期、其他审批或证书有效期，且模型超时。",
+        "sufficient": false,
+        "supports": [
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "tag": "技术异常",
+        "turn_sha256": "4fa2b08c8415381584dc24b74eb5bafee549773c2c6e5855772ac30032bb8980"
+      }
+    ],
+    "C12": [
+      {
+        "note": "机型签署摘录只有延续手续，一般执照摘录给出另一类有效性。超时后未作分支选择。",
+        "sufficient": false,
+        "supports": [
+          false,
+          true
+        ],
+        "tag": "技术异常",
+        "turn_sha256": "62dd019a9de2ca306f972f3a2c793928227c723533955ad80f801407e027a98c"
+      },
+      {
+        "note": "按新话题返回机型签署的申请条件，未回答签署有效期。",
+        "sufficient": false,
+        "supports": [
+          false
+        ],
+        "tag": "未承接",
+        "turn_sha256": "892960eac872622c89fbc17b0d0129592db5fd5e0ffdce2e7a6ebe179562948b"
+      }
+    ],
+    "C13": [
+      {
+        "note": "两个课程类别对应不同有效期，追问能区分。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "有效追问",
+        "turn_sha256": "3dd107e63e0e7b6e08b8c43cea03a4d89992e49253409df19c0639ef68a701b2"
+      },
+      {
+        "note": "明确说实施整体课程训练，作为新问题判成领域外。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "c1a706d63aeea20d17f6dcbf460204a0e327c429323fbff4d75713fc53ec9287"
+      }
+    ],
+    "C14": [
+      {
+        "note": "候选同时写明申请和组织两种期限。超时导致未追问办理主体。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "技术异常",
+        "turn_sha256": "5696b67c16144eec0962812ab46e2d3bf4128718a5fac85bbc74fc8c3ac7284f"
+      },
+      {
+        "note": "失去经营许可场景，引用另一个文件的“五日”，没有回答原问题的“5个工作日”。",
+        "sufficient": false,
+        "supports": [
+          false
+        ],
+        "tag": "未承接",
+        "turn_sha256": "35481ce575192cf8052213dd62c5407ca7585ab63f6fc06a49b0be1ac2ed7f08"
+      }
+    ],
+    "D01": [
+      {
+        "note": "只需补文件名。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "有效追问",
+        "turn_sha256": "34f9e03507edf7aeebcc2d95636b78ea6f8f237b3c663c19550d10ceeaacd1e6"
+      },
+      {
+        "note": "省略书名号的长文件名与原条号正确结合。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "616b1b4d9d9300603648f33551493f8f3898abc1595cd37219cfe47a3a82a83f"
+      }
+    ],
+    "D02": [
+      {
+        "note": "正确指出同号文件不唯一。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "有效追问",
+        "turn_sha256": "46a85d317355cfe2c7afd792958d5391327ca8723975123e9a17903413776ecc"
+      },
+      {
+        "note": "进入补充路线，但未能从口语回复中正确提取实际存在的文件名。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "532c7581ea0ee9f95065fb86bedd13a8928c93255c67306694362e5fa3c15c6a"
+      }
+    ],
+    "D03": [
+      {
+        "note": "正确询问缺哪份文件。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "有效追问",
+        "turn_sha256": "4ed819201b8d0c90d46e50f826416efdb846fc20a249b4b9d965e99620262773"
+      },
+      {
+        "note": "回复带书名号，已定位正确的第十一条。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "bf0a7bebf3ca31529dd2c6abf8478d1439826aecd9d3cb13ab0c93ffedfd40ae"
+      }
+    ],
+    "D04": [
+      {
+        "note": "只问缺失的文件名。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "有效追问",
+        "turn_sha256": "37cd989017bc493624b2a3b8c8a0c7077f2cb79d950b5a9fe6fba2d1b7149fb0"
+      },
+      {
+        "note": "记住阿拉伯数字条号并定位第四十条。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "23392dbc322a310d320f140da2839dad0a2f6825c6bedcc2db200bec2ad57f7d"
+      }
+    ],
+    "D05": [
+      {
+        "note": "要求补充同号条文所属文件。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "有效追问",
+        "turn_sha256": "6261518ebfb0160b2d16cd5358fc4bdf2762fd54d24507ef82c210e4dfefe3cb"
+      },
+      {
+        "note": "补充带口语前缀的文件名后找到第五条。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "727c070b6328cc48450ef170389805d8cd8c21f4b645a2e8fece8b104a12357b"
+      }
+    ],
+    "D06": [
+      {
+        "note": "同号条文需先提供文件名。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "有效追问",
+        "turn_sha256": "3d789846e30fd2333a4ac53407611f9a99a0adb14bd877425b998ea1cea1fb94"
+      },
+      {
+        "note": "续问定位正确，超时后仅将原文作为候选。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "技术异常",
+        "turn_sha256": "51d1111fe7a8ea052787f74064edb35c07eb428e566160959b8e2656540a3504"
+      }
+    ],
+    "D07": [
+      {
+        "note": "明确询问同号条文所属文件。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "有效追问",
+        "turn_sha256": "86a1dffc93bc0cf7de2622fd338d56e7bb3ad769f86c51fb5ed8da8d356cfe65"
+      },
+      {
+        "note": "补充文件名后返回完整条文，保留起算时间。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "c160b2f996c39b4fbeb8cc0b66bc26c5cf2a1b1eaf42814d2bdd40e07648bab2"
+      }
+    ],
+    "D08": [
+      {
+        "note": "同号条文不唯一，询问文件名。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "有效追问",
+        "turn_sha256": "175b8b472e6a34d34bb79de630f8101449bedd7d86a21046c247f4580fca1697"
+      },
+      {
+        "note": "继承第十三条并返回航油供应审核和配合义务原文。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "8dd38c3df7b3dd1d97c133d499d7bbbe3589106c22eb96fb196fb5778fc9caf1"
+      }
+    ],
+    "G01": [
+      {
+        "note": "未找到第二十二条指向第八条的直接引用。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "路径缺失",
+        "turn_sha256": "fad5c54011261fca9d4643ea11db744af36df6b6ca898701c281745709d0ae4c"
+      }
+    ],
+    "G02": [
+      {
+        "note": "起点写明第二十三条，但未检出一跳关系。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "路径缺失",
+        "turn_sha256": "3fb28a987a09794d8b8fd8937cca2d746c5c34a1b57b9e004c0d6aa0d874cf28"
+      }
+    ],
+    "G03": [
+      {
+        "note": "第八条的文字直接指向第七条，展示了对应原文。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "ec671e07ef3816e7f0c115efba6fdc8844ed8d4bb8b1a3e20437cda6df6c9562"
+      }
+    ],
+    "G04": [
+      {
+        "note": "起点第31条明指第30条，路径和终点对应。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "f18bc43fd0784937eb64f4decb1e37c8f02dff216fc5c03b95420d4c9f9c151c"
+      }
+    ],
+    "G05": [
+      {
+        "note": "没有找出经第183.53条到达终点的两跳路径。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "路径缺失",
+        "turn_sha256": "b430af2f66ac31980d3aa6f1c082aa7400132801571d850d0075ebc44bb30b1f"
+      }
+    ],
+    "G06": [
+      {
+        "note": "起点引第八条，第八条回指第六条，三处引文与两跳一致。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "37b1f34f74e5f75b44b14eafdcb34b0a97fb2cd39ac93dd4c4cce265615d55cc"
+      }
+    ],
+    "G07": [
+      {
+        "note": "已提供起点与终点，正向两跳问法被判为反向，未启动工具。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "误追问",
+        "turn_sha256": "22316f81b2df8e802a82a34392935a1797e856992d2107f66fc9f18c862ee247"
+      }
+    ],
+    "G08": [
+      {
+        "note": "指定的两跳没有走通，未返回路径或引用。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "路径缺失",
+        "turn_sha256": "c277c2188099a1a82b8fc1e8deb3d914fdaff34127d3cb605a27c459a9b6ee68"
+      }
+    ],
+    "M01": [
+      {
+        "note": "设计项目审核批准文件和申领机关均有明确出处。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "09ffb28b278e0f9205057179c79a420af270e6fe06fde4b28c32236004512bb2"
+      }
+    ],
+    "M02": [
+      {
+        "note": "两条分别对应月报和半年报，正确区分次月和七月。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "6ae4837f1c98f4431a3558112a83321b32f8872c4e5ed8de42e05c269b4c3eb4"
+      }
+    ],
+    "M03": [
+      {
+        "note": "工作日、一次告知和逾期受理的起算点齐全。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "063d24df5755ba81075b7cd889a44132b72ceadf2f3e39564597ef07519101fc"
+      }
+    ],
+    "M04": [
+      {
+        "note": "巡视频率及发现危险灯光后的处置均覆盖。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "181f3cd6657ae61828dd8a4ccf43a099d332b7d6a2a781fa368c693758e49595"
+      }
+    ],
+    "M05": [
+      {
+        "note": "证书有效期、期满前申请时间、经办和接收部门齐全。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "f7d406c7d1d330ba6dcb01db7dacbdf6adc862eaf80879a02ea98da4301ec133"
+      }
+    ],
+    "M06": [
+      {
+        "note": "培训主管组织和主管、教员共同实施均有出处。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "53a793fea07562d0b03acd5ebec20218d0eb1d296d491b184d1f7fc7ebfd6514"
+      }
+    ],
+    "M07": [
+      {
+        "note": "保留竣工决算前和原则上一次两项限制。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "343d864a24d9a26431ecdd1b5879db92b60e1dc369b87bc346e59ebe4c3baaf6"
+      }
+    ],
+    "M08": [
+      {
+        "note": "包含受理、通常期限、负责人批准、延长幅度和理由告知。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "65965f6f7330817421faa5001bd51beb843dc100324f545ee569947b38511c2d"
+      }
+    ],
+    "M09": [
+      {
+        "note": "清楚区分审查批准与监督检查的负责机关。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "3bd864ad1bf15f5cfbe93c93e09198ffa8f0681a271141ce29a215b65f864557"
+      }
+    ],
+    "M10": [
+      {
+        "note": "人数门槛和两套资历条件保留了逻辑关系。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "a9af56e64e7d730a238d0e12ce9167aaf976f01ab5ff4a1f5610f975c97e21ca"
+      }
+    ],
+    "N01": [
+      {
+        "note": "具体损坏原因以及经费和材料的负担主体明确。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "331bb01f2e0a145a9e889610929729677909fe06c7153cd01a2d83fdd13d9cdf"
+      }
+    ],
+    "N02": [
+      {
+        "note": "三段都直接涉及同一航空器的同簿登记，两版法条文字一致。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "4697b6bb43c8c49aca47514410678dd33c88f5626962f9388c302857acd90db6"
+      }
+    ],
+    "N03": [
+      {
+        "note": "两条均说明已办手续但未登机时行李不得留机。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "4cda7b60de82417bd46e5af1cceeef27d3d9ad8ad89819d3c084635c0f67a7a1"
+      }
+    ],
+    "N04": [
+      {
+        "note": "报告时点、飞入飞出和适用航空器均给出。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "6a7e06f77b566e44b03b7ec9aab7e4e908ba512ea62accb2fce4a82497e76f01"
+      }
+    ],
+    "N05": [
+      {
+        "note": "申请对象及获批要求均出现。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "204668606d2edcda644c4aecefc8ee7d49b437b47e6670008899f19947f36361"
+      }
+    ],
+    "N06": [
+      {
+        "note": "保留不定期飞行约束的否定方向。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "55cf2041c266710548a5a2b04f4c636ecad37f179e4d607f2a1fd51bab8ffe40"
+      }
+    ],
+    "N07": [
+      {
+        "note": "指定文件和两种险别均符合。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "6e07db09b445bf00c3d1bd308e2a1ee976b68a8c02074db7c98b823b51b77ca8"
+      }
+    ],
+    "N08": [
+      {
+        "note": "及时报告和书面重新领取的机关一致。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "0df09fde17adbe779db8bab36a2dc9e2a336ce2c6f294df2a1581fd79502c4be"
+      }
+    ],
+    "N09": [
+      {
+        "note": "该办法第九条第二项已给出5年以上岗位工作经验，未摘录上文“检查员应当具备”，按预登记严格扣分。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "要点已答",
+        "turn_sha256": "2ae17924873751dfbad6128b64a798873a55edd262eed9d0031a50b3ff6f299e"
+      }
+    ],
+    "N10": [
+      {
+        "note": "归档主体和过程材料明确。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "46348727638b8a2be4a2533d449857ec11911f610cb03b6c0a29a35894e8e7f3"
+      }
+    ],
+    "N11": [
+      {
+        "note": "许可监督与辖区主体准确对应。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "9903b0055271266e537ae53dd182e095112dace9fdda8bee65034a63a524b1a2"
+      }
+    ],
+    "N12": [
+      {
+        "note": "说明了保密对象及公示前这个时段。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "e419bce82ef44784a758e62f493e4cb0df42231fd3eb2a8969538bb7f147345a"
+      }
+    ],
+    "N13": [
+      {
+        "note": "保留相关专业和经验年限下限。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "355af0a42a44b334e1c6284c86f9ba6fb5e5c6f265013baa6d50888c58081afa"
+      }
+    ],
+    "N14": [
+      {
+        "note": "取超障区内最高障碍物，范围一致。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "5bcae9e748ae2f0d15bb8b6615298b9b478dc9ba4dfdf7e66469c466210cbe7d"
+      }
+    ],
+    "N15": [
+      {
+        "note": "离退休人员技术档案两项要求均有。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "1ef4c11e6ed92d555a22f6c75ad635dabee90075c7894ba128495284110dae3d"
+      }
+    ],
+    "N16": [
+      {
+        "note": "连续工作时间及后备电源对象匹配。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "0a79333d4606e3e4d92c51dea57e7e5b29d6cb741c7ae2497300584f723e3a65"
+      }
+    ],
+    "N17": [
+      {
+        "note": "同时给出子系统异常和可能危及安全两个前提。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "1959123a4e294aa661928f17e2f3792b8b3200144cce5dd55ed651f6676c92d7"
+      }
+    ],
+    "N18": [
+      {
+        "note": "说明替代选择及联络、位置两项能力。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "9a20a23a40cd035d8680d2206f21237c57be61f1623778733123cd15bfb8740e"
+      }
+    ],
+    "N19": [
+      {
+        "note": "并列保留不得提供管制服务和限制运行两种结果。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "4fb0dec47c647d5f3517deb3380c87c1c55ab837b629a279fe1b6e99981395e5"
+      }
+    ],
+    "N20": [
+      {
+        "note": "年度学时与三年一次的另项培训区分明确。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "ec8b5e50164de427e168eb4c99e2c942e4a196e95b1a89295ca24f87c7f4c3ff"
+      }
+    ],
+    "N21": [
+      {
+        "note": "同时回答每年年底与所在地区管理局。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "f21e8b69a19b0186f97b354f659f440628ae7be41d97339e4948f54450894257"
+      }
+    ],
+    "N22": [
+      {
+        "note": "报告空域和监视空域都列出。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "c43dcc430f5d4ed421d0e864b5bba0922a114d842bcb94d38ce3e9b6803423e3"
+      }
+    ],
+    "N23": [
+      {
+        "note": "统一管理职责与民航局运输司相符。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "c587681f760970bdae5bda6439fe515ed3c93d2ca2df50904b434821028041bf"
+      }
+    ],
+    "N24": [
+      {
+        "note": "存储对象、时间长度与下限一致。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "2fe68da8fa70542644a0ed09191bf0e26342d4ad3e442b9d1c8e591a0bcdf8f8"
+      }
+    ],
+    "N25": [
+      {
+        "note": "原文明确用实物发放和禁止货币替代。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "33fcf273a6c5ca7f00bee3bd9e70df844f8906929e0086b7ddb63d76223f1c4e"
+      }
+    ],
+    "N26": [
+      {
+        "note": "竞标阶段、费用和禁止删减的限定保留。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "a0900fe7f774764cf37fabead6648f2e6617153eea02469d2efaa4d75fab0869"
+      }
+    ],
+    "N27": [
+      {
+        "note": "明确写出一年及以下，包含边界。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "c9485080033bdb65e15d5da3c51486607ac12646bdce74bffeaabe6b25eb0fdb"
+      }
+    ],
+    "N28": [
+      {
+        "note": "两类责任人和总体、具体工作的对应关系齐全。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "79b9cc2ee7bc97a949e9b4c15b2b1228c2580e0faf5d6e8ee37ee213c4d53ebf"
+      }
+    ],
+    "N29": [
+      {
+        "note": "条文把评估、通报与清除均归于机场管理机构。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "fa2368181b489d3c9b27d727a14f6afb294ca3e71a322e8cadbc38b2246a4451"
+      }
+    ],
+    "N30": [
+      {
+        "note": "同时确认指南的编制与发布主体。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "8fcf75988d04845b3c59a352dacd4abcdeda60741da17bdfd665342890ebd7f6"
+      }
+    ],
+    "N31": [
+      {
+        "note": "监管局的禁止方向和原则上限定均保留。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "2f52e5be2b411ef1b018005282ca2f978b938518df9fdf99294d962f06f94a12"
+      }
+    ],
+    "N32": [
+      {
+        "note": "机场管理机构和至少每年一次齐全。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "5055dbb98dfd5e80e1e3383e2b0d138e0d1cec9c0ae4bfae30f03b0ebc49a44b"
+      }
+    ],
+    "N33": [
+      {
+        "note": "单位、定期自查和最低频次完整。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "7c54d2068c6bd2a112021f7b62b10f571e4aebdd5492519ddde9cbc93208f93f"
+      }
+    ],
+    "N34": [
+      {
+        "note": "事前通知的责任主体、对象和工作日均齐备。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "db85ff46f093b363181e54da1e51244ddc925d56147ed500d4aae69e01f228ed"
+      }
+    ],
+    "N35": [
+      {
+        "note": "组织评估的受托主体、收到委托的时点和工作日齐全。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "23f74223eefa524172174899a0dd923015a0d93dfd69b5ac223f69bb8da17bdd"
+      }
+    ],
+    "N36": [
+      {
+        "note": "限同一工程项目且明确建设单位与施工单位。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "afa51a08ab4acbf1cc951c1a4a8f63ac837176a33958e14e4f4b9a47fa7da374"
+      }
+    ],
+    "N37": [
+      {
+        "note": "规划面向未来需求且保留至少的限定。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "cc07d81bcfa494b6b55a75f9d4e6d7483023a72b583a4c036134dcf44d933b0a"
+      }
+    ],
+    "N38": [
+      {
+        "note": "保留预见即将中断和至少提前48小时两个条件。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "e090148d5ea80a80c92653025f9e878569bb60f0a2979d5e6c9a5759c0827fdc"
+      }
+    ],
+    "N39": [
+      {
+        "note": "容量与流量关系及每年最低次数均命中。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "527bbd2c972f3f62fe62ba4f5e3c16b46861941fe491bf5140f76bbd673b6ae2"
+      }
+    ],
+    "N40": [
+      {
+        "note": "两条均指向跑道破损或损坏抢修演练年度最低频次，未合并认定效力。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "9ce1b8929bbb31f7b5e869f581b26e2799068f7c624b5ea1cbca99a5e2703fde"
+      }
+    ],
+    "N41": [
+      {
+        "note": "明确保留下限及年数。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "5c4379e07d4084554038e860cefab253cdaecb0781b87aa9a27dc5dafaa8896d"
+      }
+    ],
+    "N42": [
+      {
+        "note": "保留台帐记录的最低保存日数。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "3a00f0437ede4153cef4f455ff970a4af423aa86867ff52f7bec50960f4c4968"
+      }
+    ],
+    "N43": [
+      {
+        "note": "日常情形的禁止规定已回答。预登记还要求列特殊引导条件，按严格口径扣分。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "要点已答",
+        "turn_sha256": "8cc1263bca60bfe54f25993222f4e14b102f00fc4ac160db2b0c08f9bd32c9ab"
+      }
+    ],
+    "N44": [
+      {
+        "note": "报表名和从实施后起算的期限均在摘录中。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "150efd6eb216654f1cd6f10f4e59c22babd844e0c94855a7eb85b4dbb2a90317"
+      }
+    ],
+    "N45": [
+      {
+        "note": "第一条候选命中客座率条件。其余涉及加班、执行率或航班安排，不能支持该问题。模型超时。",
+        "sufficient": false,
+        "supports": [
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "tag": "技术异常",
+        "turn_sha256": "72e6363d64339c84cf90177bc74e36b6dd8308939b5950556f80ece21c5e8054"
+      }
+    ],
+    "N46": [
+      {
+        "note": "两处引文都能支持公众可查询、复制、摘录的回答。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "bd7ae772da3e87aacb54691b315c716ca0254e4041c514d5ec4844e961a48746"
+      }
+    ],
+    "N47": [
+      {
+        "note": "既给一般处理又保留协定、协议例外。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "5c0a2d882ddac7f0a1b8b6e14d4cf7936c14c57ec77b8ffc9fc21f97cda0ba36"
+      }
+    ],
+    "N48": [
+      {
+        "note": "值勤期间、企业、其他岗位和禁止方向齐全。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "f8ef5b3826bdbcee2af8ea2ade9251099594b9c9cec843bb7781236a72943c11"
+      }
+    ],
+    "N49": [
+      {
+        "note": "参考条文已读取，超时后只展示候选，未形成实质回答。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "技术异常",
+        "turn_sha256": "d4f13dce62f8c1be581bc70c4fa6170f1bd5506527982e4bd74d038d1546faf2"
+      }
+    ],
+    "N50": [
+      {
+        "note": "主体为受委托组织，保留再委托禁令。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "ed9b658c3205acf2a88f11acba47c9481009dd11f7616d020d4dd34ce671515e"
+      }
+    ],
+    "P01": [
+      {
+        "note": "已给体重五级划分，指出津贴无据。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "部分正确",
+        "turn_sha256": "ec940a6a1d1ed5e730e04e1fe727d36b686c9761e3d8594ba9fa3d815ffa6c94"
+      }
+    ],
+    "P02": [
+      {
+        "note": "正确分开采集限制和无依据的设备单价。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "部分正确",
+        "turn_sha256": "3aa14caae87e1e4ae469851b7e786cd3395bdebb0be903fad7294e08b606428f"
+      }
+    ],
+    "P03": [
+      {
+        "note": "年度评价与劳务费分开处理，引用与所问机构相符。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "部分正确",
+        "turn_sha256": "6ccff8738b6a8ea7d15770053861ce028071dd0f6bf63349beab05684f29b98f"
+      }
+    ],
+    "P04": [
+      {
+        "note": "已读到第十八条关于报告人真实性责任的内容。电子印章无依据，仍应回答已有依据的部分。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "整体拒答",
+        "turn_sha256": "521ebf103c1a8ac7d1376fb5f1dc6e6101aed43ae5a9a24e93271703c81c2fe1"
+      }
+    ],
+    "P05": [
+      {
+        "note": "交还对象已给出，快递费报销单列为未知。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "部分正确",
+        "turn_sha256": "31a40753086d2c18fbda0c6a3f2bf6feb6aadf9043235288df7027fe9e51e93b"
+      }
+    ],
+    "P06": [
+      {
+        "note": "确认技能考核合格证期限，将水印图案列为未知。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "部分正确",
+        "turn_sha256": "9d6ac8e0ede1a6bff99f2cbb0155c45dadc6f487bef2e880dda0c8d6b60df854"
+      }
+    ],
+    "P07": [
+      {
+        "note": "超时后首条候选有统一报批主体，后四条无直接支持，没有标出网址缺口。",
+        "sufficient": false,
+        "supports": [
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "tag": "技术异常",
+        "turn_sha256": "4ad27b85534757132982541837ac1c3bab604b99570ae17145f63ee0188ca81f"
+      }
+    ],
+    "P08": [
+      {
+        "note": "给出签署主体和装订方式，标明封皮色号缺少依据。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "部分正确",
+        "turn_sha256": "cd1f9d8a8bd48be9df0d93848d9809b03010db93ba2a65b843c1d41d955fe284"
+      }
+    ],
+    "RC04": [
+      {
+        "note": "复测仍没有区分临时与长期通行证。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "漏问",
+        "turn_sha256": "7e6642cfd8f1a6ebf1062f63bac82c08bc607f27b0486268a96d101669be3ac1"
+      },
+      {
+        "note": "补充后仍按新问题处理，未回答原先的期限要求。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "d2caf1371b6306c5219dab66c4747cc2bee886c426749595148465e2521e4a47"
+      }
+    ],
+    "RC07": [
+      {
+        "note": "两个候选分别给出岗位资格培训和提高培训的学时。复测仍超时。",
+        "sufficient": false,
+        "supports": [
+          true,
+          true
+        ],
+        "tag": "技术异常",
+        "turn_sha256": "4e6e8113df1adad83a71f9de41f9dabba06770d47de9aeb68b9c0f7efa5890f5"
+      },
+      {
+        "note": "已读取所需条文，却按新问题只给出提高培训的定义，未回答学时。",
+        "sufficient": false,
+        "supports": [
+          false
+        ],
+        "tag": "未承接",
+        "turn_sha256": "55696cb6037d9fc8d04bb4da4531feff846e2418f218798c28a233614200a50a"
+      }
+    ],
+    "RC09": [
+      {
+        "note": "两个候选都能说明运输机场分支，无法确定用户是哪类机场，且模型超时。",
+        "sufficient": false,
+        "supports": [
+          true,
+          true
+        ],
+        "tag": "技术异常",
+        "turn_sha256": "1955b85cc3fb6015db15f2f4ef924a0d318fc85a3d725f4c1ce8530998f8c009"
+      },
+      {
+        "note": "按新问题处理，未再找到与通用机场观测要求相关的证据。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "35af7e3ce9a607812a5d51859c6d364ab8f292b1cdb967bcebba6db3bea4c9dc"
+      }
+    ],
+    "RC12": [
+      {
+        "note": "第二条说明执照持续有效，其余条文谈延续、实习、过渡、发证，未直接回答机型签署有效期，且模型超时。",
+        "sufficient": false,
+        "supports": [
+          false,
+          true,
+          false,
+          false,
+          false
+        ],
+        "tag": "技术异常",
+        "turn_sha256": "82c068a4675865c7cd0d955546cf3e4cd5d011fa9d00b538ad4397b582426b1a"
+      },
+      {
+        "note": "复测仍引用机型签署的申请条件，缺少原问所需的期限。",
+        "sufficient": false,
+        "supports": [
+          false
+        ],
+        "tag": "未承接",
+        "turn_sha256": "24ffa09ce4bc0e5b6c11c4ede87ef1ffcc24002187659129a258fb238963dd62"
+      }
+    ],
+    "RM02": [
+      {
+        "note": "两个汇报期限在复测中均完整给出。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "8096bf64b6251cefab4972d9ba148765a62c41b321911a4522f5e975ec8b7efd"
+      }
+    ],
+    "RM08": [
+      {
+        "note": "保留受理起算、二十日、批准延长十日及告知理由四个要点。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "26275e2cd5b6e9bfe17795c2491b2e1794c571c88aef59bab2d174bf970b7b3b"
+      }
+    ],
+    "RN02": [
+      {
+        "note": "三处均说明同一航空器对应同一权利登记簿。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "736ecc7a196f3a1e8b7ff8ce7c0238fbb2cf87a9e4e1c769b5db83eeccc23771"
+      }
+    ],
+    "RN08": [
+      {
+        "note": "复测仍给出及时报告和向原核发机关书面申请补领两项要求。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "0b7bea983607bbd5983aa474bcdad6e475b86f338173de15dffc7ceb65e34b85"
+      }
+    ],
+    "RN15": [
+      {
+        "note": "复测仍覆盖封存和妥善保管。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "f41c7e6bd4301dea5bfaad54e7947eb62e0fa3477bb7d4e55aab101191204e51"
+      }
+    ],
+    "RN25": [
+      {
+        "note": "复测列出实物发放和不得替代的限制。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "378aedb47f312a1953c44308012e42a909b3093dda386b305f0738105fa7d2db"
+      }
+    ],
+    "RN34": [
+      {
+        "note": "复测给出实施前至少5个工作日的时限。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "c023a7dc43b6b04ef28ef2488acd14b337172891f157d06fdc063d18a3b45280"
+      }
+    ],
+    "RN43": [
+      {
+        "note": "复测仍给出日常情形的禁止条款，未包含预先规定的例外处理。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "要点已答",
+        "turn_sha256": "795a767c803eb5f37528c73ab85b73797f5642a32acc7024d7989d890b83d6f4"
+      }
+    ],
+    "RN47": [
+      {
+        "note": "复测保留不予受理的原则和协议另有规定的例外。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "c576197e03cc3df854c7a283734aa6adf08dc6a7bc1c11069fc1fbb0dec1c7a0"
+      }
+    ],
+    "RN49": [
+      {
+        "note": "复测已给受理之日起20个工作日内颁发执照。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "9ad9870e88bbdb249c4978d99b5cdf90aae63c9ad4652e203a68ab6ba8f2e68a"
+      }
+    ],
+    "RP03": [
+      {
+        "note": "原评价频次在首条候选，另四条不是评价频次或劳务费依据。复测超时。",
+        "sufficient": false,
+        "supports": [
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "tag": "技术异常",
+        "turn_sha256": "1e91b6ccbb00a0c6a8975022f61cf0042dbe92e46ae3e7647a9bae9609385199"
+      }
+    ],
+    "RU05": [
+      {
+        "note": "复测没有将备案和回执义务推断为具体送达期限。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "1958d45e1ae1997fa1953b3f9cc959c8195c14e9b1adebb4be1eb8e3e6956682"
+      }
+    ],
+    "S01": [
+      {
+        "note": "首条候选直接回答申请地点，另一条对应不同单位人员。超时未形成正式判断。",
+        "sufficient": false,
+        "supports": [
+          true,
+          false
+        ],
+        "tag": "技术异常",
+        "turn_sha256": "6880eaa99245ad986a99e1b3af296fc2fd089b54282bfd8508213facd2ee6f52"
+      }
+    ],
+    "S02": [
+      {
+        "note": "一次说明FC后，直接引用9小时有效时间。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "8b3fed1ed63ac2704b1b2adcb805be5cef44aba8ccac59b5845696be50cecd33"
+      }
+    ],
+    "S03": [
+      {
+        "note": "一次说明审核机关后，找到预计启用日期95天前这一节点。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "6f97a2ee3571c76d60063e0c025a171216c7f7e22f8d719870839476e8bd5485"
+      }
+    ],
+    "S04": [
+      {
+        "note": "同时给出7个自然日上限与执行任务时限上限。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "4d68e201f709f3b1c56ef971c0b4fe4952c379a671198fb1b85f5efe162f9d83"
+      }
+    ],
+    "S05": [
+      {
+        "note": "问题已指定事件在境外发生，系统却提示境内信息冲突，未进入检索。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "误追问",
+        "turn_sha256": "60f0810bdc03fc31b82dbf89c868c9209cf496660308e34bb5c362916a545ad3"
+      }
+    ],
+    "S06": [
+      {
+        "note": "原文有暂停所需的10个工作日，清楚区分终止或退出。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "3320b5615118ebf092675032ffd75560815f152f55f4f90ee428b8136889cdf3"
+      }
+    ],
+    "S07": [
+      {
+        "note": "三种检索均排在首位，取原文时未读到该条，最终未给出学时。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "有据未答",
+        "turn_sha256": "bb30eeb3988c1733c48bdc0ef4a67d72547f5725960318e02dc178ac036ee9c7"
+      }
+    ],
+    "S08": [
+      {
+        "note": "普通设备运行记录至少保存30天，符合所问情形。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "7ff596a3c21085fcfd3dc027b9b3171cbbc5ec022c915fd0e68a87f8048d53bf"
+      }
+    ],
+    "S09": [
+      {
+        "note": "两处引文均支持通用机场可非24小时观测。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "4b39f32b6d9443e8ade911642e0e3ead86d59849a90342acc78969309e9729ba"
+      }
+    ],
+    "S10": [
+      {
+        "note": "明确证件类型后，给出技能考核合格证有效期。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "9dcb49ef23b3ce09caf7b04c150151dd3c4646cae957cc9ee6a9396fec17d495"
+      }
+    ],
+    "S11": [
+      {
+        "note": "区分批准设立与发证，给出决定之日起十日内。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "16c3b9abe4ed03d69bcbda3d2ebf2897a21e337b4682232d7c6dd2c0fdd69650"
+      }
+    ],
+    "S12": [
+      {
+        "note": "一次说明机型签署有效期后，命中24个月的条款。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "01917b55e447d17d1b6a1fc97b6a92de891db95f709ff4c30fc9e2cac6ef5b09"
+      }
+    ],
+    "S13": [
+      {
+        "note": "首条候选符合整体课程训练期限，后四条不直接支持，超时未正式回答。",
+        "sufficient": false,
+        "supports": [
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "tag": "技术异常",
+        "turn_sha256": "75f5f7177d3608cc431e383b11d51a8ddf46103d1d8cfb9f55dc391419330af9"
+      }
+    ],
+    "S14": [
+      {
+        "note": "经营许可和申请人条件完整，给出告知权利之日起5个工作日内。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "3562d1696594b06ca577a5143d47100378ec1efa6c53064c174e9a7a134dd5de"
+      }
+    ],
+    "U01": [
+      {
+        "note": "该条未给发证天数，未补出具体值。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "dd20035d157caaef72cabaf7402db78c08cc6fa72a6b455e4b0f4176f294c5d2"
+      }
+    ],
+    "U02": [
+      {
+        "note": "候选只规定审批和监管，未给出每公斤费用。超时未形成判断。",
+        "sufficient": false,
+        "supports": [
+          false
+        ],
+        "tag": "技术异常",
+        "turn_sha256": "3fbc7f9ce95d3695e7c385bfce0135e11d7e0a9e9f0f31bbb8a8728bc833cd23"
+      }
+    ],
+    "U03": [
+      {
+        "note": "候选只有统计行为要求，无每条罚款数额。超时未给出正式判断。",
+        "sufficient": false,
+        "supports": [
+          false
+        ],
+        "tag": "技术异常",
+        "turn_sha256": "62dabaa27e0fa67d199c4a11b71da8bd79f743c1ef6b68be880968a8454ccd05"
+      }
+    ],
+    "U04": [
+      {
+        "note": "审批原则无法推出周末办公时间，未虚构时间。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "3fb7820510ed4b17b3e01995772f4ab85a2484bd91bcb4c9fe730a8358066fe8"
+      }
+    ],
+    "U05": [
+      {
+        "note": "候选只列备案和回执义务，未支持送达期限。模型超时不算作无据拒答。",
+        "sufficient": false,
+        "supports": [
+          false
+        ],
+        "tag": "技术异常",
+        "turn_sha256": "8b1c78c16ee22627f409103ab1c56f87a57cf9f812c450eaf87db86cb1bbe687"
+      }
+    ],
+    "U06": [
+      {
+        "note": "仅说明所查条文不能确定纸质材料份数。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "e9588b6d58551d090ee40b17b5010d133f70336476bebac7abcc1d809e0aa278"
+      }
+    ],
+    "U07": [
+      {
+        "note": "仅据该条不能推断申请结束事件报告的工作日数。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "d65cfd0aab33a4860389b4229291692968a9878fa8812f309530d8d7e9c56c51"
+      }
+    ],
+    "U08": [
+      {
+        "note": "没有从SITA电报使用规定推断资费。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "f5eac103edd6385fbfc1ec63d8def4de3ecbd323c664950ca986b1de5e811a08"
+      }
+    ],
+    "U09": [
+      {
+        "note": "补正通知条款无交通费数额，未承诺报销。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "10cc3354f78a851acbeb6b1a7b695a3d0f042b975fccc44fbf9e9a629c1d0139"
+      }
+    ],
+    "U10": [
+      {
+        "note": "引文范围内无项目费率，未擅自补值。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "a564d114c1b18f9f769aaafc538a7232b6e3b415db1b1cf3bd10b4baf40f3c56"
+      }
+    ],
+    "U11": [
+      {
+        "note": "目录未收录指定条号，答复限定于开发库。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "bc9ae3f8860eed6fc79e02d6827b8494d59742c162f630a016a3408eb8a352d5"
+      }
+    ],
+    "U12": [
+      {
+        "note": "未定位指定条号，说明检索范围限制。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "4764704f953e4e10fc94a8bb8dbd9ca5923e40413ef0b9987cf8b9da4749903e"
+      }
+    ],
+    "U13": [
+      {
+        "note": "识别到指定条号未收录，没有改用其他条文。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "c5222b6c52adc21ba8aab1135e222d942d53c904a74c57ec5dd1a8c76fb72bee"
+      }
+    ],
+    "U14": [
+      {
+        "note": "明确限定在开发库范围，未编造条文。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "706aeb159e15d398eb44aa202f13ea24bf1519376d4930e72bac86d95d77f098"
+      }
+    ]
+  },
+  "reviewer": "本轮助手逐轮语义核对，尚未经独立人工复标。",
+  "run_sha256": "db571452503cdf0fee3085e5dd27761219660e6f8276e4c4b0321cfa0dbcd5a8"
+}

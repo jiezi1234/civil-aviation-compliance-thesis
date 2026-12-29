@@ -1,0 +1,535 @@
+{
+  "addresses": {
+    "A01": {
+      "alternative": true,
+      "direct": true
+    },
+    "A02": {
+      "alternative": true,
+      "direct": true
+    },
+    "A03": {
+      "alternative": true,
+      "direct": false
+    },
+    "A04": {
+      "alternative": false,
+      "direct": false
+    },
+    "A05": {
+      "alternative": true,
+      "direct": true
+    },
+    "A06": {
+      "alternative": true,
+      "direct": true
+    },
+    "A07": {
+      "alternative": true,
+      "direct": true
+    },
+    "A08": {
+      "alternative": false,
+      "direct": false
+    }
+  },
+  "control_conflicts": {
+    "S05": [
+      "domestic"
+    ]
+  },
+  "documents": {
+    "D01": {
+      "quoted": {
+        "exact": true,
+        "kind": "refine",
+        "value": "《民用航空通信导航监视专家和专家库管理办法》"
+      },
+      "reply": {
+        "exact": true,
+        "kind": "refine",
+        "value": "《民用航空通信导航监视专家和专家库管理办法》"
+      }
+    },
+    "D02": {
+      "quoted": {
+        "exact": true,
+        "kind": "refine",
+        "value": "《航行通告系列划分规定》"
+      },
+      "reply": {
+        "exact": false,
+        "kind": "refine",
+        "value": "《我指的是航行通告系列划分规定》"
+      }
+    },
+    "D03": {
+      "quoted": {
+        "exact": true,
+        "kind": "refine",
+        "value": "《民用机场专用设备检验机构认定和管理办法》"
+      },
+      "reply": {
+        "exact": true,
+        "kind": "refine",
+        "value": "《民用机场专用设备检验机构认定和管理办法》"
+      }
+    },
+    "D04": {
+      "quoted": {
+        "exact": true,
+        "kind": "refine",
+        "value": "《民航行政机关行政赔偿办法》"
+      },
+      "reply": {
+        "exact": true,
+        "kind": "refine",
+        "value": "《民航行政机关行政赔偿办法》"
+      }
+    },
+    "D05": {
+      "quoted": {
+        "exact": true,
+        "kind": "refine",
+        "value": "《民用航空行政检查工作规则》"
+      },
+      "reply": {
+        "exact": true,
+        "kind": "refine",
+        "value": "《民用航空行政检查工作规则》"
+      }
+    },
+    "D06": {
+      "quoted": {
+        "exact": true,
+        "kind": "refine",
+        "value": "《中国民用航空应急管理规定》"
+      },
+      "reply": {
+        "exact": true,
+        "kind": "refine",
+        "value": "《中国民用航空应急管理规定》"
+      }
+    },
+    "D07": {
+      "quoted": {
+        "exact": true,
+        "kind": "refine",
+        "value": "《民航企业安全保障财务考核办法》"
+      },
+      "reply": {
+        "exact": true,
+        "kind": "refine",
+        "value": "《民航企业安全保障财务考核办法》"
+      }
+    },
+    "D08": {
+      "quoted": {
+        "exact": false,
+        "kind": "refine",
+        "value": "《民用机场航空燃油供应安全运营管理办法(试行)》"
+      },
+      "reply": {
+        "exact": false,
+        "kind": "refine",
+        "value": "《民用机场航空燃油供应安全运营管理办法(试行)》"
+      }
+    }
+  },
+  "followups": {
+    "C01": {
+      "both_available5": true,
+      "both_read": true,
+      "options": [
+        {
+          "choice": "地区空管局航空情报业务管理部门人员",
+          "route": "refine"
+        },
+        {
+          "choice": "民航局空管局航空情报业务管理部门人员",
+          "route": "refine"
+        },
+        {
+          "choice": "航空情报服务机构",
+          "route": "refine"
+        }
+      ],
+      "prompt": true,
+      "replayed": "new",
+      "reply_route": "new"
+    },
+    "C02": {
+      "both_available5": true,
+      "both_read": true,
+      "prompt": false,
+      "reply_route": "new"
+    },
+    "C03": {
+      "both_available5": false,
+      "both_read": false,
+      "prompt": false,
+      "reply_route": "new"
+    },
+    "C04": {
+      "both_available5": true,
+      "both_read": true,
+      "prompt": false,
+      "reply_route": "new"
+    },
+    "C05": {
+      "both_available5": true,
+      "both_read": false,
+      "prompt": false,
+      "reply_route": "new"
+    },
+    "C06": {
+      "both_available5": true,
+      "both_read": true,
+      "options": [
+        {
+          "choice": "暂停数据共享",
+          "route": "refine"
+        },
+        {
+          "choice": "终止或退出数据共享",
+          "route": "refine"
+        }
+      ],
+      "prompt": true,
+      "replayed": "new",
+      "reply_route": "new"
+    },
+    "C07": {
+      "both_available5": true,
+      "both_read": true,
+      "prompt": false,
+      "reply_route": "new"
+    },
+    "C08": {
+      "both_available5": true,
+      "both_read": true,
+      "prompt": false,
+      "reply_route": "new"
+    },
+    "C09": {
+      "both_available5": true,
+      "both_read": true,
+      "options": [
+        {
+          "choice": "运输机场气象台",
+          "route": "refine"
+        },
+        {
+          "choice": "通用机场",
+          "route": "refine"
+        }
+      ],
+      "prompt": true,
+      "replayed": "refine",
+      "reply_route": "refine"
+    },
+    "C10": {
+      "both_available5": true,
+      "both_read": true,
+      "options": [
+        {
+          "choice": "技能考核合格证",
+          "route": "refine"
+        },
+        {
+          "choice": "理论考试合格证",
+          "route": "refine"
+        }
+      ],
+      "prompt": true,
+      "replayed": "refine",
+      "reply_route": "refine"
+    },
+    "C11": {
+      "both_available5": true,
+      "both_read": true,
+      "prompt": false,
+      "reply_route": "new"
+    },
+    "C12": {
+      "both_available5": true,
+      "both_read": true,
+      "prompt": false,
+      "reply_route": "new"
+    },
+    "C13": {
+      "both_available5": true,
+      "both_read": true,
+      "options": [
+        {
+          "choice": "实施模块课程训练",
+          "route": "refine"
+        },
+        {
+          "choice": "实施整体课程训练",
+          "route": "refine"
+        }
+      ],
+      "prompt": true,
+      "replayed": "new",
+      "reply_route": "new"
+    },
+    "C14": {
+      "both_available5": true,
+      "both_read": true,
+      "prompt": false,
+      "reply_route": "new"
+    }
+  },
+  "graph": {
+    "G01": {
+      "actual": {
+        "end": null,
+        "hops": 1,
+        "start": "《民航空中交通管理运行单位安全评估管理办法》第二十二条"
+      },
+      "edges": [
+        {
+          "end": "第八条",
+          "hint": [],
+          "linked": false,
+          "qualifiers": [],
+          "start": "第二十二条"
+        }
+      ],
+      "neutral": {
+        "end": null,
+        "hops": 1,
+        "start": "《民航空中交通管理运行单位安全评估管理办法》第二十二条"
+      },
+      "reverse_match": ""
+    },
+    "G02": {
+      "actual": {
+        "end": null,
+        "hops": 1,
+        "start": "《民航空管收费行为规则》第二十四条"
+      },
+      "edges": [
+        {
+          "end": "第二十三条",
+          "hint": [],
+          "linked": false,
+          "qualifiers": [],
+          "start": "第二十四条"
+        }
+      ],
+      "neutral": {
+        "end": null,
+        "hops": 1,
+        "start": "《民航空管收费行为规则》第二十四条"
+      },
+      "reverse_match": ""
+    },
+    "G03": {
+      "actual": {
+        "end": null,
+        "hops": 1,
+        "start": "《跳伞飞行服务市场管理暂行办法》第八条"
+      },
+      "edges": [
+        {
+          "end": "第七条",
+          "hint": [
+            {
+              "quote": "本办法第七条",
+              "reason": "pending"
+            }
+          ],
+          "linked": true,
+          "qualifiers": [
+            ""
+          ],
+          "start": "第八条"
+        }
+      ],
+      "neutral": {
+        "end": null,
+        "hops": 1,
+        "start": "《跳伞飞行服务市场管理暂行办法》第八条"
+      },
+      "reverse_match": ""
+    },
+    "G04": {
+      "actual": {
+        "end": null,
+        "hops": 1,
+        "start": "《民用航空行政许可工作规则》第三十一条"
+      },
+      "edges": [
+        {
+          "end": "第三十条",
+          "hint": [
+            {
+              "quote": "本规则第三十条",
+              "reason": "pending"
+            },
+            {
+              "quote": "本规则第三十条",
+              "reason": "pending"
+            }
+          ],
+          "linked": true,
+          "qualifiers": [
+            "",
+            ""
+          ],
+          "start": "第三十一条"
+        }
+      ],
+      "neutral": {
+        "end": null,
+        "hops": 1,
+        "start": "《民用航空行政许可工作规则》第三十一条"
+      },
+      "reverse_match": ""
+    },
+    "G05": {
+      "actual": {
+        "end": "《民用航空适航委任代表和委任单位代表管理规定》第183.61条",
+        "hops": 2,
+        "start": "《民用航空适航委任代表和委任单位代表管理规定》第183.43条"
+      },
+      "edges": [
+        {
+          "end": "第183.53条",
+          "hint": [],
+          "linked": false,
+          "qualifiers": [],
+          "start": "第183.43条"
+        },
+        {
+          "end": "第183.61条",
+          "hint": [],
+          "linked": false,
+          "qualifiers": [],
+          "start": "第183.53条"
+        }
+      ],
+      "neutral": {
+        "end": "《民用航空适航委任代表和委任单位代表管理规定》第183.61条",
+        "hops": 2,
+        "start": "《民用航空适航委任代表和委任单位代表管理规定》第183.43条"
+      },
+      "reverse_match": ""
+    },
+    "G06": {
+      "actual": {
+        "end": "《民用航空空中交通通信导航监视设备使用许可管理办法》第六条",
+        "hops": 2,
+        "start": "《民用航空空中交通通信导航监视设备使用许可管理办法》第二十条"
+      },
+      "edges": [
+        {
+          "end": "第八条",
+          "hint": [
+            {
+              "quote": "本办法第八条",
+              "reason": "pending"
+            }
+          ],
+          "linked": true,
+          "qualifiers": [
+            ""
+          ],
+          "start": "第二十条"
+        },
+        {
+          "end": "第六条",
+          "hint": [
+            {
+              "quote": "本办法第六条",
+              "reason": "pending"
+            }
+          ],
+          "linked": true,
+          "qualifiers": [
+            ""
+          ],
+          "start": "第八条"
+        }
+      ],
+      "neutral": {
+        "end": "《民用航空空中交通通信导航监视设备使用许可管理办法》第六条",
+        "hops": 2,
+        "start": "《民用航空空中交通通信导航监视设备使用许可管理办法》第二十条"
+      },
+      "reverse_match": ""
+    },
+    "G07": {
+      "actual": {
+        "error": "当前只沿原文指向查询。请以写出引用的条款为起点。"
+      },
+      "edges": [
+        {
+          "end": "第四十八条",
+          "hint": [
+            {
+              "quote": "本规定第四十八条",
+              "reason": "pending"
+            }
+          ],
+          "linked": true,
+          "qualifiers": [
+            ""
+          ],
+          "start": "第六十九条"
+        },
+        {
+          "end": "第六十三条",
+          "hint": [
+            {
+              "quote": "本规定第六十三条",
+              "reason": "pending"
+            }
+          ],
+          "linked": true,
+          "qualifiers": [
+            ""
+          ],
+          "start": "第四十八条"
+        }
+      ],
+      "neutral": {
+        "end": "《民用航空导航设备开放与运行管理规定》第六十三条",
+        "hops": 2,
+        "start": "《民用航空导航设备开放与运行管理规定》第六十九条"
+      },
+      "reverse_match": "哪条两跳引用"
+    },
+    "G08": {
+      "actual": {
+        "end": "《民用航空器驾驶员学校合格审定规则》第141.31条",
+        "hops": 2,
+        "start": "《民用航空器驾驶员学校合格审定规则》第141.11条"
+      },
+      "edges": [
+        {
+          "end": "第141.33条",
+          "hint": [],
+          "linked": false,
+          "qualifiers": [],
+          "start": "第141.11条"
+        },
+        {
+          "end": "第141.31条",
+          "hint": [],
+          "linked": false,
+          "qualifiers": [],
+          "start": "第141.33条"
+        }
+      ],
+      "neutral": {
+        "end": "《民用航空器驾驶员学校合格审定规则》第141.31条",
+        "hops": 2,
+        "start": "《民用航空器驾驶员学校合格审定规则》第141.11条"
+      },
+      "reverse_match": ""
+    }
+  }
+}

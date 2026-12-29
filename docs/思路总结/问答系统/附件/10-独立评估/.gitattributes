@@ -1,0 +1,5 @@
+# Preserve the byte-level manifest on Windows and Linux.
+*.json text eol=lf
+*.jsonl text eol=lf
+*.html text eol=lf
+*.md text eol=lf

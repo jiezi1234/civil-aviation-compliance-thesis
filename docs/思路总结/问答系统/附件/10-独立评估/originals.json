@@ -1,0 +1,3505 @@
+{
+  "caac-flfg-20151029_2777:F001:81e3a25cb7a6:U00015": {
+    "body_match": "inspect",
+    "body_sha256": "86a0255341aae07dfe4c45b45f961c35c2e640e1a89365ee151e8adc78591ceb",
+    "end_page": 3,
+    "excerpts": [
+      {
+        "digest": "b64d02496955fbd7862d190dd9382f284206df98e9a59825fb1030b24b8d0bcf",
+        "end": 57,
+        "match": "normalized",
+        "start": 29
+      },
+      {
+        "digest": "33dc55f9a58b6fb17344a72f871d81ea8c5ba5fee4a76fe6e4c3e1f33b53f5fd",
+        "end": 85,
+        "match": "inspect",
+        "start": 58
+      }
+    ],
+    "file_sha256": "81e3a25cb7a671dc53849ac6532aea2c013591c11d696fcbb5955b35ccebe102",
+    "file_verified": true,
+    "flags": "字体或乱码待查、条号重复",
+    "format": "pdf",
+    "label": "第十二条",
+    "page": 2,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/FLFG/201510/P020210813581690541587.pdf",
+    "title": "中华人民共和国民用航空法（2021年版）"
+  },
+  "caac-flfg-20151029_2784:F000:d61fb0de9050:U00005": {
+    "body_match": "normalized",
+    "body_sha256": "af2e3f7e827c71cfae39b4b5b45f56ced6366625103eaf211259233e9a3c3e15",
+    "end_page": null,
+    "excerpts": [
+      {
+        "digest": "70e2a6c98b4d0364d59827a8c9a88878eca6f2606f0e734f2279863df06a822d",
+        "end": 73,
+        "match": "normalized",
+        "start": 26
+      }
+    ],
+    "file_sha256": "d61fb0de9050b6fa9244a4aa292dc9774643fc954bad8c3f7704d36e9a7a854c",
+    "file_verified": true,
+    "flags": "",
+    "format": "html",
+    "label": "第四条",
+    "page": null,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/FLFG/201510/t20151029_2784.html",
+    "title": "国务院、中央军委《关于军民合用机场使用管理的若干暂行规定》的通知"
+  },
+  "caac-flfg-20151029_2788:F000:6bd19b74903a:U00006": {
+    "body_match": "normalized",
+    "body_sha256": "89cceecbd80696883f76d19c8a34f7786b495d763238c923381a2f9760adc0d7",
+    "end_page": null,
+    "excerpts": [
+      {
+        "digest": "696fa3daf665adca6c3b8a09f8b669707ff2ec20af30af8ba1b79d787ea121b1",
+        "end": 54,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "6bd19b74903a7162f020a60905c464defd2ebf07d02e807c859f83457937ac22",
+    "file_verified": true,
+    "flags": "",
+    "format": "html",
+    "label": "第六条",
+    "page": null,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/FLFG/201510/t20151029_2788.html",
+    "title": "中华人民共和国民用航空器适航管理条例"
+  },
+  "caac-flfg-20151029_2789:F000:89f08aefd78e:U00003": {
+    "body_match": "normalized",
+    "body_sha256": "0eef778c6b9b975223419bd3971cc1047ddf6901774ec12e42516e1cb383ace9",
+    "end_page": null,
+    "excerpts": [
+      {
+        "digest": "b64d02496955fbd7862d190dd9382f284206df98e9a59825fb1030b24b8d0bcf",
+        "end": 87,
+        "match": "normalized",
+        "start": 59
+      }
+    ],
+    "file_sha256": "89f08aefd78edefc12afe4b75bd69b83cfc7035597a1442927a2bd7c58de9c41",
+    "file_verified": true,
+    "flags": "",
+    "format": "html",
+    "label": "第三条",
+    "page": null,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/FLFG/201510/t20151029_2789.html",
+    "title": "中华人民共和国民用航空器权利登记条例"
+  },
+  "caac-flfg-20151029_2791:F000:e83315350a3a:U00019": {
+    "body_match": "normalized",
+    "body_sha256": "5321088d9c068449340bc2b3628a3978796196e76e66bc4c427924fc081fe7fa",
+    "end_page": null,
+    "excerpts": [
+      {
+        "digest": "709402cf378bf0b27ae341fdeaf60eabedb97294f18e5800479271c23af24fd7",
+        "end": 57,
+        "match": "normalized",
+        "start": 24
+      }
+    ],
+    "file_sha256": "e83315350a3a8c9c5ba1bf27dec285ad02340c10333731e56f29aa54b0775ac4",
+    "file_verified": true,
+    "flags": "",
+    "format": "html",
+    "label": "第十九条",
+    "page": null,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/FLFG/201510/t20151029_2791.html",
+    "title": "中华人民共和国民用航空安全保卫条例"
+  },
+  "caac-flfg-20151029_2793:F001:034bd9de0af1:U00013": {
+    "body_match": "normalized",
+    "body_sha256": "14426b8a8cffc2f297bd53c8d8548aaa9f6c79deac6f7a0ffb510b699eb9ffef",
+    "end_page": 2,
+    "excerpts": [
+      {
+        "digest": "da9f42d0418986656f38f3397afdb795d46a3b513dfb1292c7b4d7762d3cec2e",
+        "end": 108,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "034bd9de0af1bba3cd01f2d4f4ab59a75173b4e255bb19a3797931319cde7620",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第十二条",
+    "page": 2,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/FLFG/201510/P020151030499221511136.pdf",
+    "title": "外国民用航空器飞行管理规则"
+  },
+  "caac-flfg-20151029_2794:F000:1512bb6890dc:U00006": {
+    "body_match": "normalized",
+    "body_sha256": "ffd56f3d247abdf3b8f2bb9311b7a65bef576f270d1a2940ca0f617e0e831856",
+    "end_page": null,
+    "excerpts": [
+      {
+        "digest": "ffd56f3d247abdf3b8f2bb9311b7a65bef576f270d1a2940ca0f617e0e831856",
+        "end": 66,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "1512bb6890dcd2149b09f839850d6f3205dae789eb931d6948e53fb97b3bbbec",
+    "file_verified": true,
+    "flags": "",
+    "format": "html",
+    "label": "第六条",
+    "page": null,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/FLFG/201510/t20151029_2794.html",
+    "title": "通用航空飞行管制条例"
+  },
+  "caac-flfg-20151029_2795:F000:2d7154208eec:U00005": {
+    "body_match": "normalized",
+    "body_sha256": "beee2520a1fbaba95a312f3607cdba9396eead5e08f7989ef384f7f178ad745c",
+    "end_page": null,
+    "excerpts": [
+      {
+        "digest": "beee2520a1fbaba95a312f3607cdba9396eead5e08f7989ef384f7f178ad745c",
+        "end": 46,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "2d7154208eecbde640528699f229de99ecc8b567d980aa7004332755c3218aa0",
+    "file_verified": true,
+    "flags": "",
+    "format": "html",
+    "label": "第五条",
+    "page": null,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/FLFG/201510/t20151029_2795.html",
+    "title": "民用航空运输不定期飞行管理暂行规定"
+  },
+  "caac-flfg-20151029_2799:F000:e712790f5e3f:U00007": {
+    "body_match": "normalized",
+    "body_sha256": "c83a5f090ef68a7cf46bc63670cc0637fcade2a0e105c05d94b3bae400b8e338",
+    "end_page": null,
+    "excerpts": [
+      {
+        "digest": "c83a5f090ef68a7cf46bc63670cc0637fcade2a0e105c05d94b3bae400b8e338",
+        "end": 56,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "e712790f5e3fe97194961b17cdc2db2035e2c849ef8896cd4e31901942a51b8b",
+    "file_verified": true,
+    "flags": "",
+    "format": "html",
+    "label": "第七条",
+    "page": null,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/FLFG/201510/t20151029_2799.html",
+    "title": "国务院关于通用航空管理的暂行规定"
+  },
+  "caac-flfg-20240322_223290:F001:67d8ce7628ee:U00015": {
+    "body_match": "normalized",
+    "body_sha256": "5c4946ecfcf59e0428f22f15955e8bd3fe0d08c2ce09e3332e13d05c4efdec3e",
+    "end_page": 4,
+    "excerpts": [
+      {
+        "digest": "5c4946ecfcf59e0428f22f15955e8bd3fe0d08c2ce09e3332e13d05c4efdec3e",
+        "end": 175,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "67d8ce7628ee00ce994f39d72c1ef86c90082f7341e0093fbd8409d91e11abd1",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第十二条",
+    "page": 4,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/FLFG/202403/P020240322354438155646.pdf",
+    "title": "中华人民共和国民用航空器国籍登记条例（2020年修订版）"
+  },
+  "caac-flfg-20251227_229597:F000:a9e95890633a:U00019": {
+    "body_match": "normalized",
+    "body_sha256": "55737478f2e82babb2166239657c984666b6b8b234aabe46d22601db6259a809",
+    "end_page": null,
+    "excerpts": [
+      {
+        "digest": "b64d02496955fbd7862d190dd9382f284206df98e9a59825fb1030b24b8d0bcf",
+        "end": 57,
+        "match": "normalized",
+        "start": 29
+      }
+    ],
+    "file_sha256": "a9e95890633acc35874e1113fb05539d3ade0d6e6fa7cceef1278032e5ae8014",
+    "file_verified": true,
+    "flags": "",
+    "format": "html",
+    "label": "第十八条",
+    "page": null,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/FLFG/202512/t20251227_229597.html",
+    "title": "中华人民共和国民用航空法（2026年7月1日起施行）"
+  },
+  "caac-gfxwj-20151102_7952:F024:623c171188fc:U00020": {
+    "body_match": "normalized",
+    "body_sha256": "4589f88efa9dc07b3221a281313d5ca386bd5b5ce26187129cd0f8460e7738a5",
+    "end_page": 9,
+    "excerpts": [
+      {
+        "digest": "5b8a9c4a2c78834383d4be05aa08cdd41cbeffa93a31144d070abcd4515d60ac",
+        "end": 90,
+        "match": "normalized",
+        "start": 36
+      }
+    ],
+    "file_sha256": "623c171188fcb52b725aec22f5d2213e92b204ce437d22133196413ab3f5bc80",
+    "file_verified": true,
+    "flags": "表格待核",
+    "format": "pdf",
+    "label": "第十八条",
+    "page": 9,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103346642626159.pdf",
+    "title": "中国民用航空国内航线经营许可管理程序"
+  },
+  "caac-gfxwj-20151102_7952:F024:623c171188fc:U00021": {
+    "body_match": "normalized",
+    "body_sha256": "9cc96f6e73e4f1e9cc183b8c66b6c49484f5a7a13c19f4bcd77b4285ff503c18",
+    "end_page": 9,
+    "excerpts": [
+      {
+        "digest": "9cc96f6e73e4f1e9cc183b8c66b6c49484f5a7a13c19f4bcd77b4285ff503c18",
+        "end": 192,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "623c171188fcb52b725aec22f5d2213e92b204ce437d22133196413ab3f5bc80",
+    "file_verified": true,
+    "flags": "表格待核",
+    "format": "pdf",
+    "label": "第十九条",
+    "page": 9,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103346642626159.pdf",
+    "title": "中国民用航空国内航线经营许可管理程序"
+  },
+  "caac-gfxwj-20151102_7952:F024:623c171188fc:U00039": {
+    "body_match": "normalized",
+    "body_sha256": "8d5c21d944cd17978da02c593d65e42873d58325f54da87f7a671ddb0cf47383",
+    "end_page": 14,
+    "excerpts": [
+      {
+        "digest": "12956bf7172b39564b44392d00f6c48e0667ec022577409080b9a586fc293841",
+        "end": 180,
+        "match": "normalized",
+        "start": 112
+      }
+    ],
+    "file_sha256": "623c171188fcb52b725aec22f5d2213e92b204ce437d22133196413ab3f5bc80",
+    "file_verified": true,
+    "flags": "表格待核",
+    "format": "pdf",
+    "label": "第三十六条",
+    "page": 14,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103346642626159.pdf",
+    "title": "中国民用航空国内航线经营许可管理程序"
+  },
+  "caac-gfxwj-20151102_8016:F001:66fa6ef55c79:U00010": {
+    "body_match": "normalized",
+    "body_sha256": "62aef09da4fda38f28741337e406110767914eeebc81851817e456f3832eea2f",
+    "end_page": 4,
+    "excerpts": [
+      {
+        "digest": "d6311afce27ea7f41384e4d26ce9cd2124ebe87b0ba93443eb7e92daea2403fd",
+        "end": 50,
+        "match": "normalized",
+        "start": 33
+      }
+    ],
+    "file_sha256": "66fa6ef55c79c2f46038fde367c871dd378bc112e2f23f724f39a878b36e60fa",
+    "file_verified": true,
+    "flags": "字体或乱码待查",
+    "format": "pdf",
+    "label": "第九条",
+    "page": 3,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103346789589154.pdf",
+    "title": "民用航空气象检查员管理办法"
+  },
+  "caac-gfxwj-20151102_8018:F001:d9180ee4eae4:U00009": {
+    "body_match": "inspect",
+    "body_sha256": "e4fd5341cff92799093565730eb6dd89071274bd67085af01b79d08c4e25e9b3",
+    "end_page": 7,
+    "excerpts": [
+      {
+        "digest": "0fb7990d130d674061df7d0d087d84f6c93ee60526ea540969a17c379ac60f7d",
+        "end": 107,
+        "match": "normalized",
+        "start": 22
+      }
+    ],
+    "file_sha256": "d9180ee4eae45d8bb05551bdfa9dbd891476bf15c1bdc56849ee9593ee29073a",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第七条",
+    "page": 6,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103346792976188.pdf",
+    "title": "民用航空情报检查员管理办法"
+  },
+  "caac-gfxwj-20151102_8018:F001:d9180ee4eae4:U00010": {
+    "body_match": "normalized",
+    "body_sha256": "ac95b25bccc915804085117a7a4b3f211731ffddabdccecf10f0385c5220c324",
+    "end_page": 7,
+    "excerpts": [
+      {
+        "digest": "2626d9bcc17563891ecfbc7d6a20da7bcf6e20eef1625d6b699df105f8102737",
+        "end": 42,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "d9180ee4eae45d8bb05551bdfa9dbd891476bf15c1bdc56849ee9593ee29073a",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第八条",
+    "page": 7,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103346792976188.pdf",
+    "title": "民用航空情报检查员管理办法"
+  },
+  "caac-gfxwj-20151102_8046:F001:23862dfcfb3d:U00007": {
+    "body_match": "normalized",
+    "body_sha256": "55ecd7e9fdac0b6c9da74c3c628bcb0cd030ac2439fc096ca812b52cc4b1f2c8",
+    "end_page": 3,
+    "excerpts": [
+      {
+        "digest": "55ecd7e9fdac0b6c9da74c3c628bcb0cd030ac2439fc096ca812b52cc4b1f2c8",
+        "end": 63,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "23862dfcfb3db2de8c4b05bcc2ba83929ec25be1e9079a5da3cb0c64b4c2bbb3",
+    "file_verified": true,
+    "flags": "低文本量页",
+    "format": "pdf",
+    "label": "第六条",
+    "page": 3,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103346851062291.pdf",
+    "title": "民航空管行政检查工作程序"
+  },
+  "caac-gfxwj-20151102_8051:F001:4536e8ac383f:U00006": {
+    "body_match": "inspect",
+    "body_sha256": "3528cf5cffd966dbb08fa73f860f56f6304214bdacc181497b1030ffcd296383",
+    "end_page": 4,
+    "excerpts": [
+      {
+        "digest": "f44906393868acced393ceeb472f409bbd29e4f2bfed165445a21871a48bc5bb",
+        "end": 98,
+        "match": "normalized",
+        "start": 68
+      }
+    ],
+    "file_sha256": "4536e8ac383f6d51e3aac6dbb35b1c6fce6ae93e4691bc08b6e05dd0b209be9c",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第五条",
+    "page": 3,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103346860134070.pdf",
+    "title": "民用航空空中交通通信导航监视设备使用许可工作管理细则"
+  },
+  "caac-gfxwj-20151102_8073:F001:9ebe5dbd36e3:U00036": {
+    "body_match": "normalized",
+    "body_sha256": "442ab0ff5f699bd50d86f434b4ac0e7028506c84a30aa1fb4f448a3fe39ffa91",
+    "end_page": 7,
+    "excerpts": [
+      {
+        "digest": "425ba27710ba2c605b6a4073b45f2abfa8803ca515388f95fc409a7294aa0507",
+        "end": 28,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "9ebe5dbd36e36ff4578ad8ee36c673320e12b26e096698e3df15a02c3abb2f8c",
+    "file_verified": true,
+    "flags": "低文本量页",
+    "format": "pdf",
+    "label": "第三十五条",
+    "page": 7,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103346910149158.pdf",
+    "title": "民航空管系统工程建设项目招投标管理办法(试行)"
+  },
+  "caac-gfxwj-20151102_8082:F001:0fdc915db477:U00041": {
+    "body_match": "normalized",
+    "body_sha256": "ec946b9673d8ce9c608828dfca11f14292dbabbf2d616cfc477fa0d929c25db3",
+    "end_page": 10,
+    "excerpts": [
+      {
+        "digest": "5a42de1a3d7e37b1363349660266841fb98733858426f50b745f0e91a9b5c8bb",
+        "end": 60,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "0fdc915db4772a03365f7fa4d86d99a641da5d90eae95ed141562786757ec459",
+    "file_verified": true,
+    "flags": "低文本量页",
+    "format": "pdf",
+    "label": "第二十九条",
+    "page": 10,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103346926804323.pdf",
+    "title": "民用航空飞行气象情报发布与交换办法"
+  },
+  "caac-gfxwj-20151102_8082:F001:0fdc915db477:U00044": {
+    "body_match": "normalized",
+    "body_sha256": "f49d5bf17c47268a9e62715715f845e6029a9a8c4b5593f75aed26c76d657e54",
+    "end_page": 11,
+    "excerpts": [],
+    "file_sha256": "0fdc915db4772a03365f7fa4d86d99a641da5d90eae95ed141562786757ec459",
+    "file_verified": true,
+    "flags": "低文本量页",
+    "format": "pdf",
+    "label": "第三十二条",
+    "page": 11,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103346926804323.pdf",
+    "title": "民用航空飞行气象情报发布与交换办法"
+  },
+  "caac-gfxwj-20151102_8084:F001:c6dad3bc380c:U00016": {
+    "body_match": "normalized",
+    "body_sha256": "7a27ead6b0f5e6dddcc28e3c26b6742a30b602cd28c03b78bff1f800eae8d222",
+    "end_page": 9,
+    "excerpts": [
+      {
+        "digest": "7a27ead6b0f5e6dddcc28e3c26b6742a30b602cd28c03b78bff1f800eae8d222",
+        "end": 111,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "c6dad3bc380cf5e81221aa98fd7dcfa2fc99b3b27ddc28748da438feef4fb22b",
+    "file_verified": true,
+    "flags": "低文本量页",
+    "format": "pdf",
+    "label": "第十五条",
+    "page": 9,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103346930172623.pdf",
+    "title": "民用机场飞行程序设计报告编制要求"
+  },
+  "caac-gfxwj-20151102_8116:F001:faf18ba2ac26:U00011": {
+    "body_match": "normalized",
+    "body_sha256": "6a961f876b990627666d876eaf3e79731faa35a737839ea4a11839da99dc2de8",
+    "end_page": 4,
+    "excerpts": [
+      {
+        "digest": "adf7fc7bb1c6493e14e4baf60639eb9f04fc97174e3d7ab517b5070a615d96d1",
+        "end": 72,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "faf18ba2ac265c06445b87e3c3f4b5ab4f1e738e4c03c696997b2bce01e17521",
+    "file_verified": true,
+    "flags": "条号重复",
+    "format": "pdf",
+    "label": "第九条",
+    "page": 4,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103346997093769.pdf",
+    "title": "民用航空空中交通管理监察员培训管理规定"
+  },
+  "caac-gfxwj-20151102_8128:F001:b961aa25a616:U00013": {
+    "body_match": "normalized",
+    "body_sha256": "ae137fac63e79c1c219acce23d8fa656351caf6b6dfc19a5395c494c8667fed9",
+    "end_page": 4,
+    "excerpts": [
+      {
+        "digest": "ae137fac63e79c1c219acce23d8fa656351caf6b6dfc19a5395c494c8667fed9",
+        "end": 67,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "b961aa25a616087b17c63cf6239b6c0db33b0ceecefd8ace7fc93fba0ceeefd7",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第十一条",
+    "page": 4,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103347021266562.pdf",
+    "title": "最低雷达引导高度规程"
+  },
+  "caac-gfxwj-20151102_8129:F001:ce1d1d74a3c5:U00007": {
+    "body_match": "normalized",
+    "body_sha256": "f79644d002e9a7ab345577d8b69e00cd328b0653cdceead31f45449abc8a932c",
+    "end_page": 2,
+    "excerpts": [
+      {
+        "digest": "f79644d002e9a7ab345577d8b69e00cd328b0653cdceead31f45449abc8a932c",
+        "end": 33,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "ce1d1d74a3c5da653094cf4f0867033481fc22d202f6b743e6ed023a98f6f45c",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第六条",
+    "page": 2,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103347022996396.pdf",
+    "title": "关于下发《航行情报人员技术档案管理暂行规定》"
+  },
+  "caac-gfxwj-20151102_8132:F001:f4b29763ee4c:U00006": {
+    "body_match": "normalized",
+    "body_sha256": "3c4afacbbf8bed26bb6f836425220b1fec2c54c45eba5d9b20ddef0c9422a5b7",
+    "end_page": 2,
+    "excerpts": [
+      {
+        "digest": "3c4afacbbf8bed26bb6f836425220b1fec2c54c45eba5d9b20ddef0c9422a5b7",
+        "end": 126,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "f4b29763ee4c2c2661debb8191112f307a2194a8e4f7b32717b836a90baaa3fb",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第五条",
+    "page": 2,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103347029808892.pdf",
+    "title": "关于下发《民航航行情报工作定期汇报制度》的通知"
+  },
+  "caac-gfxwj-20151102_8132:F001:f4b29763ee4c:U00007": {
+    "body_match": "normalized",
+    "body_sha256": "863bdafab1c710e2bd7edbcb0816a914261df50aafee58da9a86bc3b9f80ab61",
+    "end_page": 2,
+    "excerpts": [
+      {
+        "digest": "863bdafab1c710e2bd7edbcb0816a914261df50aafee58da9a86bc3b9f80ab61",
+        "end": 74,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "f4b29763ee4c2c2661debb8191112f307a2194a8e4f7b32717b836a90baaa3fb",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第六条",
+    "page": 2,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103347029808892.pdf",
+    "title": "关于下发《民航航行情报工作定期汇报制度》的通知"
+  },
+  "caac-gfxwj-20151102_8168:F001:311ad64c8fea:U00064": {
+    "body_match": "normalized",
+    "body_sha256": "0df0451782abf238a4bc9b885ecc326d7b2b8eca5ee027738d64d06a304f0a70",
+    "end_page": 19,
+    "excerpts": [
+      {
+        "digest": "0df0451782abf238a4bc9b885ecc326d7b2b8eca5ee027738d64d06a304f0a70",
+        "end": 82,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "311ad64c8fea42ceca88b410fdd6de0ba485961674bcc18558c6d31a8913cdff",
+    "file_verified": true,
+    "flags": "低文本量页",
+    "format": "pdf",
+    "label": "第六十三条",
+    "page": 19,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103347110453573.pdf",
+    "title": "民用航空机场气象台建设指南"
+  },
+  "caac-gfxwj-20151102_8169:F001:1b73528e881b:U00029": {
+    "body_match": "normalized",
+    "body_sha256": "f1135274d16cc1d259bd00cd427a548b2d6a7a322b905a470b0c99706f8f74b2",
+    "end_page": 10,
+    "excerpts": [
+      {
+        "digest": "437618cc716781d34641fd3ed8ac7fe3d937b9011ccf8e757e927448ec473257",
+        "end": 171,
+        "match": "normalized",
+        "start": 129
+      }
+    ],
+    "file_sha256": "1b73528e881bb9d01ae36944122580312da68b0b0d51cb3dd96e16c9c1b2cd6c",
+    "file_verified": true,
+    "flags": "低文本量页",
+    "format": "pdf",
+    "label": "第十七条",
+    "page": 10,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103347112314689.pdf",
+    "title": "民用航空气象地面观测规范"
+  },
+  "caac-gfxwj-20151102_8176:F001:b727872ab12c:U00024": {
+    "body_match": "normalized",
+    "body_sha256": "7d91ec3f4d55c4a957d6a0df2c64ab405addd76112819d9bbeebbafd72371b75",
+    "end_page": 7,
+    "excerpts": [
+      {
+        "digest": "7d91ec3f4d55c4a957d6a0df2c64ab405addd76112819d9bbeebbafd72371b75",
+        "end": 77,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "b727872ab12cbb54df8c910bf04ed46fb0e809fe4d0ef021a5f1b24ff81569bc",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第二十二条",
+    "page": 7,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103347126998732.pdf",
+    "title": "民用机场多普勒天气雷达系统技术规范"
+  },
+  "caac-gfxwj-20151102_8223:F000:ad41ff8be156:U00015": {
+    "body_match": "normalized",
+    "body_sha256": "306ed50ed08e7642bf1ef1e6b0ddac95ab755643453af9e312906e6a13200281",
+    "end_page": null,
+    "excerpts": [
+      {
+        "digest": "306ed50ed08e7642bf1ef1e6b0ddac95ab755643453af9e312906e6a13200281",
+        "end": 73,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "ad41ff8be156df1fc1a649b08bdb30224fcd088c1db80e9391c42ed76b3964d6",
+    "file_verified": true,
+    "flags": "",
+    "format": "html",
+    "label": "第十四条",
+    "page": null,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8223.html",
+    "title": "印发《通用航空飞行任务审批与管理规定》的通知"
+  },
+  "caac-gfxwj-20151102_8270:F001:8524446b6601:U00003": {
+    "body_match": "inspect",
+    "body_sha256": "e0566cf2e9970a124704c3d00f14ab81c18dc0f09a6e49987cc1fefc2b02ccff",
+    "end_page": 2,
+    "excerpts": [
+      {
+        "digest": "0830e598a2abba4c9ad2ff05753f96193dc74fb67545f5ce1189f9e050d11d1e",
+        "end": 66,
+        "match": "inspect",
+        "start": 36
+      }
+    ],
+    "file_sha256": "8524446b660140417429981facf7a9d2f538404d60dec4d4b59db503f8783f88",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第二条",
+    "page": 2,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103347401989378.pdf",
+    "title": "塔台管制室位置和高度技术论证办法"
+  },
+  "caac-gfxwj-20151102_8300:F001:ecc0c02e30c8:U00009": {
+    "body_match": "normalized",
+    "body_sha256": "5d2fe96d09958a38663418c8d50081af086c8af5a8b42575e3075f46ee626290",
+    "end_page": 3,
+    "excerpts": [
+      {
+        "digest": "5d2fe96d09958a38663418c8d50081af086c8af5a8b42575e3075f46ee626290",
+        "end": 68,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "ecc0c02e30c86da8ed7e9e5ec39df3b28aaf7beb8e3f9c2aa1a88b5945c99ece",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第八条",
+    "page": 3,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103347466713221.pdf",
+    "title": "民用航空气象人员执照管理办法"
+  },
+  "caac-gfxwj-20151102_8305:F001:4d22ba70b319:U00041": {
+    "body_match": "inspect",
+    "body_sha256": "b1ab33243f54d60b0ee752bbb6f9e621daac45eb0a7bcb01787c9ff2697c00bc",
+    "end_page": 10,
+    "excerpts": [],
+    "file_sha256": "4d22ba70b319203a58219758d4efd073c4df4f411d3702f1f88e6d8ae47f8c70",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第四十条",
+    "page": 9,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103347475133988.pdf",
+    "title": "民用航空电信人员执照管理办法"
+  },
+  "caac-gfxwj-20151102_8365:F001:1e3f775c9d7f:U00012": {
+    "body_match": "normalized",
+    "body_sha256": "553c1f25dcd04e4bce13d453fb33fc37ccc1749152728a2e39840f2ad965e25b",
+    "end_page": 6,
+    "excerpts": [
+      {
+        "digest": "553c1f25dcd04e4bce13d453fb33fc37ccc1749152728a2e39840f2ad965e25b",
+        "end": 46,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "1e3f775c9d7f18f6031c3fda68793b6508a81a582026b5ebfbb419a95e695aca",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第十一条",
+    "page": 6,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103347621746810.pdf",
+    "title": "民用航空气象人员培训机构符合性审核暂行办法"
+  },
+  "caac-gfxwj-20151203_15601:F001:b4f51112b519:U00007": {
+    "body_match": "normalized",
+    "body_sha256": "3ccc5e1f15a6a2c39c4fd6ee736f76e7295f2c33e79de23b660cd87b268efb80",
+    "end_page": 2,
+    "excerpts": [
+      {
+        "digest": "3ccc5e1f15a6a2c39c4fd6ee736f76e7295f2c33e79de23b660cd87b268efb80",
+        "end": 41,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "b4f51112b5197459e44a98a5baf087223401cd693a7cd1ec87e1038f64423e05",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第六条",
+    "page": 2,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201512/P020151203660159087852.pdf",
+    "title": "民用航空通信导航监视专家和专家库管理办法"
+  },
+  "caac-gfxwj-20160719_39010:F001:302dfc893fb4:U00007": {
+    "body_match": "normalized",
+    "body_sha256": "b27c4bdc04bf122bb367800ef29a3bd3cf486ade9be0dfc8eeacb5e336d2bd92",
+    "end_page": 3,
+    "excerpts": [
+      {
+        "digest": "b27c4bdc04bf122bb367800ef29a3bd3cf486ade9be0dfc8eeacb5e336d2bd92",
+        "end": 49,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "302dfc893fb4adc80ec3b4c3790fff0c64eadd4e69525154dbdb68bb7f476c7b",
+    "file_verified": true,
+    "flags": "低文本量页",
+    "format": "pdf",
+    "label": "第四条",
+    "page": 3,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201607/P020160719567975620404.pdf",
+    "title": "通用航空飞行服务站系统建设和管理指导意见（试行）"
+  },
+  "caac-gfxwj-20160812_39430:F001:6367097280aa:U00005": {
+    "body_match": "normalized",
+    "body_sha256": "bd7206d4d2bad330fab261171988a1bb78b40c239b7033728f25bc0376f6c16c",
+    "end_page": 2,
+    "excerpts": [
+      {
+        "digest": "d6a2ddc2ec016186bcdc7e74e4d1164891e162d35d6628dbcc9471a21d440d65",
+        "end": 25,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "6367097280aa1003ac178f635c12ecbccd4f8e82921c97ace12eee7dd516b525",
+    "file_verified": true,
+    "flags": "字体或乱码待查",
+    "format": "pdf",
+    "label": "第三条",
+    "page": 2,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201608/P020160812557811546437.pdf",
+    "title": "中国民航危险品监察员培训管理办法"
+  },
+  "caac-gfxwj-20180313_55745:F001:ad511ee67987:U00012": {
+    "body_match": "normalized",
+    "body_sha256": "5ccba2618dffe225afdd0b177c9ff3c8a1a306120b1eab612233fc299109a05e",
+    "end_page": 4,
+    "excerpts": [
+      {
+        "digest": "5ccba2618dffe225afdd0b177c9ff3c8a1a306120b1eab612233fc299109a05e",
+        "end": 74,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "ad511ee6798783f6c58567746474fca079ea10d144eaa3c1d4fc4396633a41e6",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第十条",
+    "page": 4,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201803/P020180313366457825863.pdf",
+    "title": "民用航空自动气象观测系统技术规范"
+  },
+  "caac-gfxwj-20191028_199125:F001:34a124df2631:U00009": {
+    "body_match": "inspect",
+    "body_sha256": "2a763ae626d8513c94d24a38303d93d10b93bd3929a1f96a0e648063467b6d1a",
+    "end_page": 4,
+    "excerpts": [
+      {
+        "digest": "26e057709d826100e1b419297a8630d0d2537a8828f77a0c44ed8d23f0cd8afa",
+        "end": 68,
+        "match": "inspect",
+        "start": 21
+      }
+    ],
+    "file_sha256": "34a124df2631f7e89f5c3dbf1abde227f97a5433a031ba09f38a2e42ab491c6b",
+    "file_verified": true,
+    "flags": "低文本量页、字体或乱码待查",
+    "format": "pdf",
+    "label": "第七条",
+    "page": 3,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201910/P020191028577252362076.pdf",
+    "title": "民航专业工程劳动防护用品管理规范（试行）"
+  },
+  "caac-gfxwj-20200401_201844:F001:4138884ada94:U00010": {
+    "body_match": "normalized",
+    "body_sha256": "dcfa79db387361780ea674acb3d1363389fe3d355c10701add42e3f2ea91bbf3",
+    "end_page": 3,
+    "excerpts": [
+      {
+        "digest": "80d7e47c3f276366aedbab83bad12a03207dfec6f6382a54c74138e5298f9f66",
+        "end": 96,
+        "match": "normalized",
+        "start": 62
+      }
+    ],
+    "file_sha256": "4138884ada94504a4b9e2daf5e48f4cb83453b0d30d7da571bf039371390c998",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第七条",
+    "page": 3,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202004/P020200401639035190955.pdf",
+    "title": "关于印发《民航专业工程安全生产费用管理办法（试行）》的通知"
+  },
+  "caac-gfxwj-20201218_205678:F001:d78dfd236905:U00017": {
+    "body_match": "inspect",
+    "body_sha256": "bb11278b5a43f66fefe8e9c4c71576983f701d4f6f5cb037d85804be5be48e50",
+    "end_page": 5,
+    "excerpts": [
+      {
+        "digest": "bb11278b5a43f66fefe8e9c4c71576983f701d4f6f5cb037d85804be5be48e50",
+        "end": 93,
+        "match": "inspect",
+        "start": 0
+      }
+    ],
+    "file_sha256": "d78dfd23690545f3bb24ddac3d701db1b3bfd2c9a73303bc3fe25f09d113929d",
+    "file_verified": true,
+    "flags": "低文本量页",
+    "format": "pdf",
+    "label": "第九条",
+    "page": 4,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202012/P020201218620731661449.pdf",
+    "title": "运输机场场址审查办法"
+  },
+  "caac-gfxwj-20210207_206396:F001:276d9837350d:U00013": {
+    "body_match": "normalized",
+    "body_sha256": "85488b02a75b7f47ec631c5120abf5639c11b0f6b797d2e6a4fb088acab8eacc",
+    "end_page": 4,
+    "excerpts": [
+      {
+        "digest": "85488b02a75b7f47ec631c5120abf5639c11b0f6b797d2e6a4fb088acab8eacc",
+        "end": 176,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "276d9837350d11cbdec33589b09b832c794de266513a9d3a3d1b53101b7083f9",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第十二条",
+    "page": 4,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202102/P020210207567342457507.pdf",
+    "title": "民航统计数据质量责任管理办法"
+  },
+  "caac-gfxwj-20210726_208600:F000:bcea9480c4c9:U00005": {
+    "body_match": "normalized",
+    "body_sha256": "15063cd5073d03f6cca55ddae43ea760da25d83b4eb16b495ec2f44e91e8239a",
+    "end_page": null,
+    "excerpts": [
+      {
+        "digest": "c3e47622d2fa8d52d9a62d82d1d9aadb45fac8cb9a536b2b73b8f209de4ce4f0",
+        "end": 86,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "bcea9480c4c99b12f0e42b1508cec637fe56fd1287ccbc065f3c39150a38e7b9",
+    "file_verified": true,
+    "flags": "表格待核",
+    "format": "html",
+    "label": "第五条",
+    "page": null,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202107/t20210726_208600.html",
+    "title": "民航局运输飞机引进管理办法"
+  },
+  "caac-gfxwj-20210903_209116:F001:5ea31628b6ab:U00007": {
+    "body_match": "normalized",
+    "body_sha256": "069193c6d8642c51c4430b517fdbcb0da5db16ddeb33ec7ea59a4f7ca057d9c3",
+    "end_page": 3,
+    "excerpts": [
+      {
+        "digest": "069193c6d8642c51c4430b517fdbcb0da5db16ddeb33ec7ea59a4f7ca057d9c3",
+        "end": 46,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "5ea31628b6ab797e352b178a64cd3a2b6d493448b568556b0c05a01366e3245e",
+    "file_verified": true,
+    "flags": "低文本量页",
+    "format": "pdf",
+    "label": "第五条",
+    "page": 3,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202109/P020210903610814697052.pdf",
+    "title": "关于印发《民用航空安全信息保护管理办法》的通知"
+  },
+  "caac-gfxwj-20210910_209159:F001:7acdbfbeee20:U00007": {
+    "body_match": "inspect",
+    "body_sha256": "82863bf2789e28436d2728157581a5f72fd848f0c0baf38914dfd683d55c0558",
+    "end_page": 2,
+    "excerpts": [
+      {
+        "digest": "82863bf2789e28436d2728157581a5f72fd848f0c0baf38914dfd683d55c0558",
+        "end": 36,
+        "match": "inspect",
+        "start": 0
+      }
+    ],
+    "file_sha256": "7acdbfbeee20394cf999b9151e5ab7a5dff3aa70f7f4b4ace45d2d1abdbb2d1b",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第五条",
+    "page": 1,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202109/P020240408352702472828.pdf",
+    "title": "关于印发运输机场跑道表面状况评估和通报规则的通知"
+  },
+  "caac-gfxwj-20211228_210655:F001:8b168513e1c9:U00007": {
+    "body_match": "normalized",
+    "body_sha256": "5b1e6d4a1dd2df587eef664758310a8e3abd274bd587b00c81a8cc573070f48d",
+    "end_page": 3,
+    "excerpts": [
+      {
+        "digest": "edae8b0aa8d8284db6ba5539818dc50bf711d4a83ce8ea4093088a17de698e4b",
+        "end": 75,
+        "match": "normalized",
+        "start": 41
+      }
+    ],
+    "file_sha256": "8b168513e1c9638ed6f7034f4cb7c87ff3ff4326485ce34b0f9d843a6290afaf",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第五条",
+    "page": 3,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202112/P020211228525427108445.pdf",
+    "title": "关于印发《机场新技术推广应用管理办法》的通知"
+  },
+  "caac-gfxwj-20211231_210719:F001:277d8849cb11:U00017": {
+    "body_match": "inspect",
+    "body_sha256": "80e81618e2f08be16d316f3e8c4cbe8581cfe636a4243f5373e8b4f88825ad52",
+    "end_page": 10,
+    "excerpts": [
+      {
+        "digest": "6d0ca3d4eec8995a0a0d405f4f1868dddee776d77d03aa9619cbbac4d2d2cd2d",
+        "end": 55,
+        "match": "normalized",
+        "start": 31
+      }
+    ],
+    "file_sha256": "277d8849cb11221642df0cc47b1f3c06ee12cd1e1d38443a1b7444617746fe56",
+    "file_verified": true,
+    "flags": "低文本量页",
+    "format": "pdf",
+    "label": "第十六条",
+    "page": 9,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202112/P020220209588831109510.pdf",
+    "title": "民用航空气象地面观测规范"
+  },
+  "caac-gfxwj-20220105_210757:F001:72eb68adbc45:U00003": {
+    "body_match": "normalized",
+    "body_sha256": "672ef80ebbf3cd044b2ad0bff2e19c36c391a0ab7655d3fd01862033a46d8636",
+    "end_page": 1,
+    "excerpts": [
+      {
+        "digest": "75a4411ba9b63fe746faee76c1b555a04dea1d02905794af4ee5f10a8a44dc6d",
+        "end": 117,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "72eb68adbc45ac864df124cb2a1857759ad5658d8a8f1bee4fdfd2fca2a0dd26",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第三条",
+    "page": 1,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202201/P020220105309671513311.pdf",
+    "title": "国际货运航权配置规则"
+  },
+  "caac-gfxwj-20220523_213368:F001:b41c013b3313:U00005": {
+    "body_match": "normalized",
+    "body_sha256": "02971426b8d6a9523c4cc02e727d5cd0c2d73b96d5676712a3d469045eb61941",
+    "end_page": 2,
+    "excerpts": [
+      {
+        "digest": "ce526c3eff900b7d8d9f1e4133ee3475189e357f7b5615aaee15fe94f8725772",
+        "end": 95,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "b41c013b331389e4f685320d93aad64a225a858b83ab317a52380057c247ef60",
+    "file_verified": true,
+    "flags": "字体或乱码待查",
+    "format": "pdf",
+    "label": "第四条",
+    "page": 2,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202205/P020220523403364558208.pdf",
+    "title": "运输机场鸟击航空器防范危险鸟种目录"
+  },
+  "caac-gfxwj-20220826_215130:F001:9494a873739d:U00005": {
+    "body_match": "inspect",
+    "body_sha256": "e0d636ac9a3da3893f3f044e30021dc7b6b339ad0394249faea84fc8809a1e83",
+    "end_page": 2,
+    "excerpts": [
+      {
+        "digest": "ae59d354176107f6c7423584d7c6e95ec45df97ac80f60a8bdef1d2a14dabff7",
+        "end": 110,
+        "match": "inspect",
+        "start": 88
+      }
+    ],
+    "file_sha256": "9494a873739dd9507fe4bac11f958be16a59ed3f68125c507d1387a896affb7b",
+    "file_verified": true,
+    "flags": "字体或乱码待查",
+    "format": "pdf",
+    "label": "第四条",
+    "page": 2,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202208/P020220826603459390739.pdf",
+    "title": "民用航空安全预警实施办法"
+  },
+  "caac-gfxwj-20220906_215234:F001:c952e91d5620:U00014": {
+    "body_match": "inspect",
+    "body_sha256": "8be23d17dd8e798299725f7c00e9b7dcdd6732997b1bde280f8424b165f3554e",
+    "end_page": 5,
+    "excerpts": [
+      {
+        "digest": "6412e92fd5190247b24c6bea75ef0896f29d3206e001783e3a1a0fe2bb7144aa",
+        "end": 53,
+        "match": "inspect",
+        "start": 0
+      }
+    ],
+    "file_sha256": "c952e91d5620f616de1767592410fa83aa527b37d6495e28ec06c9213545daca",
+    "file_verified": true,
+    "flags": "字体或乱码待查",
+    "format": "pdf",
+    "label": "第十二条",
+    "page": 4,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202209/P020220906547532727623.pdf",
+    "title": "运输机场净空保护管理办法"
+  },
+  "caac-gfxwj-20221011_215572:F001:d1d956e06036:U00022": {
+    "body_match": "inspect",
+    "body_sha256": "8dcce1f97a1a7fa887474828505f5457c251bbd19b72bddfa5189a4370257b27",
+    "end_page": 4,
+    "excerpts": [],
+    "file_sha256": "d1d956e060360ac3ad3960eba0b64e17071b3cadcf499a7908655a72f869de0e",
+    "file_verified": true,
+    "flags": "字体或乱码待查",
+    "format": "pdf",
+    "label": "第八条",
+    "page": 4,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202210/P020221011391157321986.pdf",
+    "title": "民航空中交通管理运行单位安全评估管理办法"
+  },
+  "caac-gfxwj-20221011_215572:F001:d1d956e06036:U00036": {
+    "body_match": "inspect",
+    "body_sha256": "82a9349639f1efce1b043faa02b575cb1ea2aa9b39a35ce4247f384cb8a572cf",
+    "end_page": 8,
+    "excerpts": [],
+    "file_sha256": "d1d956e060360ac3ad3960eba0b64e17071b3cadcf499a7908655a72f869de0e",
+    "file_verified": true,
+    "flags": "字体或乱码待查",
+    "format": "pdf",
+    "label": "第二十二条",
+    "page": 8,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202210/P020221011391157321986.pdf",
+    "title": "民航空中交通管理运行单位安全评估管理办法"
+  },
+  "caac-gfxwj-20221011_215573:F001:8d6425c73fe3:U00015": {
+    "body_match": "inspect",
+    "body_sha256": "701a8dd469de69dee26209b64fe38cba8ae9e3f82dd9f733134e8b06f20cdb7e",
+    "end_page": 4,
+    "excerpts": [
+      {
+        "digest": "2b949c062faa6f79e22b7ad23329847701c96b18c864afde42ef98be0156009f",
+        "end": 92,
+        "match": "inspect",
+        "start": 57
+      }
+    ],
+    "file_sha256": "8d6425c73fe3b1ac4e7721b9e28e1f926a6e8d4e07a1d925e62983c4d13d1c69",
+    "file_verified": true,
+    "flags": "字体或乱码待查",
+    "format": "pdf",
+    "label": "第十一条",
+    "page": 4,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202210/P020221011393335540567.pdf",
+    "title": "民航空中交通管理运行单位安全检查管理办法"
+  },
+  "caac-gfxwj-20230202_217073:F001:18cce35d9383:U00017": {
+    "body_match": "inspect",
+    "body_sha256": "cc9e9e5eb35b3054c85122e1787f0c763f04eb18c0ccd5e1699ae7152797f723",
+    "end_page": 5,
+    "excerpts": [
+      {
+        "digest": "cc9e9e5eb35b3054c85122e1787f0c763f04eb18c0ccd5e1699ae7152797f723",
+        "end": 61,
+        "match": "inspect",
+        "start": 0
+      }
+    ],
+    "file_sha256": "18cce35d938352fb01a77973c22ef9514fd1f0dc79625f9020c966d201f36f6b",
+    "file_verified": true,
+    "flags": "字体或乱码待查",
+    "format": "pdf",
+    "label": "第十三条",
+    "page": 5,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202302/P020230206575015907167.pdf",
+    "title": "民用机场助航灯光飞行校验管理办法"
+  },
+  "caac-gfxwj-20230309_217498:F001:c3c3deecee27:U00030": {
+    "body_match": "inspect",
+    "body_sha256": "e7c729acfbd60946a96d14580bde17064c0b92fe173e39744ecd832abe78ca0d",
+    "end_page": 10,
+    "excerpts": [
+      {
+        "digest": "e7c729acfbd60946a96d14580bde17064c0b92fe173e39744ecd832abe78ca0d",
+        "end": 65,
+        "match": "inspect",
+        "start": 0
+      }
+    ],
+    "file_sha256": "c3c3deecee27702e2532865c63a790cf88f2fe5b0307186fabde22da3b33ae6f",
+    "file_verified": true,
+    "flags": "低文本量页、字体或乱码待查",
+    "format": "pdf",
+    "label": "第二十六条",
+    "page": 10,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202303/P020230309306740769769.pdf",
+    "title": "运输机场目视助航设施管理办法"
+  },
+  "caac-gfxwj-20230822_221113:F001:902c6a92d7c7:U00009": {
+    "body_match": "normalized",
+    "body_sha256": "5c5864fd33cf523d7619e6d7589d6cc12e6896956abdb13c12f96a0d408ba89c",
+    "end_page": 9,
+    "excerpts": [
+      {
+        "digest": "5c5864fd33cf523d7619e6d7589d6cc12e6896956abdb13c12f96a0d408ba89c",
+        "end": 93,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "902c6a92d7c73102ab750b0149bf61c85e7ff68c7ee22a88ad839cbb60206c9b",
+    "file_verified": true,
+    "flags": "低文本量页",
+    "format": "pdf",
+    "label": "第四条",
+    "page": 9,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202308/P020230822581315641167.pdf",
+    "title": "民用无人机操控员执照考试管理服务提供方制度实施办法"
+  },
+  "caac-gfxwj-20230830_221195:F001:023f8342cd43:U00005": {
+    "body_match": "inspect",
+    "body_sha256": "ca7ca3a88cb1409e8c6936e9cc910e5d7822206065128de7f20763ee66048c67",
+    "end_page": 4,
+    "excerpts": [
+      {
+        "digest": "ca7ca3a88cb1409e8c6936e9cc910e5d7822206065128de7f20763ee66048c67",
+        "end": 68,
+        "match": "inspect",
+        "start": 0
+      }
+    ],
+    "file_sha256": "023f8342cd436bd59b1cccfdd083137bbc122b731925dd5fc57aa694e8c39e59",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第四条",
+    "page": 3,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202308/P020230830576443879301.pdf",
+    "title": "事件信息填报要素及示例"
+  },
+  "caac-gfxwj-20230913_221346:F001:6bc1334119fc:U00011": {
+    "body_match": "normalized",
+    "body_sha256": "3793c07dae743180f43601df3e683b02dcaaa2c8523e868754249a7bbd51def4",
+    "end_page": 3,
+    "excerpts": [
+      {
+        "digest": "c51a8921d82546c17706768a7348b6ed70dee57e05ab95e0db1b5f996cc15c9a",
+        "end": 110,
+        "match": "normalized",
+        "start": 75
+      }
+    ],
+    "file_sha256": "6bc1334119fcb1b93140c0049c3bda3c7d0d71a46ebae62ca733ea3e72f0d537",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第八条",
+    "page": 3,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202309/P020230913410463157736.pdf",
+    "title": "中国民航局关于印发《运输机场场道工程建设质量检测管理办法》的通知"
+  },
+  "caac-gfxwj-20231120_222090:F001:0f6c6548861f:U00005": {
+    "body_match": "normalized",
+    "body_sha256": "f6c39a473b0da3a222f0aab07d358c15e94e4a9393a56379f424c4a3ea285a80",
+    "end_page": 2,
+    "excerpts": [],
+    "file_sha256": "0f6c6548861f6bd14d25f9a38273d9f99cae180ac2f5d399e3cc083a78205bc0",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第四条",
+    "page": 2,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202311/P020231120376816101346.pdf",
+    "title": "航行通告系列划分规定"
+  },
+  "caac-gfxwj-20231204_222220:F001:7fbe44ddacda:U00006": {
+    "body_match": "normalized",
+    "body_sha256": "e4a015d88155b3010ee091cd9eed24813612ebe09871a027bd1864e765343fda",
+    "end_page": 2,
+    "excerpts": [
+      {
+        "digest": "74e7d0dce021d6f9329b16b2e9abdb4c2013e97bab4eea7af2f48e1f68a1c191",
+        "end": 49,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "7fbe44ddacdaa15b672ded2085dccec14340acfdb4da1db23918a8944439bdad",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第五条",
+    "page": 2,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202312/P020240105316278393167.pdf",
+    "title": "民用航空空中交通管制员选用指南"
+  },
+  "caac-gfxwj-20231204_222226:F001:29e50f60f00a:U00023": {
+    "body_match": "normalized",
+    "body_sha256": "3c52dec44760a22f8bac54a5157e5ca12c0357f11ff4f8fcf7e818e5d586f90e",
+    "end_page": 8,
+    "excerpts": [
+      {
+        "digest": "332f8e97904471839fb1db5a6bb45fb40749918fad4d9c5afc5f066c3ac96bed",
+        "end": 84,
+        "match": "normalized",
+        "start": 49
+      }
+    ],
+    "file_sha256": "29e50f60f00abe3ff550b391f93cb98dcc8eca7afb50d73d43442e81de38fe41",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第十八条",
+    "page": 8,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202312/P020240105315519095203.pdf",
+    "title": "民航空中交通服务应急计划管理规范"
+  },
+  "caac-gfxwj-20240105_222574:F001:eab04fd13329:U00014": {
+    "body_match": "normalized",
+    "body_sha256": "782d69f3c2b5f23798b162f2a9b263a287ea5f696be30b35c9c912fec98098e7",
+    "end_page": 4,
+    "excerpts": [
+      {
+        "digest": "20cd73ad0a13590a5b110d2703cefc96b9f7339136fd4ab34c03b2055c8c8d34",
+        "end": 35,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "eab04fd1332900908fe0e93fa5ce878e53bb7f53aff597ccf3f9c32b1cb380ec",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第十一条",
+    "page": 4,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202401/P020240105314466773084.pdf",
+    "title": "空中交通管制容量评估管理规定"
+  },
+  "caac-gfxwj-20240115_222641:F001:bfa5283f8ac1:U00025": {
+    "body_match": "inspect",
+    "body_sha256": "08063cd4fdaed1d2603bffba969bd2e16457edfb7bfc21be1c9fe52a30010557",
+    "end_page": 8,
+    "excerpts": [
+      {
+        "digest": "08063cd4fdaed1d2603bffba969bd2e16457edfb7bfc21be1c9fe52a30010557",
+        "end": 71,
+        "match": "inspect",
+        "start": 0
+      }
+    ],
+    "file_sha256": "bfa5283f8ac1b48abbeee41d629aeeff0f93326bd1ee544cd9b99cd84dbc5417",
+    "file_verified": true,
+    "flags": "字体或乱码待查",
+    "format": "pdf",
+    "label": "第二十条",
+    "page": 8,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202401/P020240115343874059106.pdf",
+    "title": "民用航空空中交通管制培训机构审定和监察程序"
+  },
+  "caac-gfxwj-20240115_222641:F001:bfa5283f8ac1:U00032": {
+    "body_match": "inspect",
+    "body_sha256": "6a5446f5f00ae0449c42cfc99ad56bf98b6f274736603ed2e41c47f087804a70",
+    "end_page": 9,
+    "excerpts": [
+      {
+        "digest": "6a5446f5f00ae0449c42cfc99ad56bf98b6f274736603ed2e41c47f087804a70",
+        "end": 61,
+        "match": "inspect",
+        "start": 0
+      }
+    ],
+    "file_sha256": "bfa5283f8ac1b48abbeee41d629aeeff0f93326bd1ee544cd9b99cd84dbc5417",
+    "file_verified": true,
+    "flags": "字体或乱码待查",
+    "format": "pdf",
+    "label": "第二十五条",
+    "page": 9,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202401/P020240115343874059106.pdf",
+    "title": "民用航空空中交通管制培训机构审定和监察程序"
+  },
+  "caac-gfxwj-20240126_222788:F001:20cef2b08a00:U00005": {
+    "body_match": "normalized",
+    "body_sha256": "a3314f54fe88009193cbff4a9b601f20f93264e7b26d5d99ee19f2da848bc247",
+    "end_page": 3,
+    "excerpts": [],
+    "file_sha256": "20cef2b08a008677e35fb1e518fcdf6f8171a787e08827035bcab991afe4f5f6",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第四条",
+    "page": 3,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202401/P020240426440259534988.pdf",
+    "title": "民用机场使用许可实施细则"
+  },
+  "caac-gfxwj-20240126_222790:F001:0eb1f86ca7b8:U00040": {
+    "body_match": "normalized",
+    "body_sha256": "cddb6b682f2187390a078daea59071d412ceb6a43b3c379746d73869a93c2b1f",
+    "end_page": 10,
+    "excerpts": [
+      {
+        "digest": "cddb6b682f2187390a078daea59071d412ceb6a43b3c379746d73869a93c2b1f",
+        "end": 34,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "0eb1f86ca7b8e36f48000994fd270762e96571093efb699f815c0fb2d9e06318",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第三十六条",
+    "page": 10,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202401/P020240126593228092009.pdf",
+    "title": "运输机场飞行区场地管理办法"
+  },
+  "caac-gfxwj-20240227_223036:F001:8ba05d7fbc03:U00015": {
+    "body_match": "inspect",
+    "body_sha256": "08037b80136aa7cd2584ac5c206e4b5615b8a5da7bd832d1591f7d12bd6d86be",
+    "end_page": 7,
+    "excerpts": [
+      {
+        "digest": "20c22e074dc78c5073e7201f43a3d014153ae1fdcc7392da3b2be209312c9444",
+        "end": 66,
+        "match": "normalized",
+        "start": 55
+      }
+    ],
+    "file_sha256": "8ba05d7fbc034e011269c9d1e37e3c98e63c43d5452607c45758766ea3b975b6",
+    "file_verified": true,
+    "flags": "字体或乱码待查",
+    "format": "pdf",
+    "label": "第十一条",
+    "page": 7,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202402/P020240227624311908919.pdf",
+    "title": "民航安全培训机构管理办法"
+  },
+  "caac-gfxwj-20240306_223132:F001:866039dccea0:U00024": {
+    "body_match": "inspect",
+    "body_sha256": "b99cb9531608f3e9f80489ada7537976192138e4fe9b8e65c3ce6e7375ce4d2b",
+    "end_page": 6,
+    "excerpts": [
+      {
+        "digest": "93f10a98041157f323c86996d80760c3628e1ef29265970d7718e125b23a15d5",
+        "end": 51,
+        "match": "inspect",
+        "start": 0
+      }
+    ],
+    "file_sha256": "866039dccea06d450c21084976d4edac9d6d751eb9e1a09ac8a142f23fa33ed7",
+    "file_verified": true,
+    "flags": "字体或乱码待查",
+    "format": "pdf",
+    "label": "第二十条",
+    "page": 6,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202403/P020240306498108118329.pdf",
+    "title": "A 类通用机场运行安全管理实施细则"
+  },
+  "caac-gfxwj-20240306_223132:F001:866039dccea0:U00025": {
+    "body_match": "inspect",
+    "body_sha256": "376d6008d10ab27cb1bd0f08ad2d519f9dbdb028214295ece0526266752c5b47",
+    "end_page": 7,
+    "excerpts": [
+      {
+        "digest": "7cd82c3cb007d1640d3dc1aa63c5d06c7d97367cc3c4dff9aad8990b6123268a",
+        "end": 139,
+        "match": "inspect",
+        "start": 0
+      }
+    ],
+    "file_sha256": "866039dccea06d450c21084976d4edac9d6d751eb9e1a09ac8a142f23fa33ed7",
+    "file_verified": true,
+    "flags": "字体或乱码待查",
+    "format": "pdf",
+    "label": "第二十一条",
+    "page": 6,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202403/P020240306498108118329.pdf",
+    "title": "A 类通用机场运行安全管理实施细则"
+  },
+  "caac-gfxwj-20240306_223132:F001:866039dccea0:U00026": {
+    "body_match": "normalized",
+    "body_sha256": "20feedaf1b7c7afb8cb7e2fd390f14ca88b0bcd94763e6e7505f0feb35e67243",
+    "end_page": 7,
+    "excerpts": [
+      {
+        "digest": "20feedaf1b7c7afb8cb7e2fd390f14ca88b0bcd94763e6e7505f0feb35e67243",
+        "end": 40,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "866039dccea06d450c21084976d4edac9d6d751eb9e1a09ac8a142f23fa33ed7",
+    "file_verified": true,
+    "flags": "字体或乱码待查",
+    "format": "pdf",
+    "label": "第二十二条",
+    "page": 7,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202403/P020240306498108118329.pdf",
+    "title": "A 类通用机场运行安全管理实施细则"
+  },
+  "caac-gfxwj-20240306_223132:F001:866039dccea0:U00028": {
+    "body_match": "inspect",
+    "body_sha256": "af852769a7a3ffd0ef55694585bf0486c868b1d831c4fd0350562fbc5d9b31a8",
+    "end_page": 7,
+    "excerpts": [
+      {
+        "digest": "af852769a7a3ffd0ef55694585bf0486c868b1d831c4fd0350562fbc5d9b31a8",
+        "end": 59,
+        "match": "inspect",
+        "start": 0
+      }
+    ],
+    "file_sha256": "866039dccea06d450c21084976d4edac9d6d751eb9e1a09ac8a142f23fa33ed7",
+    "file_verified": true,
+    "flags": "字体或乱码待查",
+    "format": "pdf",
+    "label": "第二十四条",
+    "page": 7,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202403/P020240306498108118329.pdf",
+    "title": "A 类通用机场运行安全管理实施细则"
+  },
+  "caac-gfxwj-20240306_223132:F001:866039dccea0:U00029": {
+    "body_match": "inspect",
+    "body_sha256": "6a67b5d0efcd98fbc67ad64ea774c1b4bbaaef2187dcce80111bbc98ac1accda",
+    "end_page": 8,
+    "excerpts": [
+      {
+        "digest": "6a67b5d0efcd98fbc67ad64ea774c1b4bbaaef2187dcce80111bbc98ac1accda",
+        "end": 89,
+        "match": "inspect",
+        "start": 0
+      }
+    ],
+    "file_sha256": "866039dccea06d450c21084976d4edac9d6d751eb9e1a09ac8a142f23fa33ed7",
+    "file_verified": true,
+    "flags": "字体或乱码待查",
+    "format": "pdf",
+    "label": "第二十五条",
+    "page": 7,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202403/P020240306498108118329.pdf",
+    "title": "A 类通用机场运行安全管理实施细则"
+  },
+  "caac-gfxwj-20240320_223258:F001:c7635a2f8f9b:U00029": {
+    "body_match": "inspect",
+    "body_sha256": "3c918741ac9c586e0fc84e3b5a29f4d0864b08f92a88c4be539f58a52b5884e2",
+    "end_page": 6,
+    "excerpts": [],
+    "file_sha256": "c7635a2f8f9b4a3037b7ffaf48f50599d13af4c44b1147c17b4937e4b39c6209",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第二十三条",
+    "page": 5,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202403/P020240320334912714618.pdf",
+    "title": "民航空管收费行为规则"
+  },
+  "caac-gfxwj-20240320_223258:F001:c7635a2f8f9b:U00030": {
+    "body_match": "normalized",
+    "body_sha256": "506acf9f7f5dec101261a6c1b1bc48dd57546301d4c18790a41bd078e2425e2e",
+    "end_page": 6,
+    "excerpts": [],
+    "file_sha256": "c7635a2f8f9b4a3037b7ffaf48f50599d13af4c44b1147c17b4937e4b39c6209",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第二十四条",
+    "page": 6,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202403/P020240320334912714618.pdf",
+    "title": "民航空管收费行为规则"
+  },
+  "caac-gfxwj-20240424_223961:F001:4191f060b5b1:U00004": {
+    "body_match": "inspect",
+    "body_sha256": "f4f5fd4f9ee53d1c020fc5f9ff20ca2f5e8d600302969bce4856f2ce29d3a9d0",
+    "end_page": 1,
+    "excerpts": [
+      {
+        "digest": "84cd0f7648598fb73e5adc2e3321fda0cfd09c617eeeb3c72619102cf202c85d",
+        "end": 87,
+        "match": "inspect",
+        "start": 0
+      }
+    ],
+    "file_sha256": "4191f060b5b14f8ac23f16fce5b8cf0bdf62612a677d2e6c305bae45af8dfeeb",
+    "file_verified": true,
+    "flags": "字体或乱码待查",
+    "format": "pdf",
+    "label": "第三条",
+    "page": 1,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202404/P020240425620403284795.pdf",
+    "title": "放射性物品航空运输管理程序"
+  },
+  "caac-gfxwj-20240513_224149:F001:a458449474fc:U00044": {
+    "body_match": "inspect",
+    "body_sha256": "209b2186f537bc2a8b634e8576e151773544477f0555a618465a771ececcf41e",
+    "end_page": 13,
+    "excerpts": [
+      {
+        "digest": "7b2796f8f42bf56635ec4a3c3d90ea68f8926f5e5c4bcb94c3db9c0683252f32",
+        "end": 65,
+        "match": "inspect",
+        "start": 0
+      }
+    ],
+    "file_sha256": "a458449474fc27f8f742ac041752d06218006763a732a9281d3b004fd95440c8",
+    "file_verified": true,
+    "flags": "低文本量页、字体或乱码待查",
+    "format": "pdf",
+    "label": "第二十三条",
+    "page": 12,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202405/P020240513560243910609.pdf",
+    "title": "最低监视引导高度规程"
+  },
+  "caac-gfxwj-20240513_224149:F001:a458449474fc:U00045": {
+    "body_match": "inspect",
+    "body_sha256": "bfa5de36c8cf3f321dfda5325af682546bdf1e2a4b0867edfec06f2e6285e2cc",
+    "end_page": 13,
+    "excerpts": [
+      {
+        "digest": "bfa5de36c8cf3f321dfda5325af682546bdf1e2a4b0867edfec06f2e6285e2cc",
+        "end": 47,
+        "match": "inspect",
+        "start": 0
+      }
+    ],
+    "file_sha256": "a458449474fc27f8f742ac041752d06218006763a732a9281d3b004fd95440c8",
+    "file_verified": true,
+    "flags": "低文本量页、字体或乱码待查",
+    "format": "pdf",
+    "label": "第二十四条",
+    "page": 13,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202405/P020240513560243910609.pdf",
+    "title": "最低监视引导高度规程"
+  },
+  "caac-gfxwj-20240517_224203:F001:5ab9bdf62741:U00008": {
+    "body_match": "inspect",
+    "body_sha256": "9174de8b47223fc6727390561363e69fd3efcf81c0b085e3e1c6c01d61e754ae",
+    "end_page": 3,
+    "excerpts": [
+      {
+        "digest": "9174de8b47223fc6727390561363e69fd3efcf81c0b085e3e1c6c01d61e754ae",
+        "end": 77,
+        "match": "inspect",
+        "start": 0
+      }
+    ],
+    "file_sha256": "5ab9bdf62741057d371d5bd74b8a06aae86929bb734062cc3b5789a4ddce44f6",
+    "file_verified": true,
+    "flags": "字体或乱码待查",
+    "format": "pdf",
+    "label": "第六条",
+    "page": 3,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202405/P020240517581133530268.pdf",
+    "title": "民用航空情报岗位培训大纲"
+  },
+  "caac-gfxwj-20240606_224407:F001:13877357b6c2:U00034": {
+    "body_match": "normalized",
+    "body_sha256": "71c4b2113c909f26451a26684842a91d8684e826687f9eadadbdd5e0f6147393",
+    "end_page": 8,
+    "excerpts": [
+      {
+        "digest": "71c4b2113c909f26451a26684842a91d8684e826687f9eadadbdd5e0f6147393",
+        "end": 46,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "13877357b6c2a24af7a5a46a4f61763bc27e04cd17e20de435032e1c4f36926d",
+    "file_verified": true,
+    "flags": "字体或乱码待查",
+    "format": "pdf",
+    "label": "第二十六条",
+    "page": 8,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202406/P020240606451177554463.pdf",
+    "title": "运输机场工程设计变更及概算调整管理办法"
+  },
+  "caac-gfxwj-20240809_224990:F001:d34cc09ecc81:U00014": {
+    "body_match": "inspect",
+    "body_sha256": "e701147c9e96512cc2dfbc77933df7e7de2d3f9755e6c5bfc8ee71bfd7e1c688",
+    "end_page": 4,
+    "excerpts": [
+      {
+        "digest": "e701147c9e96512cc2dfbc77933df7e7de2d3f9755e6c5bfc8ee71bfd7e1c688",
+        "end": 100,
+        "match": "inspect",
+        "start": 0
+      }
+    ],
+    "file_sha256": "d34cc09ecc8176b1d986bfad5800494b45e83dce6dde4ada4104dd496ca86e68",
+    "file_verified": true,
+    "flags": "低文本量页、字体或乱码待查",
+    "format": "pdf",
+    "label": "第十条",
+    "page": 4,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202408/P020240812397357316177.pdf",
+    "title": "公共航空运输承运人危险品航空运输许可管理程序"
+  },
+  "caac-gfxwj-20240821_225122:F001:691b25afcbb3:U00015": {
+    "body_match": "normalized",
+    "body_sha256": "5e73f7f8421c2176d0d3343a19074259f52659f09826504d16365e5a08573d07",
+    "end_page": 4,
+    "excerpts": [
+      {
+        "digest": "5e73f7f8421c2176d0d3343a19074259f52659f09826504d16365e5a08573d07",
+        "end": 45,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "691b25afcbb3abe1a645ed02ac8428f218e1efc3e5b73b4321f933a6917685b2",
+    "file_verified": true,
+    "flags": "低文本量页、字体或乱码待查、条号重复",
+    "format": "pdf",
+    "label": "第十一条",
+    "page": 4,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202408/P020240821624540636463.pdf",
+    "title": "民用机场专用设备检验机构认定和管理办法"
+  },
+  "caac-gfxwj-20240906_225304:F001:e46ccb92182e:U00010": {
+    "body_match": "inspect",
+    "body_sha256": "3358197b52867affd98fd371882e522d41f98471e4c0ff3669cf7fe0fe6e09c7",
+    "end_page": 4,
+    "excerpts": [
+      {
+        "digest": "ac561fb635e994fbf2a83cebfeaaf80f4c0897d7f45e5c0a365e4975d16917d0",
+        "end": 61,
+        "match": "normalized",
+        "start": 35
+      }
+    ],
+    "file_sha256": "e46ccb92182ed10b104423aa270ddcd110ab85b1c1e82f643203e9a35446c58d",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第九条",
+    "page": 3,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202409/P020240906635765682673.pdf",
+    "title": "中国民用航空局关于印发《通用航空安全保卫工作实施办法》的通知"
+  },
+  "caac-gfxwj-20240906_225305:F001:5306fc861f39:U00015": {
+    "body_match": "inspect",
+    "body_sha256": "df213bd1c7baed71408e014f058bc65c84f8915841ff84a79cfd3f3f96842596",
+    "end_page": 3,
+    "excerpts": [
+      {
+        "digest": "df213bd1c7baed71408e014f058bc65c84f8915841ff84a79cfd3f3f96842596",
+        "end": 132,
+        "match": "inspect",
+        "start": 0
+      }
+    ],
+    "file_sha256": "5306fc861f3918fe20ff16bd2c8f8e94e7c71dc7268ffe57a4154cf31817d61a",
+    "file_verified": true,
+    "flags": "字体或乱码待查",
+    "format": "pdf",
+    "label": "第十二条",
+    "page": 3,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202409/P020240906638658792169.pdf",
+    "title": "运输机场控制区人员通行证管理规定"
+  },
+  "caac-gfxwj-20241206_226047:F001:7aec70f8ce44:U00012": {
+    "body_match": "normalized",
+    "body_sha256": "5cb669858cd19c47c31cb88f7e2a00429d19303472b0f11ed84e12349b7bef6e",
+    "end_page": 4,
+    "excerpts": [
+      {
+        "digest": "969243d77c5957add9b66977206a73cae75f2986bf24cdeb93d2121d49284a49",
+        "end": 60,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "7aec70f8ce44b72453aa65cbb16b3958df8950966d00bd5e5ceba050efb7bad3",
+    "file_verified": true,
+    "flags": "低文本量页",
+    "format": "pdf",
+    "label": "第九条",
+    "page": 4,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202412/P020241210506807717585.pdf",
+    "title": "民用航空通信监视设备开放与运行管理规定"
+  },
+  "caac-gfxwj-20241219_226167:F001:256e31894148:U00014": {
+    "body_match": "inspect",
+    "body_sha256": "77756a6d255632d5aec2bba914348fe799cb992b541515addecb9f12ff331f66",
+    "end_page": 7,
+    "excerpts": [],
+    "file_sha256": "256e31894148f23b5973f4be1af7572b7eadaf4b1a358c568d2b925e67d77900",
+    "file_verified": true,
+    "flags": "低文本量页、字体或乱码待查、条号重复",
+    "format": "pdf",
+    "label": "第十三条",
+    "page": 6,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202412/P020241219408959182797.pdf",
+    "title": "公共航空危险品运输事件判定和报告管理办法"
+  },
+  "caac-gfxwj-20241219_226167:F001:256e31894148:U00016": {
+    "body_match": "inspect",
+    "body_sha256": "c85e029bab316c6eda025c91582cadc969c532a5ed9081a69fd8fea50155e78e",
+    "end_page": 8,
+    "excerpts": [],
+    "file_sha256": "256e31894148f23b5973f4be1af7572b7eadaf4b1a358c568d2b925e67d77900",
+    "file_verified": true,
+    "flags": "低文本量页、字体或乱码待查、条号重复",
+    "format": "pdf",
+    "label": "第十五条",
+    "page": 8,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202412/P020241219408959182797.pdf",
+    "title": "公共航空危险品运输事件判定和报告管理办法"
+  },
+  "caac-gfxwj-20241219_226169:F001:4f89534727e3:U00018": {
+    "body_match": "inspect",
+    "body_sha256": "70434f859d6b3a604e05488463d067417a4de777bbb12847d51f002facc9ba89",
+    "end_page": 11,
+    "excerpts": [],
+    "file_sha256": "4f89534727e354e3d50c3553b5e57e405aa759ec8c55be75d2ccaac8d0e0bd84",
+    "file_verified": true,
+    "flags": "字体或乱码待查",
+    "format": "pdf",
+    "label": "第十七条",
+    "page": 11,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202412/P020241219594215037235.pdf",
+    "title": "内地至香港、澳门航线航班管理办法"
+  },
+  "caac-gfxwj-20250124_226542:F001:0cacc7984ce1:U00004": {
+    "body_match": "normalized",
+    "body_sha256": "30cc2683b7f9e848de010176927c3c8fba28e44caa3ab7d30614423b06fadd4a",
+    "end_page": 2,
+    "excerpts": [
+      {
+        "digest": "30cc2683b7f9e848de010176927c3c8fba28e44caa3ab7d30614423b06fadd4a",
+        "end": 63,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "0cacc7984ce1aa2e1b050d054dd539eb8565124174a48f950985d14118722f0a",
+    "file_verified": true,
+    "flags": "字体或乱码待查",
+    "format": "pdf",
+    "label": "第三条",
+    "page": 2,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202501/P020250124487916245626.pdf",
+    "title": "平行仪表跑道EoR运行规程（暂行）"
+  },
+  "caac-gfxwj-20250207_226616:F001:8bd1df88dd8a:U00008": {
+    "body_match": "normalized",
+    "body_sha256": "313ff1afbcc3255ec06ebcc4eddd4dfa02e51a6e2f1941b05eca733bf4df6bc4",
+    "end_page": 2,
+    "excerpts": [],
+    "file_sha256": "8bd1df88dd8a699ee41ad7a617aedaba0a5f528f2edbbad3fd517697fc3ec127",
+    "file_verified": true,
+    "flags": "条号重复",
+    "format": "pdf",
+    "label": "第七条",
+    "page": 2,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202502/P020250207546438100149.pdf",
+    "title": "农用无人驾驶航空器操控员培训管理规定（试行）"
+  },
+  "caac-gfxwj-20250331_227078:F001:596214d8f1c3:U00006": {
+    "body_match": "normalized",
+    "body_sha256": "0c1cb22c4e9c739cd2fb5ce36aac508b3d83391cf7aee4ef3ab2a6d3ef5405f9",
+    "end_page": 1,
+    "excerpts": [
+      {
+        "digest": "0c1cb22c4e9c739cd2fb5ce36aac508b3d83391cf7aee4ef3ab2a6d3ef5405f9",
+        "end": 41,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "596214d8f1c3a95cb68fb604da4b2d9987a88dd82ca0a77a5a6586314c804001",
+    "file_verified": true,
+    "flags": "字体或乱码待查",
+    "format": "pdf",
+    "label": "第四条",
+    "page": 1,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202503/P020250331376967414116.pdf",
+    "title": "民航数据管理办法（试行）"
+  },
+  "caac-gfxwj-20250331_227079:F001:64a83563e4b7:U00029": {
+    "body_match": "inspect",
+    "body_sha256": "720234ac03e21debefb3b3a4418a346a8860837f9aebf1c1eb93216463fb19a4",
+    "end_page": 7,
+    "excerpts": [
+      {
+        "digest": "4e598d37c75f7d616b8f766d95154cea9766b7ab5ff84cdcb665c97ec19dc324",
+        "end": 129,
+        "match": "inspect",
+        "start": 45
+      }
+    ],
+    "file_sha256": "64a83563e4b746aea0bcdc9de6a883e268851407ec60cd89ce4574ac59c5c8fa",
+    "file_verified": true,
+    "flags": "低文本量页、字体或乱码待查",
+    "format": "pdf",
+    "label": "第二十三条",
+    "page": 7,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202503/P020250331383915984763.pdf",
+    "title": "民航数据共享管理办法（试行）"
+  },
+  "caac-gfxwj-20250606_227668:F001:5715231d62d2:U00022": {
+    "body_match": "inspect",
+    "body_sha256": "e3ecc9a46d06375581b5d17ebe7b26ac1a5cd305ff86b12d9b20e9b555927121",
+    "end_page": 7,
+    "excerpts": [],
+    "file_sha256": "5715231d62d2d88f1ae32dd30a7eba33e5ecdbd5565d66af024c89b77cdf397a",
+    "file_verified": true,
+    "flags": "低文本量页、字体或乱码待查",
+    "format": "pdf",
+    "label": "第十八条",
+    "page": 7,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202506/P020250606371850736483.pdf",
+    "title": "民用航空安全信息主动报告管理办法"
+  },
+  "caac-gfxwj-20250710_227912:F001:724ca4e589ab:U00003": {
+    "body_match": "inspect",
+    "body_sha256": "ac4094f872d5adbe5600e300152c4ac1655b1a132bf208e61d4a9b0087f840f8",
+    "end_page": 2,
+    "excerpts": [
+      {
+        "digest": "ac4094f872d5adbe5600e300152c4ac1655b1a132bf208e61d4a9b0087f840f8",
+        "end": 70,
+        "match": "inspect",
+        "start": 0
+      }
+    ],
+    "file_sha256": "724ca4e589ab3ead3c244e8005e304af0fd92a1fd9d1c3b4572285f018af76b1",
+    "file_verified": true,
+    "flags": "字体或乱码待查",
+    "format": "pdf",
+    "label": "第一条",
+    "page": 2,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202507/P020250710402638736498.pdf",
+    "title": "民航使用空域管理业务培训管理规定"
+  },
+  "caac-gfxwj-20250710_227912:F001:724ca4e589ab:U00005": {
+    "body_match": "normalized",
+    "body_sha256": "fcf0c0872ce0b93c27f3b554d5422dc094b6922f0f4edb0bbb05563cc93b3abc",
+    "end_page": 2,
+    "excerpts": [
+      {
+        "digest": "c031b475e292fcc5b1c5c1e4fc4a10573b04ca9763ae03e575d28125e480a95e",
+        "end": 35,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "724ca4e589ab3ead3c244e8005e304af0fd92a1fd9d1c3b4572285f018af76b1",
+    "file_verified": true,
+    "flags": "字体或乱码待查",
+    "format": "pdf",
+    "label": "第三条",
+    "page": 2,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202507/P020250710402638736498.pdf",
+    "title": "民航使用空域管理业务培训管理规定"
+  },
+  "caac-gfxwj-20250710_227912:F001:724ca4e589ab:U00007": {
+    "body_match": "inspect",
+    "body_sha256": "3e3681c5e29808c595b0a2139fbe174e9f9ff84478cd872d40c73293e10f87a9",
+    "end_page": 3,
+    "excerpts": [
+      {
+        "digest": "6121411d2fddf7603f6164ac42016546d8ea8742858f31f9060b8dfdad7e343c",
+        "end": 77,
+        "match": "inspect",
+        "start": 0
+      }
+    ],
+    "file_sha256": "724ca4e589ab3ead3c244e8005e304af0fd92a1fd9d1c3b4572285f018af76b1",
+    "file_verified": true,
+    "flags": "字体或乱码待查",
+    "format": "pdf",
+    "label": "第五条",
+    "page": 3,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202507/P020250710402638736498.pdf",
+    "title": "民航使用空域管理业务培训管理规定"
+  },
+  "caac-gfxwj-20250710_227912:F001:724ca4e589ab:U00014": {
+    "body_match": "normalized",
+    "body_sha256": "6f4e0f6bb5346620e471a591a96c0a24872dc110d8292d49fdfaefc2d3a246e8",
+    "end_page": 4,
+    "excerpts": [
+      {
+        "digest": "8c66a0c64594566521e58efbb274657b8332c15dad70314d556737c251121b8f",
+        "end": 18,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "724ca4e589ab3ead3c244e8005e304af0fd92a1fd9d1c3b4572285f018af76b1",
+    "file_verified": true,
+    "flags": "字体或乱码待查",
+    "format": "pdf",
+    "label": "第十一条",
+    "page": 4,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202507/P020250710402638736498.pdf",
+    "title": "民航使用空域管理业务培训管理规定"
+  },
+  "caac-gfxwj-20250710_227912:F001:724ca4e589ab:U00019": {
+    "body_match": "inspect",
+    "body_sha256": "0be2bbdb450974c66b4e9610d62c87f46b8f6979d6fb30752a6b0f4c0901d504",
+    "end_page": 6,
+    "excerpts": [
+      {
+        "digest": "0be2bbdb450974c66b4e9610d62c87f46b8f6979d6fb30752a6b0f4c0901d504",
+        "end": 98,
+        "match": "inspect",
+        "start": 0
+      }
+    ],
+    "file_sha256": "724ca4e589ab3ead3c244e8005e304af0fd92a1fd9d1c3b4572285f018af76b1",
+    "file_verified": true,
+    "flags": "字体或乱码待查",
+    "format": "pdf",
+    "label": "第十五条",
+    "page": 5,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202507/P020250710402638736498.pdf",
+    "title": "民航使用空域管理业务培训管理规定"
+  },
+  "caac-gfxwj-20250710_227912:F001:724ca4e589ab:U00022": {
+    "body_match": "normalized",
+    "body_sha256": "d71ef15c0e32dea8b0fd591ec9742d6255d8d02e752f41b34001a1d1f8e157d4",
+    "end_page": 6,
+    "excerpts": [
+      {
+        "digest": "df4fa1da1a6afa7107965cdbf336c809466885b7b75a8968b5bdf43ecb917e39",
+        "end": 16,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "724ca4e589ab3ead3c244e8005e304af0fd92a1fd9d1c3b4572285f018af76b1",
+    "file_verified": true,
+    "flags": "字体或乱码待查",
+    "format": "pdf",
+    "label": "第十八条",
+    "page": 6,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202507/P020250710402638736498.pdf",
+    "title": "民航使用空域管理业务培训管理规定"
+  },
+  "caac-gfxwj-20250915_228608:F001:25e0208c510f:U00010": {
+    "body_match": "normalized",
+    "body_sha256": "e75c84a80b806f4e267671724aa73e64b16a2e687414023702234a3d496f285f",
+    "end_page": 2,
+    "excerpts": [
+      {
+        "digest": "e75c84a80b806f4e267671724aa73e64b16a2e687414023702234a3d496f285f",
+        "end": 145,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "25e0208c510f0677d9b478508872520ca97e4e97bffd7391df4c894cc74774ad",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第七条",
+    "page": 2,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202509/P020250915384945516925.pdf",
+    "title": "跳伞飞行服务市场管理暂行办法"
+  },
+  "caac-gfxwj-20250915_228608:F001:25e0208c510f:U00011": {
+    "body_match": "normalized",
+    "body_sha256": "074da405419cc4ef41d83f2acb0c4a9a5e4e2afbc852499601ed66fb36a24e03",
+    "end_page": 2,
+    "excerpts": [
+      {
+        "digest": "2382f166bec206cdfaf38c3638c2fab16aad51169046f463f081767fde813e99",
+        "end": 28,
+        "match": "normalized",
+        "start": 22
+      }
+    ],
+    "file_sha256": "25e0208c510f0677d9b478508872520ca97e4e97bffd7391df4c894cc74774ad",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第八条",
+    "page": 2,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202509/P020250915384945516925.pdf",
+    "title": "跳伞飞行服务市场管理暂行办法"
+  },
+  "caac-gfxwj-20251020_228913:F001:17faf47558c9:U00016": {
+    "body_match": "normalized",
+    "body_sha256": "b11dabab4633e71f97db10b3cd27d8c45dad82dfbe0fb014078cbe1c856be5cc",
+    "end_page": 5,
+    "excerpts": [
+      {
+        "digest": "b11dabab4633e71f97db10b3cd27d8c45dad82dfbe0fb014078cbe1c856be5cc",
+        "end": 66,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "17faf47558c9fb56296767c7cda8e034872c44a94c04db7d80ecfe7eadc549e7",
+    "file_verified": true,
+    "flags": "低文本量页",
+    "format": "pdf",
+    "label": "第十三条",
+    "page": 5,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202510/P020251020349847870549.pdf",
+    "title": "民用机场航空燃油供应安全运营管理办法（试行）"
+  },
+  "caac-gfxwj-20251022_228922:F001:b9fb7f25502f:U00028": {
+    "body_match": "inspect",
+    "body_sha256": "aae5d1908f3e1a64c1aff13d435b8cea5642112eb2a05424ad114f3fb0818096",
+    "end_page": 21,
+    "excerpts": [],
+    "file_sha256": "b9fb7f25502f6a1b4df85b8ff216f46548739eff144fb9ab7eb808d974561474",
+    "file_verified": true,
+    "flags": "低文本量页、字体或乱码待查",
+    "format": "pdf",
+    "label": "第二十七条",
+    "page": 21,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202510/P020251022619040780703.pdf",
+    "title": "事件信息填报和处理规范"
+  },
+  "caac-gfxwj-20251217_229438:F001:2910ab4567fe:U00008": {
+    "body_match": "inspect",
+    "body_sha256": "73c45db1a58449436bc9c2e75c8ab5990bd1cc7e39feec744c908c6cd9666f34",
+    "end_page": 3,
+    "excerpts": [
+      {
+        "digest": "73c45db1a58449436bc9c2e75c8ab5990bd1cc7e39feec744c908c6cd9666f34",
+        "end": 67,
+        "match": "inspect",
+        "start": 0
+      }
+    ],
+    "file_sha256": "2910ab4567fef8ae3b45f6a7b9ba772037dbe8eaa3827c45fef1b82b54dd6fa0",
+    "file_verified": true,
+    "flags": "字体或乱码待查、条号重复",
+    "format": "pdf",
+    "label": "第五条",
+    "page": 3,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202512/P020251217601639852728.pdf",
+    "title": "民用机场专用设备质量一致性审核办法"
+  },
+  "caac-gfxwj-20260917_231740:F001:74c367a788db:U00032": {
+    "body_match": "inspect",
+    "body_sha256": "d324a70399020bd83f1ffc21660505d6e4ae043e610f1dbdf789f402d1283788",
+    "end_page": 10,
+    "excerpts": [
+      {
+        "digest": "d324a70399020bd83f1ffc21660505d6e4ae043e610f1dbdf789f402d1283788",
+        "end": 58,
+        "match": "inspect",
+        "start": 0
+      }
+    ],
+    "file_sha256": "74c367a788db681bf939aea6ab3269a5396c39dbb4b04618f1aa36e89b835edc",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第二十二条",
+    "page": 9,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202609/P020260917608044021612.pdf",
+    "title": "民用航空飞行气象情报发布与交换规定"
+  },
+  "caac-mhgz-20151102_8462:F002:d0d03277b979:U00021": {
+    "body_match": "normalized",
+    "body_sha256": "2891f88c96a42801baba272e18c67d7f80984c920b9e00fd762963b770733af6",
+    "end_page": 6,
+    "excerpts": [
+      {
+        "digest": "fbe5e5445f42a735cd0cc6950d5afb0fb3868196160484f681729722ca273b28",
+        "end": 58,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "d0d03277b97981b77bd3672c07c51a5c01c39c275ed62d6934cba85eadcecd6d",
+    "file_verified": true,
+    "flags": "格式或压缩包成员待处理、低文本量页、表格待核",
+    "format": "pdf",
+    "label": "第二十条",
+    "page": 6,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201511/P020151103349968363817.pdf",
+    "title": "民用机场航空器活动区道路交通安全管理规则"
+  },
+  "caac-mhgz-20151102_8465:F001:6c71ccf24db1:U00024": {
+    "body_match": "normalized",
+    "body_sha256": "0e8a38341ba70e284b7226ff97f0da263bba4cbaf158d8551366c26ccf9cb5fc",
+    "end_page": 6,
+    "excerpts": [
+      {
+        "digest": "0e8a38341ba70e284b7226ff97f0da263bba4cbaf158d8551366c26ccf9cb5fc",
+        "end": 64,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "6c71ccf24db1f275d7ce9f782ecb1a2fdeea632011c7e71449d3cf1430bf9e74",
+    "file_verified": true,
+    "flags": "低文本量页",
+    "format": "pdf",
+    "label": "第二十三条",
+    "page": 6,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201511/P020151103349976695430.pdf",
+    "title": "外国航空运输企业不定期飞行经营许可细则"
+  },
+  "caac-mhgz-20151102_8466:F001:8f2daf55d45c:U00035": {
+    "body_match": "normalized",
+    "body_sha256": "40dcc7aee011517d818dc5dfa549e7b07741c14c4f41e1ad3b0916cffc8936cd",
+    "end_page": 10,
+    "excerpts": [],
+    "file_sha256": "8f2daf55d45c3f6310b66da7653b05745d2876cdfff8ed6d980f5dd75b845b06",
+    "file_verified": true,
+    "flags": "条号重复",
+    "format": "pdf",
+    "label": "第三十二条",
+    "page": 10,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201511/P020151103349979158862.pdf",
+    "title": "民用航空预先飞行计划管理办法"
+  },
+  "caac-mhgz-20151102_8471:F001:7f3efcdd837a:U00031": {
+    "body_match": "normalized",
+    "body_sha256": "74c2a8e12827fb36cb0cfb4a2da3be4ed635bb7af4762051e99540b26e34741c",
+    "end_page": 8,
+    "excerpts": [
+      {
+        "digest": "74c2a8e12827fb36cb0cfb4a2da3be4ed635bb7af4762051e99540b26e34741c",
+        "end": 101,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "7f3efcdd837ac89ddab66a7ee45b12dc3a43b99cd79222e657ba9cfae9f2f139",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第三十条",
+    "page": 8,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201511/P020151103349989099797.pdf",
+    "title": "民用航空行政许可工作规则"
+  },
+  "caac-mhgz-20151102_8471:F001:7f3efcdd837a:U00032": {
+    "body_match": "normalized",
+    "body_sha256": "e7c53a58d9a4bae9cffdb11bf5ea5b51afb28088d03cb92c3bfceedc68084ff4",
+    "end_page": 8,
+    "excerpts": [
+      {
+        "digest": "43ceafa483ea2a81d60d32637fa426c06fb9c17715f6a38aaed03d9a3f51ca84",
+        "end": 52,
+        "match": "normalized",
+        "start": 45
+      }
+    ],
+    "file_sha256": "7f3efcdd837ac89ddab66a7ee45b12dc3a43b99cd79222e657ba9cfae9f2f139",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第三十一条",
+    "page": 8,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201511/P020151103349989099797.pdf",
+    "title": "民用航空行政许可工作规则"
+  },
+  "caac-mhgz-20151102_8471:F001:7f3efcdd837a:U00041": {
+    "body_match": "normalized",
+    "body_sha256": "0e825587155d7ba8be12c8eea77d3a95569ff1697e9d1afbbc56179132808761",
+    "end_page": 10,
+    "excerpts": [
+      {
+        "digest": "faa9135d681f7ff80c916551a878b32bacc9d39379d39edc041d943b939a7114",
+        "end": 107,
+        "match": "normalized",
+        "start": 58
+      }
+    ],
+    "file_sha256": "7f3efcdd837ac89ddab66a7ee45b12dc3a43b99cd79222e657ba9cfae9f2f139",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第四十条",
+    "page": 10,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201511/P020151103349989099797.pdf",
+    "title": "民用航空行政许可工作规则"
+  },
+  "caac-mhgz-20151102_8472:F001:5a7580d86e64:U00019": {
+    "body_match": "normalized",
+    "body_sha256": "404f6121ef1256bd9cd12e08fe990d9063e2e18a7475779259233c9f37962b11",
+    "end_page": 4,
+    "excerpts": [
+      {
+        "digest": "ec1916539a52faed65faaea982a5a2a9c1f476c6f154a467c6f63ada0e68c5d8",
+        "end": 27,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "5a7580d86e647c743a5da46a9f66b5a5fc82cc3cba345e33b4879739918c6550",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第十八条",
+    "page": 4,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201511/P020151103349991155419.pdf",
+    "title": "中国民用航空国内航线经营许可规定"
+  },
+  "caac-mhgz-20151102_8472:F001:5a7580d86e64:U00028": {
+    "body_match": "normalized",
+    "body_sha256": "5ca87865b28ed93c9a694966121ed38bab97f90a32d875746d15044a8005a3d2",
+    "end_page": 5,
+    "excerpts": [
+      {
+        "digest": "679ee11f9795da3eb3fe10229ebd7c372269cc01c986a3786e68c1fde9479990",
+        "end": 189,
+        "match": "normalized",
+        "start": 104
+      }
+    ],
+    "file_sha256": "5a7580d86e647c743a5da46a9f66b5a5fc82cc3cba345e33b4879739918c6550",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第二十七条",
+    "page": 5,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201511/P020151103349991155419.pdf",
+    "title": "中国民用航空国内航线经营许可规定"
+  },
+  "caac-mhgz-20151102_8472:F001:5a7580d86e64:U00031": {
+    "body_match": "normalized",
+    "body_sha256": "67b161aa3112c8b594d2f21237191b2ed66ec4da9aaf646a2c5b9e7179ab08d7",
+    "end_page": 6,
+    "excerpts": [
+      {
+        "digest": "67b161aa3112c8b594d2f21237191b2ed66ec4da9aaf646a2c5b9e7179ab08d7",
+        "end": 65,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "5a7580d86e647c743a5da46a9f66b5a5fc82cc3cba345e33b4879739918c6550",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第三十条",
+    "page": 6,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201511/P020151103349991155419.pdf",
+    "title": "中国民用航空国内航线经营许可规定"
+  },
+  "caac-mhgz-20151102_8475:F001:3801d88c3a4d:U00041": {
+    "body_match": "normalized",
+    "body_sha256": "491a0a86f2d6e8d9c4ef2c38a35760476baa7e5998dd4954dcb35acd48f48933",
+    "end_page": 15,
+    "excerpts": [
+      {
+        "digest": "491a0a86f2d6e8d9c4ef2c38a35760476baa7e5998dd4954dcb35acd48f48933",
+        "end": 61,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "3801d88c3a4dadffe07db15623dda8083a79a25dfcae424371dc4c37a98230db",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第四十条",
+    "page": 15,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/MHGZ/201511/P020151103349997938137.pdf",
+    "title": "民航行政机关行政赔偿办法"
+  },
+  "caac-mhgz-20151102_8487:F001:71843b09084a:U00020": {
+    "body_match": "normalized",
+    "body_sha256": "ae723de1241cc248c470388d5f7abe0f3bff35de59b9600d1f917daeaee60796",
+    "end_page": 6,
+    "excerpts": [
+      {
+        "digest": "ae723de1241cc248c470388d5f7abe0f3bff35de59b9600d1f917daeaee60796",
+        "end": 43,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "71843b09084ad37429dd6abc5cd2b8830e632b3ae3edf78294bf68d74db9dacb",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第十九条",
+    "page": 6,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/MHGZ/201511/P020151103350025667466.pdf",
+    "title": "民用航空油料适航规定"
+  },
+  "caac-mhgz-20151102_8521:F001:e82372ad1ae2:U00008": {
+    "body_match": "inspect",
+    "body_sha256": "9d4432710a6ce9e0cf2c285a29b3099e1df177f9ce61a46479501a05dbbc8566",
+    "end_page": 3,
+    "excerpts": [
+      {
+        "digest": "9d4432710a6ce9e0cf2c285a29b3099e1df177f9ce61a46479501a05dbbc8566",
+        "end": 188,
+        "match": "inspect",
+        "start": 0
+      }
+    ],
+    "file_sha256": "e82372ad1ae25510d7f672638ae12a249ee4e333a12698f485f145e780e724ef",
+    "file_verified": true,
+    "flags": "条号重复、表格待核",
+    "format": "pdf",
+    "label": "第六条",
+    "page": 2,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/MHGZ/201511/P020151103350104330508.pdf",
+    "title": "民用航空空中交通通信导航监视设备使用许可管理办法"
+  },
+  "caac-mhgz-20151102_8521:F001:e82372ad1ae2:U00010": {
+    "body_match": "normalized",
+    "body_sha256": "5b6d03209fee2e29a431284ff98e0ef1f3be5e9a39da7cf6b6bf6fd8f2bc0034",
+    "end_page": 3,
+    "excerpts": [
+      {
+        "digest": "7c58d2724c8979c05311d5d807c1ef16b1a147157f683470d384e91c4fc95b8b",
+        "end": 57,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "e82372ad1ae25510d7f672638ae12a249ee4e333a12698f485f145e780e724ef",
+    "file_verified": true,
+    "flags": "条号重复、表格待核",
+    "format": "pdf",
+    "label": "第八条",
+    "page": 3,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/MHGZ/201511/P020151103350104330508.pdf",
+    "title": "民用航空空中交通通信导航监视设备使用许可管理办法"
+  },
+  "caac-mhgz-20151102_8521:F001:e82372ad1ae2:U00022": {
+    "body_match": "inspect",
+    "body_sha256": "fd0da30981a566ad689e1397be8fb54af6d56d97b14143ae378a9541423207e5",
+    "end_page": 7,
+    "excerpts": [
+      {
+        "digest": "df1023ca7cfb31e181e20cdb097648892be627f06a0a0f53e77c1c6ff980b135",
+        "end": 115,
+        "match": "normalized",
+        "start": 109
+      }
+    ],
+    "file_sha256": "e82372ad1ae25510d7f672638ae12a249ee4e333a12698f485f145e780e724ef",
+    "file_verified": true,
+    "flags": "条号重复、表格待核",
+    "format": "pdf",
+    "label": "第二十条",
+    "page": 6,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/MHGZ/201511/P020151103350104330508.pdf",
+    "title": "民用航空空中交通通信导航监视设备使用许可管理办法"
+  },
+  "caac-mhgz-20151102_8524:F001:17221dc25de0:U00008": {
+    "body_match": "normalized",
+    "body_sha256": "16f3da3d02abf86e249f5e61d2dc20e2226a00b85456075e6f6aa7380c6eb5f0",
+    "end_page": 7,
+    "excerpts": [
+      {
+        "digest": "16f3da3d02abf86e249f5e61d2dc20e2226a00b85456075e6f6aa7380c6eb5f0",
+        "end": 72,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "17221dc25de0563ace49c7e7fda4ba2b650636a1b6a25d8f1c86dac34c185750",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第34.10条",
+    "page": 7,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/MHGZ/201511/P020151103350113879351.pdf",
+    "title": "涡轮发动机飞机燃油排泄和排气排出物规定"
+  },
+  "caac-mhgz-20151102_8538:F001:d770e8ee12db:U00024": {
+    "body_match": "normalized",
+    "body_sha256": "4fa168fa3f189192a69c35a5aef05f75d899f2ac7367c142b74f89c686ae1079",
+    "end_page": 3,
+    "excerpts": [
+      {
+        "digest": "021a776e393f0c562930bce53cbd89b5b6cd964dcde5ee91f39dc3341d2609c3",
+        "end": 39,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "d770e8ee12db6badfad31e6ef22bd9c1242b4fe5a416b9c47c825aebe96e2523",
+    "file_verified": true,
+    "flags": "字体或乱码待查",
+    "format": "pdf",
+    "label": "第二十三条",
+    "page": 3,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/MHGZ/201511/P020151103350145135827.pdf",
+    "title": "中华人民共和国民用航空器权利登记条例实施办法"
+  },
+  "caac-mhgz-20160526_37597:F000:9ae93612dd40:U00005": {
+    "body_match": "normalized",
+    "body_sha256": "6b0d9aed8de26e2284afb63be216a261c21bee38d17ff5e36b31a203b662e3a4",
+    "end_page": null,
+    "excerpts": [
+      {
+        "digest": "6b0d9aed8de26e2284afb63be216a261c21bee38d17ff5e36b31a203b662e3a4",
+        "end": 53,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "9ae93612dd40c28c32712eb3f9dab46da5e185aad331b96cd995c74754109bf2",
+    "file_verified": true,
+    "flags": "",
+    "format": "html",
+    "label": "第五条",
+    "page": null,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201605/t20160526_37597.html",
+    "title": "民用航空行政检查工作规则"
+  },
+  "caac-mhgz-20160530_37623:F000:c679cd50801e:U00128": {
+    "body_match": "normalized",
+    "body_sha256": "1842e9da95ef4cfa46a3d64c6ec6432da7ede574499e3453320f5b116aac9f32",
+    "end_page": null,
+    "excerpts": [
+      {
+        "digest": "93bd9e9bb18f62b64e1d8e6f24989136153582dfcfa1c52da235c6d7d7297482",
+        "end": 44,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "c679cd50801e665ab7ae5db146df126e730b5366c5a59d07b137812cfb33a622",
+    "file_verified": true,
+    "flags": "",
+    "format": "html",
+    "label": "第一百二十八条",
+    "page": null,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201605/t20160530_37623.html",
+    "title": "民用航空通信导航监视工作规则"
+  },
+  "caac-mhgz-20160530_37631:F000:5dbbbec76628:U00048": {
+    "body_match": "normalized",
+    "body_sha256": "486a8036f20d5889360116eb07be97f8e3623adacdf19f50670e8ff00e160c24",
+    "end_page": null,
+    "excerpts": [
+      {
+        "digest": "08d210eaa14d0f30c1c938eabe595f34e2b24fc5f13ba6d117506255b9d15a05",
+        "end": 60,
+        "match": "normalized",
+        "start": 39
+      },
+      {
+        "digest": "85c024c6c984a4c2b3187e902a9d3bf89cc9a25d946182670dc89defa124ecaa",
+        "end": 170,
+        "match": "normalized",
+        "start": 129
+      }
+    ],
+    "file_sha256": "5dbbbec76628fc8b49556ae1e0b0194eeb6ce70ad2af00a8dd13d85efd16b859",
+    "file_verified": true,
+    "flags": "",
+    "format": "html",
+    "label": "第四十八条",
+    "page": null,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201605/t20160530_37631.html",
+    "title": "中国民用航空气象工作规则"
+  },
+  "caac-mhgz-20160530_37651:F000:4d028f9598c2:U00015": {
+    "body_match": "normalized",
+    "body_sha256": "4e3c0e8d7560ca90a83bfe49fca5ad7bb05d30bdbdcab955616b6cf094673ba2",
+    "end_page": null,
+    "excerpts": [
+      {
+        "digest": "a865143c86c7cb29437e0c759ec3b04febb1a922b04dde8b41ed9ac646d78ef7",
+        "end": 48,
+        "match": "normalized",
+        "start": 34
+      }
+    ],
+    "file_sha256": "4d028f9598c227abb3a5e99fe7286c63ca59467ee744dd2aea9d92e887439ae1",
+    "file_verified": true,
+    "flags": "格式或压缩包成员待处理",
+    "format": "html",
+    "label": "第十五条",
+    "page": null,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201605/t20160530_37651.html",
+    "title": "民用航空气象人员执照管理规则"
+  },
+  "caac-mhgz-20160530_37653:F000:c36f74af3a9a:U00011": {
+    "body_match": "normalized",
+    "body_sha256": "23867f0ba59bc761de3473d3463033bfdbfdbecfab2b931a490b338ef423f620",
+    "end_page": null,
+    "excerpts": [],
+    "file_sha256": "c36f74af3a9af7e59cc2fe7af578154787d48beeed8e464c2d1be55a49d26d02",
+    "file_verified": true,
+    "flags": "格式或压缩包成员待处理",
+    "format": "html",
+    "label": "第十一条",
+    "page": null,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201605/t20160530_37653.html",
+    "title": "民用航空电信人员执照管理规则"
+  },
+  "caac-mhgz-20160530_37653:F000:c36f74af3a9a:U00015": {
+    "body_match": "normalized",
+    "body_sha256": "a4960a26881cac621e7a9be7700df8f3dff5bb7a7ecac994e966d5289b4ba256",
+    "end_page": null,
+    "excerpts": [
+      {
+        "digest": "3c1606be9113b226de8ad3d378330be0d777fd7055b8487d7ade7b14825f60e0",
+        "end": 56,
+        "match": "normalized",
+        "start": 42
+      }
+    ],
+    "file_sha256": "c36f74af3a9af7e59cc2fe7af578154787d48beeed8e464c2d1be55a49d26d02",
+    "file_verified": true,
+    "flags": "格式或压缩包成员待处理",
+    "format": "html",
+    "label": "第十五条",
+    "page": null,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201605/t20160530_37653.html",
+    "title": "民用航空电信人员执照管理规则"
+  },
+  "caac-mhgz-20160530_37657:F000:a37d5b9fed63:U00039": {
+    "body_match": "normalized",
+    "body_sha256": "1ec1675122869e0c80c98ca094aeb8016a042892937152943dcaa640027cc025",
+    "end_page": null,
+    "excerpts": [
+      {
+        "digest": "a1360beab9e5888c05d92c01c02460730595aeb47cce87a837ed48bac7dbf1ae",
+        "end": 42,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "a37d5b9fed631b34f6df5a29d9b3e93a471696e7476bc7f8f65dd60e05b88ca5",
+    "file_verified": true,
+    "flags": "",
+    "format": "html",
+    "label": "第三十九条",
+    "page": null,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201605/t20160530_37657.html",
+    "title": "中国民用航空应急管理规定"
+  },
+  "caac-mhgz-20160530_37662:F000:ffa309962f21:U00005": {
+    "body_match": "normalized",
+    "body_sha256": "59a55b446d2fdd90a2c964056fc74b02beffeaada0d3c9ff64004b8d8cd70bf5",
+    "end_page": null,
+    "excerpts": [
+      {
+        "digest": "e2dfa497176ee7196205d3e6e28bd6716385286856850cd4c55515b947da07ce",
+        "end": 80,
+        "match": "normalized",
+        "start": 33
+      }
+    ],
+    "file_sha256": "ffa309962f2109bd892c1331d55360d9e2907abf3c45b65e68b633049c2ae681",
+    "file_verified": true,
+    "flags": "",
+    "format": "html",
+    "label": "第五条",
+    "page": null,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201605/t20160530_37662.html",
+    "title": "外国航空运输企业航线经营许可规定"
+  },
+  "caac-mhgz-20160622_38637:F000:7b38d7304660:U00001": {
+    "body_match": "normalized",
+    "body_sha256": "af0a2e5f229c3efe1802594d23eebebc5c7a2be671fd15c40f95e996c9d70b1f",
+    "end_page": null,
+    "excerpts": [
+      {
+        "digest": "af0a2e5f229c3efe1802594d23eebebc5c7a2be671fd15c40f95e996c9d70b1f",
+        "end": 113,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "7b38d73046608f0273892fc47828b479c15d2ac6872569866631fb767757d39c",
+    "file_verified": true,
+    "flags": "",
+    "format": "html",
+    "label": "第一条",
+    "page": null,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201606/t20160622_38637.html",
+    "title": "民用机场建设管理规定"
+  },
+  "caac-mhgz-20160622_38637:F000:7b38d7304660:U00021": {
+    "body_match": "normalized",
+    "body_sha256": "d1ee40e2413a34e71f4e52cf649a211592ba56e590265fad6324205ccc96268c",
+    "end_page": null,
+    "excerpts": [
+      {
+        "digest": "d1ee40e2413a34e71f4e52cf649a211592ba56e590265fad6324205ccc96268c",
+        "end": 69,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "7b38d73046608f0273892fc47828b479c15d2ac6872569866631fb767757d39c",
+    "file_verified": true,
+    "flags": "",
+    "format": "html",
+    "label": "第二十一条",
+    "page": null,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201606/t20160622_38637.html",
+    "title": "民用机场建设管理规定"
+  },
+  "caac-mhgz-20160622_38637:F000:7b38d7304660:U00047": {
+    "body_match": "normalized",
+    "body_sha256": "eac1bbe633d8c84fa258ee70dcfeb57b90f47068aaa45111f6e0c804576756fc",
+    "end_page": null,
+    "excerpts": [
+      {
+        "digest": "eac1bbe633d8c84fa258ee70dcfeb57b90f47068aaa45111f6e0c804576756fc",
+        "end": 63,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "7b38d73046608f0273892fc47828b479c15d2ac6872569866631fb767757d39c",
+    "file_verified": true,
+    "flags": "",
+    "format": "html",
+    "label": "第四十七条",
+    "page": null,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201606/t20160622_38637.html",
+    "title": "民用机场建设管理规定"
+  },
+  "caac-mhgz-20160622_38637:F000:7b38d7304660:U00048": {
+    "body_match": "normalized",
+    "body_sha256": "366b42a36c1f73fde27eb4740a3f6e97dfeff96f01e32908b04f418af20c8e02",
+    "end_page": null,
+    "excerpts": [
+      {
+        "digest": "97b580c7631d6fc2307c3056273880cbdc6410128b00f8aa77622e53e18efdea",
+        "end": 53,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "7b38d73046608f0273892fc47828b479c15d2ac6872569866631fb767757d39c",
+    "file_verified": true,
+    "flags": "",
+    "format": "html",
+    "label": "第四十八条",
+    "page": null,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201606/t20160622_38637.html",
+    "title": "民用机场建设管理规定"
+  },
+  "caac-mhgz-20160622_38637:F000:7b38d7304660:U00119": {
+    "body_match": "normalized",
+    "body_sha256": "75943ae3ab1b3446fa51e2b86de15c9479e86ab8984c32dcccaea2353fc18847",
+    "end_page": null,
+    "excerpts": [
+      {
+        "digest": "75943ae3ab1b3446fa51e2b86de15c9479e86ab8984c32dcccaea2353fc18847",
+        "end": 47,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "7b38d73046608f0273892fc47828b479c15d2ac6872569866631fb767757d39c",
+    "file_verified": true,
+    "flags": "",
+    "format": "html",
+    "label": "第一百一十九条",
+    "page": null,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201606/t20160622_38637.html",
+    "title": "民用机场建设管理规定"
+  },
+  "caac-mhgz-20160622_38640:F000:0d09397f9018:U00023": {
+    "body_match": "normalized",
+    "body_sha256": "90bc8b91990f2b8855e2ee9d9393648d0dc1d7374f70730b5c9e5afe1e08316f",
+    "end_page": null,
+    "excerpts": [
+      {
+        "digest": "90bc8b91990f2b8855e2ee9d9393648d0dc1d7374f70730b5c9e5afe1e08316f",
+        "end": 83,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "0d09397f9018349b08664d576eeafa4b4513b9ca7e6a86cae731edd015330929",
+    "file_verified": true,
+    "flags": "",
+    "format": "html",
+    "label": "第二十三条",
+    "page": null,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/MHGZ/201606/t20160622_38640.html",
+    "title": "公共航空运输企业航空安全保卫规则"
+  },
+  "caac-mhgz-20160622_38640:F000:0d09397f9018:U00062": {
+    "body_match": "normalized",
+    "body_sha256": "4ea2de486d88baf98c370cb01991d24c748c2591ee6b1a9838ba4abfa55e4092",
+    "end_page": null,
+    "excerpts": [
+      {
+        "digest": "713acc2d52610f7475652439b80f3b7eb8abb8d30a2d0c96fe28a55fb9f4a4ff",
+        "end": 46,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "0d09397f9018349b08664d576eeafa4b4513b9ca7e6a86cae731edd015330929",
+    "file_verified": true,
+    "flags": "",
+    "format": "html",
+    "label": "第六十二条",
+    "page": null,
+    "source": "https://www.caac.gov.cn/XXGK/XXGK/MHGZ/201606/t20160622_38640.html",
+    "title": "公共航空运输企业航空安全保卫规则"
+  },
+  "caac-mhgz-20170310_43071:F000:0daa4bcb96da:U00007": {
+    "body_match": "normalized",
+    "body_sha256": "9bdbd042ff0fcb2c7036d5b19e5a70a613d0e805b1ad39214b798f35019e2d79",
+    "end_page": null,
+    "excerpts": [
+      {
+        "digest": "0e1c8b4a0e3417d597d2c53279f065219da1314564762fda0fc03fffd9e3ebc0",
+        "end": 63,
+        "match": "normalized",
+        "start": 29
+      }
+    ],
+    "file_sha256": "0daa4bcb96da8d2e54b121bd1a1506f4886c1345a2644bca6bc3b8d984576748",
+    "file_verified": true,
+    "flags": "",
+    "format": "html",
+    "label": "第七条",
+    "page": null,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201703/t20170310_43071.html",
+    "title": "公共航空旅客运输飞行中安全保卫工作规则"
+  },
+  "caac-mhgz-20170505_43979:F000:1a4e6c5b5145:U00017": {
+    "body_match": "normalized",
+    "body_sha256": "d378fc0d65493eb92bea3b5aa2ae4e894144e4e6f83f09987c31769d92a0a8dd",
+    "end_page": null,
+    "excerpts": [
+      {
+        "digest": "d378fc0d65493eb92bea3b5aa2ae4e894144e4e6f83f09987c31769d92a0a8dd",
+        "end": 59,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "1a4e6c5b514565ca8e0e542205260620111e7f0df9164403f2c39b987bbe2567",
+    "file_verified": true,
+    "flags": "",
+    "format": "html",
+    "label": "第十七条",
+    "page": null,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201705/t20170505_43979.html",
+    "title": "民航企业安全保障财务考核办法"
+  },
+  "caac-mhgz-20171116_47594:F000:f6284d3ad7c3:U00017": {
+    "body_match": "normalized",
+    "body_sha256": "255735b7cb74c13972465c285e9fc473291d511b167724eb1abdd5c6eb2bc43c",
+    "end_page": null,
+    "excerpts": [],
+    "file_sha256": "f6284d3ad7c369680cc94bedc64542352ed8c8b8e073f48a5eb6ab85308bd419",
+    "file_verified": true,
+    "flags": "",
+    "format": "html",
+    "label": "第183.43条",
+    "page": null,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201711/t20171116_47594.html",
+    "title": "民用航空适航委任代表和委任单位代表管理规定"
+  },
+  "caac-mhgz-20171116_47594:F000:f6284d3ad7c3:U00021": {
+    "body_match": "normalized",
+    "body_sha256": "3f2b0b6f1148154aeed802ed305b8b4982d0cb8fdb2c5b74288c2369631269de",
+    "end_page": null,
+    "excerpts": [],
+    "file_sha256": "f6284d3ad7c369680cc94bedc64542352ed8c8b8e073f48a5eb6ab85308bd419",
+    "file_verified": true,
+    "flags": "",
+    "format": "html",
+    "label": "第183.53条",
+    "page": null,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201711/t20171116_47594.html",
+    "title": "民用航空适航委任代表和委任单位代表管理规定"
+  },
+  "caac-mhgz-20171116_47594:F000:f6284d3ad7c3:U00025": {
+    "body_match": "normalized",
+    "body_sha256": "9358a2fa712675e1856a37b764f83c6cf6b71d79ce533c0b26ba176444360f3f",
+    "end_page": null,
+    "excerpts": [],
+    "file_sha256": "f6284d3ad7c369680cc94bedc64542352ed8c8b8e073f48a5eb6ab85308bd419",
+    "file_verified": true,
+    "flags": "",
+    "format": "html",
+    "label": "第183.61条",
+    "page": null,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201711/t20171116_47594.html",
+    "title": "民用航空适航委任代表和委任单位代表管理规定"
+  },
+  "caac-mhgz-20171221_48126:F001:5ce5140fa23a:U00188": {
+    "body_match": "normalized",
+    "body_sha256": "45116cc43aea8c6490cdcd52daee6f7e3d06a5190c4fc7bfdcbb1dd8d1385d4e",
+    "end_page": 30,
+    "excerpts": [
+      {
+        "digest": "45116cc43aea8c6490cdcd52daee6f7e3d06a5190c4fc7bfdcbb1dd8d1385d4e",
+        "end": 66,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "5ce5140fa23acc1e8a32d03018574fbbc4315056b2890c465b6563f4e168e2f7",
+    "file_verified": true,
+    "flags": "低文本量页、字体或乱码待查",
+    "format": "pdf",
+    "label": "第六十七条",
+    "page": 30,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201712/P020171221370496163543.pdf",
+    "title": "民用航空空中交通管理规则"
+  },
+  "caac-mhgz-20171221_48126:F001:5ce5140fa23a:U00190": {
+    "body_match": "normalized",
+    "body_sha256": "7eb502e329858328c80be70ec8bb4b069d09f63e95485ef6f764f44f5cd5ea6d",
+    "end_page": 30,
+    "excerpts": [
+      {
+        "digest": "7eb502e329858328c80be70ec8bb4b069d09f63e95485ef6f764f44f5cd5ea6d",
+        "end": 54,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "5ce5140fa23acc1e8a32d03018574fbbc4315056b2890c465b6563f4e168e2f7",
+    "file_verified": true,
+    "flags": "低文本量页、字体或乱码待查",
+    "format": "pdf",
+    "label": "第六十九条",
+    "page": 30,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201712/P020171221370496163543.pdf",
+    "title": "民用航空空中交通管理规则"
+  },
+  "caac-mhgz-20180613_188559:F000:408421ad7645:U00013": {
+    "body_match": "normalized",
+    "body_sha256": "8475053690f8510301647315c099466626601f49ab3ab436f7232c3413af435e",
+    "end_page": null,
+    "excerpts": [
+      {
+        "digest": "5b29cda2ff683b25dee9d811d0ee8c8c1ae06dcdf0f87aca01a944f21083c64b",
+        "end": 86,
+        "match": "normalized",
+        "start": 0
+      },
+      {
+        "digest": "1faf9fa7af2286bdbc7c6a05d7667f47b8953e437e41c3d78882f0487afa9d66",
+        "end": 174,
+        "match": "normalized",
+        "start": 86
+      }
+    ],
+    "file_sha256": "408421ad76456446cb52ece9354622cfae12f44527a596cb2b844c112a2f07a1",
+    "file_verified": true,
+    "flags": "低文本量页、疑似扫描件、空文本附件",
+    "format": "html",
+    "label": "第十二条",
+    "page": null,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201806/t20180613_188559.html",
+    "title": "外国航空运输企业常驻代表机构审批管理办法"
+  },
+  "caac-mhgz-20180613_188559:F000:408421ad7645:U00014": {
+    "body_match": "normalized",
+    "body_sha256": "35daa2e897925c2b0857c73c2c7d7f64c05b034033c727e8d61c28b308975542",
+    "end_page": null,
+    "excerpts": [
+      {
+        "digest": "64ad215590de4c36615d1c7e3bdceca72782b720c4b4b12289d3226afa0fff7a",
+        "end": 49,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "408421ad76456446cb52ece9354622cfae12f44527a596cb2b844c112a2f07a1",
+    "file_verified": true,
+    "flags": "低文本量页、疑似扫描件、空文本附件",
+    "format": "html",
+    "label": "第十三条",
+    "page": null,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201806/t20180613_188559.html",
+    "title": "外国航空运输企业常驻代表机构审批管理办法"
+  },
+  "caac-mhgz-20180613_188559:F000:408421ad7645:U00016": {
+    "body_match": "normalized",
+    "body_sha256": "e26a288db3eedbacf926a53e612ead7af89dfe573a711219fd44411abec6e3b2",
+    "end_page": null,
+    "excerpts": [
+      {
+        "digest": "e26a288db3eedbacf926a53e612ead7af89dfe573a711219fd44411abec6e3b2",
+        "end": 56,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "408421ad76456446cb52ece9354622cfae12f44527a596cb2b844c112a2f07a1",
+    "file_verified": true,
+    "flags": "低文本量页、疑似扫描件、空文本附件",
+    "format": "html",
+    "label": "第十五条",
+    "page": null,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201806/t20180613_188559.html",
+    "title": "外国航空运输企业常驻代表机构审批管理办法"
+  },
+  "caac-mhgz-20200608_202988:F001:b789fe6ecdff:U00009": {
+    "body_match": "normalized",
+    "body_sha256": "ab6108e65c0742e043b829d615b24bcbf6f26b9ee4007bcc295c95cc6c9a70e1",
+    "end_page": 4,
+    "excerpts": [
+      {
+        "digest": "2e6edd8d676cd53fd2acd1ee12e5d9b8379ac5701d1d36cc6b73e3bf02076549",
+        "end": 72,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "b789fe6ecdff544d5d43444be768faad181eaf4e27945177ff51657ca1bca9e7",
+    "file_verified": true,
+    "flags": "低文本量页",
+    "format": "pdf",
+    "label": "第66.8条",
+    "page": 3,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202006/P020200608612216597859.pdf",
+    "title": "民用航空器维修人员执照管理规则"
+  },
+  "caac-mhgz-20200608_202988:F001:b789fe6ecdff:U00010": {
+    "body_match": "normalized",
+    "body_sha256": "f00dd5a0f13d8204c1476b250bf93c2aa026e401bae6e6670202fffb47b1a801",
+    "end_page": 4,
+    "excerpts": [
+      {
+        "digest": "f00dd5a0f13d8204c1476b250bf93c2aa026e401bae6e6670202fffb47b1a801",
+        "end": 49,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "b789fe6ecdff544d5d43444be768faad181eaf4e27945177ff51657ca1bca9e7",
+    "file_verified": true,
+    "flags": "低文本量页",
+    "format": "pdf",
+    "label": "第66.9条",
+    "page": 4,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202006/P020200608612216597859.pdf",
+    "title": "民用航空器维修人员执照管理规则"
+  },
+  "caac-mhgz-20200608_202988:F001:b789fe6ecdff:U00014": {
+    "body_match": "normalized",
+    "body_sha256": "d9b08fadca4a3327a970788668dddd414ec66e5379378df985ee87a12d711411",
+    "end_page": 6,
+    "excerpts": [
+      {
+        "digest": "d9b08fadca4a3327a970788668dddd414ec66e5379378df985ee87a12d711411",
+        "end": 133,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "b789fe6ecdff544d5d43444be768faad181eaf4e27945177ff51657ca1bca9e7",
+    "file_verified": true,
+    "flags": "低文本量页",
+    "format": "pdf",
+    "label": "第66.13条",
+    "page": 5,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202006/P020200608612216597859.pdf",
+    "title": "民用航空器维修人员执照管理规则"
+  },
+  "caac-mhgz-20200608_202988:F001:b789fe6ecdff:U00018": {
+    "body_match": "normalized",
+    "body_sha256": "a8c4e3f3599687cfd1fecf8917103c2fc38bc54b18e7246c5556cdc81d81c9cc",
+    "end_page": 7,
+    "excerpts": [
+      {
+        "digest": "38a4e7748579c86db2fcd2212f61ec22fc7d99b29a06b8042def8876b30e9f60",
+        "end": 34,
+        "match": "normalized",
+        "start": 0
+      },
+      {
+        "digest": "50cece864d6fec390ae0e9d776b1bad7ce1f7379aa7481bf68c6260c603d87ff",
+        "end": 85,
+        "match": "normalized",
+        "start": 35
+      }
+    ],
+    "file_sha256": "b789fe6ecdff544d5d43444be768faad181eaf4e27945177ff51657ca1bca9e7",
+    "file_verified": true,
+    "flags": "低文本量页",
+    "format": "pdf",
+    "label": "第66.17条",
+    "page": 6,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202006/P020200608612216597859.pdf",
+    "title": "民用航空器维修人员执照管理规则"
+  },
+  "caac-mhgz-20200608_202988:F001:b789fe6ecdff:U00020": {
+    "body_match": "normalized",
+    "body_sha256": "1e630dba52f65c903281bf23e766ec57ffec9394cf12437d64a009667aec39c6",
+    "end_page": 7,
+    "excerpts": [
+      {
+        "digest": "bb4d721aa1e8c4e33adab0d38775eab0abf16d9ddc28f6206f580c5f60e6f63b",
+        "end": 74,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "b789fe6ecdff544d5d43444be768faad181eaf4e27945177ff51657ca1bca9e7",
+    "file_verified": true,
+    "flags": "低文本量页",
+    "format": "pdf",
+    "label": "第66.19条",
+    "page": 7,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202006/P020200608612216597859.pdf",
+    "title": "民用航空器维修人员执照管理规则"
+  },
+  "caac-mhgz-20200608_202988:F001:b789fe6ecdff:U00031": {
+    "body_match": "normalized",
+    "body_sha256": "d800e32dffe2ca38ae7ebc5dca0cd942d47b69522473239b58311c6bb45c2fbf",
+    "end_page": 11,
+    "excerpts": [
+      {
+        "digest": "11fa83f6dadbfc38d383af12f6de920e70aed1da10faa980b7557c3aad875443",
+        "end": 36,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "b789fe6ecdff544d5d43444be768faad181eaf4e27945177ff51657ca1bca9e7",
+    "file_verified": true,
+    "flags": "低文本量页",
+    "format": "pdf",
+    "label": "第66.30条",
+    "page": 11,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202006/P020200608612216597859.pdf",
+    "title": "民用航空器维修人员执照管理规则"
+  },
+  "caac-mhgz-20210402_207032:F008:1ba04c53c13d:U00049": {
+    "body_match": "normalized",
+    "body_sha256": "574c96c48ef1fcbec3a1b901f9b7fedc68cf7d24b1b97472ea8e4731ed570b43",
+    "end_page": 14,
+    "excerpts": [],
+    "file_sha256": "1ba04c53c13dcdd6a01df063fbc8a1f51818d48e7b1b816d30e6d52f4f5f8e7b",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第四十八条",
+    "page": 14,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202104/P020210402391375903137.pdf",
+    "title": "民用航空导航设备开放与运行管理规定"
+  },
+  "caac-mhgz-20210402_207032:F008:1ba04c53c13d:U00054": {
+    "body_match": "inspect",
+    "body_sha256": "5127a1e740d4889e18d423b8f0a5eb1d951b41115fba1dc33172cb9c60bd4877",
+    "end_page": 16,
+    "excerpts": [
+      {
+        "digest": "e0d4f162f1b5227d2e24f2b83d013d853aa2b3970e0162752514ff07589487d9",
+        "end": 56,
+        "match": "inspect",
+        "start": 0
+      }
+    ],
+    "file_sha256": "1ba04c53c13dcdd6a01df063fbc8a1f51818d48e7b1b816d30e6d52f4f5f8e7b",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第五十三条",
+    "page": 15,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202104/P020210402391375903137.pdf",
+    "title": "民用航空导航设备开放与运行管理规定"
+  },
+  "caac-mhgz-20210402_207032:F008:1ba04c53c13d:U00064": {
+    "body_match": "normalized",
+    "body_sha256": "73014d71a2702250e53406e718d299f48c30e6678fe8b9dd0b3def629cbed7e9",
+    "end_page": 17,
+    "excerpts": [],
+    "file_sha256": "1ba04c53c13dcdd6a01df063fbc8a1f51818d48e7b1b816d30e6d52f4f5f8e7b",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第六十三条",
+    "page": 17,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202104/P020210402391375903137.pdf",
+    "title": "民用航空导航设备开放与运行管理规定"
+  },
+  "caac-mhgz-20210402_207032:F008:1ba04c53c13d:U00070": {
+    "body_match": "normalized",
+    "body_sha256": "3522a8e1632e880b4b709ac38cf1fd7deebce5d89851c92d198321d458c956ab",
+    "end_page": 20,
+    "excerpts": [],
+    "file_sha256": "1ba04c53c13dcdd6a01df063fbc8a1f51818d48e7b1b816d30e6d52f4f5f8e7b",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第六十九条",
+    "page": 20,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202104/P020210402391375903137.pdf",
+    "title": "民用航空导航设备开放与运行管理规定"
+  },
+  "caac-mhgz-20220209_211630:F001:5a7d6b8505ca:U00006": {
+    "body_match": "normalized",
+    "body_sha256": "1e025b2bfec100647bd7ae504809ce7244293e80e4103265b66b1947b88414e3",
+    "end_page": 3,
+    "excerpts": [],
+    "file_sha256": "5a7d6b8505cac0fbee75086d4d2b6f942f8f715b64b5120fd1d6cbd6fedd8ec9",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第141.11条",
+    "page": 3,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202202/P020220209513604544664.pdf",
+    "title": "民用航空器驾驶员学校合格审定规则"
+  },
+  "caac-mhgz-20220209_211630:F001:5a7d6b8505ca:U00012": {
+    "body_match": "normalized",
+    "body_sha256": "1f8dff2cfcf5f7b34bc1c11242f2bc567a65e999c34308a0afb0466ab0730c0c",
+    "end_page": 7,
+    "excerpts": [
+      {
+        "digest": "8f580ef80f1b8ec20602b1215710ab7ef289145191ec1c5f74af9b3be28753d2",
+        "end": 97,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "5a7d6b8505cac0fbee75086d4d2b6f942f8f715b64b5120fd1d6cbd6fedd8ec9",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第141.23条",
+    "page": 7,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202202/P020220209513604544664.pdf",
+    "title": "民用航空器驾驶员学校合格审定规则"
+  },
+  "caac-mhgz-20220209_211630:F001:5a7d6b8505ca:U00016": {
+    "body_match": "normalized",
+    "body_sha256": "6ac01a738824d5514208229e100984e005e168400456310905f3bf161e799dbc",
+    "end_page": 9,
+    "excerpts": [],
+    "file_sha256": "5a7d6b8505cac0fbee75086d4d2b6f942f8f715b64b5120fd1d6cbd6fedd8ec9",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第141.31条",
+    "page": 9,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202202/P020220209513604544664.pdf",
+    "title": "民用航空器驾驶员学校合格审定规则"
+  },
+  "caac-mhgz-20220209_211630:F001:5a7d6b8505ca:U00017": {
+    "body_match": "inspect",
+    "body_sha256": "4d747047b513c7cde2ce8de4fe7f03ab98a7e912c572dbd982e2002cc6c3c699",
+    "end_page": 10,
+    "excerpts": [],
+    "file_sha256": "5a7d6b8505cac0fbee75086d4d2b6f942f8f715b64b5120fd1d6cbd6fedd8ec9",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第141.33条",
+    "page": 9,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202202/P020220209513604544664.pdf",
+    "title": "民用航空器驾驶员学校合格审定规则"
+  },
+  "caac-mhgz-20220209_211630:F001:5a7d6b8505ca:U00053": {
+    "body_match": "inspect",
+    "body_sha256": "28749bd32eabb19838d8ce0bc9754b32dc2cc43ea20adbd9174ba0cec32577b4",
+    "end_page": 41,
+    "excerpts": [
+      {
+        "digest": "d9967618d475167323f93a012ae4f315c5d17eda88bcfcac82c9f3d8e4e930dc",
+        "end": 715,
+        "match": "normalized",
+        "start": 645
+      }
+    ],
+    "file_sha256": "5a7d6b8505cac0fbee75086d4d2b6f942f8f715b64b5120fd1d6cbd6fedd8ec9",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第141.151条",
+    "page": 39,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202202/P020220209513604544664.pdf",
+    "title": "民用航空器驾驶员学校合格审定规则"
+  },
+  "caac-mhgz-20220209_211630:F001:5a7d6b8505ca:U00060": {
+    "body_match": "inspect",
+    "body_sha256": "e09e7198ce60d6185d323a9de7d637a066f0bbfe66df3038cd35841e2e5f2371",
+    "end_page": 47,
+    "excerpts": [
+      {
+        "digest": "f596752c592b6405178d774137d46d1b85b64e3a90abf5d1443b9e025be6faae",
+        "end": 332,
+        "match": "normalized",
+        "start": 228
+      }
+    ],
+    "file_sha256": "5a7d6b8505cac0fbee75086d4d2b6f942f8f715b64b5120fd1d6cbd6fedd8ec9",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第141.171条",
+    "page": 45,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202202/P020220209513604544664.pdf",
+    "title": "民用航空器驾驶员学校合格审定规则"
+  },
+  "caac-mhgz-20220209_211630:F001:5a7d6b8505ca:U00064": {
+    "body_match": "inspect",
+    "body_sha256": "0c9f125eddfd906bde06116b4d225ffed18e3186b4a4b9c9d24c846944abaac2",
+    "end_page": 51,
+    "excerpts": [
+      {
+        "digest": "63bb81fc837097aa5a4c19e3438b15a47bb0d201c55b6f3a1edede65414b48d7",
+        "end": 108,
+        "match": "normalized",
+        "start": 59
+      }
+    ],
+    "file_sha256": "5a7d6b8505cac0fbee75086d4d2b6f942f8f715b64b5120fd1d6cbd6fedd8ec9",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第141.191条",
+    "page": 50,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202202/P020220209513604544664.pdf",
+    "title": "民用航空器驾驶员学校合格审定规则"
+  },
+  "caac-mhgz-20220209_211630:F001:5a7d6b8505ca:U00067": {
+    "body_match": "normalized",
+    "body_sha256": "a3f475399eac8d13970bb406d9fd22afb8fbb156de95c1b0494b54e272bd7eb2",
+    "end_page": 52,
+    "excerpts": [
+      {
+        "digest": "9b0096cefcbcbc3ef329cbec5191c8bc5d02fc989ff1834ebaecdc8e517b8240",
+        "end": 124,
+        "match": "normalized",
+        "start": 99
+      }
+    ],
+    "file_sha256": "5a7d6b8505cac0fbee75086d4d2b6f942f8f715b64b5120fd1d6cbd6fedd8ec9",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第141.197条",
+    "page": 52,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202202/P020220209513604544664.pdf",
+    "title": "民用航空器驾驶员学校合格审定规则"
+  },
+  "caac-mhgz-20220531_213498:F001:553061f60e86:U00121": {
+    "body_match": "normalized",
+    "body_sha256": "be67e498e393fa8eb57db007213ba432b0c319df9310d1ac243347404ddb87d9",
+    "end_page": 34,
+    "excerpts": [
+      {
+        "digest": "be67e498e393fa8eb57db007213ba432b0c319df9310d1ac243347404ddb87d9",
+        "end": 98,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "553061f60e8679b2b01f3318a2e6a4970e3cabe2401d466b2f961202b92890fd",
+    "file_verified": true,
+    "flags": "字体或乱码待查、条号重复",
+    "format": "pdf",
+    "label": "第２３．２４２５条",
+    "page": 34,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202205/P020220531594845199114.pdf",
+    "title": "正常类飞机适航规定"
+  },
+  "caac-mhgz-20230105_216762:F001:c31edfa4c002:U00039": {
+    "body_match": "normalized",
+    "body_sha256": "9a72fb6954d2a159980f94c42f1755a9f1b5b0fa779a0179b820411f57d1ed24",
+    "end_page": 24,
+    "excerpts": [
+      {
+        "digest": "fb69136df7aae698d79353b43b57d0dfdf2fd496a1b471ad6394901c4f01312f",
+        "end": 54,
+        "match": "normalized",
+        "start": 31
+      }
+    ],
+    "file_sha256": "c31edfa4c002407c7d6383372e58408d45433a4830f2f16067ab396dc9eef945",
+    "file_verified": true,
+    "flags": "",
+    "format": "pdf",
+    "label": "第三十四条",
+    "page": 24,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202301/P020230105510893621941.pdf",
+    "title": "交通运输部关于修改《民用航空器事件调查规定》的决定"
+  },
+  "caac-mhgz-20230331_217934:F001:a00a4d8cd246:U00069": {
+    "body_match": "normalized",
+    "body_sha256": "d1b34f973a2ef65d864eb3b0625d83335835a1b9b67bfae4be13b7dc0a6a78da",
+    "end_page": 26,
+    "excerpts": [
+      {
+        "digest": "d1b34f973a2ef65d864eb3b0625d83335835a1b9b67bfae4be13b7dc0a6a78da",
+        "end": 66,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "a00a4d8cd24624156a7d5fd1c6b6b71a50989c8c5476acb4d24a664303dc9092",
+    "file_verified": true,
+    "flags": "低文本量页、条号重复",
+    "format": "pdf",
+    "label": "第六十七条",
+    "page": 26,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202303/P020250811508100344431.pdf",
+    "title": "交通运输部关于修改《民用航空空中交通管理规则》的决定"
+  },
+  "caac-mhgz-20230331_217934:F001:a00a4d8cd246:U00071": {
+    "body_match": "normalized",
+    "body_sha256": "6b7c8b1ee09a1f48b1167593b3d2844fd7dc18783ca20e5c8cafc5539cc99549",
+    "end_page": 26,
+    "excerpts": [
+      {
+        "digest": "727020ad719147b2a364edfdd9a1fb08d726182e9d7d281ff12956e674b9e3c8",
+        "end": 21,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "a00a4d8cd24624156a7d5fd1c6b6b71a50989c8c5476acb4d24a664303dc9092",
+    "file_verified": true,
+    "flags": "低文本量页、条号重复",
+    "format": "pdf",
+    "label": "第六十九条",
+    "page": 26,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202303/P020250811508100344431.pdf",
+    "title": "交通运输部关于修改《民用航空空中交通管理规则》的决定"
+  },
+  "caac-mhgz-20250117_226454:F000:95b50fbf32b7:U00011": {
+    "body_match": "normalized",
+    "body_sha256": "594b44f4fe83c93697b499a282488d99941e44c8d2a64d39e109394b68ce0aa1",
+    "end_page": null,
+    "excerpts": [
+      {
+        "digest": "3d9d491393a81eeb6c3915b522de81bb8a077dd2372cc4cbe6e540b00e8161c0",
+        "end": 82,
+        "match": "normalized",
+        "start": 57
+      }
+    ],
+    "file_sha256": "95b50fbf32b737158ed89b0f5084528e89c34d203991a385c56460f36973cb77",
+    "file_verified": true,
+    "flags": "",
+    "format": "html",
+    "label": "第十条",
+    "page": null,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202501/t20250117_226454.html",
+    "title": "民用航空行政处罚实施办法"
+  },
+  "caac-mhgz-20251201_229272:F001:2749719fb76a:U00060": {
+    "body_match": "normalized",
+    "body_sha256": "d1f4db18deaad3471b4c71a7a9a7a4f51aa961317a5ce18626ff6a36de928ebb",
+    "end_page": 23,
+    "excerpts": [
+      {
+        "digest": "964d887b707e5a72bffcd663b70a835af629302f3878b2ee420c93b5ca64e55c",
+        "end": 179,
+        "match": "normalized",
+        "start": 151
+      }
+    ],
+    "file_sha256": "2749719fb76ace3746914a637b7d036cb26f1266044b5f4095dbd71ae25cde25",
+    "file_verified": true,
+    "flags": "条号重复",
+    "format": "pdf",
+    "label": "第五十八条",
+    "page": 23,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202512/P020251201579890911902.pdf",
+    "title": "运输机场运行安全管理规定"
+  },
+  "caac-mhgz-20251217_229433:F001:cefe2551f636:U00070": {
+    "body_match": "normalized",
+    "body_sha256": "d9a88050a42a7d6efedc9587fca37fa60fbe5e23c2e040915d6f3a3572c21800",
+    "end_page": 22,
+    "excerpts": [
+      {
+        "digest": "d9a88050a42a7d6efedc9587fca37fa60fbe5e23c2e040915d6f3a3572c21800",
+        "end": 82,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "cefe2551f6363471caec610def478e242e6aec86443e9d2f9710f8e660b339cb",
+    "file_verified": true,
+    "flags": "字体或乱码待查、条号重复",
+    "format": "pdf",
+    "label": "第27.171条",
+    "page": 22,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202512/P020260109540248294318.pdf",
+    "title": "正常类旋翼航空器适航规定"
+  },
+  "caac-mhgz-20260615_231074:F000:f4eb68fcdea3:U00011": {
+    "body_match": "normalized",
+    "body_sha256": "7eba136de94b03d53fe0dc264267765c078a3839f6950165ea2d9ded00ae40df",
+    "end_page": null,
+    "excerpts": [
+      {
+        "digest": "a1d44daae5dbb282b537904d7afc781d1f94dca22fb39e200c8b8bbb844fa2ad",
+        "end": 96,
+        "match": "normalized",
+        "start": 0
+      }
+    ],
+    "file_sha256": "f4eb68fcdea307bde199c7079eb6da41e902614110d8e50519aba4108ff64edf",
+    "file_verified": true,
+    "flags": "",
+    "format": "html",
+    "label": "第十条",
+    "page": null,
+    "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202606/t20260615_231074.html",
+    "title": "公共航空运输企业经营许可规定"
+  }
+}

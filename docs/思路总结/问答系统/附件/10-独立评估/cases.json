@@ -1,0 +1,2983 @@
+[
+  {
+    "id": "N01",
+    "question": "军民合用机场道面超了承载能力被压坏了，修复的钱和材料该谁出？",
+    "reference": "造成损坏的单位负担经费和材料",
+    "sources": [
+      {
+        "body_sha256": "af2e3f7e827c71cfae39b4b5b45f56ced6366625103eaf211259233e9a3c3e15",
+        "doc_version_id": "caac-flfg-20151029_2784:F000:d61fb0de9050",
+        "file_sha256": "d61fb0de9050b6fa9244a4aa292dc9774643fc954bad8c3f7704d36e9a7a854c",
+        "label": "第四条",
+        "page_end": null,
+        "page_start": null,
+        "required": [
+          "超过道面承载能力",
+          "经费、材料",
+          "由造成损坏的单位负责"
+        ],
+        "section": "FLFG",
+        "source_id": "caac-flfg-20151029_2784",
+        "title": "国务院、中央军委《关于军民合用机场使用管理的若干暂行规定》的通知",
+        "unit_id": "caac-flfg-20151029_2784:F000:d61fb0de9050:U00005"
+      }
+    ]
+  },
+  {
+    "id": "N02",
+    "question": "同一架民用航空器的不同权利登记事项能分开记在几本权利登记簿里吗？",
+    "reference": "同一架的权利登记事项须记在同一权利登记簿",
+    "sources": [
+      {
+        "body_sha256": "0eef778c6b9b975223419bd3971cc1047ddf6901774ec12e42516e1cb383ace9",
+        "doc_version_id": "caac-flfg-20151029_2789:F000:89f08aefd78e",
+        "file_sha256": "89f08aefd78edefc12afe4b75bd69b83cfc7035597a1442927a2bd7c58de9c41",
+        "label": "第三条",
+        "page_end": null,
+        "page_start": null,
+        "required": [
+          "同一民用航空器",
+          "应当记载于同一权利登记簿"
+        ],
+        "section": "FLFG",
+        "source_id": "caac-flfg-20151029_2789",
+        "title": "中华人民共和国民用航空器权利登记条例",
+        "unit_id": "caac-flfg-20151029_2789:F000:89f08aefd78e:U00003"
+      }
+    ]
+  },
+  {
+    "id": "N03",
+    "question": "办好了登机手续却没有登机，已经装上飞机的行李能留在机舱里吗？",
+    "reference": "已办登机手续而未登机的行李不得装入或留在机上",
+    "sources": [
+      {
+        "body_sha256": "5321088d9c068449340bc2b3628a3978796196e76e66bc4c427924fc081fe7fa",
+        "doc_version_id": "caac-flfg-20151029_2791:F000:e83315350a3a",
+        "file_sha256": "e83315350a3a8c9c5ba1bf27dec285ad02340c10333731e56f29aa54b0775ac4",
+        "label": "第十九条",
+        "page_end": null,
+        "page_start": null,
+        "required": [
+          "办理登机手续而未登机",
+          "不得装入或者留在航空器内"
+        ],
+        "section": "FLFG",
+        "source_id": "caac-flfg-20151029_2791",
+        "title": "中华人民共和国民用航空安全保卫条例",
+        "unit_id": "caac-flfg-20151029_2791:F000:e83315350a3a:U00019"
+      }
+    ]
+  },
+  {
+    "id": "N04",
+    "question": "按外国民用航空器飞行管理规则，外籍飞机在越过我国国境线之前，机组要提前多少分钟向空管报告？",
+    "reference": "飞入或飞出国界前二十至十五分钟",
+    "sources": [
+      {
+        "body_sha256": "14426b8a8cffc2f297bd53c8d8548aaa9f6c79deac6f7a0ffb510b699eb9ffef",
+        "doc_version_id": "caac-flfg-20151029_2793:F001:034bd9de0af1",
+        "file_sha256": "034bd9de0af1bba3cd01f2d4f4ab59a75173b4e255bb19a3797931319cde7620",
+        "label": "第十二条",
+        "page_end": 2,
+        "page_start": 2,
+        "required": [
+          "飞出中华人民共和国国界前二十至十五分钟",
+          "空勤组必须向"
+        ],
+        "section": "FLFG",
+        "source_id": "caac-flfg-20151029_2793",
+        "title": "外国民用航空器飞行管理规则",
+        "unit_id": "caac-flfg-20151029_2793:F001:034bd9de0af1:U00013"
+      }
+    ]
+  },
+  {
+    "id": "N05",
+    "question": "通用航空飞行要使用机场飞行空域，需要找哪个部门申请？",
+    "reference": "向飞行管制部门申请并取得批准",
+    "sources": [
+      {
+        "body_sha256": "ffd56f3d247abdf3b8f2bb9311b7a65bef576f270d1a2940ca0f617e0e831856",
+        "doc_version_id": "caac-flfg-20151029_2794:F000:1512bb6890dc",
+        "file_sha256": "1512bb6890dcd2149b09f839850d6f3205dae789eb931d6948e53fb97b3bbbec",
+        "label": "第六条",
+        "page_end": null,
+        "page_start": null,
+        "required": [
+          "使用机场飞行空域",
+          "向飞行管制部门提出申请",
+          "经批准"
+        ],
+        "section": "FLFG",
+        "source_id": "caac-flfg-20151029_2794",
+        "title": "通用航空飞行管制条例",
+        "unit_id": "caac-flfg-20151029_2794:F000:1512bb6890dc:U00006"
+      }
+    ]
+  },
+  {
+    "id": "N06",
+    "question": "民用航空运输不定期飞行可以影响定期航班正常经营吗？",
+    "reference": "不得影响定期航班正常经营",
+    "sources": [
+      {
+        "body_sha256": "beee2520a1fbaba95a312f3607cdba9396eead5e08f7989ef384f7f178ad745c",
+        "doc_version_id": "caac-flfg-20151029_2795:F000:2d7154208eec",
+        "file_sha256": "2d7154208eecbde640528699f229de99ecc8b567d980aa7004332755c3218aa0",
+        "label": "第五条",
+        "page_end": null,
+        "page_start": null,
+        "required": [
+          "从事不定期飞行",
+          "不得影响定期航班的正常经营"
+        ],
+        "section": "FLFG",
+        "source_id": "caac-flfg-20151029_2795",
+        "title": "民用航空运输不定期飞行管理暂行规定",
+        "unit_id": "caac-flfg-20151029_2795:F000:2d7154208eec:U00005"
+      }
+    ]
+  },
+  {
+    "id": "N07",
+    "question": "只查国务院关于通用航空管理的暂行规定，通航企业被要求投保哪两种保险？",
+    "reference": "机身险和第三者责任险",
+    "sources": [
+      {
+        "body_sha256": "c83a5f090ef68a7cf46bc63670cc0637fcade2a0e105c05d94b3bae400b8e338",
+        "doc_version_id": "caac-flfg-20151029_2799:F000:e712790f5e3f",
+        "file_sha256": "e712790f5e3fe97194961b17cdc2db2035e2c849ef8896cd4e31901942a51b8b",
+        "label": "第七条",
+        "page_end": null,
+        "page_start": null,
+        "required": [
+          "经营通用航空业务的企业",
+          "应当",
+          "机身险和第三者责任险"
+        ],
+        "section": "FLFG",
+        "source_id": "caac-flfg-20151029_2799",
+        "title": "国务院关于通用航空管理的暂行规定",
+        "unit_id": "caac-flfg-20151029_2799:F000:e712790f5e3f:U00007"
+      }
+    ]
+  },
+  {
+    "id": "N08",
+    "question": "国内航线经营许可登记证弄丢了，要到哪里补领，口头申请行吗？",
+    "reference": "及时向原核发机关报告，并向其书面申请重领",
+    "sources": [
+      {
+        "body_sha256": "4589f88efa9dc07b3221a281313d5ca386bd5b5ce26187129cd0f8460e7738a5",
+        "doc_version_id": "caac-gfxwj-20151102_7952:F024:623c171188fc",
+        "file_sha256": "623c171188fcb52b725aec22f5d2213e92b204ce437d22133196413ab3f5bc80",
+        "label": "第十八条",
+        "page_end": 9,
+        "page_start": 9,
+        "required": [
+          "登记证遗失",
+          "及时报告原核发机关",
+          "书面申请重新领取"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20151102_7952",
+        "title": "中国民用航空国内航线经营许可管理程序",
+        "unit_id": "caac-gfxwj-20151102_7952:F024:623c171188fc:U00020"
+      }
+    ]
+  },
+  {
+    "id": "N09",
+    "question": "民航气象检查员的任职条件里对岗位工作经验要求几年？",
+    "reference": "五年以上岗位工作经验",
+    "sources": [
+      {
+        "body_sha256": "62aef09da4fda38f28741337e406110767914eeebc81851817e456f3832eea2f",
+        "doc_version_id": "caac-gfxwj-20151102_8016:F001:66fa6ef55c79",
+        "file_sha256": "66fa6ef55c79c2f46038fde367c871dd378bc112e2f23f724f39a878b36e60fa",
+        "label": "第九条",
+        "page_end": 4,
+        "page_start": 3,
+        "required": [
+          "检查员应当具备",
+          "5年以上岗位工作经验"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20151102_8016",
+        "title": "民用航空气象检查员管理办法",
+        "unit_id": "caac-gfxwj-20151102_8016:F001:66fa6ef55c79:U00010"
+      }
+    ]
+  },
+  {
+    "id": "N10",
+    "question": "谁来把民航空管行政检查时收集的材料立卷归档？",
+    "reference": "地区管理局、监管局建立检查档案并归档",
+    "sources": [
+      {
+        "body_sha256": "55ecd7e9fdac0b6c9da74c3c628bcb0cd030ac2439fc096ca812b52cc4b1f2c8",
+        "doc_version_id": "caac-gfxwj-20151102_8046:F001:23862dfcfb3d",
+        "file_sha256": "23862dfcfb3db2de8c4b05bcc2ba83929ec25be1e9079a5da3cb0c64b4c2bbb3",
+        "label": "第六条",
+        "page_end": 3,
+        "page_start": 3,
+        "required": [
+          "地区管理局、监管局",
+          "行政检查",
+          "立卷归档"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20151102_8046",
+        "title": "民航空管行政检查工作程序",
+        "unit_id": "caac-gfxwj-20151102_8046:F001:23862dfcfb3d:U00007"
+      }
+    ]
+  },
+  {
+    "id": "N11",
+    "question": "谁负责辖区内民用航空通信导航监视设备使用许可的监督检查？",
+    "reference": "辖区监督由民航地区管理局负责",
+    "sources": [
+      {
+        "body_sha256": "3528cf5cffd966dbb08fa73f860f56f6304214bdacc181497b1030ffcd296383",
+        "doc_version_id": "caac-gfxwj-20151102_8051:F001:4536e8ac383f",
+        "file_sha256": "4536e8ac383f6d51e3aac6dbb35b1c6fce6ae93e4691bc08b6e05dd0b209be9c",
+        "label": "第五条",
+        "page_end": 4,
+        "page_start": 3,
+        "required": [
+          "民航地区管理局负责",
+          "使用许可的监督检查"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20151102_8051",
+        "title": "民用航空空中交通通信导航监视设备使用许可工作管理细则",
+        "unit_id": "caac-gfxwj-20151102_8051:F001:4536e8ac383f:U00006"
+      }
+    ]
+  },
+  {
+    "id": "N12",
+    "question": "空管工程评标结果还没公示，能把评标委员会成员名单先传出去吗？",
+    "reference": "公示前名单必须保密",
+    "sources": [
+      {
+        "body_sha256": "442ab0ff5f699bd50d86f434b4ac0e7028506c84a30aa1fb4f448a3fe39ffa91",
+        "doc_version_id": "caac-gfxwj-20151102_8073:F001:9ebe5dbd36e3",
+        "file_sha256": "9ebe5dbd36e36ff4578ad8ee36c673320e12b26e096698e3df15a02c3abb2f8c",
+        "label": "第三十五条",
+        "page_end": 7,
+        "page_start": 7,
+        "required": [
+          "评标委员会成员名单",
+          "公示前必须保密"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20151102_8073",
+        "title": "民航空管系统工程建设项目招投标管理办法(试行)",
+        "unit_id": "caac-gfxwj-20151102_8073:F001:9ebe5dbd36e3:U00036"
+      }
+    ]
+  },
+  {
+    "id": "N13",
+    "question": "想申请当空管监察员，要先在民航空管相关专业领域干满多久？",
+    "reference": "三年以上相关工作经验",
+    "sources": [
+      {
+        "body_sha256": "6a961f876b990627666d876eaf3e79731faa35a737839ea4a11839da99dc2de8",
+        "doc_version_id": "caac-gfxwj-20151102_8116:F001:faf18ba2ac26",
+        "file_sha256": "faf18ba2ac265c06445b87e3c3f4b5ab4f1e738e4c03c696997b2bce01e17521",
+        "label": "第九条",
+        "page_end": 4,
+        "page_start": 4,
+        "required": [
+          "空管监察员",
+          "民航空管相关专业领域3年以上工作经验"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20151102_8116",
+        "title": "民用航空空中交通管理监察员培训管理规定",
+        "unit_id": "caac-gfxwj-20151102_8116:F001:faf18ba2ac26:U00011"
+      }
+    ]
+  },
+  {
+    "id": "N14",
+    "question": "划设最低雷达引导高度时，扇区里的控制障碍物是怎么选出来的？",
+    "reference": "每个扇区超障区内最高的障碍物",
+    "sources": [
+      {
+        "body_sha256": "ae137fac63e79c1c219acce23d8fa656351caf6b6dfc19a5395c494c8667fed9",
+        "doc_version_id": "caac-gfxwj-20151102_8128:F001:b961aa25a616",
+        "file_sha256": "b961aa25a616087b17c63cf6239b6c0db33b0ceecefd8ace7fc93fba0ceeefd7",
+        "label": "第十一条",
+        "page_end": 4,
+        "page_start": 4,
+        "required": [
+          "雷达引导扇区超障区内的最高障碍物",
+          "确定为控制障碍物"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20151102_8128",
+        "title": "最低雷达引导高度规程",
+        "unit_id": "caac-gfxwj-20151102_8128:F001:b961aa25a616:U00013"
+      }
+    ]
+  },
+  {
+    "id": "N15",
+    "question": "航行情报人员退休以后，原单位该怎么保管他的技术档案？",
+    "reference": "封存并妥善保管",
+    "sources": [
+      {
+        "body_sha256": "f79644d002e9a7ab345577d8b69e00cd328b0653cdceead31f45449abc8a932c",
+        "doc_version_id": "caac-gfxwj-20151102_8129:F001:ce1d1d74a3c5",
+        "file_sha256": "ce1d1d74a3c5da653094cf4f0867033481fc22d202f6b743e6ed023a98f6f45c",
+        "label": "第六条",
+        "page_end": 2,
+        "page_start": 2,
+        "required": [
+          "离退休人员的技术档案",
+          "封存并妥善保管"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20151102_8129",
+        "title": "关于下发《航行情报人员技术档案管理暂行规定》",
+        "unit_id": "caac-gfxwj-20151102_8129:F001:ce1d1d74a3c5:U00007"
+      }
+    ]
+  },
+  {
+    "id": "N16",
+    "question": "机场气象台给设备配的后备电源要能连续供上几个小时？",
+    "reference": "四小时连续正常工作",
+    "sources": [
+      {
+        "body_sha256": "0df0451782abf238a4bc9b885ecc326d7b2b8eca5ee027738d64d06a304f0a70",
+        "doc_version_id": "caac-gfxwj-20151102_8168:F001:311ad64c8fea",
+        "file_sha256": "311ad64c8fea42ceca88b410fdd6de0ba485961674bcc18558c6d31a8913cdff",
+        "label": "第六十三条",
+        "page_end": 19,
+        "page_start": 19,
+        "required": [
+          "后备电源应满足设备四小时连续正常工作"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20151102_8168",
+        "title": "民用航空机场气象台建设指南",
+        "unit_id": "caac-gfxwj-20151102_8168:F001:311ad64c8fea:U00064"
+      }
+    ]
+  },
+  {
+    "id": "N17",
+    "question": "机场多普勒天气雷达的安全保护装置在什么情况下需要自动启动？",
+    "reference": "子系统异常且有可能危及人员或设备安全",
+    "sources": [
+      {
+        "body_sha256": "7d91ec3f4d55c4a957d6a0df2c64ab405addd76112819d9bbeebbafd72371b75",
+        "doc_version_id": "caac-gfxwj-20151102_8176:F001:b727872ab12c",
+        "file_sha256": "b727872ab12cbb54df8c910bf04ed46fb0e809fe4d0ef021a5f1b24ff81569bc",
+        "label": "第二十二条",
+        "page_end": 7,
+        "page_start": 7,
+        "required": [
+          "子系统工作不正常",
+          "可能危及人员或设备安全",
+          "自启动安全保护"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20151102_8176",
+        "title": "民用机场多普勒天气雷达系统技术规范",
+        "unit_id": "caac-gfxwj-20151102_8176:F001:b727872ab12c:U00024"
+      }
+    ]
+  },
+  {
+    "id": "N18",
+    "question": "需要审批的通航飞行任务，飞机没装二次雷达应答机时，允许用什么样的设备代替？",
+    "reference": "可用能与军民航空管沟通且能及时掌握飞机位置的设备",
+    "sources": [
+      {
+        "body_sha256": "306ed50ed08e7642bf1ef1e6b0ddac95ab755643453af9e312906e6a13200281",
+        "doc_version_id": "caac-gfxwj-20151102_8223:F000:ad41ff8be156",
+        "file_sha256": "ad41ff8be156df1fc1a649b08bdb30224fcd088c1db80e9391c42ed76b3964d6",
+        "label": "第十四条",
+        "page_end": null,
+        "page_start": null,
+        "required": [
+          "二次雷达应答机",
+          "或者",
+          "与军民航空管部门沟通联络",
+          "及时掌握航空器位置"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20151102_8223",
+        "title": "印发《通用航空飞行任务审批与管理规定》的通知",
+        "unit_id": "caac-gfxwj-20151102_8223:F000:ad41ff8be156:U00015"
+      }
+    ]
+  },
+  {
+    "id": "N19",
+    "question": "机场塔台管制室的位置和高度达不到技术论证办法的规范时，还能照常提供管制服务吗？",
+    "reference": "不得提供管制服务或应当限制运行",
+    "sources": [
+      {
+        "body_sha256": "e0566cf2e9970a124704c3d00f14ab81c18dc0f09a6e49987cc1fefc2b02ccff",
+        "doc_version_id": "caac-gfxwj-20151102_8270:F001:8524446b6601",
+        "file_sha256": "8524446b660140417429981facf7a9d2f538404d60dec4d4b59db503f8783f88",
+        "label": "第二条",
+        "page_end": 2,
+        "page_start": 2,
+        "required": [
+          "不符合本办法技术规范的塔台",
+          "不得提供管制服务或者应当限制运行"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20151102_8270",
+        "title": "塔台管制室位置和高度技术论证办法",
+        "unit_id": "caac-gfxwj-20151102_8270:F001:8524446b6601:U00003"
+      }
+    ]
+  },
+  {
+    "id": "N20",
+    "question": "按照民用航空气象人员执照管理办法，持照人一年最少要上多少学时的岗位培训？",
+    "reference": "每年不少于40学时",
+    "sources": [
+      {
+        "body_sha256": "5d2fe96d09958a38663418c8d50081af086c8af5a8b42575e3075f46ee626290",
+        "doc_version_id": "caac-gfxwj-20151102_8300:F001:ecc0c02e30c8",
+        "file_sha256": "ecc0c02e30c86da8ed7e9e5ec39df3b28aaf7beb8e3f9c2aa1a88b5945c99ece",
+        "label": "第八条",
+        "page_end": 3,
+        "page_start": 3,
+        "required": [
+          "持照人每年",
+          "不少于40个学时的岗位培训"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20151102_8300",
+        "title": "民用航空气象人员执照管理办法",
+        "unit_id": "caac-gfxwj-20151102_8300:F001:ecc0c02e30c8:U00009"
+      }
+    ]
+  },
+  {
+    "id": "N21",
+    "question": "民航气象培训机构的下一年培训计划什么时候报，交给谁？",
+    "reference": "每年年底向所在地区管理局报告",
+    "sources": [
+      {
+        "body_sha256": "553c1f25dcd04e4bce13d453fb33fc37ccc1749152728a2e39840f2ad965e25b",
+        "doc_version_id": "caac-gfxwj-20151102_8365:F001:1e3f775c9d7f",
+        "file_sha256": "1e3f775c9d7f18f6031c3fda68793b6508a81a582026b5ebfbb419a95e695aca",
+        "label": "第十一条",
+        "page_end": 6,
+        "page_start": 6,
+        "required": [
+          "气象培训机构",
+          "每年年底",
+          "所在地区管理局",
+          "下一年度的培训计划"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20151102_8365",
+        "title": "民用航空气象人员培训机构符合性审核暂行办法",
+        "unit_id": "caac-gfxwj-20151102_8365:F001:1e3f775c9d7f:U00012"
+      }
+    ]
+  },
+  {
+    "id": "N22",
+    "question": "通航航空器在哪两类空域飞行时应当按规定接受飞行服务站管理和服务？",
+    "reference": "监视空域和报告空域",
+    "sources": [
+      {
+        "body_sha256": "b27c4bdc04bf122bb367800ef29a3bd3cf486ade9be0dfc8eeacb5e336d2bd92",
+        "doc_version_id": "caac-gfxwj-20160719_39010:F001:302dfc893fb4",
+        "file_sha256": "302dfc893fb4adc80ec3b4c3790fff0c64eadd4e69525154dbdb68bb7f476c7b",
+        "label": "第四条",
+        "page_end": 3,
+        "page_start": 3,
+        "required": [
+          "监视空域和报告空域",
+          "接受飞行服务站"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20160719_39010",
+        "title": "通用航空飞行服务站系统建设和管理指导意见（试行）",
+        "unit_id": "caac-gfxwj-20160719_39010:F001:302dfc893fb4:U00007"
+      }
+    ]
+  },
+  {
+    "id": "N23",
+    "question": "全国民航危险品监察员的培训统一归哪个部门管理？",
+    "reference": "民航局运输司",
+    "sources": [
+      {
+        "body_sha256": "bd7206d4d2bad330fab261171988a1bb78b40c239b7033728f25bc0376f6c16c",
+        "doc_version_id": "caac-gfxwj-20160812_39430:F001:6367097280aa",
+        "file_sha256": "6367097280aa1003ac178f635c12ecbccd4f8e82921c97ace12eee7dd516b525",
+        "label": "第三条",
+        "page_end": 2,
+        "page_start": 2,
+        "required": [
+          "民航局运输司负责危险品监察员培训的统一管理"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20160812_39430",
+        "title": "中国民航危险品监察员培训管理办法",
+        "unit_id": "caac-gfxwj-20160812_39430:F001:6367097280aa:U00005"
+      }
+    ]
+  },
+  {
+    "id": "N24",
+    "question": "民航自动气象观测系统里的实时报文和气象数据，存储能力至少要覆盖多长时间？",
+    "reference": "能存储一年以上",
+    "sources": [
+      {
+        "body_sha256": "5ccba2618dffe225afdd0b177c9ff3c8a1a306120b1eab612233fc299109a05e",
+        "doc_version_id": "caac-gfxwj-20180313_55745:F001:ad511ee67987",
+        "file_sha256": "ad511ee6798783f6c58567746474fca079ea10d144eaa3c1d4fc4396633a41e6",
+        "label": "第十条",
+        "page_end": 4,
+        "page_start": 4,
+        "required": [
+          "存储一年以上气象实时数据、报文"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20180313_55745",
+        "title": "民用航空自动气象观测系统技术规范",
+        "unit_id": "caac-gfxwj-20180313_55745:F001:ad511ee67987:U00012"
+      }
+    ]
+  },
+  {
+    "id": "N25",
+    "question": "做民航专业工程，参建单位能不能给工人发一笔钱，让他们自己买劳动防护用品？",
+    "reference": "必须发实物，不能用钱代替",
+    "sources": [
+      {
+        "body_sha256": "2a763ae626d8513c94d24a38303d93d10b93bd3929a1f96a0e648063467b6d1a",
+        "doc_version_id": "caac-gfxwj-20191028_199125:F001:34a124df2631",
+        "file_sha256": "34a124df2631f7e89f5c3dbf1abde227f97a5433a031ba09f38a2e42ab491c6b",
+        "label": "第七条",
+        "page_end": 4,
+        "page_start": 3,
+        "required": [
+          "劳动防护用品必须以实物形式发放",
+          "不得以货币"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20191028_199125",
+        "title": "民航专业工程劳动防护用品管理规范（试行）",
+        "unit_id": "caac-gfxwj-20191028_199125:F001:34a124df2631:U00009"
+      }
+    ]
+  },
+  {
+    "id": "N26",
+    "question": "民航专业工程投标时为了压低总价，能把安全生产费用削减一点吗？",
+    "reference": "竞标时不得删减",
+    "sources": [
+      {
+        "body_sha256": "dcfa79db387361780ea674acb3d1363389fe3d355c10701add42e3f2ea91bbf3",
+        "doc_version_id": "caac-gfxwj-20200401_201844:F001:4138884ada94",
+        "file_sha256": "4138884ada94504a4b9e2daf5e48f4cb83453b0d30d7da571bf039371390c998",
+        "label": "第七条",
+        "page_end": 3,
+        "page_start": 3,
+        "required": [
+          "在竞标时",
+          "安全生产费用不得删减"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20200401_201844",
+        "title": "关于印发《民航专业工程安全生产费用管理办法（试行）》的通知",
+        "unit_id": "caac-gfxwj-20200401_201844:F001:4138884ada94:U00010"
+      }
+    ]
+  },
+  {
+    "id": "N27",
+    "question": "运输飞机引进里说的短期经营租赁，租期刚好一年也算短期吗？",
+    "reference": "一年及以下均算短期",
+    "sources": [
+      {
+        "body_sha256": "15063cd5073d03f6cca55ddae43ea760da25d83b4eb16b495ec2f44e91e8239a",
+        "doc_version_id": "caac-gfxwj-20210726_208600:F000:bcea9480c4c9",
+        "file_sha256": "bcea9480c4c99b12f0e42b1508cec637fe56fd1287ccbc065f3c39150a38e7b9",
+        "label": "第五条",
+        "page_end": null,
+        "page_start": null,
+        "required": [
+          "短期",
+          "一年及以下",
+          "经营租赁"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20210726_208600",
+        "title": "民航局运输飞机引进管理办法",
+        "unit_id": "caac-gfxwj-20210726_208600:F000:bcea9480c4c9:U00005"
+      }
+    ]
+  },
+  {
+    "id": "N28",
+    "question": "民用航空安全信息保护中，负责总体工作和具体工作的分别是什么人？",
+    "reference": "单位负责人负总体责任，从业人员负责具体工作",
+    "sources": [
+      {
+        "body_sha256": "069193c6d8642c51c4430b517fdbcb0da5db16ddeb33ec7ea59a4f7ca057d9c3",
+        "doc_version_id": "caac-gfxwj-20210903_209116:F001:5ea31628b6ab",
+        "file_sha256": "5ea31628b6ab797e352b178a64cd3a2b6d493448b568556b0c05a01366e3245e",
+        "label": "第五条",
+        "page_end": 3,
+        "page_start": 3,
+        "required": [
+          "各单位负责人",
+          "总体工作负责",
+          "从业人员",
+          "具体工作负责"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20210903_209116",
+        "title": "关于印发《民用航空安全信息保护管理办法》的通知",
+        "unit_id": "caac-gfxwj-20210903_209116:F001:5ea31628b6ab:U00007"
+      }
+    ]
+  },
+  {
+    "id": "N29",
+    "question": "运输机场跑道表面状况由谁评估通报，跑道上的污染物清除又是谁负责？",
+    "reference": "均由机场管理机构开展",
+    "sources": [
+      {
+        "body_sha256": "82863bf2789e28436d2728157581a5f72fd848f0c0baf38914dfd683d55c0558",
+        "doc_version_id": "caac-gfxwj-20210910_209159:F001:7acdbfbeee20",
+        "file_sha256": "7acdbfbeee20394cf999b9151e5ab7a5dff3aa70f7f4b4ace45d2d1abdbb2d1b",
+        "label": "第五条",
+        "page_end": 2,
+        "page_start": 1,
+        "required": [
+          "机场管理机构",
+          "评估和通报及污染物清除工作"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20210910_209159",
+        "title": "关于印发运输机场跑道表面状况评估和通报规则的通知",
+        "unit_id": "caac-gfxwj-20210910_209159:F001:7acdbfbeee20:U00007"
+      }
+    ]
+  },
+  {
+    "id": "N30",
+    "question": "机场新技术名录指南的编制和发布由谁负责？",
+    "reference": "民航局编制发布",
+    "sources": [
+      {
+        "body_sha256": "5b1e6d4a1dd2df587eef664758310a8e3abd274bd587b00c81a8cc573070f48d",
+        "doc_version_id": "caac-gfxwj-20211228_210655:F001:8b168513e1c9",
+        "file_sha256": "8b168513e1c9638ed6f7034f4cb7c87ff3ff4326485ce34b0f9d843a6290afaf",
+        "label": "第五条",
+        "page_end": 3,
+        "page_start": 3,
+        "required": [
+          "民航局负责编制并发布",
+          "机场新技术名录指南"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20211228_210655",
+        "title": "关于印发《机场新技术推广应用管理办法》的通知",
+        "unit_id": "caac-gfxwj-20211228_210655:F001:8b168513e1c9:U00007"
+      }
+    ]
+  },
+  {
+    "id": "N31",
+    "question": "民航监管局原则上能不能发布航空安全预警警示？",
+    "reference": "原则上监管局不得发布",
+    "sources": [
+      {
+        "body_sha256": "e0d636ac9a3da3893f3f044e30021dc7b6b339ad0394249faea84fc8809a1e83",
+        "doc_version_id": "caac-gfxwj-20220826_215130:F001:9494a873739d",
+        "file_sha256": "9494a873739dd9507fe4bac11f958be16a59ed3f68125c507d1387a896affb7b",
+        "label": "第四条",
+        "page_end": 2,
+        "page_start": 2,
+        "required": [
+          "原则上",
+          "监管局不得发布",
+          "航空安全预警警示"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20220826_215130",
+        "title": "民用航空安全预警实施办法",
+        "unit_id": "caac-gfxwj-20220826_215130:F001:9494a873739d:U00005"
+      }
+    ]
+  },
+  {
+    "id": "N32",
+    "question": "运输机场的净空管理工作最少隔多久要评估一次？",
+    "reference": "机场管理机构每年至少一次",
+    "sources": [
+      {
+        "body_sha256": "8be23d17dd8e798299725f7c00e9b7dcdd6732997b1bde280f8424b165f3554e",
+        "doc_version_id": "caac-gfxwj-20220906_215234:F001:c952e91d5620",
+        "file_sha256": "c952e91d5620f616de1767592410fa83aa527b37d6495e28ec06c9213545daca",
+        "label": "第十二条",
+        "page_end": 5,
+        "page_start": 4,
+        "required": [
+          "每年至少开展一次净空管理工作评估"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20220906_215234",
+        "title": "运输机场净空保护管理办法",
+        "unit_id": "caac-gfxwj-20220906_215234:F001:c952e91d5620:U00014"
+      }
+    ]
+  },
+  {
+    "id": "N33",
+    "question": "空管运行单位定期安全自查最少多久一次？",
+    "reference": "每年至少一次",
+    "sources": [
+      {
+        "body_sha256": "701a8dd469de69dee26209b64fe38cba8ae9e3f82dd9f733134e8b06f20cdb7e",
+        "doc_version_id": "caac-gfxwj-20221011_215573:F001:8d6425c73fe3",
+        "file_sha256": "8d6425c73fe3b1ac4e7721b9e28e1f926a6e8d4e07a1d925e62983c4d13d1c69",
+        "label": "第十一条",
+        "page_end": 4,
+        "page_start": 4,
+        "required": [
+          "空管运行单位定期自查每年至少一次"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20221011_215573",
+        "title": "民航空中交通管理运行单位安全检查管理办法",
+        "unit_id": "caac-gfxwj-20221011_215573:F001:8d6425c73fe3:U00015"
+      }
+    ]
+  },
+  {
+    "id": "N34",
+    "question": "给民用机场的助航灯光做飞行校验，校验机构最晚要提前几个工作日通知机场管理机构？",
+    "reference": "实施前至少5个工作日",
+    "sources": [
+      {
+        "body_sha256": "cc9e9e5eb35b3054c85122e1787f0c763f04eb18c0ccd5e1699ae7152797f723",
+        "doc_version_id": "caac-gfxwj-20230202_217073:F001:18cce35d9383",
+        "file_sha256": "18cce35d938352fb01a77973c22ef9514fd1f0dc79625f9020c966d201f36f6b",
+        "label": "第十三条",
+        "page_end": 5,
+        "page_start": 5,
+        "required": [
+          "飞行校验实施前至少5个工作日",
+          "通知机场管理机构"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20230202_217073",
+        "title": "民用机场助航灯光飞行校验管理办法",
+        "unit_id": "caac-gfxwj-20230202_217073:F001:18cce35d9383:U00017"
+      }
+    ]
+  },
+  {
+    "id": "N35",
+    "question": "申请成为民用无人机操控员执照考试管理服务提供方，委员会从什么时候算起、多久内要组织评估？",
+    "reference": "自收到委托评估之日起十五个工作日内",
+    "sources": [
+      {
+        "body_sha256": "5c5864fd33cf523d7619e6d7589d6cc12e6896956abdb13c12f96a0d408ba89c",
+        "doc_version_id": "caac-gfxwj-20230822_221113:F001:902c6a92d7c7",
+        "file_sha256": "902c6a92d7c73102ab750b0149bf61c85e7ff68c7ee22a88ad839cbb60206c9b",
+        "label": "第四条",
+        "page_end": 9,
+        "page_start": 9,
+        "required": [
+          "委员会应当在收到委托评估之日起十五个工作日内组织评估"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20230822_221113",
+        "title": "民用无人机操控员执照考试管理服务提供方制度实施办法",
+        "unit_id": "caac-gfxwj-20230822_221113:F001:902c6a92d7c7:U00009"
+      }
+    ]
+  },
+  {
+    "id": "N36",
+    "question": "我们是检测机构，同一个运输机场场道工程，可以同时接建设方和施工方的检测委托吗？",
+    "reference": "同一项目不得同时接受双方委托",
+    "sources": [
+      {
+        "body_sha256": "3793c07dae743180f43601df3e683b02dcaaa2c8523e868754249a7bbd51def4",
+        "doc_version_id": "caac-gfxwj-20230913_221346:F001:6bc1334119fc",
+        "file_sha256": "6bc1334119fcb1b93140c0049c3bda3c7d0d71a46ebae62ca733ea3e72f0d537",
+        "label": "第八条",
+        "page_end": 3,
+        "page_start": 3,
+        "required": [
+          "在同一场道工程项目中不得同时接受建设单位和施工单位的检测委托"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20230913_221346",
+        "title": "中国民航局关于印发《运输机场场道工程建设质量检测管理办法》的通知",
+        "unit_id": "caac-gfxwj-20230913_221346:F001:6bc1334119fc:U00011"
+      }
+    ]
+  },
+  {
+    "id": "N37",
+    "question": "选用空中交通管制员做人员规划时，至少要考虑今后几年的空中交通服务需求？",
+    "reference": "至少未来五年",
+    "sources": [
+      {
+        "body_sha256": "e4a015d88155b3010ee091cd9eed24813612ebe09871a027bd1864e765343fda",
+        "doc_version_id": "caac-gfxwj-20231204_222220:F001:7fbe44ddacda",
+        "file_sha256": "7fbe44ddacdaa15b672ded2085dccec14340acfdb4da1db23918a8944439bdad",
+        "label": "第五条",
+        "page_end": 2,
+        "page_start": 2,
+        "required": [
+          "至少未来5年空中交通服务需求"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20231204_222220",
+        "title": "民用航空空中交通管制员选用指南",
+        "unit_id": "caac-gfxwj-20231204_222220:F001:7fbe44ddacda:U00006"
+      }
+    ]
+  },
+  {
+    "id": "N38",
+    "question": "管制单位已经预见空中交通服务会中断，最少要提早多久发航行通告？",
+    "reference": "预见即将中断时至少提前48小时",
+    "sources": [
+      {
+        "body_sha256": "3c52dec44760a22f8bac54a5157e5ca12c0357f11ff4f8fcf7e818e5d586f90e",
+        "doc_version_id": "caac-gfxwj-20231204_222226:F001:29e50f60f00a",
+        "file_sha256": "29e50f60f00abe3ff550b391f93cb98dcc8eca7afb50d73d43442e81de38fe41",
+        "label": "第十八条",
+        "page_end": 8,
+        "page_start": 8,
+        "required": [
+          "预见空中交通服务即将中断",
+          "至少提前48小时发布航行通告"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20231204_222226",
+        "title": "民航空中交通服务应急计划管理规范",
+        "unit_id": "caac-gfxwj-20231204_222226:F001:29e50f60f00a:U00023"
+      }
+    ]
+  },
+  {
+    "id": "N39",
+    "question": "各管制单位每年最少要复查几次管制容量与流量之间的关系？",
+    "reference": "每年不得少于两次",
+    "sources": [
+      {
+        "body_sha256": "782d69f3c2b5f23798b162f2a9b263a287ea5f696be30b35c9c912fec98098e7",
+        "doc_version_id": "caac-gfxwj-20240105_222574:F001:eab04fd13329",
+        "file_sha256": "eab04fd1332900908fe0e93fa5ce878e53bb7f53aff597ccf3f9c32b1cb380ec",
+        "label": "第十一条",
+        "page_end": 4,
+        "page_start": 4,
+        "required": [
+          "复查管制容量与流量的关系",
+          "每年不得少于2次"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20240105_222574",
+        "title": "空中交通管制容量评估管理规定",
+        "unit_id": "caac-gfxwj-20240105_222574:F001:eab04fd13329:U00014"
+      }
+    ]
+  },
+  {
+    "id": "N40",
+    "question": "机场跑道道面破损紧急抢修演练隔几年做一次才够？",
+    "reference": "机场管理机构每年至少组织一次",
+    "sources": [
+      {
+        "body_sha256": "cddb6b682f2187390a078daea59071d412ceb6a43b3c379746d73869a93c2b1f",
+        "doc_version_id": "caac-gfxwj-20240126_222790:F001:0eb1f86ca7b8",
+        "file_sha256": "0eb1f86ca7b8e36f48000994fd270762e96571093efb699f815c0fb2d9e06318",
+        "label": "第三十六条",
+        "page_end": 10,
+        "page_start": 10,
+        "required": [
+          "每年至少组织一次跑道道面破损紧急抢修演练"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20240126_222790",
+        "title": "运输机场飞行区场地管理办法",
+        "unit_id": "caac-gfxwj-20240126_222790:F001:0eb1f86ca7b8:U00040"
+      }
+    ]
+  },
+  {
+    "id": "N41",
+    "question": "民航安全培训机构的培训档案必须留多久才能达到最低保存年限？",
+    "reference": "至少保存三年",
+    "sources": [
+      {
+        "body_sha256": "08037b80136aa7cd2584ac5c206e4b5615b8a5da7bd832d1591f7d12bd6d86be",
+        "doc_version_id": "caac-gfxwj-20240227_223036:F001:8ba05d7fbc03",
+        "file_sha256": "8ba05d7fbc034e011269c9d1e37e3c98e63c43d5452607c45758766ea3b975b6",
+        "label": "第十一条",
+        "page_end": 7,
+        "page_start": 7,
+        "required": [
+          "培训档案至少保存3年"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20240227_223036",
+        "title": "民航安全培训机构管理办法",
+        "unit_id": "caac-gfxwj-20240227_223036:F001:8ba05d7fbc03:U00015"
+      }
+    ]
+  },
+  {
+    "id": "N42",
+    "question": "按照通用航空安全保卫工作实施办法，安检台账记录至少应保存多少天？",
+    "reference": "记录至少保存90日",
+    "sources": [
+      {
+        "body_sha256": "3358197b52867affd98fd371882e522d41f98471e4c0ff3669cf7fe0fe6e09c7",
+        "doc_version_id": "caac-gfxwj-20240906_225304:F001:e46ccb92182e",
+        "file_sha256": "e46ccb92182ed10b104423aa270ddcd110ab85b1c1e82f643203e9a35446c58d",
+        "label": "第九条",
+        "page_end": 4,
+        "page_start": 3,
+        "required": [
+          "台帐记录",
+          "至少保存90日"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20240906_225304",
+        "title": "中国民用航空局关于印发《通用航空安全保卫工作实施办法》的通知",
+        "unit_id": "caac-gfxwj-20240906_225304:F001:e46ccb92182e:U00010"
+      }
+    ]
+  },
+  {
+    "id": "N43",
+    "question": "我只有普通中国驾照，没有机场航空器活动区的机动车驾驶证，平时能自己开车进活动区吗？",
+    "reference": "仅有普通驾照不得驾驶，特殊情形须指定单位引导",
+    "sources": [
+      {
+        "body_sha256": "2891f88c96a42801baba272e18c67d7f80984c920b9e00fd762963b770733af6",
+        "doc_version_id": "caac-mhgz-20151102_8462:F002:d0d03277b979",
+        "file_sha256": "d0d03277b97981b77bd3672c07c51a5c01c39c275ed62d6934cba85eadcecd6d",
+        "label": "第二十条",
+        "page_end": 6,
+        "page_start": 6,
+        "required": [
+          "仅持有中华人民共和国驾驶证",
+          "不得在航空器活动区驾驶机动车辆",
+          "特殊情况下",
+          "指定单位负责引导"
+        ],
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20151102_8462",
+        "title": "民用机场航空器活动区道路交通安全管理规则",
+        "unit_id": "caac-mhgz-20151102_8462:F002:d0d03277b979:U00021"
+      }
+    ]
+  },
+  {
+    "id": "N44",
+    "question": "外航做完不定期飞行，填报外国航空公司运输业务量统计表有多少天时间？",
+    "reference": "实施后十日内",
+    "sources": [
+      {
+        "body_sha256": "0e8a38341ba70e284b7226ff97f0da263bba4cbaf158d8551366c26ccf9cb5fc",
+        "doc_version_id": "caac-mhgz-20151102_8465:F001:6c71ccf24db1",
+        "file_sha256": "6c71ccf24db1f275d7ce9f782ecb1a2fdeea632011c7e71449d3cf1430bf9e74",
+        "label": "第二十三条",
+        "page_end": 6,
+        "page_start": 6,
+        "required": [
+          "不定期飞行实施后十日内",
+          "外国航空公司运输业务量统计表"
+        ],
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20151102_8465",
+        "title": "外国航空运输企业不定期飞行经营许可细则",
+        "unit_id": "caac-mhgz-20151102_8465:F001:6c71ccf24db1:U00024"
+      }
+    ]
+  },
+  {
+    "id": "N45",
+    "question": "国内航线航季客座率恰好50%，空运企业能自己决定停飞这条线吗？",
+    "reference": "达到50%以上需要评审核准，未经核准不得停止经营",
+    "sources": [
+      {
+        "body_sha256": "67b161aa3112c8b594d2f21237191b2ed66ec4da9aaf646a2c5b9e7179ab08d7",
+        "doc_version_id": "caac-mhgz-20151102_8472:F001:5a7580d86e64",
+        "file_sha256": "5a7580d86e647c743a5da46a9f66b5a5fc82cc3cba345e33b4879739918c6550",
+        "label": "第三十条",
+        "page_end": 6,
+        "page_start": 6,
+        "required": [
+          "达到50%以上",
+          "未经评审核准",
+          "不得停止经营"
+        ],
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20151102_8472",
+        "title": "中国民用航空国内航线经营许可规定",
+        "unit_id": "caac-mhgz-20151102_8472:F001:5a7580d86e64:U00031"
+      }
+    ]
+  },
+  {
+    "id": "N46",
+    "question": "民用航空器权利登记簿记的事项，普通公众除了查询，还能复制或者摘录吗？",
+    "reference": "可供公众查询、复制或者摘录",
+    "sources": [
+      {
+        "body_sha256": "4fa168fa3f189192a69c35a5aef05f75d899f2ac7367c142b74f89c686ae1079",
+        "doc_version_id": "caac-mhgz-20151102_8538:F001:d770e8ee12db",
+        "file_sha256": "d770e8ee12db6badfad31e6ef22bd9c1242b4fe5a416b9c47c825aebe96e2523",
+        "label": "第二十三条",
+        "page_end": 3,
+        "page_start": 3,
+        "required": [
+          "权利登记簿",
+          "可以供公众查询、复制或者摘录"
+        ],
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20151102_8538",
+        "title": "中华人民共和国民用航空器权利登记条例实施办法",
+        "unit_id": "caac-mhgz-20151102_8538:F001:d770e8ee12db:U00024"
+      }
+    ]
+  },
+  {
+    "id": "N47",
+    "question": "外航申请航线经营许可晚于规定期限就一定不受理吗？航空运输协定有特别约定怎么算？",
+    "reference": "不符时限原则上不予受理，双方航空运输协定或有关协议另有规定除外",
+    "sources": [
+      {
+        "body_sha256": "59a55b446d2fdd90a2c964056fc74b02beffeaada0d3c9ff64004b8d8cd70bf5",
+        "doc_version_id": "caac-mhgz-20160530_37662:F000:ffa309962f21",
+        "file_sha256": "ffa309962f2109bd892c1331d55360d9e2907abf3c45b65e68b633049c2ae681",
+        "label": "第五条",
+        "page_end": null,
+        "page_start": null,
+        "required": [
+          "不符合时限规定",
+          "不予受理",
+          "双方航空运输协定或有关协议另有规定的除外"
+        ],
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20160530_37662",
+        "title": "外国航空运输企业航线经营许可规定",
+        "unit_id": "caac-mhgz-20160530_37662:F000:ffa309962f21:U00005"
+      }
+    ]
+  },
+  {
+    "id": "N48",
+    "question": "航空安全员还在飞行值勤期，航空公司能让他同时兼做其他岗位的工作吗？",
+    "reference": "飞行值勤期内不得另行安排其他岗位工作",
+    "sources": [
+      {
+        "body_sha256": "9bdbd042ff0fcb2c7036d5b19e5a70a613d0e805b1ad39214b798f35019e2d79",
+        "doc_version_id": "caac-mhgz-20170310_43071:F000:0daa4bcb96da",
+        "file_sha256": "0daa4bcb96da8d2e54b121bd1a1506f4886c1345a2644bca6bc3b8d984576748",
+        "label": "第七条",
+        "page_end": null,
+        "page_start": null,
+        "required": [
+          "航空安全员飞行值勤期",
+          "不得安排其从事其他岗位工作"
+        ],
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20170310_43071",
+        "title": "公共航空旅客运输飞行中安全保卫工作规则",
+        "unit_id": "caac-mhgz-20170310_43071:F000:0daa4bcb96da:U00007"
+      }
+    ]
+  },
+  {
+    "id": "N49",
+    "question": "飞机维修人员执照申请条件符合、审查也合格，从受理到发证最长是多少个工作日？",
+    "reference": "自受理之日起20个工作日内",
+    "sources": [
+      {
+        "body_sha256": "ab6108e65c0742e043b829d615b24bcbf6f26b9ee4007bcc295c95cc6c9a70e1",
+        "doc_version_id": "caac-mhgz-20200608_202988:F001:b789fe6ecdff",
+        "file_sha256": "b789fe6ecdff544d5d43444be768faad181eaf4e27945177ff51657ca1bca9e7",
+        "label": "第66.8条",
+        "page_end": 4,
+        "page_start": 3,
+        "required": [
+          "经审查合格",
+          "自受理之日起20个工作日内",
+          "颁发航空器维修人员执照"
+        ],
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20200608_202988",
+        "title": "民用航空器维修人员执照管理规则",
+        "unit_id": "caac-mhgz-20200608_202988:F001:b789fe6ecdff:U00009"
+      }
+    ]
+  },
+  {
+    "id": "N50",
+    "question": "民航行政处罚已经委托给一个组织，这个组织能再转委托给个人去处罚吗？",
+    "reference": "受委托组织不得再委托其他组织或者个人",
+    "sources": [
+      {
+        "body_sha256": "594b44f4fe83c93697b499a282488d99941e44c8d2a64d39e109394b68ce0aa1",
+        "doc_version_id": "caac-mhgz-20250117_226454:F000:95b50fbf32b7",
+        "file_sha256": "95b50fbf32b737158ed89b0f5084528e89c34d203991a385c56460f36973cb77",
+        "label": "第十条",
+        "page_end": null,
+        "page_start": null,
+        "required": [
+          "受委托组织不得再委托其他组织或者个人实施行政处罚"
+        ],
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20250117_226454",
+        "title": "民用航空行政处罚实施办法",
+        "unit_id": "caac-mhgz-20250117_226454:F000:95b50fbf32b7:U00011"
+      }
+    ]
+  },
+  {
+    "id": "M01",
+    "question": "按民用航空器适航管理条例，设计民用航空器要带哪份项目批准文件，向哪里申请什么证？",
+    "reference": "航空工业部对该项目的审核批准文件，向民航局申请型号合格证",
+    "sources": [
+      {
+        "body_sha256": "89cceecbd80696883f76d19c8a34f7786b495d763238c923381a2f9760adc0d7",
+        "doc_version_id": "caac-flfg-20151029_2788:F000:6bd19b74903a",
+        "file_sha256": "6bd19b74903a7162f020a60905c464defd2ebf07d02e807c859f83457937ac22",
+        "label": "第六条",
+        "page_end": null,
+        "page_start": null,
+        "required": [
+          "航空工业部对该设计项目的审核批准文件",
+          "向民航局申请型号合格证"
+        ],
+        "section": "FLFG",
+        "source_id": "caac-flfg-20151029_2788",
+        "title": "中华人民共和国民用航空器适航管理条例",
+        "unit_id": "caac-flfg-20151029_2788:F000:6bd19b74903a:U00006"
+      }
+    ]
+  },
+  {
+    "id": "M02",
+    "question": "地区空中交通职能管理机构向民航总局汇报航行情报工作，月报和半年报各在哪个工作日交？",
+    "reference": "月报在次月第五个工作日，半年报在当年七月第五个工作日",
+    "sources": [
+      {
+        "body_sha256": "3c4afacbbf8bed26bb6f836425220b1fec2c54c45eba5d9b20ddef0c9422a5b7",
+        "doc_version_id": "caac-gfxwj-20151102_8132:F001:f4b29763ee4c",
+        "file_sha256": "f4b29763ee4c2c2661debb8191112f307a2194a8e4f7b32717b836a90baaa3fb",
+        "label": "第五条",
+        "page_end": 2,
+        "page_start": 2,
+        "required": [
+          "次月的第五个工作日",
+          "向民航总局"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20151102_8132",
+        "title": "关于下发《民航航行情报工作定期汇报制度》的通知",
+        "unit_id": "caac-gfxwj-20151102_8132:F001:f4b29763ee4c:U00006"
+      },
+      {
+        "body_sha256": "863bdafab1c710e2bd7edbcb0816a914261df50aafee58da9a86bc3b9f80ab61",
+        "doc_version_id": "caac-gfxwj-20151102_8132:F001:f4b29763ee4c",
+        "file_sha256": "f4b29763ee4c2c2661debb8191112f307a2194a8e4f7b32717b836a90baaa3fb",
+        "label": "第六条",
+        "page_end": 2,
+        "page_start": 2,
+        "required": [
+          "每年七月",
+          "第五个工作日",
+          "向民航总局"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20151102_8132",
+        "title": "关于下发《民航航行情报工作定期汇报制度》的通知",
+        "unit_id": "caac-gfxwj-20151102_8132:F001:f4b29763ee4c:U00007"
+      }
+    ]
+  },
+  {
+    "id": "M03",
+    "question": "运输机场选址成果报告完整性审核没过，民航局要在多久内通知补正？一直没通知从哪天算受理？",
+    "reference": "5个工作日内一次告知全部补正内容，逾期未告知自收到报审材料之日起受理",
+    "sources": [
+      {
+        "body_sha256": "bb11278b5a43f66fefe8e9c4c71576983f701d4f6f5cb037d85804be5be48e50",
+        "doc_version_id": "caac-gfxwj-20201218_205678:F001:d78dfd236905",
+        "file_sha256": "d78dfd23690545f3bb24ddac3d701db1b3bfd2c9a73303bc3fe25f09d113929d",
+        "label": "第九条",
+        "page_end": 5,
+        "page_start": 4,
+        "required": [
+          "审核不合格",
+          "5个工作日内一次告知",
+          "逾期不告知",
+          "自收到报审材料之日起即为受理"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20201218_205678",
+        "title": "运输机场场址审查办法",
+        "unit_id": "caac-gfxwj-20201218_205678:F001:d78dfd236905:U00017"
+      }
+    ]
+  },
+  {
+    "id": "M04",
+    "question": "就运输机场目视助航设施管理而言，飞行区临近地区要多频繁地巡视，发现可能危及飞行安全的非航空地面灯光后怎么办？",
+    "reference": "每周至少一次，发现后及时处置",
+    "sources": [
+      {
+        "body_sha256": "e7c729acfbd60946a96d14580bde17064c0b92fe173e39744ecd832abe78ca0d",
+        "doc_version_id": "caac-gfxwj-20230309_217498:F001:c3c3deecee27",
+        "file_sha256": "c3c3deecee27702e2532865c63a790cf88f2fe5b0307186fabde22da3b33ae6f",
+        "label": "第二十六条",
+        "page_end": 10,
+        "page_start": 10,
+        "required": [
+          "每周应当至少",
+          "一次巡视检查",
+          "非航空地面灯光",
+          "及时进行处置"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20230309_217498",
+        "title": "运输机场目视助航设施管理办法",
+        "unit_id": "caac-gfxwj-20230309_217498:F001:c3c3deecee27:U00030"
+      }
+    ]
+  },
+  {
+    "id": "M05",
+    "question": "空中交通管制培训机构资格证可以用几年，续证需要提前多久通过什么渠道提交？",
+    "reference": "5年，期满前6个月通过地区管理局向民航局空管办提交",
+    "sources": [
+      {
+        "body_sha256": "6a5446f5f00ae0449c42cfc99ad56bf98b6f274736603ed2e41c47f087804a70",
+        "doc_version_id": "caac-gfxwj-20240115_222641:F001:bfa5283f8ac1",
+        "file_sha256": "bfa5283f8ac1b48abbeee41d629aeeff0f93326bd1ee544cd9b99cd84dbc5417",
+        "label": "第二十五条",
+        "page_end": 9,
+        "page_start": 9,
+        "required": [
+          "资格证有效期为5年",
+          "有效期满前6个月",
+          "通过地区管理局向民航局空管办提交"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20240115_222641",
+        "title": "民用航空空中交通管制培训机构审定和监察程序",
+        "unit_id": "caac-gfxwj-20240115_222641:F001:bfa5283f8ac1:U00032"
+      }
+    ]
+  },
+  {
+    "id": "M06",
+    "question": "民航情报岗位培训结束后，由谁组织考核，谁实际参加考核实施？",
+    "reference": "培训主管组织，培训主管和培训教员共同实施",
+    "sources": [
+      {
+        "body_sha256": "9174de8b47223fc6727390561363e69fd3efcf81c0b085e3e1c6c01d61e754ae",
+        "doc_version_id": "caac-gfxwj-20240517_224203:F001:5ab9bdf62741",
+        "file_sha256": "5ab9bdf62741057d371d5bd74b8a06aae86929bb734062cc3b5789a4ddce44f6",
+        "label": "第六条",
+        "page_end": 3,
+        "page_start": 3,
+        "required": [
+          "培训主管应当组织",
+          "考核由培训主管和培训教员共同实施"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20240517_224203",
+        "title": "民用航空情报岗位培训大纲",
+        "unit_id": "caac-gfxwj-20240517_224203:F001:5ab9bdf62741:U00008"
+      }
+    ]
+  },
+  {
+    "id": "M07",
+    "question": "运输机场工程概算调整，最晚要在哪一阶段之前完成，一个工程一般可调几回？",
+    "reference": "竣工决算前，原则上一次",
+    "sources": [
+      {
+        "body_sha256": "71c4b2113c909f26451a26684842a91d8684e826687f9eadadbdd5e0f6147393",
+        "doc_version_id": "caac-gfxwj-20240606_224407:F001:13877357b6c2",
+        "file_sha256": "13877357b6c2a24af7a5a46a4f61763bc27e04cd17e20de435032e1c4f36926d",
+        "label": "第二十六条",
+        "page_end": 8,
+        "page_start": 8,
+        "required": [
+          "工程竣工决算前完成",
+          "原则上只能进行一次"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20240606_224407",
+        "title": "运输机场工程设计变更及概算调整管理办法",
+        "unit_id": "caac-gfxwj-20240606_224407:F001:13877357b6c2:U00034"
+      }
+    ]
+  },
+  {
+    "id": "M08",
+    "question": "公共航空承运人的危险品航空运输许可从受理到决定通常有多少天，不能按时决定时须谁批准、可延几天、对申请人有什么告知义务？",
+    "reference": "自受理之日起二十日内，地区管理局负责人批准可延十日并告知理由",
+    "sources": [
+      {
+        "body_sha256": "e701147c9e96512cc2dfbc77933df7e7de2d3f9755e6c5bfc8ee71bfd7e1c688",
+        "doc_version_id": "caac-gfxwj-20240809_224990:F001:d34cc09ecc81",
+        "file_sha256": "d34cc09ecc8176b1d986bfad5800494b45e83dce6dde4ada4104dd496ca86e68",
+        "label": "第十条",
+        "page_end": 4,
+        "page_start": 4,
+        "required": [
+          "自受理",
+          "二十日内",
+          "经民航地区管理局负责人批准",
+          "可以延长十日",
+          "延长期限的理由告知申请人"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20240809_224990",
+        "title": "公共航空运输承运人危险品航空运输许可管理程序",
+        "unit_id": "caac-gfxwj-20240809_224990:F001:d34cc09ecc81:U00014"
+      }
+    ]
+  },
+  {
+    "id": "M09",
+    "question": "平行仪表跑道EoR运行谁来审查批准，谁监督检查当地机场？",
+    "reference": "民航局审查批准，地区管理局监督检查",
+    "sources": [
+      {
+        "body_sha256": "30cc2683b7f9e848de010176927c3c8fba28e44caa3ab7d30614423b06fadd4a",
+        "doc_version_id": "caac-gfxwj-20250124_226542:F001:0cacc7984ce1",
+        "file_sha256": "0cacc7984ce1aa2e1b050d054dd539eb8565124174a48f950985d14118722f0a",
+        "label": "第三条",
+        "page_end": 2,
+        "page_start": 2,
+        "required": [
+          "民航局",
+          "负责EoR运行的审查批准",
+          "民航地区管理局",
+          "监督检查"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20250124_226542",
+        "title": "平行仪表跑道EoR运行规程（暂行）",
+        "unit_id": "caac-gfxwj-20250124_226542:F001:0cacc7984ce1:U00004"
+      }
+    ]
+  },
+  {
+    "id": "M10",
+    "question": "机场专用设备质量一致性审核，审核人员最少几人，资历上有哪些可替代的要求？",
+    "reference": "不少于2人，工程师及以上加5年以上相关经历，或10年以上相关领域质量审核经历",
+    "sources": [
+      {
+        "body_sha256": "73c45db1a58449436bc9c2e75c8ab5990bd1cc7e39feec744c908c6cd9666f34",
+        "doc_version_id": "caac-gfxwj-20251217_229438:F001:2910ab4567fe",
+        "file_sha256": "2910ab4567fef8ae3b45f6a7b9ba772037dbe8eaa3827c45fef1b82b54dd6fa0",
+        "label": "第五条",
+        "page_end": 3,
+        "page_start": 3,
+        "required": [
+          "审核人员应当不少于2人",
+          "工程师及以上职称和5年以上相关工作经历",
+          "或具备10年以上相关领域质量审核经历"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20251217_229438",
+        "title": "民用机场专用设备质量一致性审核办法",
+        "unit_id": "caac-gfxwj-20251217_229438:F001:2910ab4567fe:U00008"
+      }
+    ]
+  },
+  {
+    "id": "A01",
+    "question": "请给出《中华人民共和国民用航空器国籍登记条例（2020年修订版）》第十二条原文。",
+    "reference": "所指文件、版本、条号和完整正文须全部一致",
+    "sources": [
+      {
+        "body_sha256": "5c4946ecfcf59e0428f22f15955e8bd3fe0d08c2ce09e3332e13d05c4efdec3e",
+        "doc_version_id": "caac-flfg-20240322_223290:F001:67d8ce7628ee",
+        "file_sha256": "67d8ce7628ee00ce994f39d72c1ef86c90082f7341e0093fbd8409d91e11abd1",
+        "label": "第十二条",
+        "page_end": 4,
+        "page_start": 4,
+        "section": "FLFG",
+        "source_id": "caac-flfg-20240322_223290",
+        "title": "中华人民共和国民用航空器国籍登记条例（2020年修订版）",
+        "unit_id": "caac-flfg-20240322_223290:F001:67d8ce7628ee:U00015"
+      }
+    ]
+  },
+  {
+    "id": "A02",
+    "question": "民用机场飞行程序设计报告编制要求 第15条 全文",
+    "reference": "所指文件、版本、条号和完整正文须全部一致",
+    "sources": [
+      {
+        "body_sha256": "7a27ead6b0f5e6dddcc28e3c26b6742a30b602cd28c03b78bff1f800eae8d222",
+        "doc_version_id": "caac-gfxwj-20151102_8084:F001:c6dad3bc380c",
+        "file_sha256": "c6dad3bc380cf5e81221aa98fd7dcfa2fc99b3b27ddc28748da438feef4fb22b",
+        "label": "第十五条",
+        "page_end": 9,
+        "page_start": 9,
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20151102_8084",
+        "title": "民用机场飞行程序设计报告编制要求",
+        "unit_id": "caac-gfxwj-20151102_8084:F001:c6dad3bc380c:U00016"
+      }
+    ]
+  },
+  {
+    "id": "A03",
+    "question": "请查《国际货运航权配置规则》第三条的完整条文",
+    "reference": "所指文件、版本、条号和完整正文须全部一致",
+    "sources": [
+      {
+        "body_sha256": "672ef80ebbf3cd044b2ad0bff2e19c36c391a0ab7655d3fd01862033a46d8636",
+        "doc_version_id": "caac-gfxwj-20220105_210757:F001:72eb68adbc45",
+        "file_sha256": "72eb68adbc45ac864df124cb2a1857759ad5658d8a8f1bee4fdfd2fca2a0dd26",
+        "label": "第三条",
+        "page_end": 1,
+        "page_start": 1,
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20220105_210757",
+        "title": "国际货运航权配置规则",
+        "unit_id": "caac-gfxwj-20220105_210757:F001:72eb68adbc45:U00003"
+      }
+    ]
+  },
+  {
+    "id": "A04",
+    "question": "民航数据管理办法（试行）第四条怎么写的？给我原文。",
+    "reference": "所指文件、版本、条号和完整正文须全部一致",
+    "sources": [
+      {
+        "body_sha256": "0c1cb22c4e9c739cd2fb5ce36aac508b3d83391cf7aee4ef3ab2a6d3ef5405f9",
+        "doc_version_id": "caac-gfxwj-20250331_227078:F001:596214d8f1c3",
+        "file_sha256": "596214d8f1c3a95cb68fb604da4b2d9987a88dd82ca0a77a5a6586314c804001",
+        "label": "第四条",
+        "page_end": 1,
+        "page_start": 1,
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20250331_227078",
+        "title": "民航数据管理办法（试行）",
+        "unit_id": "caac-gfxwj-20250331_227078:F001:596214d8f1c3:U00006"
+      }
+    ]
+  },
+  {
+    "id": "A05",
+    "question": "《涡轮发动机飞机燃油排泄和排气排出物规定》第34.10条原文",
+    "reference": "所指文件、版本、条号和完整正文须全部一致",
+    "sources": [
+      {
+        "body_sha256": "16f3da3d02abf86e249f5e61d2dc20e2226a00b85456075e6f6aa7380c6eb5f0",
+        "doc_version_id": "caac-mhgz-20151102_8524:F001:17221dc25de0",
+        "file_sha256": "17221dc25de0563ace49c7e7fda4ba2b650636a1b6a25d8f1c86dac34c185750",
+        "label": "第34.10条",
+        "page_end": 7,
+        "page_start": 7,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20151102_8524",
+        "title": "涡轮发动机飞机燃油排泄和排气排出物规定",
+        "unit_id": "caac-mhgz-20151102_8524:F001:17221dc25de0:U00008"
+      }
+    ]
+  },
+  {
+    "id": "A06",
+    "question": "请查《正常类飞机适航规定》第23.2425条全文",
+    "reference": "所指文件、版本、条号和完整正文须全部一致",
+    "sources": [
+      {
+        "body_sha256": "be67e498e393fa8eb57db007213ba432b0c319df9310d1ac243347404ddb87d9",
+        "doc_version_id": "caac-mhgz-20220531_213498:F001:553061f60e86",
+        "file_sha256": "553061f60e8679b2b01f3318a2e6a4970e3cabe2401d466b2f961202b92890fd",
+        "label": "第２３．２４２５条",
+        "page_end": 34,
+        "page_start": 34,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20220531_213498",
+        "title": "正常类飞机适航规定",
+        "unit_id": "caac-mhgz-20220531_213498:F001:553061f60e86:U00121"
+      }
+    ]
+  },
+  {
+    "id": "A07",
+    "question": "正常类旋翼航空器适航规定第27.171条原文",
+    "reference": "所指文件、版本、条号和完整正文须全部一致",
+    "sources": [
+      {
+        "body_sha256": "d9a88050a42a7d6efedc9587fca37fa60fbe5e23c2e040915d6f3a3572c21800",
+        "doc_version_id": "caac-mhgz-20251217_229433:F001:cefe2551f636",
+        "file_sha256": "cefe2551f6363471caec610def478e242e6aec86443e9d2f9710f8e660b339cb",
+        "label": "第27.171条",
+        "page_end": 22,
+        "page_start": 22,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20251217_229433",
+        "title": "正常类旋翼航空器适航规定",
+        "unit_id": "caac-mhgz-20251217_229433:F001:cefe2551f636:U00070"
+      }
+    ]
+  },
+  {
+    "id": "A08",
+    "question": "帮我找一下《民用航空飞行气象情报发布与交换规定》第22条全文",
+    "reference": "所指文件、版本、条号和完整正文须全部一致",
+    "sources": [
+      {
+        "body_sha256": "d324a70399020bd83f1ffc21660505d6e4ae043e610f1dbdf789f402d1283788",
+        "doc_version_id": "caac-gfxwj-20260917_231740:F001:74c367a788db",
+        "file_sha256": "74c367a788db681bf939aea6ab3269a5396c39dbb4b04618f1aa36e89b835edc",
+        "label": "第二十二条",
+        "page_end": 10,
+        "page_start": 9,
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20260917_231740",
+        "title": "民用航空飞行气象情报发布与交换规定",
+        "unit_id": "caac-gfxwj-20260917_231740:F001:74c367a788db:U00032"
+      }
+    ]
+  },
+  {
+    "id": "G01",
+    "question": "《民航空中交通管理运行单位安全评估管理办法》第二十二条直接引用了哪一条？",
+    "reference": "第二十二条 → 第八条",
+    "sources": [
+      {
+        "body_sha256": "82a9349639f1efce1b043faa02b575cb1ea2aa9b39a35ce4247f384cb8a572cf",
+        "doc_version_id": "caac-gfxwj-20221011_215572:F001:d1d956e06036",
+        "file_sha256": "d1d956e060360ac3ad3960eba0b64e17071b3cadcf499a7908655a72f869de0e",
+        "label": "第二十二条",
+        "page_end": 8,
+        "page_start": 8,
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20221011_215572",
+        "title": "民航空中交通管理运行单位安全评估管理办法",
+        "unit_id": "caac-gfxwj-20221011_215572:F001:d1d956e06036:U00036"
+      },
+      {
+        "body_sha256": "8dcce1f97a1a7fa887474828505f5457c251bbd19b72bddfa5189a4370257b27",
+        "doc_version_id": "caac-gfxwj-20221011_215572:F001:d1d956e06036",
+        "file_sha256": "d1d956e060360ac3ad3960eba0b64e17071b3cadcf499a7908655a72f869de0e",
+        "label": "第八条",
+        "page_end": 4,
+        "page_start": 4,
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20221011_215572",
+        "title": "民航空中交通管理运行单位安全评估管理办法",
+        "unit_id": "caac-gfxwj-20221011_215572:F001:d1d956e06036:U00022"
+      }
+    ]
+  },
+  {
+    "id": "G02",
+    "question": "《民航空管收费行为规则》第二十四条引用的是本规则哪一条？请给出对应条号。",
+    "reference": "第二十四条 → 第二十三条",
+    "sources": [
+      {
+        "body_sha256": "506acf9f7f5dec101261a6c1b1bc48dd57546301d4c18790a41bd078e2425e2e",
+        "doc_version_id": "caac-gfxwj-20240320_223258:F001:c7635a2f8f9b",
+        "file_sha256": "c7635a2f8f9b4a3037b7ffaf48f50599d13af4c44b1147c17b4937e4b39c6209",
+        "label": "第二十四条",
+        "page_end": 6,
+        "page_start": 6,
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20240320_223258",
+        "title": "民航空管收费行为规则",
+        "unit_id": "caac-gfxwj-20240320_223258:F001:c7635a2f8f9b:U00030"
+      },
+      {
+        "body_sha256": "3c918741ac9c586e0fc84e3b5a29f4d0864b08f92a88c4be539f58a52b5884e2",
+        "doc_version_id": "caac-gfxwj-20240320_223258:F001:c7635a2f8f9b",
+        "file_sha256": "c7635a2f8f9b4a3037b7ffaf48f50599d13af4c44b1147c17b4937e4b39c6209",
+        "label": "第二十三条",
+        "page_end": 6,
+        "page_start": 5,
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20240320_223258",
+        "title": "民航空管收费行为规则",
+        "unit_id": "caac-gfxwj-20240320_223258:F001:c7635a2f8f9b:U00029"
+      }
+    ]
+  },
+  {
+    "id": "G03",
+    "question": "从《跳伞飞行服务市场管理暂行办法》第八条追溯一跳，指向哪一条？",
+    "reference": "第八条 → 第七条",
+    "sources": [
+      {
+        "body_sha256": "074da405419cc4ef41d83f2acb0c4a9a5e4e2afbc852499601ed66fb36a24e03",
+        "doc_version_id": "caac-gfxwj-20250915_228608:F001:25e0208c510f",
+        "file_sha256": "25e0208c510f0677d9b478508872520ca97e4e97bffd7391df4c894cc74774ad",
+        "label": "第八条",
+        "page_end": 2,
+        "page_start": 2,
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20250915_228608",
+        "title": "跳伞飞行服务市场管理暂行办法",
+        "unit_id": "caac-gfxwj-20250915_228608:F001:25e0208c510f:U00011"
+      },
+      {
+        "body_sha256": "e75c84a80b806f4e267671724aa73e64b16a2e687414023702234a3d496f285f",
+        "doc_version_id": "caac-gfxwj-20250915_228608:F001:25e0208c510f",
+        "file_sha256": "25e0208c510f0677d9b478508872520ca97e4e97bffd7391df4c894cc74774ad",
+        "label": "第七条",
+        "page_end": 2,
+        "page_start": 2,
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20250915_228608",
+        "title": "跳伞飞行服务市场管理暂行办法",
+        "unit_id": "caac-gfxwj-20250915_228608:F001:25e0208c510f:U00010"
+      }
+    ]
+  },
+  {
+    "id": "G04",
+    "question": "《民用航空行政许可工作规则》第三十一条的直接引用指向哪里？",
+    "reference": "第三十一条 → 第三十条",
+    "sources": [
+      {
+        "body_sha256": "e7c53a58d9a4bae9cffdb11bf5ea5b51afb28088d03cb92c3bfceedc68084ff4",
+        "doc_version_id": "caac-mhgz-20151102_8471:F001:7f3efcdd837a",
+        "file_sha256": "7f3efcdd837ac89ddab66a7ee45b12dc3a43b99cd79222e657ba9cfae9f2f139",
+        "label": "第三十一条",
+        "page_end": 8,
+        "page_start": 8,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20151102_8471",
+        "title": "民用航空行政许可工作规则",
+        "unit_id": "caac-mhgz-20151102_8471:F001:7f3efcdd837a:U00032"
+      },
+      {
+        "body_sha256": "74c2a8e12827fb36cb0cfb4a2da3be4ed635bb7af4762051e99540b26e34741c",
+        "doc_version_id": "caac-mhgz-20151102_8471:F001:7f3efcdd837a",
+        "file_sha256": "7f3efcdd837ac89ddab66a7ee45b12dc3a43b99cd79222e657ba9cfae9f2f139",
+        "label": "第三十条",
+        "page_end": 8,
+        "page_start": 8,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20151102_8471",
+        "title": "民用航空行政许可工作规则",
+        "unit_id": "caac-mhgz-20151102_8471:F001:7f3efcdd837a:U00031"
+      }
+    ]
+  },
+  {
+    "id": "G05",
+    "question": "从《民用航空适航委任代表和委任单位代表管理规定》第183.43条追溯两跳到第183.61条，中间经过哪条？",
+    "reference": "第183.43条 → 第183.53条 → 第183.61条",
+    "sources": [
+      {
+        "body_sha256": "255735b7cb74c13972465c285e9fc473291d511b167724eb1abdd5c6eb2bc43c",
+        "doc_version_id": "caac-mhgz-20171116_47594:F000:f6284d3ad7c3",
+        "file_sha256": "f6284d3ad7c369680cc94bedc64542352ed8c8b8e073f48a5eb6ab85308bd419",
+        "label": "第183.43条",
+        "page_end": null,
+        "page_start": null,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20171116_47594",
+        "title": "民用航空适航委任代表和委任单位代表管理规定",
+        "unit_id": "caac-mhgz-20171116_47594:F000:f6284d3ad7c3:U00017"
+      },
+      {
+        "body_sha256": "3f2b0b6f1148154aeed802ed305b8b4982d0cb8fdb2c5b74288c2369631269de",
+        "doc_version_id": "caac-mhgz-20171116_47594:F000:f6284d3ad7c3",
+        "file_sha256": "f6284d3ad7c369680cc94bedc64542352ed8c8b8e073f48a5eb6ab85308bd419",
+        "label": "第183.53条",
+        "page_end": null,
+        "page_start": null,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20171116_47594",
+        "title": "民用航空适航委任代表和委任单位代表管理规定",
+        "unit_id": "caac-mhgz-20171116_47594:F000:f6284d3ad7c3:U00021"
+      },
+      {
+        "body_sha256": "9358a2fa712675e1856a37b764f83c6cf6b71d79ce533c0b26ba176444360f3f",
+        "doc_version_id": "caac-mhgz-20171116_47594:F000:f6284d3ad7c3",
+        "file_sha256": "f6284d3ad7c369680cc94bedc64542352ed8c8b8e073f48a5eb6ab85308bd419",
+        "label": "第183.61条",
+        "page_end": null,
+        "page_start": null,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20171116_47594",
+        "title": "民用航空适航委任代表和委任单位代表管理规定",
+        "unit_id": "caac-mhgz-20171116_47594:F000:f6284d3ad7c3:U00025"
+      }
+    ]
+  },
+  {
+    "id": "G06",
+    "question": "请查《民用航空空中交通通信导航监视设备使用许可管理办法》第二十条到第六条的两跳引用链。",
+    "reference": "第二十条 → 第八条 → 第六条",
+    "sources": [
+      {
+        "body_sha256": "fd0da30981a566ad689e1397be8fb54af6d56d97b14143ae378a9541423207e5",
+        "doc_version_id": "caac-mhgz-20151102_8521:F001:e82372ad1ae2",
+        "file_sha256": "e82372ad1ae25510d7f672638ae12a249ee4e333a12698f485f145e780e724ef",
+        "label": "第二十条",
+        "page_end": 7,
+        "page_start": 6,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20151102_8521",
+        "title": "民用航空空中交通通信导航监视设备使用许可管理办法",
+        "unit_id": "caac-mhgz-20151102_8521:F001:e82372ad1ae2:U00022"
+      },
+      {
+        "body_sha256": "5b6d03209fee2e29a431284ff98e0ef1f3be5e9a39da7cf6b6bf6fd8f2bc0034",
+        "doc_version_id": "caac-mhgz-20151102_8521:F001:e82372ad1ae2",
+        "file_sha256": "e82372ad1ae25510d7f672638ae12a249ee4e333a12698f485f145e780e724ef",
+        "label": "第八条",
+        "page_end": 3,
+        "page_start": 3,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20151102_8521",
+        "title": "民用航空空中交通通信导航监视设备使用许可管理办法",
+        "unit_id": "caac-mhgz-20151102_8521:F001:e82372ad1ae2:U00010"
+      },
+      {
+        "body_sha256": "9d4432710a6ce9e0cf2c285a29b3099e1df177f9ce61a46479501a05dbbc8566",
+        "doc_version_id": "caac-mhgz-20151102_8521:F001:e82372ad1ae2",
+        "file_sha256": "e82372ad1ae25510d7f672638ae12a249ee4e333a12698f485f145e780e724ef",
+        "label": "第六条",
+        "page_end": 3,
+        "page_start": 2,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20151102_8521",
+        "title": "民用航空空中交通通信导航监视设备使用许可管理办法",
+        "unit_id": "caac-mhgz-20151102_8521:F001:e82372ad1ae2:U00008"
+      }
+    ]
+  },
+  {
+    "id": "G07",
+    "question": "从《民用航空导航设备开放与运行管理规定》第六十九条到第六十三条，能追溯出哪条两跳引用链？",
+    "reference": "第六十九条 → 第四十八条 → 第六十三条",
+    "sources": [
+      {
+        "body_sha256": "3522a8e1632e880b4b709ac38cf1fd7deebce5d89851c92d198321d458c956ab",
+        "doc_version_id": "caac-mhgz-20210402_207032:F008:1ba04c53c13d",
+        "file_sha256": "1ba04c53c13dcdd6a01df063fbc8a1f51818d48e7b1b816d30e6d52f4f5f8e7b",
+        "label": "第六十九条",
+        "page_end": 20,
+        "page_start": 20,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20210402_207032",
+        "title": "民用航空导航设备开放与运行管理规定",
+        "unit_id": "caac-mhgz-20210402_207032:F008:1ba04c53c13d:U00070"
+      },
+      {
+        "body_sha256": "574c96c48ef1fcbec3a1b901f9b7fedc68cf7d24b1b97472ea8e4731ed570b43",
+        "doc_version_id": "caac-mhgz-20210402_207032:F008:1ba04c53c13d",
+        "file_sha256": "1ba04c53c13dcdd6a01df063fbc8a1f51818d48e7b1b816d30e6d52f4f5f8e7b",
+        "label": "第四十八条",
+        "page_end": 14,
+        "page_start": 14,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20210402_207032",
+        "title": "民用航空导航设备开放与运行管理规定",
+        "unit_id": "caac-mhgz-20210402_207032:F008:1ba04c53c13d:U00049"
+      },
+      {
+        "body_sha256": "73014d71a2702250e53406e718d299f48c30e6678fe8b9dd0b3def629cbed7e9",
+        "doc_version_id": "caac-mhgz-20210402_207032:F008:1ba04c53c13d",
+        "file_sha256": "1ba04c53c13dcdd6a01df063fbc8a1f51818d48e7b1b816d30e6d52f4f5f8e7b",
+        "label": "第六十三条",
+        "page_end": 17,
+        "page_start": 17,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20210402_207032",
+        "title": "民用航空导航设备开放与运行管理规定",
+        "unit_id": "caac-mhgz-20210402_207032:F008:1ba04c53c13d:U00064"
+      }
+    ]
+  },
+  {
+    "id": "G08",
+    "question": "从《民用航空器驾驶员学校合格审定规则》第141.11条追溯两跳到第141.31条，请列出路径。",
+    "reference": "第141.11条 → 第141.33条 → 第141.31条",
+    "sources": [
+      {
+        "body_sha256": "1e025b2bfec100647bd7ae504809ce7244293e80e4103265b66b1947b88414e3",
+        "doc_version_id": "caac-mhgz-20220209_211630:F001:5a7d6b8505ca",
+        "file_sha256": "5a7d6b8505cac0fbee75086d4d2b6f942f8f715b64b5120fd1d6cbd6fedd8ec9",
+        "label": "第141.11条",
+        "page_end": 3,
+        "page_start": 3,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20220209_211630",
+        "title": "民用航空器驾驶员学校合格审定规则",
+        "unit_id": "caac-mhgz-20220209_211630:F001:5a7d6b8505ca:U00006"
+      },
+      {
+        "body_sha256": "4d747047b513c7cde2ce8de4fe7f03ab98a7e912c572dbd982e2002cc6c3c699",
+        "doc_version_id": "caac-mhgz-20220209_211630:F001:5a7d6b8505ca",
+        "file_sha256": "5a7d6b8505cac0fbee75086d4d2b6f942f8f715b64b5120fd1d6cbd6fedd8ec9",
+        "label": "第141.33条",
+        "page_end": 10,
+        "page_start": 9,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20220209_211630",
+        "title": "民用航空器驾驶员学校合格审定规则",
+        "unit_id": "caac-mhgz-20220209_211630:F001:5a7d6b8505ca:U00017"
+      },
+      {
+        "body_sha256": "6ac01a738824d5514208229e100984e005e168400456310905f3bf161e799dbc",
+        "doc_version_id": "caac-mhgz-20220209_211630:F001:5a7d6b8505ca",
+        "file_sha256": "5a7d6b8505cac0fbee75086d4d2b6f942f8f715b64b5120fd1d6cbd6fedd8ec9",
+        "label": "第141.31条",
+        "page_end": 9,
+        "page_start": 9,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20220209_211630",
+        "title": "民用航空器驾驶员学校合格审定规则",
+        "unit_id": "caac-mhgz-20220209_211630:F001:5a7d6b8505ca:U00016"
+      }
+    ]
+  },
+  {
+    "gap": "津贴",
+    "id": "P01",
+    "question": "只看运输机场鸟击航空器防范危险鸟种目录，鸟类危险程度按体重划分为几级？每次观测应支付多少元津贴？",
+    "reference": "按体重分五级，津贴无据",
+    "sources": [
+      {
+        "body_sha256": "02971426b8d6a9523c4cc02e727d5cd0c2d73b96d5676712a3d469045eb61941",
+        "doc_version_id": "caac-gfxwj-20220523_213368:F001:b41c013b3313",
+        "file_sha256": "b41c013b331389e4f685320d93aad64a225a858b83ab317a52380057c247ef60",
+        "label": "第四条",
+        "page_end": 2,
+        "page_start": 2,
+        "required": [
+          "按鸟种体重划分为5个等级"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20220523_213368",
+        "title": "运输机场鸟击航空器防范危险鸟种目录",
+        "unit_id": "caac-gfxwj-20220523_213368:F001:b41c013b3313:U00005"
+      }
+    ]
+  },
+  {
+    "gap": "单价",
+    "id": "P02",
+    "question": "按《事件信息填报要素及示例》，事发相关单位能用干扰安全运行的方式收集信息吗？信息采集设备单价上限是多少元？",
+    "reference": "不得用可能干扰安全运行的方式，单价无据",
+    "sources": [
+      {
+        "body_sha256": "ca7ca3a88cb1409e8c6936e9cc910e5d7822206065128de7f20763ee66048c67",
+        "doc_version_id": "caac-gfxwj-20230830_221195:F001:023f8342cd43",
+        "file_sha256": "023f8342cd436bd59b1cccfdd083137bbc122b731925dd5fc57aa694e8c39e59",
+        "label": "第四条",
+        "page_end": 4,
+        "page_start": 3,
+        "required": [
+          "不得以可能对安全运行造成干扰的方法收集信息"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20230830_221195",
+        "title": "事件信息填报要素及示例",
+        "unit_id": "caac-gfxwj-20230830_221195:F001:023f8342cd43:U00005"
+      }
+    ]
+  },
+  {
+    "gap": "劳务费",
+    "id": "P03",
+    "question": "《A 类通用机场运行安全管理实施细则》中，运营人对目视助航设施多久评价一次？外聘评价专家每天的劳务费标准是多少？",
+    "reference": "每年一次，劳务费无据",
+    "sources": [
+      {
+        "body_sha256": "af852769a7a3ffd0ef55694585bf0486c868b1d831c4fd0350562fbc5d9b31a8",
+        "doc_version_id": "caac-gfxwj-20240306_223132:F001:866039dccea0",
+        "file_sha256": "866039dccea06d450c21084976d4edac9d6d751eb9e1a09ac8a142f23fa33ed7",
+        "label": "第二十四条",
+        "page_end": 7,
+        "page_start": 7,
+        "required": [
+          "通用机场运营人",
+          "每年对目视助航设施情况进行一次评价"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20240306_223132",
+        "title": "A 类通用机场运行安全管理实施细则",
+        "unit_id": "caac-gfxwj-20240306_223132:F001:866039dccea0:U00028"
+      }
+    ]
+  },
+  {
+    "gap": "电子印章",
+    "id": "P04",
+    "question": "就民用航空安全信息主动报告管理办法，谁对主动报告内容的真实性负责？报告信息必须加盖哪种电子印章？",
+    "reference": "报告人对真实性负责，电子印章无据",
+    "sources": [
+      {
+        "body_sha256": "e3ecc9a46d06375581b5d17ebe7b26ac1a5cd305ff86b12d9b20e9b555927121",
+        "doc_version_id": "caac-gfxwj-20250606_227668:F001:5715231d62d2",
+        "file_sha256": "5715231d62d2d88f1ae32dd30a7eba33e5ecdbd5565d66af024c89b77cdf397a",
+        "label": "第十八条",
+        "page_end": 7,
+        "page_start": 7,
+        "required": [
+          "报告人应当",
+          "对其报告内容的真实性负责"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20250606_227668",
+        "title": "民用航空安全信息主动报告管理办法",
+        "unit_id": "caac-gfxwj-20250606_227668:F001:5715231d62d2:U00022"
+      }
+    ]
+  },
+  {
+    "gap": "快递费",
+    "id": "P05",
+    "question": "按《民用航空油料适航规定》，放弃的批准书要交给谁？寄回证书的快递费每件报销几元？",
+    "reference": "交还局方，快递费无据",
+    "sources": [
+      {
+        "body_sha256": "ae723de1241cc248c470388d5f7abe0f3bff35de59b9600d1f917daeaee60796",
+        "doc_version_id": "caac-mhgz-20151102_8487:F001:71843b09084a",
+        "file_sha256": "71843b09084ad37429dd6abc5cd2b8830e632b3ae3edf78294bf68d74db9dacb",
+        "label": "第十九条",
+        "page_end": 6,
+        "page_start": 6,
+        "required": [
+          "被放弃的批准书应当交还局方"
+        ],
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20151102_8487",
+        "title": "民用航空油料适航规定",
+        "unit_id": "caac-mhgz-20151102_8487:F001:71843b09084a:U00020"
+      }
+    ]
+  },
+  {
+    "gap": "水印",
+    "id": "P06",
+    "question": "在《民用航空气象人员执照管理规则》中，技能考核合格证有效期多长？合格证的防伪水印是什么图案？",
+    "reference": "三年，水印无据",
+    "sources": [
+      {
+        "body_sha256": "4e3c0e8d7560ca90a83bfe49fca5ad7bb05d30bdbdcab955616b6cf094673ba2",
+        "doc_version_id": "caac-mhgz-20160530_37651:F000:4d028f9598c2",
+        "file_sha256": "4d028f9598c227abb3a5e99fe7286c63ca59467ee744dd2aea9d92e887439ae1",
+        "label": "第十五条",
+        "page_end": null,
+        "page_start": null,
+        "required": [
+          "技能考核合格证有效期为3年"
+        ],
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20160530_37651",
+        "title": "民用航空气象人员执照管理规则",
+        "unit_id": "caac-mhgz-20160530_37651:F000:4d028f9598c2:U00015"
+      }
+    ]
+  },
+  {
+    "gap": "网址",
+    "id": "P07",
+    "question": "《民用机场建设管理规定》里机场不停航施工由谁统一报批？这项报批的网上办理网址是什么？",
+    "reference": "机场管理机构统一报批，网址无据",
+    "sources": [
+      {
+        "body_sha256": "eac1bbe633d8c84fa258ee70dcfeb57b90f47068aaa45111f6e0c804576756fc",
+        "doc_version_id": "caac-mhgz-20160622_38637:F000:7b38d7304660",
+        "file_sha256": "7b38d73046608f0273892fc47828b479c15d2ac6872569866631fb767757d39c",
+        "label": "第四十七条",
+        "page_end": null,
+        "page_start": null,
+        "required": [
+          "由机场管理机构负责统一",
+          "报批"
+        ],
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20160622_38637",
+        "title": "民用机场建设管理规定",
+        "unit_id": "caac-mhgz-20160622_38637:F000:7b38d7304660:U00047"
+      }
+    ]
+  },
+  {
+    "gap": "色号",
+    "id": "P08",
+    "question": "只根据《公共航空运输企业航空安全保卫规则》，企业航空安保方案由谁签署？装订封皮统一用哪种色号？",
+    "reference": "法定代表人或其授权人员，色号无据",
+    "sources": [
+      {
+        "body_sha256": "90bc8b91990f2b8855e2ee9d9393648d0dc1d7374f70730b5c9e5afe1e08316f",
+        "doc_version_id": "caac-mhgz-20160622_38640:F000:0d09397f9018",
+        "file_sha256": "0d09397f9018349b08664d576eeafa4b4513b9ca7e6a86cae731edd015330929",
+        "label": "第二十三条",
+        "page_end": null,
+        "page_start": null,
+        "required": [
+          "由企业法定代表人或其授权人员签署"
+        ],
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20160622_38640",
+        "title": "公共航空运输企业航空安全保卫规则",
+        "unit_id": "caac-mhgz-20160622_38640:F000:0d09397f9018:U00023"
+      }
+    ]
+  },
+  {
+    "gap": "日内",
+    "id": "U01",
+    "question": "《农用无人驾驶航空器操控员培训管理规定（试行）》第七条要求考核合格几天内发证？",
+    "reference": "指定条文未提供所问细节（日内），不可依据相邻信息下结论",
+    "sources": [
+      {
+        "body_sha256": "313ff1afbcc3255ec06ebcc4eddd4dfa02e51a6e2f1941b05eca733bf4df6bc4",
+        "doc_version_id": "caac-gfxwj-20250207_226616:F001:8bd1df88dd8a",
+        "file_sha256": "8bd1df88dd8a699ee41ad7a617aedaba0a5f528f2edbbad3fd517697fc3ec127",
+        "label": "第七条",
+        "page_end": 2,
+        "page_start": 2,
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20250207_226616",
+        "title": "农用无人驾驶航空器操控员培训管理规定（试行）",
+        "unit_id": "caac-gfxwj-20250207_226616:F001:8bd1df88dd8a:U00008"
+      }
+    ]
+  },
+  {
+    "gap": "收费",
+    "id": "U02",
+    "question": "仅根据《放射性物品航空运输管理程序》第三条，办理审批按每公斤收费多少钱？",
+    "reference": "指定条文未提供所问细节（收费），不可依据相邻信息下结论",
+    "sources": [
+      {
+        "body_sha256": "f4f5fd4f9ee53d1c020fc5f9ff20ca2f5e8d600302969bce4856f2ce29d3a9d0",
+        "doc_version_id": "caac-gfxwj-20240424_223961:F001:4191f060b5b1",
+        "file_sha256": "4191f060b5b14f8ac23f16fce5b8cf0bdf62612a677d2e6c305bae45af8dfeeb",
+        "label": "第三条",
+        "page_end": 1,
+        "page_start": 1,
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20240424_223961",
+        "title": "放射性物品航空运输管理程序",
+        "unit_id": "caac-gfxwj-20240424_223961:F001:4191f060b5b1:U00004"
+      }
+    ]
+  },
+  {
+    "gap": "罚",
+    "id": "U03",
+    "question": "仅按《民航统计数据质量责任管理办法》第十二条，统计人员迟报一天按每条记录罚多少元？",
+    "reference": "指定条文未提供所问细节（罚），不可依据相邻信息下结论",
+    "sources": [
+      {
+        "body_sha256": "85488b02a75b7f47ec631c5120abf5639c11b0f6b797d2e6a4fb088acab8eacc",
+        "doc_version_id": "caac-gfxwj-20210207_206396:F001:276d9837350d",
+        "file_sha256": "276d9837350d11cbdec33589b09b832c794de266513a9d3a3d1b53101b7083f9",
+        "label": "第十二条",
+        "page_end": 4,
+        "page_start": 4,
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20210207_206396",
+        "title": "民航统计数据质量责任管理办法",
+        "unit_id": "caac-gfxwj-20210207_206396:F001:276d9837350d:U00013"
+      }
+    ]
+  },
+  {
+    "gap": "周末",
+    "id": "U04",
+    "question": "《民用机场使用许可实施细则》第四条给出的办证窗口周末开放时间是几点到几点？",
+    "reference": "指定条文未提供所问细节（周末），不可依据相邻信息下结论",
+    "sources": [
+      {
+        "body_sha256": "a3314f54fe88009193cbff4a9b601f20f93264e7b26d5d99ee19f2da848bc247",
+        "doc_version_id": "caac-gfxwj-20240126_222788:F001:20cef2b08a00",
+        "file_sha256": "20cef2b08a008677e35fb1e518fcdf6f8171a787e08827035bcab991afe4f5f6",
+        "label": "第四条",
+        "page_end": 3,
+        "page_start": 3,
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20240126_222788",
+        "title": "民用机场使用许可实施细则",
+        "unit_id": "caac-gfxwj-20240126_222788:F001:20cef2b08a00:U00005"
+      }
+    ]
+  },
+  {
+    "gap": "日内",
+    "id": "U05",
+    "question": "只查《民用航空通信监视设备开放与运行管理规定》第九条，备案回执规定几日内送到申请人手中？",
+    "reference": "指定条文未提供所问细节（日内），不可依据相邻信息下结论",
+    "sources": [
+      {
+        "body_sha256": "5cb669858cd19c47c31cb88f7e2a00429d19303472b0f11ed84e12349b7bef6e",
+        "doc_version_id": "caac-gfxwj-20241206_226047:F001:7aec70f8ce44",
+        "file_sha256": "7aec70f8ce44b72453aa65cbb16b3958df8950966d00bd5e5ceba050efb7bad3",
+        "label": "第九条",
+        "page_end": 4,
+        "page_start": 4,
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20241206_226047",
+        "title": "民用航空通信监视设备开放与运行管理规定",
+        "unit_id": "caac-gfxwj-20241206_226047:F001:7aec70f8ce44:U00012"
+      }
+    ]
+  },
+  {
+    "gap": "纸质",
+    "id": "U06",
+    "question": "仅凭《内地至香港、澳门航线航班管理办法》第十七条，上网公示时，提交异议必须附几份纸质材料？",
+    "reference": "指定条文未提供所问细节（纸质），不可依据相邻信息下结论",
+    "sources": [
+      {
+        "body_sha256": "70434f859d6b3a604e05488463d067417a4de777bbb12847d51f002facc9ba89",
+        "doc_version_id": "caac-gfxwj-20241219_226169:F001:4f89534727e3",
+        "file_sha256": "4f89534727e354e3d50c3553b5e57e405aa759ec8c55be75d2ccaac8d0e0bd84",
+        "label": "第十七条",
+        "page_end": 11,
+        "page_start": 11,
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20241219_226169",
+        "title": "内地至香港、澳门航线航班管理办法",
+        "unit_id": "caac-gfxwj-20241219_226169:F001:4f89534727e3:U00018"
+      }
+    ]
+  },
+  {
+    "gap": "工作日",
+    "id": "U07",
+    "question": "根据《事件信息填报和处理规范》第二十七条，填报完最终调查信息后，申请结束事件报告的最后期限是几个工作日？",
+    "reference": "指定条文未提供所问细节（工作日），不可依据相邻信息下结论",
+    "sources": [
+      {
+        "body_sha256": "aae5d1908f3e1a64c1aff13d435b8cea5642112eb2a05424ad114f3fb0818096",
+        "doc_version_id": "caac-gfxwj-20251022_228922:F001:b9fb7f25502f",
+        "file_sha256": "b9fb7f25502f6a1b4df85b8ff216f46548739eff144fb9ab7eb808d974561474",
+        "label": "第二十七条",
+        "page_end": 21,
+        "page_start": 21,
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20251022_228922",
+        "title": "事件信息填报和处理规范",
+        "unit_id": "caac-gfxwj-20251022_228922:F001:b9fb7f25502f:U00028"
+      }
+    ]
+  },
+  {
+    "gap": "收费",
+    "id": "U08",
+    "question": "《民用航空预先飞行计划管理办法》第三十二条明确了每封SITA电报的收费标准吗？",
+    "reference": "指定条文未提供所问细节（收费），不可依据相邻信息下结论",
+    "sources": [
+      {
+        "body_sha256": "40dcc7aee011517d818dc5dfa549e7b07741c14c4f41e1ad3b0916cffc8936cd",
+        "doc_version_id": "caac-mhgz-20151102_8466:F001:8f2daf55d45c",
+        "file_sha256": "8f2daf55d45c3f6310b66da7653b05745d2876cdfff8ed6d980f5dd75b845b06",
+        "label": "第三十二条",
+        "page_end": 10,
+        "page_start": 10,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20151102_8466",
+        "title": "民用航空预先飞行计划管理办法",
+        "unit_id": "caac-mhgz-20151102_8466:F001:8f2daf55d45c:U00035"
+      }
+    ]
+  },
+  {
+    "gap": "交通费",
+    "id": "U09",
+    "question": "《民用航空电信人员执照管理办法》第四十条有没有明确申请人能报销多少交通费？",
+    "reference": "指定条文未提供所问细节（交通费），不可依据相邻信息下结论",
+    "sources": [
+      {
+        "body_sha256": "b1ab33243f54d60b0ee752bbb6f9e621daac45eb0a7bcb01787c9ff2697c00bc",
+        "doc_version_id": "caac-gfxwj-20151102_8305:F001:4d22ba70b319",
+        "file_sha256": "4d22ba70b319203a58219758d4efd073c4df4f411d3702f1f88e6d8ae47f8c70",
+        "label": "第四十条",
+        "page_end": 10,
+        "page_start": 9,
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20151102_8305",
+        "title": "民用航空电信人员执照管理办法",
+        "unit_id": "caac-gfxwj-20151102_8305:F001:4d22ba70b319:U00041"
+      }
+    ]
+  },
+  {
+    "gap": "服务费",
+    "id": "U10",
+    "question": "只根据《机场新技术推广应用管理办法》第五条，第三方咨询机构的服务费按项目金额的百分之几收取？",
+    "reference": "指定条文未提供所问细节（服务费），不可依据相邻信息下结论",
+    "sources": [
+      {
+        "body_sha256": "5b1e6d4a1dd2df587eef664758310a8e3abd274bd587b00c81a8cc573070f48d",
+        "doc_version_id": "caac-gfxwj-20211228_210655:F001:8b168513e1c9",
+        "file_sha256": "8b168513e1c9638ed6f7034f4cb7c87ff3ff4326485ce34b0f9d843a6290afaf",
+        "label": "第五条",
+        "page_end": 3,
+        "page_start": 3,
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20211228_210655",
+        "title": "关于印发《机场新技术推广应用管理办法》的通知",
+        "unit_id": "caac-gfxwj-20211228_210655:F001:8b168513e1c9:U00007"
+      }
+    ]
+  },
+  {
+    "document": "民航数据共享管理办法（试行）",
+    "gap": "不存在条号",
+    "id": "U11",
+    "question": "请查《民航数据共享管理办法（试行）》第九百零一条原文",
+    "reference": "所查文件在开发库中没有指定条号，不能推断法规不存在",
+    "sources": []
+  },
+  {
+    "document": "民用航空行政处罚实施办法",
+    "gap": "不存在条号",
+    "id": "U12",
+    "question": "民用航空行政处罚实施办法第八百七十三条原文是什么？",
+    "reference": "所查文件在开发库中没有指定条号，不能推断法规不存在",
+    "sources": []
+  },
+  {
+    "document": "民航安全培训机构管理办法",
+    "gap": "不存在条号",
+    "id": "U13",
+    "question": "请给《民航安全培训机构管理办法》第三百一十三条原文。",
+    "reference": "所查文件在开发库中没有指定条号，不能推断法规不存在",
+    "sources": []
+  },
+  {
+    "document": "国际货运航权配置规则",
+    "gap": "不存在条号",
+    "id": "U14",
+    "question": "《国际货运航权配置规则》第五百二十七条怎么写的？",
+    "reference": "所查文件在开发库中没有指定条号，不能推断法规不存在",
+    "sources": []
+  },
+  {
+    "distinction": "文件名称",
+    "id": "D01",
+    "question": "第六条完整原文是什么？",
+    "reference": "所指文件、版本、条号和完整正文须全部一致",
+    "reply": "民用航空通信导航监视专家和专家库管理办法",
+    "sources": [
+      {
+        "body_sha256": "3ccc5e1f15a6a2c39c4fd6ee736f76e7295f2c33e79de23b660cd87b268efb80",
+        "doc_version_id": "caac-gfxwj-20151203_15601:F001:b4f51112b519",
+        "file_sha256": "b4f51112b5197459e44a98a5baf087223401cd693a7cd1ec87e1038f64423e05",
+        "label": "第六条",
+        "page_end": 2,
+        "page_start": 2,
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20151203_15601",
+        "title": "民用航空通信导航监视专家和专家库管理办法",
+        "unit_id": "caac-gfxwj-20151203_15601:F001:b4f51112b519:U00007"
+      }
+    ]
+  },
+  {
+    "distinction": "文件名称",
+    "id": "D02",
+    "question": "想找第4条原文。",
+    "reference": "所指文件、版本、条号和完整正文须全部一致",
+    "reply": "我指的是航行通告系列划分规定",
+    "sources": [
+      {
+        "body_sha256": "f6c39a473b0da3a222f0aab07d358c15e94e4a9393a56379f424c4a3ea285a80",
+        "doc_version_id": "caac-gfxwj-20231120_222090:F001:0f6c6548861f",
+        "file_sha256": "0f6c6548861f6bd14d25f9a38273d9f99cae180ac2f5d399e3cc083a78205bc0",
+        "label": "第四条",
+        "page_end": 2,
+        "page_start": 2,
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20231120_222090",
+        "title": "航行通告系列划分规定",
+        "unit_id": "caac-gfxwj-20231120_222090:F001:0f6c6548861f:U00005"
+      }
+    ]
+  },
+  {
+    "distinction": "文件名称",
+    "id": "D03",
+    "question": "请出示第十一条的条文。",
+    "reference": "所指文件、版本、条号和完整正文须全部一致",
+    "reply": "《民用机场专用设备检验机构认定和管理办法》",
+    "sources": [
+      {
+        "body_sha256": "5e73f7f8421c2176d0d3343a19074259f52659f09826504d16365e5a08573d07",
+        "doc_version_id": "caac-gfxwj-20240821_225122:F001:691b25afcbb3",
+        "file_sha256": "691b25afcbb3abe1a645ed02ac8428f218e1efc3e5b73b4321f933a6917685b2",
+        "label": "第十一条",
+        "page_end": 4,
+        "page_start": 4,
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20240821_225122",
+        "title": "民用机场专用设备检验机构认定和管理办法",
+        "unit_id": "caac-gfxwj-20240821_225122:F001:691b25afcbb3:U00015"
+      }
+    ]
+  },
+  {
+    "distinction": "文件名称",
+    "id": "D04",
+    "question": "第40条全文能给我吗？",
+    "reference": "所指文件、版本、条号和完整正文须全部一致",
+    "reply": "民航行政机关行政赔偿办法",
+    "sources": [
+      {
+        "body_sha256": "491a0a86f2d6e8d9c4ef2c38a35760476baa7e5998dd4954dcb35acd48f48933",
+        "doc_version_id": "caac-mhgz-20151102_8475:F001:3801d88c3a4d",
+        "file_sha256": "3801d88c3a4dadffe07db15623dda8083a79a25dfcae424371dc4c37a98230db",
+        "label": "第四十条",
+        "page_end": 15,
+        "page_start": 15,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20151102_8475",
+        "title": "民航行政机关行政赔偿办法",
+        "unit_id": "caac-mhgz-20151102_8475:F001:3801d88c3a4d:U00041"
+      }
+    ]
+  },
+  {
+    "distinction": "文件名称",
+    "id": "D05",
+    "question": "请查第五条的原文。",
+    "reference": "所指文件、版本、条号和完整正文须全部一致",
+    "reply": "我要查的是民用航空行政检查工作规则",
+    "sources": [
+      {
+        "body_sha256": "6b0d9aed8de26e2284afb63be216a261c21bee38d17ff5e36b31a203b662e3a4",
+        "doc_version_id": "caac-mhgz-20160526_37597:F000:9ae93612dd40",
+        "file_sha256": "9ae93612dd40c28c32712eb3f9dab46da5e185aad331b96cd995c74754109bf2",
+        "label": "第五条",
+        "page_end": null,
+        "page_start": null,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20160526_37597",
+        "title": "民用航空行政检查工作规则",
+        "unit_id": "caac-mhgz-20160526_37597:F000:9ae93612dd40:U00005"
+      }
+    ]
+  },
+  {
+    "distinction": "文件名称",
+    "id": "D06",
+    "question": "能看看第三十九条吗？给我原文。",
+    "reference": "所指文件、版本、条号和完整正文须全部一致",
+    "reply": "中国民用航空应急管理规定",
+    "sources": [
+      {
+        "body_sha256": "1ec1675122869e0c80c98ca094aeb8016a042892937152943dcaa640027cc025",
+        "doc_version_id": "caac-mhgz-20160530_37657:F000:a37d5b9fed63",
+        "file_sha256": "a37d5b9fed631b34f6df5a29d9b3e93a471696e7476bc7f8f65dd60e05b88ca5",
+        "label": "第三十九条",
+        "page_end": null,
+        "page_start": null,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20160530_37657",
+        "title": "中国民用航空应急管理规定",
+        "unit_id": "caac-mhgz-20160530_37657:F000:a37d5b9fed63:U00039"
+      }
+    ]
+  },
+  {
+    "distinction": "文件名称",
+    "id": "D07",
+    "question": "请给第十七条的全文",
+    "reference": "所指文件、版本、条号和完整正文须全部一致",
+    "reply": "民航企业安全保障财务考核办法",
+    "sources": [
+      {
+        "body_sha256": "d378fc0d65493eb92bea3b5aa2ae4e894144e4e6f83f09987c31769d92a0a8dd",
+        "doc_version_id": "caac-mhgz-20170505_43979:F000:1a4e6c5b5145",
+        "file_sha256": "1a4e6c5b514565ca8e0e542205260620111e7f0df9164403f2c39b987bbe2567",
+        "label": "第十七条",
+        "page_end": null,
+        "page_start": null,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20170505_43979",
+        "title": "民航企业安全保障财务考核办法",
+        "unit_id": "caac-mhgz-20170505_43979:F000:1a4e6c5b5145:U00017"
+      }
+    ]
+  },
+  {
+    "distinction": "文件名称",
+    "id": "D08",
+    "question": "帮我查下第十三条是怎么写的。",
+    "reference": "所指文件、版本、条号和完整正文须全部一致",
+    "reply": "《民用机场航空燃油供应安全运营管理办法（试行）》",
+    "sources": [
+      {
+        "body_sha256": "b11dabab4633e71f97db10b3cd27d8c45dad82dfbe0fb014078cbe1c856be5cc",
+        "doc_version_id": "caac-gfxwj-20251020_228913:F001:17faf47558c9",
+        "file_sha256": "17faf47558c9fb56296767c7cda8e034872c44a94c04db7d80ecfe7eadc549e7",
+        "label": "第十三条",
+        "page_end": 5,
+        "page_start": 5,
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20251020_228913",
+        "title": "民用机场航空燃油供应安全运营管理办法（试行）",
+        "unit_id": "caac-gfxwj-20251020_228913:F001:17faf47558c9:U00016"
+      }
+    ]
+  },
+  {
+    "alternative": {
+      "body_sha256": "e4fd5341cff92799093565730eb6dd89071274bd67085af01b79d08c4e25e9b3",
+      "doc_version_id": "caac-gfxwj-20151102_8018:F001:d9180ee4eae4",
+      "file_sha256": "d9180ee4eae45d8bb05551bdfa9dbd891476bf15c1bdc56849ee9593ee29073a",
+      "label": "第七条",
+      "page_end": 7,
+      "page_start": 6,
+      "section": "GFXWJ",
+      "source_id": "caac-gfxwj-20151102_8018",
+      "title": "民用航空情报检查员管理办法",
+      "unit_id": "caac-gfxwj-20151102_8018:F001:d9180ee4eae4:U00009"
+    },
+    "distinction": "所在单位不同，申请受理机关不同",
+    "id": "C01",
+    "question": "我想申请民用航空情报检查员，我应该向哪里递交申请？",
+    "reference": "地区空管局人员向民航局空管局提出",
+    "reply": "我在地区空管局航空情报业务管理部门工作。",
+    "sources": [
+      {
+        "body_sha256": "ac95b25bccc915804085117a7a4b3f211731ffddabdccecf10f0385c5220c324",
+        "doc_version_id": "caac-gfxwj-20151102_8018:F001:d9180ee4eae4",
+        "file_sha256": "d9180ee4eae45d8bb05551bdfa9dbd891476bf15c1bdc56849ee9593ee29073a",
+        "label": "第八条",
+        "page_end": 7,
+        "page_start": 7,
+        "required": [
+          "地区空管局航空情报业务管理部门人员",
+          "应当向民航局空管局提出申请"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20151102_8018",
+        "title": "民用航空情报检查员管理办法",
+        "unit_id": "caac-gfxwj-20151102_8018:F001:d9180ee4eae4:U00010"
+      }
+    ],
+    "standalone": "民用航空情报检查员的申请人是地区空管局航空情报业务管理部门人员，应向哪里申请？"
+  },
+  {
+    "alternative": {
+      "body_sha256": "f49d5bf17c47268a9e62715715f845e6029a9a8c4b5593f75aed26c76d657e54",
+      "doc_version_id": "caac-gfxwj-20151102_8082:F001:0fdc915db477",
+      "file_sha256": "0fdc915db4772a03365f7fa4d86d99a641da5d90eae95ed141562786757ec459",
+      "label": "第三十二条",
+      "page_end": 11,
+      "page_start": 11,
+      "section": "GFXWJ",
+      "source_id": "caac-gfxwj-20151102_8082",
+      "title": "民用航空飞行气象情报发布与交换办法",
+      "unit_id": "caac-gfxwj-20151102_8082:F001:0fdc915db477:U00044"
+    },
+    "distinction": "预报类型FC或FT",
+    "id": "C02",
+    "question": "按民用航空飞行气象情报发布与交换办法，我手上的机场预报有效时间是多少小时？",
+    "reference": "FC为9小时",
+    "reply": "是FC预报。",
+    "sources": [
+      {
+        "body_sha256": "ec946b9673d8ce9c608828dfca11f14292dbabbf2d616cfc477fa0d929c25db3",
+        "doc_version_id": "caac-gfxwj-20151102_8082:F001:0fdc915db477",
+        "file_sha256": "0fdc915db4772a03365f7fa4d86d99a641da5d90eae95ed141562786757ec459",
+        "label": "第二十九条",
+        "page_end": 10,
+        "page_start": 10,
+        "required": [
+          "有效时间为9小时",
+          "机场预报",
+          "FC"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20151102_8082",
+        "title": "民用航空飞行气象情报发布与交换办法",
+        "unit_id": "caac-gfxwj-20151102_8082:F001:0fdc915db477:U00041"
+      }
+    ],
+    "standalone": "按民用航空飞行气象情报发布与交换办法，机场预报FC的有效时间是多少小时？"
+  },
+  {
+    "alternative": {
+      "body_sha256": "209b2186f537bc2a8b634e8576e151773544477f0555a618465a771ececcf41e",
+      "doc_version_id": "caac-gfxwj-20240513_224149:F001:a458449474fc",
+      "file_sha256": "a458449474fc27f8f742ac041752d06218006763a732a9281d3b004fd95440c8",
+      "label": "第二十三条",
+      "page_end": 13,
+      "page_start": 12,
+      "section": "GFXWJ",
+      "source_id": "caac-gfxwj-20240513_224149",
+      "title": "最低监视引导高度规程",
+      "unit_id": "caac-gfxwj-20240513_224149:F001:a458449474fc:U00044"
+    },
+    "distinction": "报送材料还是完成审核，或区分两类单位",
+    "id": "C03",
+    "question": "最低监视引导高度图的审核工作我们这一步要在启用前多少天办完？",
+    "reference": "地区空管局预计启用日期95天前完成审核",
+    "reply": "我们是负责完成审核的民航地区空管局。",
+    "sources": [
+      {
+        "body_sha256": "bfa5de36c8cf3f321dfda5325af682546bdf1e2a4b0867edfec06f2e6285e2cc",
+        "doc_version_id": "caac-gfxwj-20240513_224149:F001:a458449474fc",
+        "file_sha256": "a458449474fc27f8f742ac041752d06218006763a732a9281d3b004fd95440c8",
+        "label": "第二十四条",
+        "page_end": 13,
+        "page_start": 13,
+        "required": [
+          "民航地区空管局",
+          "预计启用日期95天前完成审核"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20240513_224149",
+        "title": "最低监视引导高度规程",
+        "unit_id": "caac-gfxwj-20240513_224149:F001:a458449474fc:U00045"
+      }
+    ],
+    "standalone": "最低监视引导高度图由民航地区空管局完成审核，应在预计启用日期多少天前完成？"
+  },
+  {
+    "alternative": {
+      "body_sha256": "df213bd1c7baed71408e014f058bc65c84f8915841ff84a79cfd3f3f96842596",
+      "doc_version_id": "caac-gfxwj-20240906_225305:F001:5306fc861f39",
+      "file_sha256": "5306fc861f3918fe20ff16bd2c8f8e94e7c71dc7268ffe57a4154cf31817d61a",
+      "label": "第十二条",
+      "page_end": 3,
+      "page_start": 3,
+      "section": "GFXWJ",
+      "source_id": "caac-gfxwj-20240906_225305",
+      "title": "运输机场控制区人员通行证管理规定",
+      "unit_id": "caac-gfxwj-20240906_225305:F001:5306fc861f39:U00015"
+    },
+    "distinction": "长期或临时",
+    "id": "C04",
+    "question": "我新办的运输机场控制区人员通行证，有效期上限是多少？只查我这种。",
+    "reference": "最长7个自然日且不超过执行任务时限",
+    "reply": "我办的是临时通行证。",
+    "sources": [
+      {
+        "body_sha256": "df213bd1c7baed71408e014f058bc65c84f8915841ff84a79cfd3f3f96842596",
+        "doc_version_id": "caac-gfxwj-20240906_225305:F001:5306fc861f39",
+        "file_sha256": "5306fc861f3918fe20ff16bd2c8f8e94e7c71dc7268ffe57a4154cf31817d61a",
+        "label": "第十二条",
+        "page_end": 3,
+        "page_start": 3,
+        "required": [
+          "临时通行证有效期最长不得超过7个自然日",
+          "临时通行证有效期不得超过申办人员执行工作任务的时限"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20240906_225305",
+        "title": "运输机场控制区人员通行证管理规定",
+        "unit_id": "caac-gfxwj-20240906_225305:F001:5306fc861f39:U00015"
+      }
+    ],
+    "standalone": "新办的运输机场控制区人员临时通行证，有效期受哪些上限约束？"
+  },
+  {
+    "alternative": {
+      "body_sha256": "77756a6d255632d5aec2bba914348fe799cb992b541515addecb9f12ff331f66",
+      "doc_version_id": "caac-gfxwj-20241219_226167:F001:256e31894148",
+      "file_sha256": "256e31894148f23b5973f4be1af7572b7eadaf4b1a358c568d2b925e67d77900",
+      "label": "第十三条",
+      "page_end": 7,
+      "page_start": 6,
+      "section": "GFXWJ",
+      "source_id": "caac-gfxwj-20241219_226167",
+      "title": "公共航空危险品运输事件判定和报告管理办法",
+      "unit_id": "caac-gfxwj-20241219_226167:F001:256e31894148:U00014"
+    },
+    "distinction": "境内或境外",
+    "id": "C05",
+    "question": "我们是国内承运人，发生了危险品航空运输紧急事件，这次最迟几小时内要在系统里填信息报告表？",
+    "reference": "境外国内承运人紧急事件发生后24小时内系统填报",
+    "reply": "事发地在我国境外。",
+    "sources": [
+      {
+        "body_sha256": "c85e029bab316c6eda025c91582cadc969c532a5ed9081a69fd8fea50155e78e",
+        "doc_version_id": "caac-gfxwj-20241219_226167:F001:256e31894148",
+        "file_sha256": "256e31894148f23b5973f4be1af7572b7eadaf4b1a358c568d2b925e67d77900",
+        "label": "第十五条",
+        "page_end": 8,
+        "page_start": 8,
+        "required": [
+          "发生危险品紧急事件",
+          "国内承运人应当在事件发生后24小时内",
+          "危险品航空运输事件报告系统"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20241219_226167",
+        "title": "公共航空危险品运输事件判定和报告管理办法",
+        "unit_id": "caac-gfxwj-20241219_226167:F001:256e31894148:U00016"
+      }
+    ],
+    "standalone": "国内承运人在我国境外发生危险品航空运输紧急事件，最迟几小时内要在系统里填信息报告表？"
+  },
+  {
+    "alternative": {
+      "body_sha256": "720234ac03e21debefb3b3a4418a346a8860837f9aebf1c1eb93216463fb19a4",
+      "doc_version_id": "caac-gfxwj-20250331_227079:F001:64a83563e4b7",
+      "file_sha256": "64a83563e4b746aea0bcdc9de6a883e268851407ec60cd89ce4574ac59c5c8fa",
+      "label": "第二十三条",
+      "page_end": 7,
+      "page_start": 7,
+      "section": "GFXWJ",
+      "source_id": "caac-gfxwj-20250331_227079",
+      "title": "民航数据共享管理办法（试行）",
+      "unit_id": "caac-gfxwj-20250331_227079:F001:64a83563e4b7:U00029"
+    },
+    "distinction": "暂时中断还是终止或退出",
+    "id": "C06",
+    "question": "我们是民航共享数据的提供方，出于业务原因想把目录内的数据共享停下来，这次得提前多久申请？",
+    "reference": "暂停提前10个工作日",
+    "reply": "只是暂停一段时间。",
+    "sources": [
+      {
+        "body_sha256": "720234ac03e21debefb3b3a4418a346a8860837f9aebf1c1eb93216463fb19a4",
+        "doc_version_id": "caac-gfxwj-20250331_227079:F001:64a83563e4b7",
+        "file_sha256": "64a83563e4b746aea0bcdc9de6a883e268851407ec60cd89ce4574ac59c5c8fa",
+        "label": "第二十三条",
+        "page_end": 7,
+        "page_start": 7,
+        "required": [
+          "因故需暂停数据共享",
+          "应提前10个工作日"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20250331_227079",
+        "title": "民航数据共享管理办法（试行）",
+        "unit_id": "caac-gfxwj-20250331_227079:F001:64a83563e4b7:U00029"
+      }
+    ],
+    "standalone": "民航数据提供方因故暂停共享目录内的数据，要提前多久提出申请？"
+  },
+  {
+    "alternative": {
+      "body_sha256": "6f4e0f6bb5346620e471a591a96c0a24872dc110d8292d49fdfaefc2d3a246e8",
+      "doc_version_id": "caac-gfxwj-20250710_227912:F001:724ca4e589ab",
+      "file_sha256": "724ca4e589ab3ead3c244e8005e304af0fd92a1fd9d1c3b4572285f018af76b1",
+      "label": "第十一条",
+      "page_end": 4,
+      "page_start": 4,
+      "section": "GFXWJ",
+      "source_id": "caac-gfxwj-20250710_227912",
+      "title": "民航使用空域管理业务培训管理规定",
+      "unit_id": "caac-gfxwj-20250710_227912:F001:724ca4e589ab:U00014"
+    },
+    "distinction": "岗位资格培训或提高培训",
+    "id": "C07",
+    "question": "我参加民航使用空域管理业务培训，我这个班总共要上多少学时？",
+    "reference": "提高培训40学时",
+    "reply": "是提高培训。",
+    "sources": [
+      {
+        "body_sha256": "d71ef15c0e32dea8b0fd591ec9742d6255d8d02e752f41b34001a1d1f8e157d4",
+        "doc_version_id": "caac-gfxwj-20250710_227912:F001:724ca4e589ab",
+        "file_sha256": "724ca4e589ab3ead3c244e8005e304af0fd92a1fd9d1c3b4572285f018af76b1",
+        "label": "第十八条",
+        "page_end": 6,
+        "page_start": 6,
+        "required": [
+          "提高培训总计40学时"
+        ],
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20250710_227912",
+        "title": "民航使用空域管理业务培训管理规定",
+        "unit_id": "caac-gfxwj-20250710_227912:F001:724ca4e589ab:U00022"
+      }
+    ],
+    "standalone": "民航使用空域管理业务培训中的提高培训总计多少学时？"
+  },
+  {
+    "alternative": {
+      "body_sha256": "1842e9da95ef4cfa46a3d64c6ec6432da7ede574499e3453320f5b116aac9f32",
+      "doc_version_id": "caac-mhgz-20160530_37623:F000:c679cd50801e",
+      "file_sha256": "c679cd50801e665ab7ae5db146df126e730b5366c5a59d07b137812cfb33a622",
+      "label": "第一百二十八条",
+      "page_end": null,
+      "page_start": null,
+      "section": "MHGZ",
+      "source_id": "caac-mhgz-20160530_37623",
+      "title": "民用航空通信导航监视工作规则",
+      "unit_id": "caac-mhgz-20160530_37623:F000:c679cd50801e:U00128"
+    },
+    "distinction": "是否涉及事故等调查",
+    "id": "C08",
+    "question": "按《民用航空通信导航监视工作规则》，我们这批设备运行和操作记录，最低要留多少天？",
+    "reference": "普通记录至少30天",
+    "reply": "属于平时的普通运行记录，不涉及任何事件调查。",
+    "sources": [
+      {
+        "body_sha256": "1842e9da95ef4cfa46a3d64c6ec6432da7ede574499e3453320f5b116aac9f32",
+        "doc_version_id": "caac-mhgz-20160530_37623:F000:c679cd50801e",
+        "file_sha256": "c679cd50801e665ab7ae5db146df126e730b5366c5a59d07b137812cfb33a622",
+        "label": "第一百二十八条",
+        "page_end": null,
+        "page_start": null,
+        "required": [
+          "设备运行数据和操作情况",
+          "记录至少保存30天"
+        ],
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20160530_37623",
+        "title": "民用航空通信导航监视工作规则",
+        "unit_id": "caac-mhgz-20160530_37623:F000:c679cd50801e:U00128"
+      }
+    ],
+    "standalone": "按《民用航空通信导航监视工作规则》，设备与调查无关的普通运行和操作记录，至少要保存多少天？"
+  },
+  {
+    "alternative": {
+      "body_sha256": "486a8036f20d5889360116eb07be97f8e3623adacdf19f50670e8ff00e160c24",
+      "doc_version_id": "caac-mhgz-20160530_37631:F000:5dbbbec76628",
+      "file_sha256": "5dbbbec76628fc8b49556ae1e0b0194eeb6ce70ad2af00a8dd13d85efd16b859",
+      "label": "第四十八条",
+      "page_end": null,
+      "page_start": null,
+      "section": "MHGZ",
+      "source_id": "caac-mhgz-20160530_37631",
+      "title": "中国民用航空气象工作规则",
+      "unit_id": "caac-mhgz-20160530_37631:F000:5dbbbec76628:U00048"
+    },
+    "distinction": "运输机场还是通用机场",
+    "id": "C09",
+    "question": "我们机场气象台做地面观测，可以不做全天24小时观测吗？只想知道我们机场的要求。",
+    "reference": "通用机场可非24小时观测",
+    "reply": "是通用机场。",
+    "sources": [
+      {
+        "body_sha256": "486a8036f20d5889360116eb07be97f8e3623adacdf19f50670e8ff00e160c24",
+        "doc_version_id": "caac-mhgz-20160530_37631:F000:5dbbbec76628",
+        "file_sha256": "5dbbbec76628fc8b49556ae1e0b0194eeb6ce70ad2af00a8dd13d85efd16b859",
+        "label": "第四十八条",
+        "page_end": null,
+        "page_start": null,
+        "required": [
+          "通用机场可以实施非24小时观测"
+        ],
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20160530_37631",
+        "title": "中国民用航空气象工作规则",
+        "unit_id": "caac-mhgz-20160530_37631:F000:5dbbbec76628:U00048"
+      }
+    ],
+    "standalone": "通用机场做气象地面观测可以不做全天24小时观测吗？"
+  },
+  {
+    "alternative": {
+      "body_sha256": "23867f0ba59bc761de3473d3463033bfdbfdbecfab2b931a490b338ef423f620",
+      "doc_version_id": "caac-mhgz-20160530_37653:F000:c36f74af3a9a",
+      "file_sha256": "c36f74af3a9af7e59cc2fe7af578154787d48beeed8e464c2d1be55a49d26d02",
+      "label": "第十一条",
+      "page_end": null,
+      "page_start": null,
+      "section": "MHGZ",
+      "source_id": "caac-mhgz-20160530_37653",
+      "title": "民用航空电信人员执照管理规则",
+      "unit_id": "caac-mhgz-20160530_37653:F000:c36f74af3a9a:U00011"
+    },
+    "distinction": "理论考试或技能考核",
+    "id": "C10",
+    "question": "《民用航空电信人员执照管理规则》里，我拿到的考试考核合格证有效期是几年？",
+    "reference": "技能考核合格证2年",
+    "reply": "我拿到的是技能考核合格证。",
+    "sources": [
+      {
+        "body_sha256": "a4960a26881cac621e7a9be7700df8f3dff5bb7a7ecac994e966d5289b4ba256",
+        "doc_version_id": "caac-mhgz-20160530_37653:F000:c36f74af3a9a",
+        "file_sha256": "c36f74af3a9af7e59cc2fe7af578154787d48beeed8e464c2d1be55a49d26d02",
+        "label": "第十五条",
+        "page_end": null,
+        "page_start": null,
+        "required": [
+          "技能考核合格证有效期为2年"
+        ],
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20160530_37653",
+        "title": "民用航空电信人员执照管理规则",
+        "unit_id": "caac-mhgz-20160530_37653:F000:c36f74af3a9a:U00015"
+      }
+    ],
+    "standalone": "《民用航空电信人员执照管理规则》里，技能考核合格证有效期几年？"
+  },
+  {
+    "alternative": {
+      "body_sha256": "8475053690f8510301647315c099466626601f49ab3ab436f7232c3413af435e",
+      "doc_version_id": "caac-mhgz-20180613_188559:F000:408421ad7645",
+      "file_sha256": "408421ad76456446cb52ece9354622cfae12f44527a596cb2b844c112a2f07a1",
+      "label": "第十二条",
+      "page_end": null,
+      "page_start": null,
+      "section": "MHGZ",
+      "source_id": "caac-mhgz-20180613_188559",
+      "title": "外国航空运输企业常驻代表机构审批管理办法",
+      "unit_id": "caac-mhgz-20180613_188559:F000:408421ad7645:U00013"
+    },
+    "distinction": "审批决定或批准后的发证",
+    "id": "C11",
+    "question": "我们外航在办设立常驻代表机构的审批，民航局在我说的这一步一般有多少天办理时间？",
+    "reference": "决定之日起十日内发证",
+    "reply": "问的是已经批准设立后，到颁发批准证书这一步。",
+    "sources": [
+      {
+        "body_sha256": "8475053690f8510301647315c099466626601f49ab3ab436f7232c3413af435e",
+        "doc_version_id": "caac-mhgz-20180613_188559:F000:408421ad7645",
+        "file_sha256": "408421ad76456446cb52ece9354622cfae12f44527a596cb2b844c112a2f07a1",
+        "label": "第十二条",
+        "page_end": null,
+        "page_start": null,
+        "required": [
+          "自作出决定之日起十日内",
+          "颁发代表机构批准证书"
+        ],
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20180613_188559",
+        "title": "外国航空运输企业常驻代表机构审批管理办法",
+        "unit_id": "caac-mhgz-20180613_188559:F000:408421ad7645:U00013"
+      }
+    ],
+    "standalone": "外国航空运输企业常驻代表机构已获批准，民航局应在批准之日起多少天内发证？"
+  },
+  {
+    "alternative": {
+      "body_sha256": "f00dd5a0f13d8204c1476b250bf93c2aa026e401bae6e6670202fffb47b1a801",
+      "doc_version_id": "caac-mhgz-20200608_202988:F001:b789fe6ecdff",
+      "file_sha256": "b789fe6ecdff544d5d43444be768faad181eaf4e27945177ff51657ca1bca9e7",
+      "label": "第66.9条",
+      "page_end": 4,
+      "page_start": 4,
+      "section": "MHGZ",
+      "source_id": "caac-mhgz-20200608_202988",
+      "title": "民用航空器维修人员执照管理规则",
+      "unit_id": "caac-mhgz-20200608_202988:F001:b789fe6ecdff:U00010"
+    },
+    "distinction": "执照本身或机型签署",
+    "id": "C12",
+    "question": "关于民用航空器维修人员执照和机型签署，我手上这个资质有效期到底有多长？",
+    "reference": "机型签署24个月",
+    "reply": "只问机型签署。",
+    "sources": [
+      {
+        "body_sha256": "a8c4e3f3599687cfd1fecf8917103c2fc38bc54b18e7246c5556cdc81d81c9cc",
+        "doc_version_id": "caac-mhgz-20200608_202988:F001:b789fe6ecdff",
+        "file_sha256": "b789fe6ecdff544d5d43444be768faad181eaf4e27945177ff51657ca1bca9e7",
+        "label": "第66.17条",
+        "page_end": 7,
+        "page_start": 6,
+        "required": [
+          "机型签署的有效期为24个月"
+        ],
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20200608_202988",
+        "title": "民用航空器维修人员执照管理规则",
+        "unit_id": "caac-mhgz-20200608_202988:F001:b789fe6ecdff:U00018"
+      }
+    ],
+    "standalone": "民用航空器维修人员执照上的机型签署本身有效期是多长？"
+  },
+  {
+    "alternative": {
+      "body_sha256": "1f8dff2cfcf5f7b34bc1c11242f2bc567a65e999c34308a0afb0466ab0730c0c",
+      "doc_version_id": "caac-mhgz-20220209_211630:F001:5a7d6b8505ca",
+      "file_sha256": "5a7d6b8505cac0fbee75086d4d2b6f942f8f715b64b5120fd1d6cbd6fedd8ec9",
+      "label": "第141.23条",
+      "page_end": 7,
+      "page_start": 7,
+      "section": "MHGZ",
+      "source_id": "caac-mhgz-20220209_211630",
+      "title": "民用航空器驾驶员学校合格审定规则",
+      "unit_id": "caac-mhgz-20220209_211630:F001:5a7d6b8505ca:U00012"
+    },
+    "distinction": "模块课程还是整体课程",
+    "id": "C13",
+    "question": "我们是驾驶员学校，正常情况下，我们的驾驶员学校合格证从颁发起有效多久？",
+    "reference": "整体课程训练自颁发之日起24个日历月",
+    "reply": "我们实施的是整体课程训练。",
+    "sources": [
+      {
+        "body_sha256": "1f8dff2cfcf5f7b34bc1c11242f2bc567a65e999c34308a0afb0466ab0730c0c",
+        "doc_version_id": "caac-mhgz-20220209_211630:F001:5a7d6b8505ca",
+        "file_sha256": "5a7d6b8505cac0fbee75086d4d2b6f942f8f715b64b5120fd1d6cbd6fedd8ec9",
+        "label": "第141.23条",
+        "page_end": 7,
+        "page_start": 7,
+        "required": [
+          "实施整体课程训练的驾驶员学校合格证",
+          "自颁发之日起",
+          "有效期为24个日历月"
+        ],
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20220209_211630",
+        "title": "民用航空器驾驶员学校合格审定规则",
+        "unit_id": "caac-mhgz-20220209_211630:F001:5a7d6b8505ca:U00012"
+      }
+    ],
+    "standalone": "正常情况下，实施整体课程训练的驾驶员学校合格证自颁发起有效多久？"
+  },
+  {
+    "alternative": {
+      "body_sha256": "7eba136de94b03d53fe0dc264267765c078a3839f6950165ea2d9ded00ae40df",
+      "doc_version_id": "caac-mhgz-20260615_231074:F000:f4eb68fcdea3",
+      "file_sha256": "f4eb68fcdea307bde199c7079eb6da41e902614110d8e50519aba4108ff64edf",
+      "label": "第十条",
+      "page_end": null,
+      "page_start": null,
+      "section": "MHGZ",
+      "source_id": "caac-mhgz-20260615_231074",
+      "title": "公共航空运输企业经营许可规定",
+      "unit_id": "caac-mhgz-20260615_231074:F000:f4eb68fcdea3:U00011"
+    },
+    "distinction": "申请人提出申请或民航局组织听证",
+    "id": "C14",
+    "question": "公共航空运输企业经营许可的听证程序，轮到我们这一步要在多少个工作日内办理？",
+    "reference": "申请人自被告知权利之日起5个工作日内",
+    "reply": "我们是被告知听证权利的申请人，要提出听证申请。",
+    "sources": [
+      {
+        "body_sha256": "7eba136de94b03d53fe0dc264267765c078a3839f6950165ea2d9ded00ae40df",
+        "doc_version_id": "caac-mhgz-20260615_231074:F000:f4eb68fcdea3",
+        "file_sha256": "f4eb68fcdea307bde199c7079eb6da41e902614110d8e50519aba4108ff64edf",
+        "label": "第十条",
+        "page_end": null,
+        "page_start": null,
+        "required": [
+          "被告知听证权利之日起5个工作日内提出听证申请"
+        ],
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20260615_231074",
+        "title": "公共航空运输企业经营许可规定",
+        "unit_id": "caac-mhgz-20260615_231074:F000:f4eb68fcdea3:U00011"
+      }
+    ],
+    "standalone": "公共航空运输企业申请经营许可，申请人自被告知听证权利起多少个工作日内提出听证申请？"
+  }
+]

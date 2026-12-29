@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="734" viewBox="0 0 1260 734" role="img" aria-labelledby="name desc">
+<title id="name">14 个相同场景，两种问法的实测对照</title>
+<desc id="desc">补充条件后再问时，前五条找齐六组，读齐五组，答对一组。一次说全条件时，分别为十三组、十二组、十组。</desc>
+<metadata>来源为问答系统附件 10-独立评估/metrics.json 的 followup_retrieval、controls_retrieval。2026-12-29。每列分母均为14。与逐题核对页同批观测。</metadata>
+<style>
+text { font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif; fill:#163248; font-variant-numeric:tabular-nums }
+.head{font-size:37px;font-weight:700}.sub{font-size:21px;fill:#496375}.metric{font-size:25px;font-weight:700}.lab{font-size:20px;fill:#4c6171}
+.num{font-size:23px;font-weight:700}.tick{font-size:19px;fill:#546b7d;text-anchor:middle}
+.one{fill:#08668a}.two{fill:#aa431b}.grid{stroke:#dfe7eb;stroke-width:1}.base{stroke:#b0c3cd;stroke-width:1.5}
+</style>
+<rect width="1260" height="734" fill="#fff"/>
+<text class="head" x="54" y="65">同样的 14 个场景，条件分两轮说时只答对 1 组</text>
+<text class="sub" x="55" y="108">只比较条件已经给齐的这一轮。每组都用新的会话，超时也计入分母。</text>
+<rect x="55" y="140" width="28" height="20" class="two"/><text x="96" y="158" font-size="22">先问，再补条件（C 组第二轮）</text>
+<rect x="472" y="140" width="28" height="20" class="one"/><text x="513" y="158" font-size="22">一次说全（S 组单问）</text>
+<text x="1120" y="158" class="sub" text-anchor="end">单位为组</text>
+<g class="grid">
+  <path d="M305 216V630" class="base"/>
+  <path d="M415 216V630" class="grid"/>
+  <path d="M525 216V630" class="grid"/>
+  <path d="M635 216V630" class="grid"/>
+  <path d="M745 216V630" class="grid"/>
+  <path d="M855 216V630" class="grid"/>
+  <path d="M965 216V630" class="grid"/>
+  <path d="M1075 216V630" class="grid"/>
+</g>
+<text class="tick" x="305" y="206">0</text>
+<text class="tick" x="415" y="206">2</text>
+<text class="tick" x="525" y="206">4</text>
+<text class="tick" x="635" y="206">6</text>
+<text class="tick" x="745" y="206">8</text>
+<text class="tick" x="855" y="206">10</text>
+<text class="tick" x="965" y="206">12</text>
+<text class="tick" x="1075" y="206">14</text>
+<g transform="translate(0 232)">
+  <text x="55" y="34" class="metric">前五条找齐依据</text>
+  <text x="55" y="70" class="lab">融合检索结果</text>
+  <rect class="two" x="305" y="0" width="330" height="33"/>
+  <text class="num two" x="650" y="25">6 / 14</text>
+  <rect class="one" x="305" y="46" width="715" height="33"/>
+  <text class="num one" x="1035" y="71">13 / 14</text>
+</g>
+<g transform="translate(0 370)">
+  <text x="55" y="34" class="metric">读齐所需条文</text>
+  <text x="55" y="70" class="lab">工具读取记录</text>
+  <rect class="two" x="305" y="0" width="275" height="33"/>
+  <text class="num two" x="595" y="25">5 / 14</text>
+  <rect class="one" x="305" y="46" width="660" height="33"/>
+  <text class="num one" x="980" y="71">12 / 14</text>
+</g>
+<g transform="translate(0 508)">
+  <text x="55" y="34" class="metric">严格答对</text>
+  <text x="55" y="70" class="lab">回答和证据均达标</text>
+  <rect class="two" x="305" y="0" width="55" height="33"/>
+  <text class="num two" x="375" y="25">1 / 14</text>
+  <rect class="one" x="305" y="46" width="550" height="33"/>
+  <text class="num one" x="870" y="71">10 / 14</text>
+</g>
+<path class="grid" d="M55 340H1205M55 478H1205M55 640H1205"/>
+<text class="sub" x="55" y="682">9 组仅在一次说全时答对，1 组两种问法均答对，4 组均未通过。</text>
+<text class="lab" x="55" y="715">措辞、会话历史和调用时的服务状态均有差异，不能把全部分差归因于上下文处理。</text>
+</svg>
