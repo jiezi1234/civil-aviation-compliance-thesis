@@ -8,6 +8,7 @@ from unittest.mock import patch
 from fastapi.testclient import TestClient
 
 from check_agent_decision import CHOICE, FLIGHT, HIT, Scripted, fixture
+from qa_dev.cross_index import article
 from check_dialogue_api import start, send
 from qa_dev import clarification, dialogue
 from qa_dev.api import make_app
@@ -54,7 +55,7 @@ class Refinements(unittest.TestCase):
         self.assertFalse(self.calls[-1].facts)
 
     def test_explicit_title_and_ordinal_work_as_replies(self):
-        for reply in ("归档规则","《归档规则》","我想查的是《归档规则》"):
+        for reply in ("归档规则","《归档规则》","我想查的是《归档规则》","我想查的是归档规则"):
             with self.subTest(reply=reply):
                 self.say("第一条说了什么？",action="new")
                 out = self.say(reply)
@@ -164,6 +165,61 @@ class Refinements(unittest.TestCase):
         self.assertIn("甲方办理登记",out["answer"])
         self.assertNotIn("clarification",self.ctx)
         self.assertNotIn("哪项业务",out["answer"])
+
+    def with_editions(self):
+        base = self.sources.base
+        base.rows["a"]["title"] = "中华人民共和国示例法(2021年版)"
+        base.rows["b"]["title"] = base.rows["c"]["title"] = "中华人民共和国示例法(2026年7月1日起施行)"
+        base.titles = {r["title"] for r in base.rows.values()}
+        base.addresses = {(r["title"],article(r["label"])):[uid] for uid,r in base.rows.items()}
+
+    def test_same_law_different_editions_and_year_in_one_or_two_replies(self):
+        self.with_editions()
+        for question,year,uid in [("示例法第一条原文","2021年版","a"),
+                                  ("《中华人民共和国示例法》第一条","2026","c"),
+                                  ("请查示例法第一条原文","选第二个","c")]:
+            with self.subTest(question=question):
+                out = self.say(question,action="new")
+                self.assertEqual(out["decision"]["reason"],"ambiguous_version")
+                self.assertEqual(len(out["clarification"]["options"]),2)
+                reply = self.say(year)
+                self.assertEqual(reply["citations"][0]["unit_id"],uid)
+                self.assertEqual(self.calls[-1].question.count("示例法"),1)
+        self.assertEqual(self.say("第一条原文",action="new")["decision"]["reason"],"ambiguous_document")
+        self.assertEqual(self.say("示例法")["decision"]["reason"],"ambiguous_version")
+        self.assertEqual(self.say("2021")["citations"][0]["unit_id"],"a")
+        self.assertFalse(self.model.calls)
+
+    def test_do_not_infer_applicability_from_edition_year_or_a_missing_label(self):
+        self.with_editions()
+        self.assertEqual(self.say("示例法第二条原文")["decision"]["reason"],"ambiguous_version")
+        self.assertEqual(self.say("2021")["decision"]["reason"],"document_not_found")
+        for text,reason in [("2020年版","version_not_found"),("现行的","unverified_version"),
+                            ("最新的","unverified_version")]:
+            self.say("示例法第一条原文",action="new")
+            out = self.say(text)
+            self.assertEqual(out["decision"]["reason"],reason)
+            self.assertFalse(self.ctx.get("refs") or out["citations"])
+        self.assertEqual(self.say("现行示例法第一条原文",action="new")["decision"]["reason"],"unverified_version")
+        self.assertFalse(self.model.calls)
+
+    def test_explicit_year_in_first_question_only_matches_a_real_title(self):
+        self.with_editions()
+        for message,uid in [("2026年版示例法第一条原文","c"),("示例法2021年版第一条原文","a"),
+                            ("《示例法》2026年版第一条原文","c"),("《示例法(2021年版)》第一条原文","a")]:
+            with self.subTest(message=message):
+                self.assertEqual(self.say(message,action="new")["citations"][0]["unit_id"],uid)
+        self.assertEqual(self.say("示例法2022年版第一条原文",action="new")["decision"]["reason"],"document_not_found")
+        self.assertFalse(self.model.calls)
+
+    def test_substantive_question_keeps_the_chosen_version_and_subject(self):
+        self.with_editions()
+        query = "根据《示例法》，登记由谁办理？"
+        self.assertEqual(self.say(query)["decision"]["reason"],"ambiguous_version")
+        self.assertFalse(self.model.calls)
+        reply = self.say("2021年")
+        self.assertEqual(self.calls[-1].question,query.replace("示例法","中华人民共和国示例法(2021年版)"))
+        self.assertEqual(reply["citations"][0]["unit_id"],"a")
 
     def test_overflow_cannot_silently_discard_original_facts(self):
         self.say("飞机飞行中发生异常怎么办"+ "啊"*480)

@@ -199,6 +199,21 @@ class EvidenceDecisions(unittest.TestCase):
                         "行李延误时承运人有什么要求","空中颠簸后由谁报告？"]:
             self.assertIsNone(clarification.broad_goal(precise))
 
+    def test_unquoted_catalog_title_does_not_need_a_second_confirmation(self):
+        for question in ("查归档规则第一条原文","请帮我查归档规则中的第一条","归档规则第一条的原文是什么",
+                         "请查《归档规则》第一条原文"," 归档规则 第 1 条 全文"):
+            with self.subTest(question=question):
+                answer = self.run_query(question=question)
+                self.assertEqual(answer["decision"]["reason"],"verified_source")
+                self.assertEqual(answer["citations"][0]["unit_id"],"c")
+                self.assertFalse(self.model.calls)
+        for question in ("不是归档规则第一条","归档规则和演示文件第一条","新归档规则第一条",
+                         "演示文件第一条与归档规则第一条","归档规则关于材料的第一条"):
+            self.assertNotEqual(self.run_query(question=question)["decision"]["action"],"answer")
+        out = self.run_query(dict(status="empty"),question="归档规则第一条原文有收费金额吗？")
+        self.assertEqual(out["decision"]["reason"],"no_direct_evidence")
+        self.assertTrue(self.model.calls)
+
     def test_second_question_requires_paired_evidence_and_unresolved_facts(self):
         msg = FLIGHT + "，我关心机组处置"
         text = "在液压系统失效，或者停止液压系统工作时，机长核对记录。"

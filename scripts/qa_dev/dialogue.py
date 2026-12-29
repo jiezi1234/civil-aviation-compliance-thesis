@@ -53,8 +53,9 @@ def _answer(sources, previous, turn, plan, run,agent):
     refinements = current.get("refinements", [])
     if plan.kind == "refine":
         state, value = plan.refinement
-        if state == "unknown":
-            return _forget_links(current) | {"gap_reason":"unresolved_scope"}, decision.gap("unresolved_scope")
+        if state in {"unknown","unverified_version","version_not_found"}:
+            reason = "unresolved_scope" if state=="unknown" else state
+            return _forget_links(current) | {"gap_reason":reason}, decision.gap(reason)
         if state == "replace":
             refinements = [dict(slot="purpose",value=value,turn=turn.revision+1)]
         else:
@@ -98,7 +99,7 @@ def _answer(sources, previous, turn, plan, run,agent):
         out = agent(Question(question=root,facts=values),kind="report")
     else:
         # Only the original query and explicit answers to the active question are in scope.
-        query = clarification.refined_query(root, refinements)
+        query = clarification.refined_query(root, refinements, getattr(sources,"base",None))
         if len(query) > 500:
             return current, decision.annotate(references.result("clarify",
                 "原问题和补充内容合计过长。请把查询范围和问题合成一句较短的新问题。"),reason="query_length")

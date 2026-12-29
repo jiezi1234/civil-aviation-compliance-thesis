@@ -4,12 +4,13 @@ import re
 from . import answer, clarification, decision, references
 
 
-def original_request(question):
+def original_request(question, base=None):
     """A unique address permits a local full-text read, never a substantive conclusion."""
-    q = clarification.normalized(question)
+    q = clarification.marked_address(question,base)
     if not re.search(clarification.LABEL,q):
         return False
     rest = re.sub(clarification.LABEL,"",clarification.NAMES.sub("",q))
+    rest = clarification.REQUEST_PREFIX.sub("",rest)
     return not rest.strip("。，,?!！？") or references.looks_like_source(rest)
 
 
@@ -24,7 +25,7 @@ def candidates(base,question):
     named, state = answer.anchor(question, base)
     if state in {"empty","clarify"}:
         return [],False,state
-    exact = bool(named and re.search(references.LABEL, question))
+    exact = bool(named and re.search(clarification.LABEL, clarification.normalized(question)))
     terms = _terms(question)
     candidates = []
     for uid in named or base.rows:
@@ -40,7 +41,7 @@ def lookup(base, question, *, selected=None, timeout=False):
         # The checked FTS5 hits are authoritative here. Do not search a second,
         # smaller set or replace them with unverified substring matches.
         named,state = answer.anchor(question,base)
-        exact = bool(named and len(named)==1 and set(named)==set(selected) and original_request(question))
+        exact = bool(named and len(named)==1 and set(named)==set(selected) and original_request(question,base))
         candidates_list = list(selected)
     else:
         candidates_list,exact,state = candidates(base,question)

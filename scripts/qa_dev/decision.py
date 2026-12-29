@@ -8,6 +8,8 @@ GAPS = {
     "no_candidates": "在当前开发库的检索范围内没有找到匹配条文。不能据此认定没有相关规定。",
     "no_direct_evidence": "本轮核对的条文不能直接回答这个问题。不能据此认定没有相关规定。",
     "document_not_found": "当前开发库未定位到指定的文件或条号，无法核对原文。不能据此认定该规定不存在。",
+    "version_not_found": "当前开发库未能定位到所选年份的版本，不能直接改用其他版本作答。",
+    "unverified_version": "仅凭开发库的版本名称无法判定现行效力或个案适用性。可以按明确的年份和条号查阅收录的原文。",
     "conflicting_sources": "本次查到的资料无法确定应采用哪项规定，暂不作出结论。需要进一步核对版本和适用范围。",
     "unresolved_scope": "目前还不能确定适用范围，不能把不同情形的规定合并成一个答案。",
     "selection_unavailable": "已查到关联路径，但选取原句的服务暂时不可用，未能核对问题的直接依据。",
@@ -51,7 +53,8 @@ def gap(reason, message=None):
 
 def ask(prompt, reason=None):
     if not reason:
-        reason = {"purpose":"ambiguous_goal","document":"ambiguous_document"}.get(prompt["slot"],"missing_scope")
+        reason = {"purpose":"ambiguous_goal","document":"ambiguous_document",
+                  "version":"ambiguous_version"}.get(prompt["slot"],"missing_scope")
     return annotate(result("clarify", prompt["question"], clarification=prompt), reason=reason)
 
 
@@ -61,6 +64,8 @@ def address_issue(base, question, state):
     if hasattr(base,"addresses"):
         pending = clarification.address(question, base)
         if pending:
+            if pending["slot"]=="version" and clarification.CURRENT.search(question):
+                return gap("unverified_version")
             return ask(pending)
         if len(re.findall(clarification.LABEL, question)) == 1 and len(clarification.NAMES.findall(question)) <= 1:
             return gap("conflicting_sources")

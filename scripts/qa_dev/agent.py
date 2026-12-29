@@ -109,7 +109,7 @@ class TurnAgent:
                     self.reply = decision.ask(pending)
                     self.reply["model_mode"] = "local"
                     return
-                if req.mode=="hybrid" and len(anchors)==1 and local_lookup.original_request(q):
+                if req.mode=="hybrid" and len(anchors)==1 and local_lookup.original_request(q,t.base):
                     t.anchors,t.force_lexical = anchors,True
                     return
                 if req.mode=="hybrid" and clarification.needs_event_check(q) and not CROSS_INTENT.search(q):

@@ -58,9 +58,10 @@ class DevelopmentCorpus(Corpus):
 
     def match_address(self, question):
         """Apply explicit document/number constraints before either retrieval channel truncates."""
-        from .cross_index import normalized, article, LABEL
-        query = normalized(question)
-        titles = re.findall(r"《((?:[^《》\n]|《[^《》\n]+》)+)》", query)
+        from .cross_index import article, LABEL
+        from .clarification import NAMES, editions, marked_address
+        query = marked_address(question,self)
+        titles = NAMES.findall(query)
         labels = re.findall(LABEL, query)
         if not titles and not labels:
             return [], None
@@ -77,6 +78,7 @@ class DevelopmentCorpus(Corpus):
                     for u in keys]
         if not uids:
             return [], "empty"
-        if number and len(uids) > 1:
+        # A number missing from one edition must not silently select a different year.
+        if (number and len(uids)>1) or len(editions(title,self))>1:
             return [], "clarify"
         return uids, None

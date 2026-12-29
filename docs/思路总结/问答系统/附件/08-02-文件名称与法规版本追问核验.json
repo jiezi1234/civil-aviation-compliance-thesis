@@ -1,0 +1,502 @@
+{
+  "cases": 9,
+  "chat_calls": 0,
+  "checked_on": "2026-12-29T15:50:38+08:00",
+  "embeddings": 0,
+  "failed_calls": 0,
+  "model": "deepseek-flash",
+  "passed": 16,
+  "policy": "evidence-v1",
+  "release": "f13c8f4dbc0f2996d8fc9035fd9978b250a2a2219d96ccd6e579be943a1f7f06",
+  "results": [
+    {
+      "case": "省略书名号",
+      "chat_calls": 0,
+      "citations": [
+        {
+          "end": 281,
+          "label": "第二十九条",
+          "ref": "E1",
+          "start": 0,
+          "title": "航班正常管理规定"
+        }
+      ],
+      "decision": {
+        "action": "answer",
+        "partial": false,
+        "reason": "verified_source"
+      },
+      "embeddings": 0,
+      "expected": "verified_source",
+      "failed_calls": 0,
+      "fallback": false,
+      "hops": 0,
+      "passed": true,
+      "question": "航班正常管理规定第二十九条原文",
+      "route": "new",
+      "status": "source_only",
+      "tools": [
+        {
+          "status": "ok",
+          "tool": "search_clauses"
+        },
+        {
+          "status": "ok",
+          "tool": "get_clauses"
+        }
+      ],
+      "turn": 1
+    },
+    {
+      "case": "分隔条号",
+      "chat_calls": 0,
+      "citations": [
+        {
+          "end": 281,
+          "label": "第二十九条",
+          "ref": "E1",
+          "start": 0,
+          "title": "航班正常管理规定"
+        }
+      ],
+      "decision": {
+        "action": "answer",
+        "partial": false,
+        "reason": "verified_source"
+      },
+      "embeddings": 0,
+      "expected": "verified_source",
+      "failed_calls": 0,
+      "fallback": false,
+      "hops": 0,
+      "passed": true,
+      "question": "请查 航班正常管理规定 第 29 条 全文",
+      "route": "new",
+      "status": "source_only",
+      "tools": [
+        {
+          "status": "ok",
+          "tool": "search_clauses"
+        },
+        {
+          "status": "ok",
+          "tool": "get_clauses"
+        }
+      ],
+      "turn": 1
+    },
+    {
+      "case": "口语补充",
+      "chat_calls": 0,
+      "citations": [],
+      "clarification": {
+        "options": [],
+        "question": "多份文件都有第二十九条。你想查哪份文件？可以直接回复文件名。",
+        "slot": "document"
+      },
+      "decision": {
+        "action": "clarify",
+        "partial": false,
+        "reason": "ambiguous_document"
+      },
+      "embeddings": 0,
+      "expected": "ambiguous_document",
+      "failed_calls": 0,
+      "fallback": false,
+      "hops": 0,
+      "passed": true,
+      "question": "第二十九条原文",
+      "route": "new",
+      "status": "clarify",
+      "tools": [],
+      "turn": 1
+    },
+    {
+      "case": "口语补充",
+      "chat_calls": 0,
+      "citations": [
+        {
+          "end": 281,
+          "label": "第二十九条",
+          "ref": "E1",
+          "start": 0,
+          "title": "航班正常管理规定"
+        }
+      ],
+      "decision": {
+        "action": "answer",
+        "partial": false,
+        "reason": "verified_source"
+      },
+      "embeddings": 0,
+      "expected": "verified_source",
+      "failed_calls": 0,
+      "fallback": false,
+      "hops": 0,
+      "passed": true,
+      "question": "我想查的是航班正常管理规定",
+      "route": "refine",
+      "status": "source_only",
+      "tools": [
+        {
+          "status": "ok",
+          "tool": "search_clauses"
+        },
+        {
+          "status": "ok",
+          "tool": "get_clauses"
+        }
+      ],
+      "turn": 2
+    },
+    {
+      "case": "指定年份",
+      "chat_calls": 0,
+      "citations": [
+        {
+          "end": 77,
+          "label": "第一条",
+          "ref": "E1",
+          "start": 0,
+          "title": "中华人民共和国民用航空法（2021年版）"
+        }
+      ],
+      "decision": {
+        "action": "answer",
+        "partial": false,
+        "reason": "verified_source"
+      },
+      "embeddings": 0,
+      "expected": "verified_source",
+      "failed_calls": 0,
+      "fallback": false,
+      "hops": 0,
+      "passed": true,
+      "question": "2021年版民用航空法第一条原文",
+      "route": "new",
+      "status": "source_only",
+      "tools": [
+        {
+          "status": "ok",
+          "tool": "search_clauses"
+        },
+        {
+          "status": "ok",
+          "tool": "get_clauses"
+        }
+      ],
+      "turn": 1
+    },
+    {
+      "case": "补充年份",
+      "chat_calls": 0,
+      "citations": [],
+      "clarification": {
+        "options": [
+          "《中华人民共和国民用航空法(2021年版)》",
+          "《中华人民共和国民用航空法(2026年7月1日起施行)》"
+        ],
+        "question": "开发库收录了同一份文件的多个版本。你想核对哪个版本的第一条？可以选择下方版本或回复年份。",
+        "slot": "version"
+      },
+      "decision": {
+        "action": "clarify",
+        "partial": false,
+        "reason": "ambiguous_version"
+      },
+      "embeddings": 0,
+      "expected": "ambiguous_version",
+      "failed_calls": 0,
+      "fallback": false,
+      "hops": 0,
+      "passed": true,
+      "question": "民用航空法第一条原文",
+      "route": "new",
+      "status": "clarify",
+      "tools": [],
+      "turn": 1
+    },
+    {
+      "case": "补充年份",
+      "chat_calls": 0,
+      "citations": [
+        {
+          "end": 77,
+          "label": "第一条",
+          "ref": "E1",
+          "start": 0,
+          "title": "中华人民共和国民用航空法（2026年7月1日起施行）"
+        }
+      ],
+      "decision": {
+        "action": "answer",
+        "partial": false,
+        "reason": "verified_source"
+      },
+      "embeddings": 0,
+      "expected": "verified_source",
+      "failed_calls": 0,
+      "fallback": false,
+      "hops": 0,
+      "passed": true,
+      "question": "2026年版",
+      "route": "refine",
+      "status": "source_only",
+      "tools": [
+        {
+          "status": "ok",
+          "tool": "search_clauses"
+        },
+        {
+          "status": "ok",
+          "tool": "get_clauses"
+        }
+      ],
+      "turn": 2
+    },
+    {
+      "case": "依次补充文件和版本",
+      "chat_calls": 0,
+      "citations": [],
+      "clarification": {
+        "options": [],
+        "question": "多份文件都有第一条。你想查哪份文件？可以直接回复文件名。",
+        "slot": "document"
+      },
+      "decision": {
+        "action": "clarify",
+        "partial": false,
+        "reason": "ambiguous_document"
+      },
+      "embeddings": 0,
+      "expected": "ambiguous_document",
+      "failed_calls": 0,
+      "fallback": false,
+      "hops": 0,
+      "passed": true,
+      "question": "第一条原文",
+      "route": "new",
+      "status": "clarify",
+      "tools": [],
+      "turn": 1
+    },
+    {
+      "case": "依次补充文件和版本",
+      "chat_calls": 0,
+      "citations": [],
+      "clarification": {
+        "options": [
+          "《中华人民共和国民用航空法(2021年版)》",
+          "《中华人民共和国民用航空法(2026年7月1日起施行)》"
+        ],
+        "question": "开发库收录了同一份文件的多个版本。你想核对哪个版本的第一条？可以选择下方版本或回复年份。",
+        "slot": "version"
+      },
+      "decision": {
+        "action": "clarify",
+        "partial": false,
+        "reason": "ambiguous_version"
+      },
+      "embeddings": 0,
+      "expected": "ambiguous_version",
+      "failed_calls": 0,
+      "fallback": false,
+      "hops": 0,
+      "passed": true,
+      "question": "民用航空法",
+      "route": "refine",
+      "status": "clarify",
+      "tools": [],
+      "turn": 2
+    },
+    {
+      "case": "依次补充文件和版本",
+      "chat_calls": 0,
+      "citations": [
+        {
+          "end": 77,
+          "label": "第一条",
+          "ref": "E1",
+          "start": 0,
+          "title": "中华人民共和国民用航空法（2021年版）"
+        }
+      ],
+      "decision": {
+        "action": "answer",
+        "partial": false,
+        "reason": "verified_source"
+      },
+      "embeddings": 0,
+      "expected": "verified_source",
+      "failed_calls": 0,
+      "fallback": false,
+      "hops": 0,
+      "passed": true,
+      "question": "第一个",
+      "route": "refine",
+      "status": "source_only",
+      "tools": [
+        {
+          "status": "ok",
+          "tool": "search_clauses"
+        },
+        {
+          "status": "ok",
+          "tool": "get_clauses"
+        }
+      ],
+      "turn": 3
+    },
+    {
+      "case": "未收录年份",
+      "chat_calls": 0,
+      "citations": [],
+      "clarification": {
+        "options": [
+          "《中华人民共和国民用航空法(2021年版)》",
+          "《中华人民共和国民用航空法(2026年7月1日起施行)》"
+        ],
+        "question": "开发库收录了同一份文件的多个版本。你想核对哪个版本的第一条？可以选择下方版本或回复年份。",
+        "slot": "version"
+      },
+      "decision": {
+        "action": "clarify",
+        "partial": false,
+        "reason": "ambiguous_version"
+      },
+      "embeddings": 0,
+      "expected": "ambiguous_version",
+      "failed_calls": 0,
+      "fallback": false,
+      "hops": 0,
+      "passed": true,
+      "question": "民用航空法第一条原文",
+      "route": "new",
+      "status": "clarify",
+      "tools": [],
+      "turn": 1
+    },
+    {
+      "case": "未收录年份",
+      "chat_calls": 0,
+      "citations": [],
+      "decision": {
+        "action": "insufficient_evidence",
+        "partial": false,
+        "reason": "version_not_found"
+      },
+      "embeddings": 0,
+      "expected": "version_not_found",
+      "failed_calls": 0,
+      "fallback": false,
+      "hops": 0,
+      "passed": true,
+      "question": "2020",
+      "route": "refine",
+      "status": "empty",
+      "tools": [],
+      "turn": 2
+    },
+    {
+      "case": "版本效力",
+      "chat_calls": 0,
+      "citations": [],
+      "clarification": {
+        "options": [
+          "《中华人民共和国民用航空法(2021年版)》",
+          "《中华人民共和国民用航空法(2026年7月1日起施行)》"
+        ],
+        "question": "开发库收录了同一份文件的多个版本。你想核对哪个版本的第一条？可以选择下方版本或回复年份。",
+        "slot": "version"
+      },
+      "decision": {
+        "action": "clarify",
+        "partial": false,
+        "reason": "ambiguous_version"
+      },
+      "embeddings": 0,
+      "expected": "ambiguous_version",
+      "failed_calls": 0,
+      "fallback": false,
+      "hops": 0,
+      "passed": true,
+      "question": "民用航空法第一条原文",
+      "route": "new",
+      "status": "clarify",
+      "tools": [],
+      "turn": 1
+    },
+    {
+      "case": "版本效力",
+      "chat_calls": 0,
+      "citations": [],
+      "decision": {
+        "action": "insufficient_evidence",
+        "partial": false,
+        "reason": "unverified_version"
+      },
+      "embeddings": 0,
+      "expected": "unverified_version",
+      "failed_calls": 0,
+      "fallback": false,
+      "hops": 0,
+      "passed": true,
+      "question": "现行的",
+      "route": "refine",
+      "status": "empty",
+      "tools": [],
+      "turn": 2
+    },
+    {
+      "case": "仅一版有候选",
+      "chat_calls": 0,
+      "citations": [],
+      "clarification": {
+        "options": [
+          "《中华人民共和国民用航空法(2021年版)》",
+          "《中华人民共和国民用航空法(2026年7月1日起施行)》"
+        ],
+        "question": "开发库收录了同一份文件的多个版本。你想核对哪个版本的第二百一十六条？可以选择下方版本或回复年份。",
+        "slot": "version"
+      },
+      "decision": {
+        "action": "clarify",
+        "partial": false,
+        "reason": "ambiguous_version"
+      },
+      "embeddings": 0,
+      "expected": "ambiguous_version",
+      "failed_calls": 0,
+      "fallback": false,
+      "hops": 0,
+      "passed": true,
+      "question": "民用航空法第二百一十六条原文",
+      "route": "new",
+      "status": "clarify",
+      "tools": [],
+      "turn": 1
+    },
+    {
+      "case": "仅一版有候选",
+      "chat_calls": 0,
+      "citations": [],
+      "decision": {
+        "action": "insufficient_evidence",
+        "partial": false,
+        "reason": "document_not_found"
+      },
+      "embeddings": 0,
+      "expected": "document_not_found",
+      "failed_calls": 0,
+      "fallback": false,
+      "hops": 0,
+      "passed": true,
+      "question": "2021",
+      "route": "refine",
+      "status": "empty",
+      "tools": [],
+      "turn": 2
+    }
+  ],
+  "turns": 16
+}

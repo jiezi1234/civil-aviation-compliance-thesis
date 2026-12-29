@@ -37,6 +37,13 @@ ALIASES = {
     "赔偿要求": r"赔偿|索赔",
 }
 NAMES = re.compile(r"《((?:[^《》\n]|《[^《》\n]+》)+)》")
+EDITION = re.compile(r"\(((?:19|20)\d{2})年[^()]{0,24}\)$")
+YEAR_LABEL = re.compile(r"((?:19|20)\d{2})年?版(?:本)?")
+CURRENT = re.compile(r"现行|目前有效|现时有效|现在有效|当前有效|最新|是否有效|还有效|已废止|已失效")
+DOC_SLOTS = {"document","version"}
+REQUEST_PREFIX = re.compile(r"^(?:请问|请|麻烦|能否|帮忙|帮我|给我|我想|我要|想要|想|问的是|查的是|说的是|"
+                            r"指的是|查看|查阅|查一下|查找|查询|查查|查|看一下|看看|看下|看|提供|给出|打开|显示|"
+                            r"按照|根据|依据|关于|了解|知道|是)+")
 NUMBER = re.compile(r"(?:我想|我)?(?:选|选择|查|看|想看|要)?第?([一二三四五六七八九1-9])(?:个|项|种|方面|个方向)?(?:吧|的)?")
 UNSURE = re.compile(r"(?:我也?|暂时|还|这个)?(?:不确定|不知道|不清楚|没法确定|都不清楚|无法确定|不太清楚|不知道选哪个|说不清|尚未确认|无法确认|暂不清楚)")
 GENERIC = {"是","是的","不","不是","对","否","好","好的","继续","那个","这个","都要","都想知道","都不是","随便","怎么办"}
@@ -67,15 +74,65 @@ def broad_goal(question):
     return None
 
 
+def editions(title, base):
+    """Catalog labels only. An edition date is not proof that a rule is in force."""
+    if not title or not hasattr(base,"titles") or title in base.titles:
+        return []
+    stems = {title, "中华人民共和国"+title}
+    return sorted(name for name in base.titles if EDITION.search(name) and EDITION.sub("",name) in stems)
+
+
+def marked_address(question, base):
+    """Recognize a catalog title next to a single label, without guessing from subject words."""
+    text = normalized(question)
+    if not hasattr(base,"titles"):
+        return text
+    labels = list(re.finditer(LABEL,text))
+    if len(labels)!=1:
+        return text
+    before = text[:labels[0].start()]
+    bare = re.sub(r"(?:中的|里的|中|里|的|[,、:])$", "", REQUEST_PREFIX.sub("",before))
+    if "《" in text or "》" in text:
+        if not (text.count("《")==text.count("》")==1 and NAMES.search(bare) and YEAR_LABEL.search(bare)):
+            return text
+        bare = NAMES.sub(r"\1",bare)
+    match = re.match(r"(?:现行|最新)的?",bare)
+    qualifier = match[0] if match else ""
+    bare = bare[len(qualifier):]
+    years = YEAR_LABEL.findall(bare)
+    if len(years)==1 and bare not in base.titles:
+        stem = re.sub(r"[（(]?"+YEAR_LABEL.pattern+r"[)）]?的?", "", bare)
+        versions = editions(stem,base)
+        if versions:
+            matches = [v for v in versions if EDITION.search(v)[1]==years[0]]
+            # Never fall back to another year when the requested edition is missing.
+            bare = matches[0] if len(matches)==1 else f"{stem}({years[0]}年版)"
+            return qualifier + "《" + bare + "》" + text[labels[0].start():]
+    if len(bare)<3:
+        return text
+    if bare not in base.titles:
+        # Only documented edition suffixes and the formal country prefix may be omitted.
+        if not any(EDITION.sub("",name) in {bare, "中华人民共和国"+bare} for name in base.titles):
+            return text
+    return qualifier + "《" + bare + "》" + text[labels[0].start():]
+
+
 def address(question, base):
     """Use actual development titles only. Do not pick one version by retrieval rank."""
-    text = normalized(question)
+    text = marked_address(question,base)
     numbers = re.findall(LABEL, text)
     titles = NAMES.findall(text)
-    if len(numbers) != 1 or len(titles) > 1:
+    if len(numbers) > 1 or len(titles) > 1:
+        return None
+    title = titles[0] if titles else ""
+    versions = editions(title,base)
+    if 2 <= len(versions) <= 3:
+        item = "的"+numbers[0] if numbers else ""
+        return prompt("version", f"开发库收录了同一份文件的多个版本。你想核对哪个版本{item}？"
+                      "可以选择下方版本或回复年份。", ["《"+name+"》" for name in versions])
+    if not numbers:
         return None
     label = article(numbers[0])
-    title = titles[0] if titles else ""
     candidates = sorted({name for name, number in base.addresses
                          if number == label and (not title or title in name)})
     if len(candidates) < 2:
@@ -157,14 +214,23 @@ def resolve(pending, message, *, explicit=False):
         if i >= len(options):
             return "unclear", ""
         return ("unknown", "") if UNSURE.fullmatch(options[i]) else ("refine", options[i])
-    if pending["slot"] == "document":
+    if pending["slot"] in DOC_SLOTS:
         if re.search(LABEL, text):
             return None
+        if pending["slot"]=="version":
+            year = re.fullmatch(r"(?:就|我|想|选|选择|查|看|要|是)*((?:19|20)\d{2})年?(?:修订|施行)?(?:的|版|版本|那版|那一版|的版本|年版)?",text)
+            if year:
+                matches = [o for o in options if (m := EDITION.search(o[1:-1])) and m[1]==year[1]]
+                return ("refine",matches[0]) if len(matches)==1 else ("version_not_found","")
+            if re.search(r"最新|现行|现在|当前|有效|旧版|新版|修订前|修订后",text) and not NAMES.search(text):
+                # The development catalog cannot establish which edition currently applies.
+                return "unverified_version",""
         named = NAMES.findall(text)
         if len(named)==1 and not NAMES.sub("",text).strip("是我想查问指的看请那份文件"):
             return "refine", "《" + named[0] + "》"
         if re.search(r"什么|多久|哪|怎么|如何|是否|谁|吗$",text):
             return None
+        text = REQUEST_PREFIX.sub("",text)
         if 2 <= len(text) <= 160 and (text.endswith(("法","条例","办法","规则","规定","标准","细则","通知","规章","规范","要求","决定"))
                                       or explicit and "《" not in text):
             return "refine", "《" + text + "》"
@@ -218,12 +284,16 @@ def switch_goal(active, message):
     return None
 
 
-def refined_query(root, refinements):
+def refined_query(root, refinements, base=None):
     text = root
     for item in refinements:
-        if item["slot"] == "document":
-            text = NAMES.sub("", text)
-            text = item["value"] + text
+        if item["slot"] in DOC_SLOTS:
+            if item["slot"]=="version" and "《" not in text:
+                text = marked_address(text,base)
+            if NAMES.search(text):
+                text = NAMES.sub(lambda _:item["value"], text, count=1)
+            else:
+                text = item["value"] + text
         else:
             text = text.rstrip("。?？ ") + "。用户补充查询范围为" + item["value"] + "。"
     return text

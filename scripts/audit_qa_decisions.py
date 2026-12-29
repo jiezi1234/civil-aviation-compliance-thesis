@@ -28,7 +28,30 @@ CASES = {
 }
 
 
-def run(port):
+VERSION = ("民用航空法第一条原文","ambiguous_version",None)
+ARTICLE = ("第一条原文","ambiguous_document",None)
+ADDRESS_CASES = {
+    "省略书名号": [("航班正常管理规定第二十九条原文","verified_source","第二十九条")],
+    "分隔条号": [("请查 航班正常管理规定 第 29 条 全文","verified_source","第二十九条")],
+    "口语补充": [("第二十九条原文","ambiguous_document",None),
+                 ("我想查的是航班正常管理规定","verified_source","第二十九条")],
+    "指定年份": [("2021年版民用航空法第一条原文","verified_source","第一条")],
+    "补充年份": [VERSION,("2026年版","verified_source","第一条")],
+    "依次补充文件和版本": [ARTICLE,("民用航空法","ambiguous_version",None),("第一个","verified_source","第一条")],
+    "未收录年份": [VERSION,("2020","version_not_found",None)],
+    "版本效力": [VERSION,("现行的","unverified_version",None)],
+    "仅一版有候选": [("民用航空法第二百一十六条原文","ambiguous_version",None),
+                     ("2021","document_not_found",None)],
+}
+LAW = "中华人民共和国民用航空法"
+EXPECTED_TITLES = {
+    "省略书名号":"航班正常管理规定","分隔条号":"航班正常管理规定","口语补充":"航班正常管理规定",
+    "指定年份":LAW+"（2021年版）","补充年份":LAW+"（2026年7月1日起施行）",
+    "依次补充文件和版本":LAW+"（2021年版）",
+}
+
+
+def run(port, *, addresses=False):
     def api(path, verb="GET", data=None, token=None):
         headers = {"Content-Type":"application/json"}
         if token:
@@ -44,7 +67,8 @@ def run(port):
               and health["agent"]["decision_policy"]=="evidence-v1","Expected live development service")
     report = dict(checked_on=datetime.now(CHINA).isoformat(timespec="seconds"),model=health["chat_model"],
                   release=health["release_id"],policy=health["agent"]["decision_policy"],results=[])
-    for case, turns in CASES.items():
+    cases = ADDRESS_CASES if addresses else CASES
+    for case, turns in cases.items():
         token = api("/sessions","POST")["token"]
         first = None
         try:
@@ -80,10 +104,18 @@ def run(port):
                 first = citations[0] if citations else None
                 agent = entry.get("agent",{})
                 stats = agent.get("inference",{})
+                if addresses:
+                    checked &= not (stats.get("chat_stages") or stats.get("embeddings") or stats.get("failed"))
+                    if label:
+                        checked &= len(citations)==1 and citations[0]["title"]==EXPECTED_TITLES[case]
+                    if expected=="ambiguous_version":
+                        ask = entry.get("clarification",{})
+                        checked &= ask.get("slot")=="version" and len(ask.get("options",[]))==2
                 if expected in {"ambiguous_goal","ambiguous_document","document_not_found","unresolved_scope"}:
                     checked &= not stats.get("chat_stages") and not stats.get("embeddings")
                 result = dict(case=case,turn=n+1,question=text,expected=expected,passed=bool(checked),
                               decision=choice,status=entry["status"],route=entry["action"],
+                              failed_calls=stats.get("failed",0),
                               chat_calls=len(stats.get("chat_stages",[])),embeddings=stats.get("embeddings",0),
                               fallback=agent.get("fallback",False),hops=agent.get("graph_hops",0),
                               tools=[dict(tool=s["tool"],status=s["status"]) for s in agent.get("tools",[])],
@@ -96,7 +128,8 @@ def run(port):
         finally:
             api("/sessions/current","DELETE",token=token)
     entries = report["results"]
-    report.update(cases=len(CASES), turns=len(entries), passed=sum(r["passed"] for r in entries),
+    report.update(cases=len(cases), turns=len(entries), passed=sum(r["passed"] for r in entries),
+                  failed_calls=sum(r.get("failed_calls",0) for r in entries),
                   chat_calls=sum(r.get("chat_calls",0) for r in entries),
                   embeddings=sum(r.get("embeddings",0) for r in entries))
     return report
@@ -106,11 +139,13 @@ if __name__=="__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--port",type=int,choices=(18781,18786),default=18786)
     parser.add_argument("--live",action="store_true",help="Submit the fixed examples to the live QA service")
+    parser.add_argument("--addresses-only",action="store_true",help="Only check titles, editions and original texts")
     args = parser.parse_args()
     if not args.live:
         parser.error("Use --live only when paid model requests are intended.")
-    report = run(args.port)
-    path = RETRIEVAL_ROOT/"diagnostics"/("decisions-"+report["release"]+".json")
+    report = run(args.port, addresses=args.addresses_only)
+    prefix = "addresses-" if args.addresses_only else "decisions-"
+    path = RETRIEVAL_ROOT/"diagnostics"/(prefix+report["release"]+".json")
     sg.save(path,report)
     print({k:v for k,v in report.items() if k!="results"})
     if report["turns"]!=report["passed"]:

@@ -55,7 +55,8 @@ def decide(context, turn):
     pending = active.get("clarification")
     if active and turn.action!="source" and not turn.ref and not REFERENCE.search(text) and not report:
         refinement = None if changed else clarification.switch_goal(active,message)
-        if not refinement and pending and (not changed or pending["slot"]=="document" or text in pending["options"]):
+        if not refinement and pending and (not changed or pending["slot"] in clarification.DOC_SLOTS
+                                           or text in pending["options"]):
             refinement = clarification.resolve(pending, message, explicit=turn.action=="followup")
         if refinement:
             return Plan("refine",message,Changes(),refinement=refinement)
