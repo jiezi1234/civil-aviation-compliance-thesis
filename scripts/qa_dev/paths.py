@@ -59,7 +59,8 @@ def verified_path(corpus, row):
 def live_paths(settings, corpus, seeds, request):
     if "STATES" not in request.relations:
         return []
-    uids = [k for k in seeds if not corpus.samples[k].startswith("fixture/")]
+    # Expanded retrieval also returns source-only clauses with no business projection.
+    uids = [k for k in seeds if k in corpus.samples and not corpus.samples[k].startswith("fixture/")]
     if not uids:
         return []
     try:

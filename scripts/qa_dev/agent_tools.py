@@ -12,6 +12,8 @@ from .cross_business import TRIGGER
 from .cross_index import KINDS, item_markers, normalized
 from .cross_search import PathRequest, locate, title
 from .cross_store import Offline, LimitReached
+from .development_index import DevelopmentIndex
+from .keywords import query_terms
 from .provider import ProviderError
 from .sessions import CHINA
 
@@ -44,6 +46,17 @@ def entry(uid,row,kind,method,key=None,label=None):
 
 def excerpt_of(row):
     return row.get("body_text") or row["span"][2]
+
+
+def matched_snippet(body, query):
+    """Keep the planner's visible window near a query match, without rewriting the source."""
+    terms = query_terms(query)
+    if len(body) <= 105 or not terms:
+        return body[:180]
+    positions = [(body.find(t), len(t)) for t in terms if t in body]
+    starts = {0} | {max(0, min(pos-24, len(body)-105)) for pos, _ in positions}
+    best = max(starts, key=lambda a: (sum(n for pos,n in positions if a <= pos < a+105), -a))
+    return body[best:best+180]
 
 
 def item_at(text,start,end):
@@ -145,9 +158,7 @@ class Toolset:
         return dict(data,request_id=self.request_id,release_id=self.release,as_of=self.as_of,
                     elapsed_ms=elapsed,remaining=self.remaining())
 
-    def search_clauses(self,args):
-        # Both experiment arms see exactly the same original query and chunk inventory.
-        require(args.query==self.req.question)
+    def _pilot_search(self, args):
         backend = "chroma"
         try:
             if self.index is None or self.models is None or self.force_lexical:
@@ -160,6 +171,42 @@ class Toolset:
             backend = "lexical"
             uids,_,self.local_status = local_lookup.candidates(self.base,args.query)
             candidates = [dict(unit_id=uid,score=None,chunk_id=None) for uid in uids]
+        return candidates, backend, {}
+
+    def _development_search(self, args):
+        allowed = set(self.anchors) if self.anchors else None
+        if args.document_ids:
+            permitted = {uid for uid, r in self.base.rows.items() if r["source_id"] in args.document_ids}
+            allowed = permitted if allowed is None else allowed & permitted
+        hybrid = self.req.mode == "hybrid"
+        local = self.force_lexical or self.models is None
+        vector = None
+        if not local:
+            try:
+                vector = self.models.embed([args.query])[0]
+            except ProviderError as exc:
+                if not hybrid:
+                    raise
+                if str(exc) == "cache_miss":
+                    local = True
+                else:
+                    # The text index remains usable during a provider outage. Keep the
+                    # original evidence-selection step when the chat model is online.
+                    self.degraded = "vector_unavailable"
+        if not hybrid and vector is None:
+            raise ProviderError("cache_miss")
+        hits, trace = self.index.retrieve(args.query, vector, allowed=allowed, hybrid=hybrid,
+                                          limit=args.top_k)
+        if local:
+            self.local_status = "local"
+        backend = "fts5" if vector is None else "chroma+fts5" if hybrid else "chroma"
+        return hits, backend, trace
+
+    def search_clauses(self,args):
+        # Both experiment arms use the original question. The pilot remains reproducible.
+        require(args.query==self.req.question)
+        expanded = isinstance(self.index, DevelopmentIndex)
+        candidates, backend, trace = (self._development_search(args) if expanded else self._pilot_search(args))
         hits,seen = [],set()
         for hit in candidates:
             uid = hit["unit_id"]
@@ -177,17 +224,19 @@ class Toolset:
                 sg.ensure(piece["unit_id"]==uid and piece["body_sha256"]==row["body_sha256"]
                           and piece["doc_version_id"]==row["doc_version_id"],"Chunk drift")
                 body = body[piece["start"]:piece["end"]]
+            snippet = matched_snippet(body, args.query) if expanded else body[:180]
+            ranks = {k:hit[k] for k in ("vector","keyword") if k in hit}
             hits.append(dict(clause_version_id=uid,unit_id=uid,article_no=row["label"],document_title=row["title"],
-                             document_id=row.get("source_id"),chunk_id=chunk,score=hit["score"],snippet=body[:180],
-                             source_locator=dict(url=row["url"],page=row.get("page_start"))))
+                             document_id=row.get("source_id"),chunk_id=chunk,score=hit["score"],snippet=snippet,
+                             source_locator=dict(url=row["url"],page=row.get("page_start")),**ranks))
             seen.add(uid)
             if len(hits)>=args.top_k:
                 break
         self.granted.update(seen)
         self.seeds.update(seen)
-        self.lookup_mode,self.hits = backend,hits
+        self.lookup_mode,self.hits = ("lexical" if self.local_status == "local" else backend),hits
         status = "ambiguous" if self.local_status=="clarify" else "ok" if hits else "empty"
-        return dict(status=status,backend=backend,hits=hits,_trace=dict(count=len(hits)))
+        return dict(status=status,backend=backend,hits=hits,_trace=dict(count=len(hits),**trace))
 
     def _matches(self,mention,kinds):
         if mention in self.trusted_labels:

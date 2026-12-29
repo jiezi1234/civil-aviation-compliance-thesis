@@ -91,6 +91,10 @@ class TurnAgent:
         elif self.kind=="local":
             self.intent = "lookup"
             t.force_lexical = True
+            t.anchors, problem = answer.anchor(q,t.base)
+            if problem:
+                self.stop(problem)
+                return
         else:
             # An explicit full citation can be resolved in the linked sources even when
             # there is no matching vector in the smaller shared retrieval experiment.
@@ -112,9 +116,11 @@ class TurnAgent:
             try:
                 parsed = answer.parse(t.models,q)
             except ProviderError as exc:
-                if not t.allow_local or str(exc)!="cache_miss":
+                offline_library = hasattr(t.base,"pilot") and req.mode=="hybrid"
+                if not (t.allow_local or offline_library) or str(exc)!="cache_miss":
                     raise
                 parsed = dict(intent="lookup",terms=[])
+                t.force_lexical = offline_library
             self.intent,self.terms = parsed["intent"],parsed["terms"]
             if self.intent=="outside":
                 self.stop("outside")
@@ -393,8 +399,11 @@ class TurnAgent:
         if t.lookup_mode=="lexical":
             return local_lookup.lookup(t.base,t.req.question,selected=t.read)
         sources = {f"E{i}":t.read[uid] for i,uid in enumerate(self.selected,1)}
-        selection = answer.select(t.models,t.req.question,sources)
-        status,cites = answer.verify(selection,sources)
+        if hasattr(t.base,"pilot") and getattr(t.models,"live",False):
+            status,cites = answer.select_development(t.models,t.req.question,sources)
+        else:
+            selection = answer.select(t.models,t.req.question,sources)
+            status,cites = answer.verify(selection,sources)
         if self.intent=="multi" and status=="source_only":
             cites = answer.include_anchor(t.req.question,sources,t.anchors,cites)
         chosen = {c["unit_id"]:c for c in cites}

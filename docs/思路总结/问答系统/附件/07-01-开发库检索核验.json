@@ -1,0 +1,544 @@
+{
+  "clauses": 13762,
+  "embedding_build": {
+    "pilot": {
+      "batches": 10,
+      "texts": 98,
+      "tokens": 0
+    },
+    "provider": {
+      "batches": 2142,
+      "texts": 21415,
+      "tokens": 2110562
+    }
+  },
+  "files": 244,
+  "model": "text-embedding-v3",
+  "pieces": 21694,
+  "pilot_clauses": 70,
+  "pilot_release": "a45a16451f238b9851d0026b120a347c921b5ebec4ec67e1ff58a1ea389413ec",
+  "release": "f13c8f4dbc0f2996d8fc9035fd9978b250a2a2219d96ccd6e579be943a1f7f06",
+  "reserved_sha256": "027e598f273b5b3758a5f6d7ce5a0b4c2630661aea3a75821fe962ede7abddfc",
+  "results": [
+    {
+      "counts": {
+        "keyword_count": 50,
+        "overlap": 15,
+        "vector_count": 50
+      },
+      "development_contains": 598,
+      "first_five_contains": 5,
+      "pilot_contains": 0,
+      "query": "飞机在飞行中发生发动机异常怎么办",
+      "term": "发动机",
+      "top": [
+        {
+          "contains_term": true,
+          "keyword": 1,
+          "label": "第25.939条",
+          "title": "运输类飞机适航标准",
+          "uid": "caac-mhgz-20160622_38638:F001:767e387cb649:U00281",
+          "vector": 11
+        },
+        {
+          "contains_term": true,
+          "keyword": 14,
+          "label": "第121.561条",
+          "title": "大型飞机公共航空运输承运人运行合格审定规则",
+          "uid": "caac-mhgz-20240415_223517:F001:a0444818c6c8:U00220",
+          "vector": 1
+        },
+        {
+          "contains_term": true,
+          "keyword": 4,
+          "label": "第135.425条",
+          "title": "小型商业运输和空中游览运营人运行合格审定规则",
+          "uid": "caac-mhgz-20220209_211634:F001:0a2384e4c957:U00199",
+          "vector": 12
+        },
+        {
+          "contains_term": true,
+          "keyword": 22,
+          "label": "第91.537条",
+          "title": "一般运行和飞行规则",
+          "uid": "caac-mhgz-20220209_211633:F001:9106430edf5a:U00092",
+          "vector": 2
+        },
+        {
+          "contains_term": true,
+          "keyword": 2,
+          "label": "第25.903条",
+          "title": "运输类飞机适航标准",
+          "uid": "caac-mhgz-20160622_38638:F001:767e387cb649:U00272",
+          "vector": 25
+        }
+      ],
+      "topic": "发动机异常"
+    },
+    {
+      "counts": {
+        "keyword_count": 50,
+        "overlap": 23,
+        "vector_count": 50
+      },
+      "development_contains": 63,
+      "first_five_contains": 5,
+      "pilot_contains": 0,
+      "query": "飞行中发动机失效",
+      "term": "发动机失效",
+      "top": [
+        {
+          "contains_term": true,
+          "keyword": 1,
+          "label": "第121.561条",
+          "title": "大型飞机公共航空运输承运人运行合格审定规则",
+          "uid": "caac-mhgz-20240415_223517:F001:a0444818c6c8:U00220",
+          "vector": 2
+        },
+        {
+          "contains_term": true,
+          "keyword": 5,
+          "label": "第121.191条",
+          "title": "大型飞机公共航空运输承运人运行合格审定规则",
+          "uid": "caac-mhgz-20240415_223517:F001:a0444818c6c8:U00060",
+          "vector": 3
+        },
+        {
+          "contains_term": true,
+          "keyword": 3,
+          "label": "第25.367条",
+          "title": "运输类飞机适航标准",
+          "uid": "caac-mhgz-20160622_38638:F001:767e387cb649:U00129",
+          "vector": 7
+        },
+        {
+          "contains_term": true,
+          "keyword": 4,
+          "label": "第121.193条",
+          "title": "大型飞机公共航空运输承运人运行合格审定规则",
+          "uid": "caac-mhgz-20240415_223517:F001:a0444818c6c8:U00061",
+          "vector": 6
+        },
+        {
+          "contains_term": true,
+          "keyword": 21,
+          "label": "第四百七十九条",
+          "title": "交通运输部关于修改《民用航空空中交通管理规则》的决定",
+          "uid": "caac-mhgz-20230331_217934:F001:a00a4d8cd246:U00484",
+          "vector": 1
+        }
+      ],
+      "topic": "飞行中发动机失效"
+    },
+    {
+      "counts": {
+        "keyword_count": 50,
+        "overlap": 13,
+        "vector_count": 50
+      },
+      "development_contains": 146,
+      "first_five_contains": 5,
+      "pilot_contains": 0,
+      "query": "驾驶员体检合格证有效期怎么算",
+      "term": "体检合格证",
+      "top": [
+        {
+          "contains_term": true,
+          "keyword": 2,
+          "label": "第67.33条",
+          "title": "交通运输部关于修改《民用航空人员体检合格证管理规则》的决定",
+          "uid": "caac-mhgz-20181219_193572:F000:30f4cd2e50c0:U00018",
+          "vector": 1
+        },
+        {
+          "contains_term": true,
+          "keyword": 1,
+          "label": "第67.33条",
+          "title": "民用航空人员体检合格证管理规则",
+          "uid": "caac-mhgz-20160530_37649:F000:05acf85b6ffb:U00018",
+          "vector": 3
+        },
+        {
+          "contains_term": true,
+          "keyword": 3,
+          "label": "第６７．３３条",
+          "title": "交通运输部关于修改《民用航空人员体检合格证管理规则》的决定",
+          "uid": "caac-mhgz-20170612_44708:F001:991c946c209b:U00063",
+          "vector": 2
+        },
+        {
+          "contains_term": true,
+          "keyword": 6,
+          "label": "第67.35条",
+          "title": "交通运输部关于修改《民用航空人员体检合格证管理规则》的决定",
+          "uid": "caac-mhgz-20181219_193572:F000:30f4cd2e50c0:U00019",
+          "vector": 4
+        },
+        {
+          "contains_term": true,
+          "keyword": 5,
+          "label": "第６７．３５条",
+          "title": "交通运输部关于修改《民用航空人员体检合格证管理规则》的决定",
+          "uid": "caac-mhgz-20170612_44708:F001:991c946c209b:U00064",
+          "vector": 5
+        }
+      ],
+      "topic": "体检证件"
+    },
+    {
+      "counts": {
+        "keyword_count": 50,
+        "overlap": 22,
+        "vector_count": 50
+      },
+      "development_contains": 197,
+      "first_five_contains": 5,
+      "pilot_contains": 2,
+      "query": "托运行李因非旅客原因延误，旅客要求直接送达，承运人有哪些处理方式？",
+      "term": "行李",
+      "top": [
+        {
+          "contains_term": true,
+          "keyword": 1,
+          "label": "第四十条",
+          "title": "公共航空运输旅客服务管理规定",
+          "uid": "caac-mhgz-20210315_206814:F001:e0fa323de85f:U00041",
+          "vector": 1
+        },
+        {
+          "contains_term": true,
+          "keyword": 2,
+          "label": "第四十一条",
+          "title": "公共航空运输旅客服务管理规定",
+          "uid": "caac-mhgz-20210315_206814:F001:e0fa323de85f:U00042",
+          "vector": 2
+        },
+        {
+          "contains_term": true,
+          "keyword": 3,
+          "label": "第一百四十二条",
+          "title": "中华人民共和国民用航空法（2026年7月1日起施行）",
+          "uid": "caac-flfg-20251227_229597:F000:a9e95890633a:U00143",
+          "vector": 5
+        },
+        {
+          "contains_term": true,
+          "keyword": 4,
+          "label": "第一百三十四条",
+          "title": "中华人民共和国民用航空法（2021年版）",
+          "uid": "caac-flfg-20151029_2777:F001:81e3a25cb7a6:U00144",
+          "vector": 4
+        },
+        {
+          "contains_term": true,
+          "keyword": 5,
+          "label": "第一百三十六条",
+          "title": "中华人民共和国民用航空法（2021年版）",
+          "uid": "caac-flfg-20151029_2777:F001:81e3a25cb7a6:U00146",
+          "vector": 14
+        }
+      ],
+      "topic": "行李延误"
+    },
+    {
+      "counts": {
+        "keyword_count": 50,
+        "overlap": 37,
+        "vector_count": 50
+      },
+      "development_contains": 123,
+      "first_five_contains": 4,
+      "pilot_contains": 2,
+      "query": "残损航空器搬移综合性演练由谁组织，至少多久组织一次？",
+      "term": "演练",
+      "top": [
+        {
+          "contains_term": true,
+          "keyword": 1,
+          "label": "第二十四条",
+          "title": "运输机场残损航空器搬移管理办法",
+          "uid": "caac-gfxwj-20241231_226279:F001:a56a98eba507:U00025",
+          "vector": 1
+        },
+        {
+          "contains_term": true,
+          "keyword": 2,
+          "label": "第十二条",
+          "title": "运输机场残损航空器搬移管理办法",
+          "uid": "caac-gfxwj-20241231_226279:F001:a56a98eba507:U00013",
+          "vector": 3
+        },
+        {
+          "contains_term": true,
+          "keyword": 3,
+          "label": "第九条",
+          "title": "运输机场残损航空器搬移管理办法",
+          "uid": "caac-gfxwj-20241231_226279:F001:a56a98eba507:U00010",
+          "vector": 7
+        },
+        {
+          "contains_term": false,
+          "keyword": 9,
+          "label": "第三十条",
+          "title": "运输机场残损航空器搬移管理办法",
+          "uid": "caac-gfxwj-20241231_226279:F001:a56a98eba507:U00031",
+          "vector": 4
+        },
+        {
+          "contains_term": true,
+          "keyword": 6,
+          "label": "第十一条",
+          "title": "运输机场残损航空器搬移管理办法",
+          "uid": "caac-gfxwj-20241231_226279:F001:a56a98eba507:U00012",
+          "vector": 10
+        }
+      ],
+      "topic": "搬移演练"
+    },
+    {
+      "counts": {
+        "keyword_count": 50,
+        "overlap": 30,
+        "vector_count": 50
+      },
+      "development_contains": 429,
+      "first_five_contains": 5,
+      "pilot_contains": 2,
+      "query": "无人驾驶航空器实名登记",
+      "term": "登记",
+      "top": [
+        {
+          "contains_term": true,
+          "keyword": 2,
+          "label": "第92.214条",
+          "title": "民用无人驾驶航空器运行安全管理规则",
+          "uid": "caac-mhgz-20240103_222566:F001:474019ff1ee8:U00040",
+          "vector": 1
+        },
+        {
+          "contains_term": true,
+          "keyword": 1,
+          "label": "第92.211条",
+          "title": "民用无人驾驶航空器运行安全管理规则",
+          "uid": "caac-mhgz-20240103_222566:F001:474019ff1ee8:U00038",
+          "vector": 3
+        },
+        {
+          "contains_term": true,
+          "keyword": 3,
+          "label": "第92.205条",
+          "title": "民用无人驾驶航空器运行安全管理规则",
+          "uid": "caac-mhgz-20240103_222566:F001:474019ff1ee8:U00035",
+          "vector": 4
+        },
+        {
+          "contains_term": true,
+          "keyword": 4,
+          "label": "第92.213条",
+          "title": "民用无人驾驶航空器运行安全管理规则",
+          "uid": "caac-mhgz-20240103_222566:F001:474019ff1ee8:U00039",
+          "vector": 6
+        },
+        {
+          "contains_term": true,
+          "keyword": 9,
+          "label": "第十条",
+          "title": "无人驾驶航空器飞行管理暂行条例",
+          "uid": "caac-flfg-20240115_222642:F000:3b5eb524abb7:U00010",
+          "vector": 2
+        }
+      ],
+      "topic": "无人机登记"
+    },
+    {
+      "counts": {
+        "keyword_count": 24,
+        "overlap": 13,
+        "vector_count": 50
+      },
+      "development_contains": 19,
+      "first_five_contains": 5,
+      "pilot_contains": 0,
+      "query": "跑道侵入",
+      "term": "跑道侵入",
+      "top": [
+        {
+          "contains_term": true,
+          "keyword": 3,
+          "label": "第三十四条",
+          "title": "运输机场运行安全管理规定",
+          "uid": "caac-mhgz-20251201_229272:F001:2749719fb76a:U00036",
+          "vector": 2
+        },
+        {
+          "contains_term": true,
+          "keyword": 1,
+          "label": "第三十三条",
+          "title": "运输机场运行安全管理规定",
+          "uid": "caac-mhgz-20251201_229272:F001:2749719fb76a:U00035",
+          "vector": 6
+        },
+        {
+          "contains_term": true,
+          "keyword": 6,
+          "label": "第三十二条",
+          "title": "运输机场运行安全管理规定",
+          "uid": "caac-mhgz-20251201_229272:F001:2749719fb76a:U00034",
+          "vector": 3
+        },
+        {
+          "contains_term": true,
+          "keyword": 2,
+          "label": "第三十六条",
+          "title": "运输机场运行安全管理规定",
+          "uid": "caac-mhgz-20251201_229272:F001:2749719fb76a:U00038",
+          "vector": 8
+        },
+        {
+          "contains_term": true,
+          "keyword": 15,
+          "label": "第二百六十四条",
+          "title": "民用航空空中交通管理规则",
+          "uid": "caac-mhgz-20171221_48126:F001:5ce5140fa23a:U00370",
+          "vector": 4
+        }
+      ],
+      "topic": "跑道安全"
+    },
+    {
+      "counts": {
+        "keyword_count": 50,
+        "overlap": 28,
+        "vector_count": 50
+      },
+      "development_contains": 123,
+      "first_five_contains": 5,
+      "pilot_contains": 3,
+      "query": "航班延误，餐食和住宿如何安排？",
+      "term": "延误",
+      "top": [
+        {
+          "contains_term": true,
+          "keyword": 1,
+          "label": "第二十九条",
+          "title": "航班正常管理规定",
+          "uid": "caac-mhgz-20170621_44917:F000:cc7ea6138897:U00029",
+          "vector": 1
+        },
+        {
+          "contains_term": true,
+          "keyword": 4,
+          "label": "第一百五十四条",
+          "title": "中华人民共和国民用航空法（2026年7月1日起施行）",
+          "uid": "caac-flfg-20251227_229597:F000:a9e95890633a:U00155",
+          "vector": 10
+        },
+        {
+          "contains_term": true,
+          "keyword": 10,
+          "label": "第四十一条",
+          "title": "航班正常管理规定",
+          "uid": "caac-mhgz-20170621_44917:F000:cc7ea6138897:U00041",
+          "vector": 4
+        },
+        {
+          "contains_term": true,
+          "keyword": 3,
+          "label": "第三十九条",
+          "title": "航班正常管理规定",
+          "uid": "caac-mhgz-20170621_44917:F000:cc7ea6138897:U00039",
+          "vector": 13
+        },
+        {
+          "contains_term": true,
+          "keyword": 9,
+          "label": "第二十三条",
+          "title": "航班正常管理规定",
+          "uid": "caac-mhgz-20170621_44917:F000:cc7ea6138897:U00023",
+          "vector": 11
+        }
+      ],
+      "topic": "航班服务"
+    },
+    {
+      "counts": {
+        "keyword_count": 23,
+        "overlap": 1,
+        "vector_count": 50
+      },
+      "development_contains": 4,
+      "first_five_contains": 1,
+      "pilot_contains": 2,
+      "query": "签字确认表由谁上传？",
+      "term": "确认表",
+      "top": [
+        {
+          "contains_term": true,
+          "keyword": 1,
+          "label": "第二十八条",
+          "title": "运输机场外来物防范管理办法",
+          "uid": "caac-gfxwj-20220523_213369:F001:fd9cf306d072:U00029",
+          "vector": 1
+        },
+        {
+          "contains_term": false,
+          "keyword": 2,
+          "label": "第三十一条",
+          "title": "运输机场专业工程建设质量和安全生产监督管理规定",
+          "uid": "caac-mhgz-20220117_211018:F001:b73057c6cf9e:U00032",
+          "vector": null
+        },
+        {
+          "contains_term": false,
+          "keyword": null,
+          "label": "第121.677条",
+          "title": "大型飞机公共航空运输承运人运行合格审定规则",
+          "uid": "caac-mhgz-20240415_223517:F001:a0444818c6c8:U00278",
+          "vector": 2
+        },
+        {
+          "contains_term": false,
+          "keyword": 3,
+          "label": "第三十条",
+          "title": "民用航空通信导航监视设备飞行校验组织与实施工作细则",
+          "uid": "caac-gfxwj-20211008_209535:F001:5bd20aaf37a4:U00036",
+          "vector": null
+        },
+        {
+          "contains_term": false,
+          "keyword": null,
+          "label": "第九条",
+          "title": "公共航空危险品运输地面服务代理人备案管理办法",
+          "uid": "caac-gfxwj-20240809_224989:F001:57d11a80fdac:U00013",
+          "vector": 3
+        }
+      ],
+      "topic": "事件报告"
+    },
+    {
+      "counts": {
+        "keyword_count": 1,
+        "overlap": 1,
+        "vector_count": 1
+      },
+      "development_contains": 598,
+      "first_five_contains": 1,
+      "pilot_contains": 0,
+      "query": "《大型飞机公共航空运输承运人运行合格审定规则》第121.561条原文",
+      "term": "发动机",
+      "top": [
+        {
+          "contains_term": true,
+          "keyword": 1,
+          "label": "第121.561条",
+          "title": "大型飞机公共航空运输承运人运行合格审定规则",
+          "uid": "caac-mhgz-20240415_223517:F001:a0444818c6c8:U00220",
+          "vector": 1
+        }
+      ],
+      "topic": "指定条号"
+    }
+  ],
+  "sources": 237,
+  "uid_sha256": "2bdfecb59fab537a668898fe7413ff25bdbf64213e59c8413477677b9af90f48"
+}

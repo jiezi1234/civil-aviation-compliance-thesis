@@ -17,6 +17,8 @@ from .ui import attach
 from .cross_route import live as live_explorer
 from .cross_reply import query as trace_path
 from .cross_search import PathRequest
+from .development_index import DevelopmentIndex
+from .retrieval import Index
 
 
 def make_app(corpus,index,settings,*,live=False,provider="dashscope",reader=live_paths,
@@ -27,11 +29,16 @@ def make_app(corpus,index,settings,*,live=False,provider="dashscope",reader=live
     slot = Lock()
     explorer = explorer or live_explorer(settings)
     sources = DialogueSources(corpus,explorer)
+    expanded = isinstance(index, DevelopmentIndex)
+    retrieval = dict(scope="development" if expanded else "pilot",
+                     vector_pieces=len(corpus.pieces), keyword_clauses=len(corpus.rows) if expanded else 0,
+                     methods=["chroma","fts5"] if expanded else ["chroma"],
+                     fusion="rrf" if expanded else None)
 
     @app.get("/health")
     def health():
         return dict(release_id=corpus.release,dialogue_release=sources.release,
-                    clauses=len(corpus.rows),pieces=len(corpus.pieces),
+                    clauses=len(corpus.rows),pieces=len(corpus.pieces),retrieval=retrieval,
                     cross=explorer.catalog.describe(),live_models=live,published=False,
                     chat_model=CHAT_MODELS[provider] if live else None,embedding_model=MODEL,
                     agent=dict(engine="LangGraph",tools=list(REGISTRY),read_only=True))
@@ -64,12 +71,26 @@ def make_app(corpus,index,settings,*,live=False,provider="dashscope",reader=live
         finally:
             slot.release()
 
-    def run(request,online,**context):
+    pilot_index = None
+
+    def run(request,online,*,public_replay=False,**context):
+        nonlocal pilot_index
+        base, lookup, evidence = corpus, index, sources
+        if expanded and public_replay:
+            # The published demonstration decisions refer to the fixed 70-clause experiment.
+            # Never substitute those cached decisions into a new live request.
+            base = corpus.pilot
+            if pilot_index is None:
+                pilot = Index(base)
+                pilot.open()
+                pilot_index = pilot
+            lookup, evidence = pilot_index, DialogueSources(base,explorer)
         models = Models(settings,live=online,cache=not online,limit=9,
                         provider=provider if online else "dashscope")
         try:
-            graph=pipeline(corpus,index,settings,models,graph_reader=reader,sources=sources)
-            data=ask(graph,corpus,request,**context)
+            graph=pipeline(base,lookup,settings,models,graph_reader=reader,sources=evidence)
+            data=ask(graph,base,request,**context)
+            data["retrieval_scope"] = "development" if expanded and not public_replay else "pilot"
             data.setdefault("model_mode","online" if online else "replay")
             return data
         finally:
@@ -90,7 +111,7 @@ def make_app(corpus,index,settings,*,live=False,provider="dashscope",reader=live
         if key not in QUESTIONS:
             raise HTTPException(404,"未知示例")
         with exclusive():
-            return run(Question(**QUESTIONS[key]),False)
+            return run(Question(**QUESTIONS[key]),False,public_replay=True)
 
     mount(app, sources, session_path, exclusive, lambda request,**ctx: run(request,live,local=True,**ctx))
     attach(app)

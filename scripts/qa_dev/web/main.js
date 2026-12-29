@@ -13,6 +13,7 @@ const phases = {parse:"理解问题",agent:"选择工具",select:"选取原文"}
 const toolNames = {search_clauses:"检索条款",lookup_entities:"定位实体",
   find_clause_paths:"查图谱路径",get_clauses:"核验原文"};
 const backends = {chroma:"Chroma",lexical:"本地关键词",entity_index:"实体索引",
+  "chroma+fts5":"Chroma 向量与 FTS5 关键词",fts5:"FTS5 关键词",
   "entity_index+neo4j":"实体索引与 Neo4j",neo4j:"Neo4j",sqlite:"SQLite",none:"未完成"};
 const safeguards = {
   wrong_seed:"模型选择的起点无法核对事件前提，已按规则重新定位起点。",
@@ -253,7 +254,13 @@ function readout(step) {
     unavailable:"服务不可用",timeout:"已超时",budget_exceeded:"达到上限",invalid_evidence:"校验失败"};
   const parts = [];
   if (step.status!=="ok") parts.push(status[step.status] || names[step.status] || step.status);
-  if (step.tool==="search_clauses" && n) parts.push(n+" 条候选");
+  if (step.tool==="search_clauses") {
+    if (step.backend==="chroma+fts5") {
+      parts.push("向量 "+step.vector_count+" 条","关键词 "+step.keyword_count+" 条",
+        "重合 "+step.overlap+" 条");
+    }
+    if (n) parts.push(n+" 条候选");
+  }
   if (step.tool==="lookup_entities") {
     if (n) parts.push(n+" 个候选");
     if (step.roles) parts.push(step.roles+" 条角色关系");
@@ -322,8 +329,11 @@ function renderTurn(t) {
     content = t.citations.map(c=>c.focus).join("\n");
   const submitted = Object.entries(t.submitted_facts || {}).map(([k,v])=>factText(k,v));
   wrap.append(node("p",[t.message,...submitted].join("\n"),"message"),meta,node("p",content,"answer"));
-  if (t.degraded && t.degraded!=="selection_unavailable") wrap.append(node("small",t.degraded==="insufficient_path" ?
-    "图谱路径不足，仅展示原文。" : "图谱服务暂时不可用，本轮未完成图谱增强。","warning"));
+  if (t.degraded && t.degraded!=="selection_unavailable") {
+    const reason = {insufficient_path:"图谱路径不足，仅展示原文。",
+      vector_unavailable:"向量服务暂时不可用，本轮已改用关键词检索。"};
+    wrap.append(node("small",reason[t.degraded] || "图谱服务暂时不可用，本轮未完成图谱增强。","warning"));
+  }
   if (t.agent?.tools.length) wrap.append(toolLog(t.agent));
   const first = t.citations[0];
   if (first && t.route==="report_case" && t.status==="clarify" && first.label==="第七十五条")
@@ -478,8 +488,13 @@ function renderPanel(c) {
     }
     $("references").append(list);
   }
-  $("range").textContent = "跨条追溯可从 "+health.cross.starts+" 条条文出发，沿 "+
-    health.cross.edges+" 条候选关系查询，最多 3 跳。单条检索覆盖 "+health.clauses+" 条开发样本。\n" +
+  const expanded = health.retrieval?.scope==="development";
+  const retrieval = expanded ?
+    "开发库覆盖 "+health.clauses.toLocaleString("zh-CN")+" 条条文。关键词检索全文，向量检索 "+
+      health.pieces.toLocaleString("zh-CN")+" 个片段。\n" :
+    "单条检索覆盖 "+health.clauses+" 条开发样本。\n";
+  $("range").textContent = retrieval+"跨条追溯可从 "+health.cross.starts+" 条条文出发，沿 "+
+    health.cross.edges+" 条候选关系查询，最多 3 跳。\n" +
     (health.live_models ? "实时模式会将本轮问题、有效条件和相关条文发送至 "+modelName(health.chat_model)+
       "。检索向量由百炼生成，在线请求可能产生费用。" :
      "在线模型已关闭。公开示例可回放模型决策，其他问题按本地规则检索。");
@@ -583,10 +598,13 @@ async function init() {
   try {
     const [state, starters] = await Promise.all([api("/health"),api("/chat/examples")]);
     health = state;
-    $("mode").textContent = "开发样本 · " + (state.live_models?modelName(state.chat_model)+" 实时":"在线模型已关闭");
+    const expanded = state.retrieval?.scope==="development";
+    $("mode").textContent = (expanded ? "开发库 · " : "开发样本 · ") +
+      (state.live_models?modelName(state.chat_model)+" 实时":"在线模型已关闭");
     if (state.live_models) {
       document.querySelector("footer").textContent = modelName(state.chat_model)+
-        " 实时 · 百炼向量检索 · 在线调用消耗额度。开发样本仅供查证。";
+        (expanded ? " 实时 · 向量与关键词检索" : " 实时 · 百炼向量检索") +
+        " · 在线调用消耗额度。开发资料仅供查证。";
     }
     await connect();
     for (const s of starters) {

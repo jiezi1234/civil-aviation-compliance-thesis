@@ -75,4 +75,7 @@ class Corpus:
         with closing(sg.readonly()) as db:
             row = sg.get_clause(db, uid)
         ensure(row == self.rows[uid], "Source changed during query")
-        return dict(sg.cite(row), sample_id=self.samples[uid])
+        citation = sg.cite(row)
+        if uid in self.samples:
+            citation["sample_id"] = self.samples[uid]
+        return citation

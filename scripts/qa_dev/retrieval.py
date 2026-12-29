@@ -14,7 +14,13 @@ class Index:
         self.corpus = corpus
         self.meta = dict(authority="development", release_id=corpus.release, model=MODEL, width=WIDTH)
         self.name = "caac-qa-dev-" + corpus.release[:24]
-        self.client = chromadb.PersistentClient(path=str(root/"chroma"),
+        directory = str(root/"chroma")
+        if os.name == "nt" and not directory.isascii():
+            # Windows HNSW may write SQLite but lose the native segment files when
+            # given an absolute path containing non-ASCII project directory names.
+            directory = os.path.relpath(directory)
+            ensure(directory.isascii(), "Run from the project root so Chroma can persist its index")
+        self.client = chromadb.PersistentClient(path=directory,
                           settings=Settings(anonymized_telemetry=False, allow_reset=False))
         self.receipt = root / (self.name+".json")
         self.collection = None

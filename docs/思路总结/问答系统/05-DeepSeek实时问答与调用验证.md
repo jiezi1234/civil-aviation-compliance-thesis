@@ -31,7 +31,7 @@
 
 ## 复现与关闭
 
-Windows 上运行[启动脚本](../../../scripts/start_dialogue.ps1)可重新建立 SSH 转发。浏览器脚本需要 Node.js、Playwright 和 Chrome。加 `--live` 会实际请求模型并消耗额度，另加 `--screens` 可重新保存截图。
+Windows 上运行[启动脚本](../../../scripts/start_dialogue.ps1)可启动或复用本机问答入口，需已配置项目 SSH 和本机 `.venv`。浏览器脚本需要 Node.js、Playwright 和 Chrome。加 `--live` 会实际请求模型并消耗额度，另加 `--screens` 可重新保存截图。
 
 ```powershell
 .\scripts\start_dialogue.ps1 -NoOpen
@@ -45,6 +45,20 @@ bash scripts/server/dialogue.sh status
 bash scripts/server/dialogue.sh deepseek
 bash scripts/server/dialogue.sh replay
 ```
+
+### Windows 本地入口与断线恢复
+
+**已确认的原因**　两次报错时，本机 `127.0.0.1:18781` 都没有监听进程，浏览器显示 `ERR_CONNECTION_REFUSED`。同期服务器本地访问 `/chat` 返回 HTTP 200，DeepSeek 实时模式仍开启。第一次修复让 SSH 转发独立于启动窗口运行，但转发一旦退出，刷新网页无法重新启动它。第二次故障前 Windows 记录到网络变化，尚不能据此确定 SSH 退出的具体原因。
+
+**已完成的修复**　[本机入口](../../../scripts/dialogue_gateway.py)只监听回环地址，保持[问答页](http://127.0.0.1:18781/chat)原网址。每个 HTTP 请求通过 `ssh -W` 单独连接到服务器回环地址，等响应返回后再关闭通道。空闲期间无需维持 SSH 长连接。这样可以避免旧连接随网络变化失效，也保留原有的会话和工具接口。代价是每次请求要多一次 SSH 连接。
+
+**使用与恢复**　电脑重启或本机入口停止后，双击桌面的“民航合规问答”。未设置开机自启。如果上网连接短暂中断，联网后点“重新连接”或刷新页面。若提问过程中断线，先在原标签页刷新并查看历史，再决定是否重发。服务器可能已经处理了问题，入口不会自动重发，以免重复调用模型。
+
+**验证结果**　在独立端口主动中断单个 SSH 请求，问答页显示可重新连接的 HTTP 503 提示，随后在同一端口、同一进程访问 `/health` 和 `/chat` 均返回 HTTP 200。正式端口刷新后显示“DeepSeek Flash 实时”，提问框可编辑。独立测试会话发送“E1 原文”收到本地澄清回复，另一次请求可恢复该轮记录。公开样例回放也返回了完整回答。临时会话和端口均已清理。这轮验证未触发付费模型调用，未模拟整机断网或重启。
+
+**后续复查**　2026-12-29 13:47（北京时间），距离切换本机入口已超过两小时。复查时无需重新启动，`/chat` 返回 HTTP 200，`/health` 显示 DeepSeek Flash 实时模式。通过 `GET /examples/agent` 回放工具选择，四个工具均成功执行，Neo4j 返回两跳路径，SQLite 核对了 5 条原文。该样例返回 `source_only`，仅用于核对证据。本次复查未发起新的付费模型请求。
+
+**维护建议**　在项目根目录运行 `.\scripts\start_dialogue.ps1 -InstallShortcut` 可重建桌面入口。`-NoOpen` 用于启动并核验连接，`-Stop` 只停止本项目的本机入口。运行 `.\.venv\Scripts\python.exe -B scripts\check_dialogue_gateway.py` 可执行[离线测试](../../../scripts/check_dialogue_gateway.py)，覆盖断线后恢复、请求不重复发送、来源检查和响应等待。
 
 ## 使用边界与建议
 

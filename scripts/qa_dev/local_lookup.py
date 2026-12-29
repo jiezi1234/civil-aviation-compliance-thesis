@@ -27,7 +27,15 @@ def candidates(base,question):
 
 
 def lookup(base, question, *, selected=None):
-    candidates_list,exact,state = candidates(base,question)
+    if selected is not None and hasattr(base,"match_address"):
+        # The checked FTS5 hits are authoritative here. Do not search a second,
+        # smaller set or replace them with unverified substring matches.
+        named,state = answer.anchor(question,base)
+        exact = bool(named and len(named) == 1 and set(named) == set(selected) and
+                     re.search(references.LABEL, question))
+        candidates_list = list(selected)
+    else:
+        candidates_list,exact,state = candidates(base,question)
     if state:
         return references.result(state,answer.MESSAGES[state],model_mode="local")
     terms = _terms(question)

@@ -1,0 +1,136 @@
+{
+  "checked_on": "2026-12-29",
+  "turn": {
+    "revision": 5,
+    "message": "飞机在飞行中发生发动机异常怎么办",
+    "action": "new",
+    "model_mode": "online",
+    "status": "clarify",
+    "answer": "请补充具体文件、条款或适用情形，现有资料无法唯一确定。"
+  },
+  "agent": {
+    "mode": "model",
+    "stop": "clarify",
+    "graph_hops": 0,
+    "fallback": true,
+    "inference": {
+      "chat_model": "deepseek-flash",
+      "embedding_model": "text-embedding-v3",
+      "chat_stages": [
+        "parse",
+        "agent",
+        "select"
+      ],
+      "embeddings": 1,
+      "failed": 0
+    },
+    "tools": [
+      {
+        "order": 1,
+        "tool": "search_clauses",
+        "by": "policy",
+        "status": "ok",
+        "backend": "chroma",
+        "elapsed_ms": 139.25,
+        "count": 14
+      },
+      {
+        "order": 2,
+        "tool": "lookup_entities",
+        "by": "model",
+        "status": "invalid_args",
+        "backend": "none",
+        "elapsed_ms": 0.05
+      },
+      {
+        "order": 3,
+        "tool": "lookup_entities",
+        "by": "policy",
+        "status": "partial",
+        "backend": "entity_index+neo4j",
+        "elapsed_ms": 77.94,
+        "count": 0,
+        "roles": 104,
+        "guard": "invalid_args"
+      },
+      {
+        "order": 4,
+        "tool": "get_clauses",
+        "by": "policy",
+        "status": "ok",
+        "backend": "sqlite",
+        "elapsed_ms": 15.86,
+        "count": 5,
+        "proofs": 0
+      }
+    ]
+  },
+  "final_citations": 0,
+  "displayed_paths": 0,
+  "release_matches": {
+    "dialogue": true,
+    "retrieval": true,
+    "cross": true
+  },
+  "coverage": {
+    "source_clause": {
+      "rows": 18222,
+      "body_contains": {
+        "发动机": 699,
+        "发动机异常": 1,
+        "发动机故障": 10,
+        "发动机失效": 69,
+        "飞行中": 376,
+        "备降": 173
+      }
+    },
+    "cross_catalog": {
+      "rows": 13762,
+      "body_contains": {
+        "发动机": 598,
+        "发动机异常": 0,
+        "发动机故障": 7,
+        "发动机失效": 63,
+        "飞行中": 345,
+        "备降": 124
+      }
+    },
+    "linked_or_support": {
+      "rows": 1447,
+      "body_contains": {
+        "发动机": 41,
+        "发动机异常": 0,
+        "发动机故障": 2,
+        "发动机失效": 5,
+        "飞行中": 42,
+        "备降": 15
+      }
+    },
+    "path_start": {
+      "rows": 706,
+      "body_contains": {
+        "发动机": 16,
+        "发动机异常": 0,
+        "发动机故障": 0,
+        "发动机失效": 1,
+        "飞行中": 14,
+        "备降": 8
+      }
+    },
+    "semantic_retrieval": {
+      "rows": 70,
+      "body_contains": {
+        "发动机": 0,
+        "发动机异常": 0,
+        "发动机故障": 0,
+        "发动机失效": 0,
+        "飞行中": 0,
+        "备降": 0
+      }
+    },
+    "semantic_pieces": 98
+  },
+  "counting_note": "按正文包含字面词的条文记录数统计，未按法规或条文内容去重。各层范围有交集。关键词命中不等于适用依据。",
+  "limits": "会话只保留工具摘要和最终引用。本轮无法从记录还原具体被拒参数或五条候选的编号。",
+  "original_image_sha256": "b5f3f8989071604b0f9551643c56b72b544c369ab167054be2aeeebc944a83b3"
+}
