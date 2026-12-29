@@ -1,7 +1,7 @@
 """When replay has no model result, offer local text matches for the user to inspect."""
 import re
 
-from . import answer, references
+from . import answer, decision, references
 
 
 def _terms(text):
@@ -58,4 +58,10 @@ def lookup(base, question, *, selected=None):
         out["citations"].append(c)
     if not exact:
         out["choices"] = [{k:c[k] for k in ("ref","title","label")} for c in out["citations"]]
+        if hasattr(base,"match_address"):
+            # Lexical candidates are browsable, not evidence that a user fact is missing.
+            out["status"] = "empty"
+            out["answer"] = ("本轮仅使用本地关键词检索，未核实哪些原句能直接回答问题。"
+                             "下方是可供核对的候选条文，点击编号可以查看原文。")
+            decision.annotate(out,reason="keyword_only")
     return out

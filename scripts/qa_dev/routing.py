@@ -4,7 +4,7 @@ import re
 
 from .facts import BOOLEAN, HYPOTHETICAL, Changes, extract
 from .references import LABEL, ORDINAL, REFERENCE, looks_like_source
-from . import cross_route
+from . import clarification, cross_route
 from .cross_search import PathRequest
 
 NEW = re.compile(r"^(?:另(?:外)?(?:问|一个问题)|换个(?:话题|问题)|换一?件事|新话题|新问题|重新提问|新案例|(?:这是)?另(?:外)?一(?:起|架|件)|第二起)[，,:：。\s]*")
@@ -12,10 +12,14 @@ REPORT = re.compile(r"外来物.{0,16}损伤|损伤.{0,16}外来物")
 REPORT_FOCUS = re.compile(r"报告|填报|报送|提交|时限|小时|紧急|确认表")
 FOLLOW = re.compile(r"^(?:那|那么|这(?:条|个|种|项|里|些|时)|该(?:条|项|规定|单位|事件)|前述|它|他|她|上述|刚才|上面|还有|其中|具体|继续|再说)")
 SHORT = re.compile(r"(?:由谁|谁|多久|多长时间|多长|几次|多少次|何时|什么时候|有哪些条件|有没有例外|有例外|什么条件|有别的办法|还有什么|可以合并|能否合并|然后).{0,13}$")
+SPECIFIED = re.compile(r"^(?:由谁|谁|何时|什么时候)(?:来|应当|可以|必须|负责|需要|能)*"
+                       r"(?:办理|登记|组织|保管|维护|受理|审核|检查|颁发|发放|申请|提交|上传|填报|注销|签发)"
+                       r"(?!这个|这些|上述|该项|此事|它).{2,}")
 CHANGE = re.compile(r"^(?:更正|纠正|补充|修改|撤回|地点|发生地|改成|改为|如果|假如|假设|要是|实际|刚刚|现已)")
 # Concrete subjects in a new question take precedence over a generic connective like “那”.
 TOPICS = ("托运行李", "行李延误", "残损航空器", "搬移演练", "事件调查", "航空器租赁",
-          "退还航空器", "运输旅客", "面包", "外来物")
+          "退还航空器", "运输旅客", "面包", "外来物", "发动机", "航班延误", "航班取消",
+          "体检合格证", "无人机", "无人驾驶航空器", "跑道侵入")
 VAGUE = {"那个","那个呢","那呢","它呢","他呢","然后呢","还有呢","继续","怎么办","那怎么办"}
 
 
@@ -27,6 +31,7 @@ class Plan:
     hypothetical: bool = False
     path: PathRequest | None = None
     change: tuple | None = None
+    refinement: tuple | None = None
 
 
 def decide(context, turn):
@@ -43,6 +48,15 @@ def decide(context, turn):
     has_label = re.search(LABEL, message)
     same_label = has_label and any(h["label"] == has_label.group() for h in active.get("refs", []))
     changed = any(s in message and s not in root for s in TOPICS)
+    # Option numbers are local to a pending question. An explicit E reference and
+    # a new event always take priority over a short reply such as “第二个”.
+    pending = active.get("clarification")
+    if active and turn.action!="source" and not turn.ref and not REFERENCE.search(text) and not report:
+        refinement = None if changed else clarification.switch_goal(active,message)
+        if not refinement and pending and (not changed or pending["slot"]=="document" or text in pending["options"]):
+            refinement = clarification.resolve(pending, message, explicit=turn.action=="followup")
+        if refinement:
+            return Plan("refine",message,Changes(),refinement=refinement)
     has_ref = turn.ref or REFERENCE.search(text) or (
         active.get("refs") and not explicit and not has_label and ORDINAL.search(text)
         and re.search(r"依据|引用|条款|来源|证据|文件",text))
@@ -70,7 +84,8 @@ def decide(context, turn):
             or re.search(r"已(?:经)?确认|现已|刚确认|进一步|经核实", text))
         if not same_case:
             return Plan("report_new", message, extract(turn))
-    if force_new or explicit or (has_label and not same_label) or changed:
+    if force_new or explicit or (has_label and not same_label) or changed or (
+            (not active or pending) and SPECIFIED.search(text)):
         return Plan("new", message, extract(turn))
     wants_more = (turn.action == "followup" or same_label or FOLLOW.match(text)
                   or SHORT.fullmatch(text) or text in VAGUE)

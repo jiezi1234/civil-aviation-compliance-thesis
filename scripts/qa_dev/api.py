@@ -23,7 +23,7 @@ from .retrieval import Index
 
 def make_app(corpus,index,settings,*,live=False,provider="dashscope",reader=live_paths,
              session_path=":memory:",explorer=None):
-    app = FastAPI(title="民航合规问答 Agent｜开发联调",version="0.6",
+    app = FastAPI(title="民航合规问答 Agent｜开发联调",version="0.7",
                   description="只返回带原文位置的开发样本和候选路径，未核准为合规结论。")
     app.add_middleware(TrustedHostMiddleware,allowed_hosts=["127.0.0.1","localhost","testserver"])
     slot = Lock()
@@ -41,7 +41,8 @@ def make_app(corpus,index,settings,*,live=False,provider="dashscope",reader=live
                     clauses=len(corpus.rows),pieces=len(corpus.pieces),retrieval=retrieval,
                     cross=explorer.catalog.describe(),live_models=live,published=False,
                     chat_model=CHAT_MODELS[provider] if live else None,embedding_model=MODEL,
-                    agent=dict(engine="LangGraph",tools=list(REGISTRY),read_only=True))
+                    agent=dict(engine="LangGraph",tools=list(REGISTRY),read_only=True,
+                               decision_policy="evidence-v1"))
 
     @app.get("/agent/tools", summary="问答 Agent 使用的只读工具及参数定义")
     def contracts():

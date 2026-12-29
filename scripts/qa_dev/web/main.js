@@ -7,6 +7,16 @@ const names = {clarify:"待补充",source_only:"条文查证",insufficient_path:
   timeout:"查询超时",budget_exceeded:"超出查询范围",option_unavailable:"分支不可选",
   unsupported_scope:"款项无法定位"};
 const modes = {local:"本地查证",replay:"模型回放",online:"在线检索"};
+const reasons = {ambiguous_goal:"确认问题方向", ambiguous_document:"确认文件", missing_scope:"确认适用范围",
+  missing_fact:"待补充条件", missing_event:"确认事件情况", conflicting_facts:"条件冲突", choose_reference:"选择引用",
+  conflicting_sources:"依据待核对", no_candidates:"未检索到依据", document_not_found:"未定位到条文",
+  keyword_only:"仅有关键词候选",
+  no_direct_evidence:"依据不足", unresolved_scope:"适用范围未确定", selection_unavailable:"选句服务不可用"};
+function resultLabel(t) {
+  const choice = t.decision;
+  if (choice?.partial) return choice.action==="clarify" ? "部分已查证，需补充信息" : "部分已查证，仍缺依据";
+  return reasons[choice?.reason] || names[t.status] || "查证结果";
+}
 const decisions = {policy:"本地规则",model:"在线模型",replay:"模型回放"};
 const modelName = id => id==="deepseek-flash" ? "DeepSeek Flash" : id;
 const phases = {parse:"理解问题",agent:"选择工具",select:"选取原文"};
@@ -312,7 +322,7 @@ function toolLog(a) {
 function renderTurn(t) {
   const wrap = node("article",undefined,"turn");
   wrap.setAttribute("aria-label","第 " + t.revision + " 轮");
-  const meta = node("div",names[t.status] || "查证结果","meta" + (t.status==="source_only"?"":" warning"));
+  const meta = node("div",resultLabel(t),"meta" + (t.status==="source_only"?"":" warning"));
   let strategy = t.agent?.tools.length ?
     [...new Set(t.agent.tools.map(step=>decisions[step.by]))].join(" + ") : modes[t.model_mode];
   const inference = t.agent?.inference;
@@ -324,7 +334,7 @@ function renderTurn(t) {
   meta.append(node("small","第 " + t.revision + " 轮 · " + strategy));
   let content = t.answer;
   if (t.citations.length && t.status==="source_only" && (t.action==="source" || t.model_mode!=="local"))
-    content = t.citations.map(c=>c.focus).join("\n");
+    content = t.citations.map(c=>"["+c.ref+"] "+c.focus).join("\n");
   if (t.action==="followup" && t.citations.length)
     content = t.citations.map(c=>c.focus).join("\n");
   const submitted = Object.entries(t.submitted_facts || {}).map(([k,v])=>factText(k,v));
@@ -457,6 +467,17 @@ function pathPanel(c) {
 function renderPanel(c) {
   $("scope").replaceChildren(node("small",c.root?"起始问题":"尚未开始"),
     node("p",c.root || "提问后，这里会显示已知条件、待补信息和可追问的条款。"));
+  for (const r of c.refinements || [])
+    $("scope").append(node("small","第 "+r.turn+" 轮补充"),node("p",r.value));
+  if (c.clarification) {
+    const q = c.clarification;
+    $("scope").append(node("small","待确认"),node("p",q.question));
+    for (const label of q.options)
+      $("quick").append(button(label,()=>send(label,{action:"followup"})));
+  }
+  $("question").placeholder = c.clarification ?
+    (c.clarification.slot==="document" ? "直接回复文件名，或选择新话题…" : "点选上方选项，或直接补充查询范围…") :
+    "输入民航问题、文件名或需要核对的条号…";
   $("conditions").replaceChildren();
   $("references").replaceChildren();
   editing = false;

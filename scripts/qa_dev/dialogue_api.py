@@ -46,7 +46,7 @@ def record(turn, reply):
         if "inference" in a:
             item["agent"]["inference"] = a["inference"]
     for k in ("answer","status","action","comparison","missing","model_mode","degraded","choices","route",
-              "search","link_release"):
+              "search","link_release","decision","clarification","unanswered"):
         if k in reply:
             item[k] = reply[k]
     item["citations"] = []

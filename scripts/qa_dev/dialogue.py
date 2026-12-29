@@ -1,6 +1,6 @@
 """Dialogue policy. Context contains user facts and validated citation handles only."""
 from caac_source_graph import Invalid
-from . import facts, references, reports
+from . import clarification, decision, facts, references, reports
 from .answer import FACT_NAMES, MESSAGES
 from .flow import Question, run_scoped
 from .routing import NEW, decide
@@ -8,6 +8,9 @@ from . import cross_route
 
 
 def _point(sources, previous, turn, plan,agent):
+    if previous.get("gap_reason") and not previous.get("refs"):
+        return previous, decision.gap(previous["gap_reason"], "上一轮没有可直接引用的条文，当前没有原文可以回查。"
+                                      "可以补充事件细节重新检索，也可以在历史消息中查看当时的依据。")
     handle, problem = references.choose(previous, turn)
     current = dict(previous)
     if problem:
@@ -40,11 +43,25 @@ def _answer(sources, previous, turn, plan, run,agent):
         return previous, references.result("clarify", "当前路径需要已核实的事件条件，不能代为认定。"
                                             "如需查认定依据，请指定文件或条款。原条件未更改。")
     if plan.kind == "unclear" or len(plan.message) < 2 and plan.kind == "new":
-        return previous, references.result("clarify", "请说明要问的事件、条款或具体条件。")
+        if previous.get("clarification"):
+            return previous, decision.ask(previous["clarification"])
+        return previous, references.result("clarify", "你想查哪件事？可以直接描述发生了什么，以及你关心谁的责任或哪项要求。")
     fresh = plan.kind in {"report_new","cross_new","new"}
     current = {} if fresh else previous
     topic = plan.kind.split("_")[0] if plan.kind.startswith(("report_","cross_")) else "query"
     root = plan.message if fresh else current["root"]
+    refinements = current.get("refinements", [])
+    if plan.kind == "refine":
+        state, value = plan.refinement
+        if state == "unknown":
+            return _forget_links(current) | {"gap_reason":"unresolved_scope"}, decision.gap("unresolved_scope")
+        if state == "replace":
+            refinements = [dict(slot="purpose",value=value,turn=turn.revision+1)]
+        else:
+            pending = current["clarification"]
+            if state == "unclear":
+                return current, decision.ask(pending)
+            refinements = [*refinements, dict(slot=pending["slot"],value=value,turn=turn.revision+1)]
     delta = plan.delta
     if delta.conflicts or delta.ambiguous:
         if delta.conflicts:
@@ -80,18 +97,47 @@ def _answer(sources, previous, turn, plan, run,agent):
     elif topic == "report":
         out = agent(Question(question=root,facts=values),kind="report")
     else:
-        # Preserve the original query and the single-turn evidence budget. No transcript in prompts.
-        out = run(Question(question=root, facts=values))
+        # Only the original query and explicit answers to the active question are in scope.
+        query = clarification.refined_query(root, refinements)
+        if len(query) > 500:
+            return current, decision.annotate(references.result("clarify",
+                "原问题和补充内容合计过长。请把查询范围和问题合成一句较短的新问题。"),reason="query_length")
+        request = Question(question=query, facts=values)
+        out = run(request)
         if (out.get("model_mode") == "replay" and out["status"] == "unavailable"
                 and any(t.get("error") == "cache_miss" for t in out.get("trace",[]))):
-            out = agent(Question(question=root,facts=values),kind="local")
+            out = agent(request,kind="local")
+        pending = out.get("clarification")
+        if pending and (len(refinements) >= 2 or any(r["slot"] == pending["slot"] for r in refinements)):
+            # A repeated question is not evidence that the user omitted another fact.
+            out.pop("clarification")
+            if out.get("decision",{}).get("partial"):
+                out["status"] = "partial"
+                out["answer"] = out["answer"].removesuffix(pending["question"]) + "本次未查到直接依据。"
+                decision.annotate(out,reason="partial_evidence")
+            else:
+                out.update(decision.gap("unresolved_scope"))
+                out.pop("sources",None)
+            if "agent" in out:
+                out["agent"]["stop"] = out["status"]
     if out["status"]=="invalid_evidence":
         return _forget_links(current),out
-    if out["status"] in {"outside","unavailable","empty"}:
+    if out["status"] == "outside":
+        return {}, out
+    if out["status"] in decision.FAILURES:
         return current, out
+    if out["status"] == "empty" and not out.get("choices"):
+        # Never keep offering a resolved question or leave old E-numbers active on a gap.
+        return (dict(root=root, topic=topic, facts=values, basis=basis, pending=[], refs=[],
+                     gap_reason=decision.annotate(out)["decision"]["reason"],
+                     refinements=refinements) if topic=="query" else {}), out
     refs = references.handles(sources, out.get("citations", []))
     waiting = [k for k in out.get("missing", []) if k in reports.PROMPTS]
     frame = dict(root=root, topic=topic, facts=values, basis=basis, pending=waiting, refs=refs)
+    if refinements:
+        frame["refinements"] = refinements
+    if out.get("clarification"):
+        frame["clarification"] = out["clarification"]
     if topic=="report" and out.get("path_keys") and not waiting:
         # A later “继续追一跳” may extend this verified case to the reporting channel.
         seed = out["paths"][0]["unit_id"]
@@ -113,7 +159,7 @@ def _answer(sources, previous, turn, plan, run,agent):
 
 def _forget_links(context):
     return {k:v for k,v in context.items()
-            if k not in ("refs","focus","waiting_question","path_keys","options","prefix")}
+            if k not in ("refs","focus","waiting_question","path_keys","options","prefix","clarification")}
 
 
 def transition(sources, previous, turn, run,*,agent=None):
@@ -137,4 +183,4 @@ def transition(sources, previous, turn, run,*,agent=None):
     reply["action"] = action
     reply["authority"] = "development"
     reply["published"] = False
-    return current, reply
+    return current, decision.annotate(reply)

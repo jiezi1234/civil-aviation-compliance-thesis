@@ -5,6 +5,7 @@ import re
 
 import caac_source_graph as sg
 from .corpus import RESERVE, separated
+from .decision import annotate
 from .references import excerpt, result
 
 # Supplemental direct readings from the same two carriers as the existing development path.
@@ -138,9 +139,10 @@ def from_procedure(out,facts):
     steps = out["paths"][0]["steps"]
     sg.ensure(missing and out["search"]["total"]==1 and [s["rule"] for s in steps]==["event_form"],
               "Incomplete or ambiguous procedure")
-    return out | dict(status="clarify",route="report_case",missing=missing,
-                      answer=f"签字确认表的上传主体可查 E2 原文“{upload_quote(steps[0])}”。\n"
-                      "现有条件还不能确定报告表填报时限。"+"".join(PROMPTS[k] for k in missing))
+    return annotate(out | dict(status="clarify",route="report_case",missing=missing,
+                    answer=f"签字确认表的上传主体可查 E2 原文“{upload_quote(steps[0])}”。\n"
+                    "现有条件还不能确定报告表填报时限。"+"".join(PROMPTS[k] for k in missing)),
+                    reason="missing_fact", partial=True)
 
 
 def from_path(out,facts):

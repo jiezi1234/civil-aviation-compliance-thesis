@@ -99,15 +99,22 @@ class Planning(unittest.TestCase):
         self.assertEqual(m.chat.call_args.args[0],"select")
 
     def test_graph_connection_does_not_prove_the_answer(self):
-        for selection,expected in [(dict(status="empty",citations=[]),"clarify"),
-                                   (ProviderError("cache_miss"),"clarify"),
+        for selection,expected in [(dict(status="empty",citations=[]),"empty"),
+                                   (dict(status="clarify",citations=[]),"empty"),
+                                   (ProviderError("cache_miss"),"unavailable"),
                                    (dict(status="found",citations=["E99.1"]),"invalid_evidence")]:
             m = Model(self.graph(1),observed_path)
             m.chat = Mock(side_effect=[dict(intent="lookup",terms=[]),selection])
             out = self.query(m,"确认表由谁上传？",facts=fixture.FIX)
             self.assertEqual(out["status"],expected)
             self.assertNotIn("由机场管理机构上传",out["answer"])
-            self.assertEqual(bool(out["paths"]),expected=="clarify")
+            self.assertEqual(bool(out["paths"]),expected!="invalid_evidence")
+            self.assertEqual(out["decision"]["action"],"insufficient_evidence" if expected=="empty" else "error")
+            self.assertNotIn("clarification",out)
+            if expected=="empty":
+                self.assertIn("仅展示条文之间的关联",out["answer"])
+            if expected=="unavailable":
+                self.assertEqual(out["degraded"],"selection_unavailable")
 
     def test_two_step_plan_and_proofs(self):
         agent = Model(ask_for(LOOKUP,mentions=[EVENT]),self.graph(1),self.graph(2),observed_path)

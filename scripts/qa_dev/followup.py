@@ -1,6 +1,6 @@
 """Local reading within a previously cited clause. No generated answer or guessed subject."""
 import re
-from . import answer, references
+from . import answer, decision, references
 
 # Prefer direct language from the follow-up, then the already cited sentence for a bare facet.
 FACETS = (
@@ -34,8 +34,8 @@ def query(sources, handle, question):
             continue
         ranked.append(((matched, nearby), sid))
     if not ranked:
-        return references.result("clarify", f"在 {title} 中暂未定位到能直接回答追问的句子。"
-                                 "可查看该条全文，或把问题补充完整后重新检索。")
+        return decision.gap("no_direct_evidence", f"只核对了 {title}，没有找到能直接回答追问的原句。"
+                            "这不能说明其他条文也没有规定。可以查阅该条全文，或用新话题检索整个开发库。")
     best = max(rank for rank,_ in ranked)
     selected = [sid for rank,sid in ranked if rank == best]
     if len(selected) > 6:

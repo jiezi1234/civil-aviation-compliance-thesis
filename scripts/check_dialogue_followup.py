@@ -25,5 +25,8 @@ class LocalRead(unittest.TestCase):
     def test_no_evidence(self):
         for q in ["有没有例外？","跑道的长度呢？"]:
             out = followup.query(self.sources, self.handle, q)
-            self.assertEqual(out["status"],"clarify")
+            self.assertEqual(out["status"],"empty")
+            self.assertEqual(out["decision"]["action"],"insufficient_evidence")
+            self.assertIn("只核对了",out["answer"])
+            self.assertNotIn("clarification",out)
             self.assertFalse(out["citations"])

@@ -6,10 +6,11 @@ from typing import TypedDict
 from langgraph.graph import END, START, StateGraph
 
 import caac_source_graph as sg
-from . import answer, cross_reply, followup, local_lookup, paths, references, reports
+from . import answer, clarification, cross_reply, decision, followup, local_lookup, paths, references, reports
 from .agent_planner import Action, Planner
 from .agent_tools import Toolset, clause_ids, excerpt_of
 from .cross_business import TRIGGER
+from .cross_route import INTENT as CROSS_INTENT
 from .cross_search import ADDRESS, read_suffix
 from .cross_store import LimitReached
 from .provider import Models, ProviderError
@@ -93,14 +94,25 @@ class TurnAgent:
             t.force_lexical = True
             t.anchors, problem = answer.anchor(q,t.base)
             if problem:
-                self.stop(problem)
+                self.reply = decision.address_issue(t.base,q,problem)
                 return
         else:
+            anchors, problem = answer.anchor(q,t.base)
+            if hasattr(t.base,"match_address"):
+                if problem:
+                    self.reply = decision.address_issue(t.base,q,problem)
+                    self.reply["model_mode"] = "local"
+                    return
+                pending = clarification.broad_goal(q) if not anchors and req.mode=="hybrid" else None
+                if pending:
+                    self.reply = decision.ask(pending)
+                    self.reply["model_mode"] = "local"
+                    return
             # An explicit full citation can be resolved in the linked sources even when
             # there is no matching vector in the smaller shared retrieval experiment.
             mentions = list(ADDRESS.finditer(q))
             if (req.mode=="hybrid" and t.explorer and len(mentions)==1 and len(mentions[0][0])<=220
-                    and answer.anchor(q,t.base)[1]=="empty"):
+                    and problem=="empty"):
                 match = mentions[0]
                 try:
                     suffix = read_suffix(q[match.end():])
@@ -125,13 +137,16 @@ class TurnAgent:
             if self.intent=="outside":
                 self.stop("outside")
                 return
-            anchors,problem = answer.anchor(q,t.base)
             if problem:
-                self.stop(problem)
+                self.reply = decision.address_issue(t.base,q,problem)
                 return
-            if self.intent!="multi":
+            # Several independent questions do not require a path. A missing graph link
+            # must not suppress the part supported by a directly retrieved provision.
+            explicit_chain = CROSS_INTENT.search(q) or re.search(r"多份文件|多步流程|跨文件|跨法规|不同文件",q)
+            self.graph_required = (req.mode=="hybrid" and self.intent=="multi"
+                                   and (not hasattr(t.base,"pilot") or bool(explicit_chain)))
+            if self.intent!="multi" or not self.graph_required and hasattr(t.base,"pilot"):
                 t.anchors = anchors
-            self.graph_required = req.mode=="hybrid" and self.intent=="multi"
             t.check_roles = not self.graph_required and req.mode=="hybrid"
             t.mentions = self.terms or [q[:240]]
         self.planner.begin(t)
@@ -284,7 +299,8 @@ class TurnAgent:
                     self.planner.errors.append("unresolved_mention")
                     return
                 status = "clarify" if groups and groups[0]["match_status"]=="ambiguous" else "empty"
-                self.reply = cross_reply.error(status)
+                self.reply = (decision.address_issue(t.base, self.address, status)
+                              if self.address else cross_reply.error(status))
                 return
             self.seed = groups[0]["candidates"][0]["seed_clause_version_ids"][0]
         else:
@@ -357,16 +373,17 @@ class TurnAgent:
         """For a natural question, a graph path alone is not a response to the user's question."""
         t = self.t
         try:
-            choice = answer.select(t.models,t.req.question,out["sources"])
+            finding = decision.assess(t.models,t.req.question,out["sources"],development=hasattr(t.base,"pilot"))
         except ProviderError:
-            # Preserve the verified path, without inventing the missing answer.
-            return out | dict(status="clarify",degraded="selection_unavailable",
-                              answer="已找到条文之间的关联。暂时无法选取回答问题的原句，请核对下方原文。")
-        status,cites = answer.verify(choice,out["sources"])
-        if status!="source_only":
-            return out | dict(status="clarify",answer="候选路径尚不能回答本题，请核对具体条款或补充适用条件。")
+            return decision.annotate(out | dict(status="unavailable",degraded="selection_unavailable",
+                                      answer=decision.GAPS["selection_unavailable"]),reason="selection_unavailable")
+        if not finding["citations"]:
+            # Retain the checked path for inspection, but never imply it proved the answer.
+            out.update({k:v for k,v in finding.items() if k not in ("paths","citations")})
+            out["answer"] += "\n下方路径仅展示条文之间的关联。"
+            return out
         # Keep the selected sentence and the complete path evidence under the same E-number.
-        by_ref = {c["ref"]:c for c in cites}
+        by_ref = {c["ref"]:c for c in finding["citations"]}
         for i,base in enumerate(out["citations"]):
             ref = base["ref"]
             if ref in by_ref:
@@ -374,7 +391,8 @@ class TurnAgent:
                 out["citations"][i] = references.excerpt(
                     out["sources"][ref],ref,min(base["start"],selected["start"]),
                     max(base["end"],selected["end"]),origin=base["origin"])
-        out["answer"] = answer.compose(status,cites,[])+"\n"+out["answer"]
+        out["answer"] = finding["answer"]+"\n"+out["answer"]
+        out.update({k:v for k,v in finding.items() if k in ("status","decision","clarification","unanswered")})
         return out
 
     def render(self):
@@ -399,13 +417,13 @@ class TurnAgent:
         if t.lookup_mode=="lexical":
             return local_lookup.lookup(t.base,t.req.question,selected=t.read)
         sources = {f"E{i}":t.read[uid] for i,uid in enumerate(self.selected,1)}
-        if hasattr(t.base,"pilot") and getattr(t.models,"live",False):
-            status,cites = answer.select_development(t.models,t.req.question,sources)
-        else:
-            selection = answer.select(t.models,t.req.question,sources)
-            status,cites = answer.verify(selection,sources)
-        if self.intent=="multi" and status=="source_only":
+        out = decision.assess(t.models,t.req.question,sources,development=hasattr(t.base,"pilot"))
+        cites = out["citations"]
+        if not cites:
+            return out
+        if self.intent=="multi" and out["status"]=="source_only":
             cites = answer.include_anchor(t.req.question,sources,t.anchors,cites)
+            out.update(citations=cites,answer=answer.compose(out["status"],cites,[]))
         chosen = {c["unit_id"]:c for c in cites}
         display = []
         ranked = paths.ranked_paths(t.roles,self.intent,self.terms)
@@ -413,8 +431,8 @@ class TurnAgent:
             c = chosen.get(p["unit_id"])
             if c and p["source"]=="neo4j" and c["start"]<=p["focus_start"]<c["end"]:
                 display.append(dict(p,purpose="candidate_context"))
-        return dict(status=status,answer=answer.compose(status,cites,[]),sources=sources,citations=cites,
-                    chosen=self.selected,paths=display[:t.req.max_paths])
+        evidence = {c["ref"]:sources[c["ref"]] for c in cites}
+        return out | dict(sources=evidence, chosen=self.selected,paths=display[:t.req.max_paths])
 
     def _reference(self):
         t = self.t
@@ -427,7 +445,7 @@ class TurnAgent:
 
     def output(self):
         t = self.t
-        out = self.reply
+        out = decision.annotate(self.reply)
         out.setdefault("citations",[])
         out.setdefault("paths",[])
         out.setdefault("model_mode","online" if getattr(t.models,"live",False) else "replay")
