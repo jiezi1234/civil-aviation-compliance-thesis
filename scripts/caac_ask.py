@@ -6,7 +6,7 @@ import json
 from dotenv import dotenv_values
 import caac_source_graph as sg
 from qa_dev.corpus import Corpus,WORK
-from qa_dev.provider import Models
+from qa_dev.provider import CHAT_MODELS, Models, ProviderError, deepseek_key
 from qa_dev.retrieval import Index
 from qa_dev.flow import Question,pipeline,ask
 from qa_dev.demo import QUESTIONS
@@ -16,7 +16,9 @@ def main():
     parser=ArgumentParser(description=__doc__)
     parser.add_argument("command",choices=["build","demo","agent-demo","ask","serve"])
     parser.add_argument("question",nargs="?")
-    parser.add_argument("--live",action="store_true",help="Allow online DashScope calls")
+    parser.add_argument("--live",action="store_true",help="Allow online chat and embedding requests")
+    parser.add_argument("--provider",choices=CHAT_MODELS,default="dashscope",
+                        help="Chat and tool model provider. The embedding model stays fixed.")
     parser.add_argument("--mode",choices=["vector","hybrid"],default="hybrid")
     parser.add_argument("--hops",type=int,choices=[1,2,3])
     parser.add_argument("--facts",type=json.loads,default={})
@@ -29,8 +31,13 @@ def main():
     if os.name!="nt":
         os.umask(0o077)
     config=dotenv_values(sg.ROOT/".env")
+    if args.live and args.provider=="deepseek" and args.command!="build":
+        try:
+            config["DEEPSEEK_API_KEY"] = deepseek_key(config)
+        except ProviderError:
+            parser.error("DeepSeek credential unavailable")
     corpus=Corpus()
-    models=Models(config,live=args.live,cache=args.command!="ask" or not args.live,
+    models=Models(config,live=args.live,provider=args.provider,cache=args.command!="ask" or not args.live,
                   limit=7 if args.command=="agent-demo" else 9 if args.command=="ask" else 30)
     try:
         idx=Index(corpus)
@@ -41,7 +48,7 @@ def main():
         if args.command=="serve":
             import uvicorn
             from qa_dev.api import make_app
-            uvicorn.run(make_app(corpus,idx,config,live=args.live,
+            uvicorn.run(make_app(corpus,idx,config,live=args.live,provider=args.provider,
                                  session_path=WORK/"dialogue.sqlite3"),host="127.0.0.1",port=18781,
                         access_log=False)
             return

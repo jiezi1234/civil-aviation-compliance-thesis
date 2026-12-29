@@ -7,7 +7,7 @@ from pydantic import ValidationError
 
 import caac_source_graph as sg
 from . import local_lookup, paths
-from .agent_contract import REGISTRY
+from .agent_contract import REGISTRY, observed_hits
 from .cross_business import TRIGGER
 from .cross_index import KINDS, item_markers, normalized
 from .cross_search import PathRequest, locate, title
@@ -239,8 +239,11 @@ class Toolset:
         return list(results.values())
 
     def lookup_entities(self,args):
+        # A model may resolve a full name introduced by the preceding tool, e.g. a
+        # form's official title. Match only the same passages the planner could see.
+        observed = [text for h in observed_hits(self.hits) for text in (h["title"],h["snippet"])]
         require(all(m in self.req.question or m in self.mentions or m in self.trusted_labels
-                    for m in args.mentions))
+                    or any(m in text for text in observed) for m in args.mentions))
         groups = []
         for mention in args.mentions:
             matches = self._matches(mention,args.entity_types)

@@ -2,6 +2,7 @@
 import json
 import math
 import os
+from pathlib import Path
 from tempfile import NamedTemporaryFile
 from urllib.parse import urlsplit
 
@@ -9,10 +10,25 @@ from caac_source_graph import digest, pack, ensure
 from .corpus import WORK, MODEL, WIDTH
 
 CHAT = "qwen-plus"
+FLASH = "deepseek-flash"
+CHAT_MODELS = {"dashscope":CHAT,"deepseek":FLASH}
 
 
 class ProviderError(Exception):
     pass
+
+
+def deepseek_key(settings):
+    """Prefer an explicit server setting, then the SSH user's private credential file."""
+    key = settings.get("DEEPSEEK_API_KEY") or os.getenv("DEEPSEEK_API_KEY")
+    if not key:
+        try:
+            key = (Path.home()/".config"/"caac-qa"/"deepseek.key").read_text(encoding="ascii")
+        except (OSError,UnicodeError):
+            raise ProviderError("deepseek_unconfigured") from None
+    if not key.strip():
+        raise ProviderError("deepseek_unconfigured")
+    return key.strip()
 
 
 def check_vectors(rows, n):
@@ -22,16 +38,49 @@ def check_vectors(rows, n):
 
 
 class Models:
-    def __init__(self, settings, live=False, cache=False, limit=30, root=WORK):
+    def __init__(self, settings, live=False, cache=False, limit=30, root=WORK,*,provider="dashscope"):
         self.settings = settings
+        self.chat_model = CHAT_MODELS[provider]
         self.live, self.cache, self.limit = live, cache, limit
         self.root = root / "responses"
         self.calls = []
         self.client = None
+        self.deepseek = None
 
     def close(self):
         if self.client:
             self.client.close()
+        if self.deepseek:
+            self.deepseek.close()
+
+    def _client(self,stage):
+        # The Chroma collection was built with the original embedding model.
+        # Never send embedding credentials or request bodies to the chat endpoint.
+        if stage!="embedding" and self.chat_model==FLASH:
+            if not self.deepseek:
+                from openai import OpenAI, DefaultHttpxClient
+                self.deepseek = OpenAI(api_key=deepseek_key(self.settings),
+                    base_url="https://api.deepseek.com",timeout=30,max_retries=0,
+                    http_client=DefaultHttpxClient(trust_env=False,follow_redirects=False,timeout=30))
+            return self.deepseek
+        if not self.client:
+            from openai import OpenAI
+            c = self.settings
+            url = c.get("DASHSCOPE_BASE_URL","")
+            target = urlsplit(url)
+            if (target.scheme != "https" or target.hostname != "dashscope.aliyuncs.com"
+                    or not c.get("DASHSCOPE_API_KEY")):
+                raise ProviderError("unconfigured")
+            self.client = OpenAI(api_key=c["DASHSCOPE_API_KEY"],base_url=url,timeout=30,max_retries=0)
+        return self.client
+
+    def stats(self):
+        """Only counts, model names and successful phases are visible in conversation history."""
+        online = [c for c in self.calls if not c["cached"]]
+        finished = [c["stage"] for c in online if c["usage"] is not None]
+        return dict(chat_model=self.chat_model,embedding_model=MODEL,
+                    chat_stages=[s for s in finished if s!="embedding"],
+                    embeddings=finished.count("embedding"),failed=len(online)-len(finished))
 
     def _request(self, stage, args):
         key = digest(pack([stage,args]))
@@ -48,24 +97,16 @@ class Models:
             raise ProviderError("call_limit")
         log = dict(stage=stage, cached=False, usage=None, request=key)
         self.calls.append(log)
-        if not self.client:
-            from openai import OpenAI
-            c = self.settings
-            url = c.get("DASHSCOPE_BASE_URL","")
-            target = urlsplit(url)
-            if (target.scheme != "https" or target.hostname != "dashscope.aliyuncs.com"
-                    or not c.get("DASHSCOPE_API_KEY")):
-                raise ProviderError("unconfigured")
-            self.client = OpenAI(api_key=c["DASHSCOPE_API_KEY"],base_url=url,timeout=30,max_retries=0)
         try:
+            client = self._client(stage)
             if stage == "embedding":
-                reply = self.client.embeddings.create(**args)
+                reply = client.embeddings.create(**args)
                 rows = sorted(reply.data, key=lambda x:x.index)
                 ensure([v.index for v in rows]==list(range(len(args["input"]))), "Embedding order")
                 value = [v.embedding for v in rows]
                 check_vectors(value, len(args["input"]))
             elif stage=="agent":
-                reply = self.client.chat.completions.create(**args)
+                reply = client.chat.completions.create(**args)
                 choice = reply.choices[0]
                 calls = choice.message.tool_calls or []
                 # The planner can only propose a function. Free text never becomes evidence.
@@ -79,7 +120,7 @@ class Models:
                 if not isinstance(value["arguments"],dict):
                     raise ProviderError("invalid_tool_arguments")
             else:
-                reply = self.client.chat.completions.create(**args)
+                reply = client.chat.completions.create(**args)
                 ensure(reply.choices[0].finish_reason=="stop", "Incomplete response")
                 value = json.loads(reply.choices[0].message.content)
                 ensure(isinstance(value, dict), "Bad response")
@@ -103,14 +144,17 @@ class Models:
         check_vectors(rows,len(texts))
         return rows
 
+    def options(self):
+        return ({"thinking":{"type":"disabled"}} if self.chat_model==FLASH else {"enable_thinking":False})
+
     def chat(self, stage, instruction, data):
         messages = [{"role":"system","content":instruction},{"role":"user","content":pack(data)}]
-        return self._request(stage,dict(model=CHAT,temperature=0,max_tokens=650,
-                    extra_body={"enable_thinking":False}, response_format={"type":"json_object"},
+        return self._request(stage,dict(model=self.chat_model,temperature=0,max_tokens=650,
+                    extra_body=self.options(), response_format={"type":"json_object"},
                     messages=messages))
 
     def decide(self, messages, tools):
         """One real function call at a time. A cached decision is revalidated like a live one."""
-        return self._request("agent",dict(model=CHAT,temperature=0,max_tokens=480,
-                             extra_body={"enable_thinking":False},messages=messages,
+        return self._request("agent",dict(model=self.chat_model,temperature=0,max_tokens=480,
+                             extra_body=self.options(),messages=messages,
                              tools=tools,tool_choice="auto"))

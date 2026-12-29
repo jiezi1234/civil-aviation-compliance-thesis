@@ -42,6 +42,8 @@ def record(turn, reply):
             {k:e[k] for k in ("order","tool","by","status","backend","elapsed_ms","count","roles","proofs",
                               "hops","max_hops","queries","guard") if k in e} for e in a["tools"]]
         item["agent"]["fallback"] = bool(a["planner_errors"])
+        if "inference" in a:
+            item["agent"]["inference"] = a["inference"]
     for k in ("answer","status","action","comparison","missing","model_mode","degraded","choices","route",
               "search","link_release"):
         if k in reply:

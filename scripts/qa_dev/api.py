@@ -5,7 +5,8 @@ from fastapi import FastAPI, HTTPException
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 
 from caac_source_graph import Invalid
-from .provider import Models
+from .provider import CHAT_MODELS, Models
+from .corpus import MODEL
 from .demo import QUESTIONS
 from .agent_contract import REGISTRY, functions
 from .flow import Question, ask, pipeline
@@ -18,8 +19,9 @@ from .cross_reply import query as trace_path
 from .cross_search import PathRequest
 
 
-def make_app(corpus,index,settings,*,live=False,reader=live_paths,session_path=":memory:",explorer=None):
-    app = FastAPI(title="民航合规问答 Agent｜开发联调",version="0.5",
+def make_app(corpus,index,settings,*,live=False,provider="dashscope",reader=live_paths,
+             session_path=":memory:",explorer=None):
+    app = FastAPI(title="民航合规问答 Agent｜开发联调",version="0.6",
                   description="只返回带原文位置的开发样本和候选路径，未核准为合规结论。")
     app.add_middleware(TrustedHostMiddleware,allowed_hosts=["127.0.0.1","localhost","testserver"])
     slot = Lock()
@@ -31,6 +33,7 @@ def make_app(corpus,index,settings,*,live=False,reader=live_paths,session_path="
         return dict(release_id=corpus.release,dialogue_release=sources.release,
                     clauses=len(corpus.rows),pieces=len(corpus.pieces),
                     cross=explorer.catalog.describe(),live_models=live,published=False,
+                    chat_model=CHAT_MODELS[provider] if live else None,embedding_model=MODEL,
                     agent=dict(engine="LangGraph",tools=list(REGISTRY),read_only=True))
 
     @app.get("/agent/tools", summary="问答 Agent 使用的只读工具及参数定义")
@@ -62,7 +65,8 @@ def make_app(corpus,index,settings,*,live=False,reader=live_paths,session_path="
             slot.release()
 
     def run(request,online,**context):
-        models = Models(settings,live=online,cache=not online,limit=9)
+        models = Models(settings,live=online,cache=not online,limit=9,
+                        provider=provider if online else "dashscope")
         try:
             graph=pipeline(corpus,index,settings,models,graph_reader=reader,sources=sources)
             data=ask(graph,corpus,request,**context)
@@ -81,7 +85,7 @@ def make_app(corpus,index,settings,*,live=False,reader=live_paths,session_path="
         with exclusive():
             return run(request,live)
 
-    @app.get("/examples/{key}")
+    @app.get("/examples/{key}",summary="仅回放公开样例，实时提问请使用 POST /ask")
     def replay(key:str):
         if key not in QUESTIONS:
             raise HTTPException(404,"未知示例")

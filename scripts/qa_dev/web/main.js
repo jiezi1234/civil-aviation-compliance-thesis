@@ -8,6 +8,8 @@ const names = {clarify:"待补充",source_only:"条文查证",insufficient_path:
   unsupported_scope:"款项无法定位"};
 const modes = {local:"本地查证",replay:"模型回放",online:"在线检索"};
 const decisions = {policy:"本地规则",model:"在线模型",replay:"模型回放"};
+const modelName = id => id==="deepseek-flash" ? "DeepSeek Flash" : id;
+const phases = {parse:"理解问题",agent:"选择工具",select:"选取原文"};
 const toolNames = {search_clauses:"检索条款",lookup_entities:"定位实体",
   find_clause_paths:"查图谱路径",get_clauses:"核验原文"};
 const backends = {chroma:"Chroma",lexical:"本地关键词",entity_index:"实体索引",
@@ -247,7 +249,7 @@ function routes(t) {
 }
 function readout(step) {
   const n = step.count;
-  const status = {empty:"无匹配",ambiguous:"待确认",partial:"部分匹配",invalid_args:"参数被拒绝",
+  const status = {empty:"无匹配",ambiguous:"存在同名候选",partial:"部分匹配",invalid_args:"参数被拒绝",
     unavailable:"服务不可用",timeout:"已超时",budget_exceeded:"达到上限",invalid_evidence:"校验失败"};
   const parts = [];
   if (step.status!=="ok") parts.push(status[step.status] || names[step.status] || step.status);
@@ -275,7 +277,8 @@ function toolLog(a) {
     const task = node("div");
     task.append(node("b",toolNames[step.tool] || "未知工具"),node("code",step.tool));
     const result = node("div",readout(step),"observed");
-    const by = node("small",decisions[step.by]+" · "+backends[step.backend]+" · "+step.elapsed_ms+" ms");
+    const who = step.by==="model" && a.inference ? modelName(a.inference.chat_model) : decisions[step.by];
+    const by = node("small",who+" · "+backends[step.backend]+" · "+step.elapsed_ms+" ms");
     row.append(task,result,by);
     if (step.guard) {
       row.append(node("p",safeguards[step.guard] || "此次模型提议不可用，已改用本地规则。","guard"));
@@ -283,6 +286,17 @@ function toolLog(a) {
     list.append(row);
   }
   box.append(list);
+  if (a.inference) {
+    const data = a.inference;
+    const counts = Object.entries(phases).map(([k,label])=>{
+      const n = data.chat_stages.filter(s=>s===k).length;
+      return n ? label+" "+n+" 次" : "";
+    }).filter(Boolean);
+    if (counts.length) box.append(node("small",modelName(data.chat_model)+" · "+counts.join(" · ")));
+    if (data.embeddings) box.append(node("small",data.embedding_model+" · 生成检索向量 "+data.embeddings+" 次"));
+    if (data.failed) box.append(node("small",data.failed+" 次在线请求未完成。","warning"));
+    box.append(node("small","本轮用时 "+(a.elapsed_ms/1000).toFixed(2)+" 秒"));
+  }
   if (a.mode==="replay") box.append(node("small","回放的是模型选择，工具会重新查库。"));
   box.append(node("small","查询日期 "+a.as_of+" · 开发版本 "+a.release_id.slice(0,8)+" · 条款有效期未核定"));
   box.ontoggle = ()=>reveal(box);
@@ -292,8 +306,14 @@ function renderTurn(t) {
   const wrap = node("article",undefined,"turn");
   wrap.setAttribute("aria-label","第 " + t.revision + " 轮");
   const meta = node("div",names[t.status] || "查证结果","meta" + (t.status==="source_only"?"":" warning"));
-  const strategy = t.agent?.tools.length ?
+  let strategy = t.agent?.tools.length ?
     [...new Set(t.agent.tools.map(step=>decisions[step.by]))].join(" + ") : modes[t.model_mode];
+  const inference = t.agent?.inference;
+  if (inference?.chat_stages.length) {
+    strategy = modelName(inference.chat_model)+" 实时 · "+inference.chat_stages.length+" 次模型调用";
+  } else if (inference?.failed) {
+    strategy = "在线调用未完成";
+  }
   meta.append(node("small","第 " + t.revision + " 轮 · " + strategy));
   let content = t.answer;
   if (t.citations.length && t.status==="source_only" && (t.action==="source" || t.model_mode!=="local"))
@@ -460,7 +480,8 @@ function renderPanel(c) {
   }
   $("range").textContent = "跨条追溯可从 "+health.cross.starts+" 条条文出发，沿 "+
     health.cross.edges+" 条候选关系查询，最多 3 跳。单条检索覆盖 "+health.clauses+" 条开发样本。\n" +
-    (health.live_models ? "在线模式会将检索问题和相关条文发送至百炼。" :
+    (health.live_models ? "实时模式会将本轮问题、有效条件和相关条文发送至 "+modelName(health.chat_model)+
+      "。检索向量由百炼生成，在线请求可能产生费用。" :
      "在线模型已关闭。公开示例可回放模型决策，其他问题按本地规则检索。");
 }
 function render() {
@@ -562,7 +583,11 @@ async function init() {
   try {
     const [state, starters] = await Promise.all([api("/health"),api("/chat/examples")]);
     health = state;
-    $("mode").textContent = "开发样本 · " + (state.live_models?"在线模式":"在线模型已关闭");
+    $("mode").textContent = "开发样本 · " + (state.live_models?modelName(state.chat_model)+" 实时":"在线模型已关闭");
+    if (state.live_models) {
+      document.querySelector("footer").textContent = modelName(state.chat_model)+
+        " 实时 · 百炼向量检索 · 在线调用消耗额度。开发样本仅供查证。";
+    }
     await connect();
     for (const s of starters) {
       const b = button("",()=>send(s.message,{action:"new"}),"starter");

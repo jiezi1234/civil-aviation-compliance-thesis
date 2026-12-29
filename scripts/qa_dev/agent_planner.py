@@ -5,7 +5,7 @@ import json
 from pydantic import ValidationError
 
 from caac_source_graph import pack
-from .agent_contract import REGISTRY, functions
+from .agent_contract import REGISTRY, functions, observed_hits
 from .provider import ProviderError
 
 PROMPT = """你是民航条款问答 Agent 的检索调度器。只选择一个可用的只读工具，不回答问题，不输出推理过程。
@@ -64,8 +64,7 @@ class Planner:
             return
         obs = dict(status=data["status"],remaining={k:data["remaining"][k] for k in ("calls","paths","citations")})
         if "hits" in data:
-            obs["hits"] = [dict(clause_version_id=h["unit_id"],title=h["document_title"],
-                                article=h["article_no"],snippet=h["snippet"][:105]) for h in data["hits"][:5]]
+            obs["hits"] = observed_hits(data["hits"])
         if "entities" in data:
             obs["entities"] = [dict(mention=g["mention"],status=g["match_status"],
                   candidates=[{k:c[k] for k in ("label","entity_type","seed_clause_version_ids")}

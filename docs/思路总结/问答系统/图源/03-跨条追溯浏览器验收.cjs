@@ -129,6 +129,8 @@ async function test(browser,width,height,colorScheme) {
 }
 
 (async()=>{
+  assert.equal((await (await fetch(base+"/health")).json()).live_models,false,
+    "Run this regression on a replay service to avoid live model charges.");
   const browser = await chromium.launch({channel:"chrome",headless:true});
   try {
     for (const view of [[1360,1110,"light"],[820,840,"light"],[390,844,"dark"],[320,700,"light"]])

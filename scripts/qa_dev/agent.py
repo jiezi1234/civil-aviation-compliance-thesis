@@ -12,7 +12,7 @@ from .agent_tools import Toolset, clause_ids, excerpt_of
 from .cross_business import TRIGGER
 from .cross_search import ADDRESS, read_suffix
 from .cross_store import LimitReached
-from .provider import ProviderError
+from .provider import Models, ProviderError
 
 SEARCH,LOOKUP,FIND,GET = "search_clauses","lookup_entities","find_clause_paths","get_clauses"
 EVENT = "外来物损伤航空器事件"
@@ -432,6 +432,8 @@ class TurnAgent:
                             tools=t.trace,remaining=t.remaining(),planner_errors=self.planner.errors,
                             elapsed_ms=round((monotonic()-t.started)*1000,2),stop=out["status"],
                             validity="unknown",graph_hops=t.depth)
+        if isinstance(t.models,Models) and t.models.live:
+            out["agent"]["inference"] = t.models.stats()
         out["trace"] = [dict(stage=e["tool"],ms=e["elapsed_ms"],outcome=e["status"],
                              **({"error":e["error"]} if "error" in e else {})) for e in t.trace]
         if self.plan_note:

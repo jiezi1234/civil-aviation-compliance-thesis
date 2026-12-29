@@ -60,3 +60,9 @@ REGISTRY = {
 def functions(names):
     return [dict(type="function",function=dict(name=name,description=REGISTRY[name][1],
                  parameters=REGISTRY[name][0].model_json_schema())) for name in names]
+
+
+def observed_hits(hits):
+    """Use the same bounded text for model observations and entity name validation."""
+    return [dict(clause_version_id=h["unit_id"],title=h["document_title"],
+                 article=h["article_no"],snippet=h["snippet"][:105]) for h in hits[:5]]

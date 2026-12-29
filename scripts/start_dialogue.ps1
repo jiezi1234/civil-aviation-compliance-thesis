@@ -12,7 +12,9 @@ $Common = @("-T", "-o", "BatchMode=yes", "-o", "StrictHostKeyChecking=yes", "-o"
 function Test-CaacDialogue {
     try {
         $Health = Invoke-RestMethod -Uri "$Endpoint/health" -TimeoutSec 3 -UseBasicParsing
-        return ($Health.dialogue_release -match '^[a-f0-9]{64}$' -and $Health.live_models -eq $false)
+        $KnownMode = ($Health.live_models -is [bool]) -and
+            ((-not $Health.live_models) -or ($Health.chat_model -eq 'deepseek-flash'))
+        return ($Health.dialogue_release -match '^[a-f0-9]{64}$' -and $KnownMode)
     } catch { return $false }
 }
 
