@@ -101,6 +101,9 @@ def run(port, *, addresses=False):
                     checked &= choice["partial"] and "emergency" in reply.get("missing",[])
                 if case=="切换话题" and n:
                     checked &= "发动机" not in data["session"]["context"].get("root","")
+                if case=="序号选择" and n:
+                    checked &= (choice.get("conditional") is True and len(citations)==1 and
+                                citations[0]["focus"].strip()==citations[0]["text"].strip())
                 first = citations[0] if citations else None
                 agent = entry.get("agent",{})
                 stats = agent.get("inference",{})

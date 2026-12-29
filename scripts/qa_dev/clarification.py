@@ -74,6 +74,30 @@ def broad_goal(question):
     return None
 
 
+def general_scope(question):
+    """Only a general topic followed by one chosen subject, with no case-specific facts."""
+    parts = question.split("。用户补充查询范围为")
+    if len(parts)!=2:
+        return None
+    root, scope = (normalized(s).strip("。!?？,，") for s in parts)
+    goal = broad_goal(root)
+    if not goal or scope not in goal["options"]:
+        return None
+    for topic,event,options in GOALS:
+        if scope not in options:
+            continue
+        subject,condition = re.search(topic,root),re.search(event,root)
+        if not subject or not condition:
+            continue
+        rest = OPEN.sub("",root).replace(subject[0],"",1).replace(condition[0],"",1)
+        if re.sub(r"请问|如果|发生|遇到|出现|一般|应该|时|后|了|该|要|的|[,，]","",rest):
+            return None
+        terms = re.split(r"[和或与及、]",scope)
+        if all(len(term)>=2 for term in terms):
+            return (subject[0],condition[0]), terms
+    return None
+
+
 def editions(title, base):
     """Catalog labels only. An edition date is not proof that a rule is in force."""
     if not title or not hasattr(base,"titles") or title in base.titles:

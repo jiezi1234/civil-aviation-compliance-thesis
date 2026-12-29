@@ -1,0 +1,99 @@
+{
+  "checked_on": "2026-12-29T16:09:21+08:00",
+  "model": "deepseek-flash",
+  "release": "f13c8f4dbc0f2996d8fc9035fd9978b250a2a2219d96ccd6e579be943a1f7f06",
+  "policy": "evidence-v1",
+  "cases": 10,
+  "turns": 18,
+  "passed": 17,
+  "failed_calls": 0,
+  "rejected_responses": 0,
+  "results": [
+    {
+      "case": "序号选择",
+      "chat_calls": 0,
+      "citations": [],
+      "clarification": {
+        "options": [
+          "退票或改签",
+          "餐食和住宿",
+          "信息告知"
+        ],
+        "question": "你想了解退票或改签、餐食和住宿，还是信息告知？",
+        "slot": "purpose"
+      },
+      "decision": {
+        "action": "clarify",
+        "partial": false,
+        "reason": "ambiguous_goal"
+      },
+      "embeddings": 0,
+      "expected": "ambiguous_goal",
+      "failed_calls": 0,
+      "fallback": false,
+      "hops": 0,
+      "passed": true,
+      "question": "航班延误怎么办",
+      "rejected_stages": [],
+      "route": "new",
+      "status": "clarify",
+      "tools": [],
+      "turn": 1
+    },
+    {
+      "case": "序号选择",
+      "chat_calls": 3,
+      "citations": [],
+      "clarification": {
+        "options": [
+          "承运人自身原因",
+          "非承运人原因",
+          "经停地延误或者取消"
+        ],
+        "question": "你指的是哪一种情况，承运人自身原因、非承运人原因，还是经停地延误或者取消？",
+        "slot": "event"
+      },
+      "decision": {
+        "action": "clarify",
+        "partial": false,
+        "reason": "missing_scope"
+      },
+      "embeddings": 1,
+      "expected": "verified_source",
+      "failed_calls": 0,
+      "fallback": false,
+      "hops": 0,
+      "passed": false,
+      "question": "第二个",
+      "rejected_stages": [],
+      "route": "refine",
+      "status": "clarify",
+      "tools": [
+        {
+          "backend": "chroma+fts5",
+          "by": "policy",
+          "candidate_ids": [
+            "caac-mhgz-20170621_44917:F000:cc7ea6138897:U00029",
+            "caac-mhgz-20170621_44917:F000:cc7ea6138897:U00039",
+            "caac-mhgz-20170621_44917:F000:cc7ea6138897:U00041",
+            "caac-flfg-20251227_229597:F000:a9e95890633a:U00155",
+            "caac-gfxwj-20231221_222394:F001:95018994d122:U00045"
+          ],
+          "count": 20,
+          "order": 1,
+          "status": "ok",
+          "tool": "search_clauses"
+        },
+        {
+          "backend": "sqlite",
+          "by": "model",
+          "count": 1,
+          "order": 2,
+          "status": "ok",
+          "tool": "get_clauses"
+        }
+      ],
+      "turn": 2
+    }
+  ]
+}

@@ -3,7 +3,7 @@ from types import SimpleNamespace
 import unittest
 
 from check_dialogue_references import sample
-from qa_dev import clarification, local_lookup
+from qa_dev import clarification, decision, local_lookup
 from qa_dev.cross_index import article
 from qa_dev.development import DevelopmentCorpus
 from qa_dev.flow import Question, run_scoped
@@ -227,6 +227,51 @@ class EvidenceDecisions(unittest.TestCase):
         self.assertIsNone(clarification.event_question(msg,{"E1":sample("x","第一条","机长核对记录。")}))
         self.assertEqual(clarification.resolve(pending,"第三个")[0],"unknown")
         self.assertEqual(clarification.resolve(pending,"尚未确认")[0],"unknown")
+
+
+class ConditionalOverview(unittest.TestCase):
+    def setUp(self):
+        self.root = "航班延误怎么办"
+        self.text = ("第一条 航班发生延误，服务方应当按照下列情形办理：\n"
+                     "（一）甲方原因，安排餐食和住宿。\n"
+                     "（二）乙方原因，协调餐食和住宿，但有例外。\n"
+                     "（三）中途停留，提供餐食或者住宿。")
+        self.ask = dict(status="clarify",slot="event",options=["甲方原因","乙方原因","中途停留"])
+
+    def run_list(self, proposal, *, body=None, root=None, scope="餐食和住宿", duplicate=False):
+        sources = {"E1":sample("m","第一条",body or self.text)}
+        if duplicate:
+            sources["E2"] = sample("other","第一条",self.text)
+        question = clarification.refined_query(root or self.root,[dict(slot="purpose",value=scope)])
+        return decision.assess(Scripted(proposal),question,sources,development=True)
+
+    def test_general_request_returns_whole_verified_list_with_exceptions(self):
+        for vote in [self.ask,dict(status="found",citations=["E1.2"])]:
+            result = self.run_list(vote)
+            self.assertTrue(result["decision"]["conditional"])
+            self.assertEqual(result["decision"]["action"],"answer")
+            self.assertEqual(result["citations"][0]["focus"],self.text)
+            self.assertNotIn("clarification",result)
+        other = self.text.replace("航班","行李").replace("延误","丢失").replace("餐食和住宿","赔偿要求").replace("餐食或者住宿","赔偿要求")
+        self.assertTrue(self.run_list(self.ask,body=other,root="行李丢失了怎么办",scope="赔偿要求")["decision"]["conditional"])
+
+    def test_do_not_assign_user_facts_or_cite_a_nonmatching_list(self):
+        for changes in [dict(root="我在始发地航班延误怎么办"),dict(root="航班取消怎么办"),
+                        dict(scope="退票或改签"),dict(duplicate=True),
+                        dict(body=self.text.replace("（二）","（四）")),
+                        dict(body=self.text.replace("餐食或者住宿","交通安排")),
+                        dict(body=self.text+"另有说明。其他情形除外。详见附录。")]:
+            with self.subTest(changes=changes):
+                result = self.run_list(self.ask,**changes)
+                self.assertEqual(result["decision"]["action"],"clarify")
+                self.assertFalse(result["citations"])
+
+    def test_no_keyword_override_of_conflicts_no_evidence_or_invented_options(self):
+        for proposal in [dict(status="empty"),self.ask|dict(reason="conflicting_sources"),
+                         self.ask|dict(options=["甲方原因","并不存在的原因"])]:
+            result = self.run_list(proposal)
+            self.assertEqual(result["decision"]["action"],"insufficient_evidence")
+            self.assertFalse(result["citations"])
 
 
 if __name__=="__main__":

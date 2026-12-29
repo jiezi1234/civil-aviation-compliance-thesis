@@ -16,6 +16,7 @@ const reasons = {ambiguous_goal:"确认问题方向", ambiguous_document:"确认
   no_direct_evidence:"依据不足", unresolved_scope:"适用范围未确定", selection_unavailable:"选句服务不可用"};
 function resultLabel(t) {
   const choice = t.decision;
+  if (choice?.conditional) return "分情形查证";
   if (choice?.partial) return choice.action==="clarify" ? "部分已查证，需补充信息" : "部分已查证，仍缺依据";
   return reasons[choice?.reason] || names[t.status] || "查证结果";
 }
@@ -392,6 +393,8 @@ function renderTurn(t) {
     content = t.citations.map(c=>"["+c.ref+"] "+c.focus).join("\n");
   if (t.action==="followup" && t.citations.length)
     content = t.citations.map(c=>c.focus).join("\n");
+    if (t.decision?.conditional)
+      content = "原文按不同情形列出要求，尚未判定你的情况适用哪一项。\n"+content;
   const submitted = Object.entries(t.submitted_facts || {}).map(([k,v])=>factText(k,v));
   wrap.append(node("p",[t.message,...submitted].join("\n"),"message"),meta,node("p",content,"answer"));
   if (t.degraded && t.degraded!=="selection_unavailable") {

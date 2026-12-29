@@ -2,6 +2,7 @@
 import re
 
 from . import answer, clarification
+from .cross_index import item_markers, normalized
 from .references import result
 
 GAPS = {
@@ -73,6 +74,53 @@ def address_issue(base, question, state):
                     reason="ambiguous_document")
 
 
+def conditional_overview(question, sources, cites, pending):
+    """A general request can be met by a complete list, without choosing a branch for the user."""
+    scope = clarification.general_scope(question)
+    if not scope or not (len(cites)==1 or pending):
+        return None
+    topic,terms = scope
+    eligible = []
+    for ref,row in sources.items():
+        body = row["span"][2]
+        marks = item_markers(body)
+        if not 2<=len(marks)<=5:
+            continue
+        numbers = [normalized(m[1])[1:-1] for m in marks]
+        if numbers not in [list("一二三四五"[:len(marks)]),list("12345"[:len(marks)])]:
+            continue
+        lead = body[:marks[0].start()].strip()
+        if not (all(term in lead for term in topic) and lead.endswith(("：",":"))
+                and re.search(r"(?:下列|以下|不同)(?:情形|情况|条件|规定|标准)",lead)
+                and re.search(r"应当|必须|可以|不得|负责",lead)):
+            continue
+        ends = [m.start() for m in marks[1:]]+[len(body)]
+        items = [body[m.end():end] for m,end in zip(marks,ends,strict=True)]
+        if not all(all(term in item for term in terms) for item in items):
+            continue
+        eligible.append((ref,items))
+    # Never choose among versions or turn weak keyword matches into an answer.
+    if len(eligible)!=1:
+        return None
+    ref,items = eligible[0]
+    if cites and cites[0]["ref"]!=ref:
+        return None
+    if pending:
+        covered = [{i for i,item in enumerate(items) if opt in item} for opt in pending["options"]]
+        if not all(covered) or len(set.union(*covered))<2:
+            return None
+    selected = {ref:sources[ref]}
+    ids = list(answer.segments(selected))
+    if not 1<=len(ids)<=6:
+        return None
+    status,full = answer.verify(dict(status="found",citations=ids),selected)
+    if full[0]["focus"].strip()!=sources[ref]["span"][2].strip():
+        return None
+    out = annotate(result(status,answer.compose(status,full,[])) | {"citations":full})
+    out["decision"]["conditional"] = True
+    return out
+
+
 def assess(models, question, sources, *, development):
     """The model supplies IDs and type hints. Only the backend can authorize a follow-up."""
     if development:
@@ -86,10 +134,14 @@ def assess(models, question, sources, *, development):
         status, cites = answer.verify(proposal, sources)
     if proposal.get("reason") == "conflicting_sources":
         return gap("conflicting_sources")
-    if status == "source_only":
-        return annotate(result(status, answer.compose(status, cites, [])) | {"citations":cites})
     pending = (clarification.supported_question(proposal, question, sources)
                if status in {"partial","clarify"} else None)
+    if development and status in {"source_only","clarify"}:
+        overview = conditional_overview(question, sources, cites, pending)
+        if overview:
+            return overview
+    if status == "source_only":
+        return annotate(result(status, answer.compose(status, cites, [])) | {"citations":cites})
     if status == "clarify" and pending:
         return ask(pending)
     if status != "partial":
