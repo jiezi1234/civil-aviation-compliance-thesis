@@ -1,0 +1,2482 @@
+[
+  {
+    "file": "data/caac/graph-foundation-v1/问答路径实测.json",
+    "revision": "local",
+    "sha256": "aeffcfca28e51ee0812e0c8ef602c0a128625a262cffe72725e86bccbc537e65"
+  },
+  {
+    "file": "data/caac/qa-development-v1/diagnostics/f13c8f4dbc0f2996d8fc9035fd9978b250a2a2219d96ccd6e579be943a1f7f06.json",
+    "revision": "local",
+    "sha256": "03099566de06b4bdd5386942ac3d6f7523d2c7cb4f22f8db51dca7a6c9329d34"
+  },
+  {
+    "file": "data/caac/qa-development-v1/diagnostics/responses/6288be73ff43ea19fcab0de8209e6d49ee71dda0f95aa45508fb3fc20201dbb5.json",
+    "revision": "local",
+    "sha256": "8785701a52683afa08388f3619048443273affcd45df90509f93debb0946a7f7"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/caac-qa-dev-a45a16451f238b9851d0026b.json",
+    "revision": "local",
+    "sha256": "d58a3ab0c862d3edad2a573ad4bdc58f1b0c6bd72d534b97a20a1ccff6125d5a"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/caac-qa-dev-c63c4692748fe835783261d0.json",
+    "revision": "local",
+    "sha256": "1d18bc23ce1f2d9b81827a8f66fd3d18bc42b2f3cf00b2804875f17e261da515"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/responses/0a1788f65d5b0cdc89de5e961dabcb8221cb81f63adb2395333a37a07f61ced9.json",
+    "revision": "local",
+    "sha256": "39e2f8e92b38bf0b39767a5470945f074b99facf003a7839d679ae650cc6c705"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/responses/0b810ba753a7670438ec813f7d3c4e5b08ddac9e02d11e58934cfea83dc4119c.json",
+    "revision": "local",
+    "sha256": "e10a8094359beb28759bba76bb0d8ffabddc22c976abf1a404ee4abb078d7635"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/responses/0e23bc1f2bd21295ab1b0652cd5da60ea95839949ae9a595e302432a5fcdc62c.json",
+    "revision": "local",
+    "sha256": "4e9d888ef908b3825eb2bdb0c464cafd7f8dfa972ad89bb71cffdc8d95d427b4"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/responses/11965f3d944fa396ef27c4def77bb2c4ba71e74257e937b707619f1d5832bd27.json",
+    "revision": "local",
+    "sha256": "32118adff3bc6877cf643ab60d29f9850b4b96aa78b424dbde4310e79e1d0f07"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/responses/1a613488af6ff8520401e0d9982b2b5efaa826f8d02cbdafa2dd436fa1a4d464.json",
+    "revision": "local",
+    "sha256": "d2e9b8228219cc8106eff2370db72cba4461f7fe5c9edabba15e4bedf6c5bd04"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/responses/1cb82aca575efe1f06342ec1afb90cb0ddbf48bbd812f8bc10417ae150c0dddd.json",
+    "revision": "local",
+    "sha256": "26a722024b21383342da232124879586ac6a944d154d0c3b7552c9bfb38239d8"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/responses/20ed00fa1528e9aef24f7fb2cb71e73cec100a9f59c2fe2e03ca441d8c188264.json",
+    "revision": "local",
+    "sha256": "20b4d363e06c515807c6360e294f5830b74db9c3bf787ae56a3f433aa4537c00"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/responses/2335aa7f2e454d58810dd36a708bdcae0591b07c217c299769677a2033761fe0.json",
+    "revision": "local",
+    "sha256": "3963b37552f796a24d15781d3660849fb1cf1569d773b154f35de4fb0f442f9d"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/responses/32bf3b2435a492ec3a6800a4274147e04ba2ec3d6ae854c614a2d2d7fcc00ada.json",
+    "revision": "local",
+    "sha256": "82501815ce3f7f21dfdd266f4504b1a81c48209bf04ae194c53a58fa7b6ae9f7"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/responses/3f855685e3ed1bf8a88885cbf26c82de3c6879fd0397e2576a536e0fdb899fbd.json",
+    "revision": "local",
+    "sha256": "9df6cafb941292856d61718c5aeb76bbc509521b47311a0eadd654dceb89e5e6"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/responses/410585b22423183c138f7e0feec9de8f7a18525da2a07d2d22197c46c203b779.json",
+    "revision": "local",
+    "sha256": "ef1a235c935bf6040c448fd671e80129bcf2cc53a84db03f3a6f52439ebdee8a"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/responses/49310d81f1919bb1c420912b943ea08749d83cdc0834d9792617f74cb1ae6442.json",
+    "revision": "local",
+    "sha256": "70afaa979d2441c52e48630a1c2013896b3beedc6a446806be1a8c4cbdb4633a"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/responses/4ee4681bb99e30eb8f0b4e691b0d333c707cfecfa64d286b0e877eb8429e5cd2.json",
+    "revision": "local",
+    "sha256": "66c5d0eb1991efb199fa1354bcfe52386319b0a7ee1e24b1993e7395ac2354a6"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/responses/5d07d371829f256537519c65c3de68208e3a1f510367438d5cc41ff0df0c46f8.json",
+    "revision": "local",
+    "sha256": "70ffce11ea848709daf172dd2efd3806d85dd58beb04c4321595d49ae50be931"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/responses/5fbae93e531e7657579206dd208e67d6dce43e3060d4b77c7d80a7fe564f81b4.json",
+    "revision": "local",
+    "sha256": "35c91d0b36e62225b036d240a9ae2a3a475d5ecad6abdf27cb0d7a561aa4977b"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/responses/6d840c7d4d2ef1a16d08e5ca035dfbd694b2b7b7adbd9b2195a32678723bff2f.json",
+    "revision": "local",
+    "sha256": "821e5d1049c25a69c6250f7b34b374e016ac10c79b4e13b30a5d32569832ecde"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/responses/790ab0ecfc227dee6d6b7ee8f234ac5b12e4e3b619595782fac82651ac825581.json",
+    "revision": "local",
+    "sha256": "16c2cdaf539a362791326c7a222fbc76d6e48f950a6e623acaaa8211976d8360"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/responses/7a56a53e01c531cf0210137b2771b13c0088499284f0e817c419b9b616ef7428.json",
+    "revision": "local",
+    "sha256": "75a0926f5d1b4a89e8138905ab0a88fc031f07d07535ce49de4ea2e4104d17db"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/responses/87b9afb45dd244d4344d4e687b401a83ddcf74ef7323a8e21395f09df79cb407.json",
+    "revision": "local",
+    "sha256": "efea188de8de4c2dd3dd829c5aa09b8ca3346ad65fd1916b895a98729948e878"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/responses/87d798c3ce8b4bf4f1b1c3ac9e9628614adb3937238284f92c14d241169128d8.json",
+    "revision": "local",
+    "sha256": "fdc868ca1c971f131c06f84b4f8efe714521a04780244989d5e8288c5d14c2b2"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/responses/8c4a364a30a959293ae6009c910b6a7760e91bc135812248306c565fb46df5d7.json",
+    "revision": "local",
+    "sha256": "3d9b80cdc387762632b405d201c87a9476d4f40aa94828bb010d44fb392bd774"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/responses/94fed64dd26942991e6737819d7e9e70804468c577282047288f979abe57523b.json",
+    "revision": "local",
+    "sha256": "98e8bc20cdb8ad169f78882ecb0a6c736d67083a8e6367560c468f18ddefef88"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/responses/9fda6d56bae1bdb308bd1d1d111a8e5fd53d21c9f310a537ff33ff1b8e52bed4.json",
+    "revision": "local",
+    "sha256": "a19cc8b07895baeba36173fca5d16e2770a9a4a3c1fd12b876db8210d5e5e3ea"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/responses/aba98a88cadb011079971275f3af5f4a196d12f6448231ed3482cbebd6500045.json",
+    "revision": "local",
+    "sha256": "dae6dbf2ffa072b98de25ac55ce54e4a996252b973446d92c1ee1b1c50ec6e8a"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/responses/b042d380401fffb34b6f586a21a7a5c5afaeccc2a574f93f695101adfde79f79.json",
+    "revision": "local",
+    "sha256": "dfd989fbe066a946969d71995a0d873136e6fe2224221ccbd20eb4c1127484df"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/responses/b149beec6c99900376ebbe38717c21a7275da9b96b03006e58a72cfd0a0d5f8b.json",
+    "revision": "local",
+    "sha256": "bbce96b4382d8950889df6e71f024f0f96104b57f4ee0ff50b4f3161d138deed"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/responses/b25f6667a9d23c8dcb49c26743e50161dac4973d54efa4a39f2ac8d957a1f009.json",
+    "revision": "local",
+    "sha256": "ad38b31fff1e9a67e73d9abb74e6da4cf80dcd9638e22c6169f20433e56fdbad"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/responses/b56d227f56c56dedb5a8f52fa08804d2461a3c5a9c12095d8c764f534594e5f1.json",
+    "revision": "local",
+    "sha256": "bc91b2a41d02eb22ce8130bf56dc218ae854890702eddbdcc514ef578cc1cd2f"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/responses/d5db6883e2aebe02f98f4f1887275acc79f7b36178c263376619a67337cccbb0.json",
+    "revision": "local",
+    "sha256": "cfef81867c14fe6c422fae6103d55685a6475349a3c0942ca61917a67e9b52ed"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/responses/dbdb56aefedd7b3c84602f5897f35d483214e4802e8f453b296042313a54e873.json",
+    "revision": "local",
+    "sha256": "8e94f01072503ad76ba72b8f4b0ddf51ca764fdae9d010f951977ed1927d2919"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/responses/e1efc165f2121687477d4b3bdc4d195aa6638fe1bda512a2e4cb6a75d94a5a59.json",
+    "revision": "local",
+    "sha256": "1a001a412266b11a8e39cd00a7acdb38766a842f11a30118e41d218d5568f333"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/responses/e374b3e1c0322531f3e01b5e39d8a2e65e3cd3393570763e96382a765b626a96.json",
+    "revision": "local",
+    "sha256": "19eafa3662a8cc07846083762064b2ef97797dfc6d5b18283e6ce0a84ade8dca"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/responses/e5969d66c84c193e123bc8aedfe567a338edf200bc8d3d88bb6b8199cec928a0.json",
+    "revision": "local",
+    "sha256": "b0f8d97d4da5ebd9080a8bb9e7ec005009049f9c36f4905ddc1771d9ddcce1e0"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/responses/edbe7794cda2e0ae161b7749a0276dcdf570f97a483b55a6d26614338aa977a0.json",
+    "revision": "local",
+    "sha256": "41ec45ffd0d5227b13670ecb36bba64f3bc6200d0b640e77df31d9f9361767ab"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/responses/f351a989b04e682b55d6b1dce08d467670c8a99e1247e2c83c09bb3c1b742654.json",
+    "revision": "local",
+    "sha256": "0410bc481232891b7fd2f45d56ebf2fa2575b84f73072dbcbb9b26727aaf8493"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/server-demo-ids-live.json",
+    "revision": "local",
+    "sha256": "873b96f14021f0abd00969191dcd589420ff8d49688d4d5035f90ced5e7c9f00"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/server-demo-live.json",
+    "revision": "local",
+    "sha256": "28816f72ee67d646f99b50c37cae9f423a30b51b854e08c91d51ade2e39245bc"
+  },
+  {
+    "file": "data/caac/qa-pilot-v1/server-flow-replay.json",
+    "revision": "local",
+    "sha256": "9091a5c5129d4067bf9227ebb082fcbb41265b56659157f59f631a3aacf48205"
+  },
+  {
+    "file": "docs/思路总结/问答系统/01-先跑通问答流程与模块分工.md",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "b2530815d9718d24bc48c86ed9362374e7c15d0dbc9e3161f26ccf3bc9d95a6e"
+  },
+  {
+    "file": "docs/思路总结/问答系统/02-多轮对话与上下文管理机制.md",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "382d881aebff9cb8680efa7892e2bf67d592852fedaa6bc7faab573a60ed1f10"
+  },
+  {
+    "file": "docs/思路总结/问答系统/03-真实跨条款关联与多跳推理机制.md",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "7517ac804324382ac4ddcc4da00fd6f3cd702269e3e436c0de08e7a7523fc491"
+  },
+  {
+    "file": "docs/思路总结/问答系统/04-问答Agent与检索工具编排.md",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "6f1f14bf80d5036f9026911f5b0d06137b8afdfda05e3d9e39da4392b09ac9fe"
+  },
+  {
+    "file": "docs/思路总结/问答系统/05-DeepSeek实时问答与调用验证.md",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "a4ecf3364cf4d05e15fdee019acb8a9ce28334bd96cc966b6c9f21fe8c43d951"
+  },
+  {
+    "file": "docs/思路总结/问答系统/06-自然语言提问的检索覆盖与澄清诊断.md",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "d5b8bc28f9ab78e30a2cbf400c476dd8f0dfbf04924163a80d82c2a63db013be"
+  },
+  {
+    "file": "docs/思路总结/问答系统/07-开发条文全量向量与关键词检索.md",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "00ab196f71de3b43ed1c0d3b6bed36dd2e43356f57a8da9b0fce80b8068723c8"
+  },
+  {
+    "file": "docs/思路总结/问答系统/08-证据不足与问题歧义的区分及多轮追问.md",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "b29c6e050567c609e9a2c6ac8ff465fff65c2166c5b18cc84115833314198702"
+  },
+  {
+    "file": "docs/思路总结/问答系统/09-工具参数校验与检索回退诊断.md",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "7de01745dc9e58aaf17e403d0c085b19cd7e5c486e5dacff52ce3451586a25ba"
+  },
+  {
+    "file": "docs/思路总结/问答系统/10-问答Agent首轮独立样本评估.md",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "04bc3224c28c09fa47fa4c95093697ab771a7682f64a8fa48f6e88fa640197c4"
+  },
+  {
+    "file": "docs/思路总结/问答系统/11-多轮对话上下文承接与业务条件消歧.md",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "e4d905cfb6cfa6f2b6d252e750e6e1d90b960635febbb86a388fe37250c56c5b"
+  },
+  {
+    "file": "docs/思路总结/问答系统/12-大模型调用超时、工具执行异常与问答服务稳定性保障.md",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "f7a79ef325f98c61211470137e3fdeed26c00da3faffabd9fd7af1a36dea0a85"
+  },
+  {
+    "file": "docs/思路总结/问答系统/13-跨条款关联补全与多跳推理答案覆盖.md",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "77583bc77dc0271aed643172786fa10fc1a2f42fa4243061b0a462954fe3b3e9"
+  },
+  {
+    "file": "docs/思路总结/问答系统/14-问候识别与非业务对话承接.md",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "93da2107fe5ed85107e0a624f09096eaab9a8f4e986ca73c4aa54a42b880ce30"
+  },
+  {
+    "file": "docs/思路总结/问答系统/15-三轮优化后的问答Agent独立样本评估.md",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "2e5216f61901e71a256fdde6fc8955fe61c77cd6dcaa14538165f03f6e266ca4"
+  },
+  {
+    "file": "docs/思路总结/问答系统/16-业务条件缺失识别与主动追问机制.md",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "65195395476fd35e3ffb84988565e3da208f9c9fb917ee78a9a468d5f978c67e"
+  },
+  {
+    "file": "docs/思路总结/问答系统/17-法规文件定位、多版本识别与来源冲突处理机制.md",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "a0bf71f4dfd33fbc0d53a26c04830e4ff62d06294ba6f284b66acfb7a28c017f"
+  },
+  {
+    "file": "docs/思路总结/问答系统/18-比较型问题的语义拆分与多条件答案覆盖机制.md",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "fd3d0366a1d9f696ffaf7c8227f47ba1edcdefd593b3c704074c84fe486a6cd1"
+  },
+  {
+    "file": "docs/思路总结/问答系统/图源/02-多轮对话浏览器验收.cjs",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "02d04e64060cfbd67b1bcdf1ce67626fe4fa8a15ec0c55bfddebea31929b4f13"
+  },
+  {
+    "file": "docs/思路总结/问答系统/图源/03-跨条接口抽查.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "749db1d7da43552e4b8062abbc050a789639f4c2a4c13eea0acff786cb61f07a"
+  },
+  {
+    "file": "docs/思路总结/问答系统/图源/03-跨条追溯浏览器验收.cjs",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "5aaf6d4828ed33cf13f2bc814b37db90b6154052a2da6afebbcdfd2b42a4fd5e"
+  },
+  {
+    "file": "docs/思路总结/问答系统/图源/04-问答Agent接口验收.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "c043d57d9da8f1947256f64934ef2343e49b9fe9b1cf90ab2d96cbe682fa6d75"
+  },
+  {
+    "file": "docs/思路总结/问答系统/图源/04-问答Agent浏览器验收.cjs",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "7a32cce9849689e81ed5e533334a8068754a8b26cc2dc13780696bfc075d13f3"
+  },
+  {
+    "file": "docs/思路总结/问答系统/图源/05-DeepSeek实时问答验收.cjs",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "55901780065b35996beb8250ea11b6e7f6dde5b0c409dd1dd525b6e40b773f56"
+  },
+  {
+    "file": "docs/思路总结/问答系统/图源/10-评估附件浏览器验收.cjs",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "2589d96bd1d2865ad7a176ea50c2f0b77eb0ce6f09921f600aaab679a46c33b4"
+  },
+  {
+    "file": "docs/思路总结/问答系统/图源/11-上下文承接浏览器验收.cjs",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "c282e06daeb3326594872bbd4cc55f91e892f6f999c4101e35a748f36e478656"
+  },
+  {
+    "file": "docs/思路总结/问答系统/图源/11-问答页条件与假设验收.cjs",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "b58b7b513913834b42da9371236144c4762734766f01d3a1f77109dcf185433e"
+  },
+  {
+    "file": "docs/思路总结/问答系统/图源/12-问答故障与恢复验收.cjs",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "1561e780ab91b018e51b404b150f56cd88bf0616b799a710a059bd53b758ad3a"
+  },
+  {
+    "file": "docs/思路总结/问答系统/图源/13-跨条路径与证据验收.cjs",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "f337a0614087300f23947ee915f1dba20101dd21a42bdbeaea2287bc7f612681"
+  },
+  {
+    "file": "docs/思路总结/问答系统/图源/14-问候与上下文验收.cjs",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "00ee555297505b0492e2920dcfb7bda74284d779c9afa2a8352c2ef13bf9b058"
+  },
+  {
+    "file": "docs/思路总结/问答系统/图源/15-第二轮独立评估浏览器验收.cjs",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "aeaa65a4a6a0a3d8d6b1ca0a7a27684e6d9113c6d7d291687c5c20ef09ad9ea5"
+  },
+  {
+    "file": "docs/思路总结/问答系统/图源/16-业务追问浏览器验收.cjs",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "61f8a4ec5c28e96ffcd7eb41b17c707d371b8d7b2267ea90ba841bed495047e0"
+  },
+  {
+    "file": "docs/思路总结/问答系统/图源/16-原文差异核对.py",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "a88cf33a7cfeeed6b9e2bfa9856757299e298ab271c7b327b3bc12ec8f7e2db7"
+  },
+  {
+    "file": "docs/思路总结/问答系统/图源/17-归档原件页码核对.py",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "c8abbd2bdbf106212d7da8df4ac954b8b90c50106e7f2fe4bb59980072ba635d"
+  },
+  {
+    "file": "docs/思路总结/问答系统/图源/17-文件与版本选择验收.cjs",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "42c016cbfe94fc5070b1c39a649df2471fbf48c5abc6e6ff29337eb5772bda8c"
+  },
+  {
+    "file": "docs/思路总结/问答系统/图源/17-文字层核对.py",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "eb65c44006283ab93ae436bdf50bcdea2a5c80161b492d1819c6774bdfc912d7"
+  },
+  {
+    "file": "docs/思路总结/问答系统/图源/17-逐题核对.py",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "ffa3755194f8f44e24ce73e9ab1f18e2dd0bca75fa3927db7adf0aea45f6668d"
+  },
+  {
+    "file": "docs/思路总结/问答系统/图源/18-分项原文定位验收.cjs",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "033b551a2e99b785da8f0d58e391920d4e49a68762cec4e94772491db6641fd9"
+  },
+  {
+    "file": "docs/思路总结/问答系统/图源/18-逐项引文页图复核.py",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "82f7ff8418b5b4c8061e3f7b89b35b9b972cd3a7ec4712c6b4acf78677e4e266"
+  },
+  {
+    "file": "docs/思路总结/问答系统/图源/18-逐题核对.py",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "97c6182b279631016976b3fe9e46e611237c32c7ed29d9f1314d9c0e668dd1ed"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/01-问答流程实测记录.md",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "0e2daa91f6fd514983756a2d8abd912c1bfa46433ebf616d516cc09ace3032ee"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/03-Neo4j跨条关系核查.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "d9d863f56cd728258974807e275dedd32e9366dc11494f645ff5ab2cc48f9f5f"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/03-跨条接口抽查.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "19c5c1b0670b2519d060dcd1b7737c9ab0ca45da808e40f442e515694434e525"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/04-问答Agent接口验收.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "a757dcbdab8d456a1d668bed7badf3e378f2b40a8a73c16b45048d4cad6343be"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/06-01-第5轮检索诊断.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "e41b9781ebb72158f30999a73d39893b12c64399defb70598e913b0c78b40aa1"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/07-01-开发库检索核验.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "2c874c85704e205ed59ea96a8c36792af68b239b5d199e30b4faa531abbf9cbc"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/08-01-问答判断与多轮追问核验.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "cf385eb420a5f70a45305678258c658e49e259741ae54a0415aaf0eac445c643"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/08-02-文件名称与法规版本追问核验.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "2971675e4ad215f1df7a8846b5735c09d8d98ef6c3e621c1211dc77275cc8c32"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/08-03-条件分项误追问记录.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "701dac438a5cce5b3900e2a10fdc7c3a72adcd350d68a15cac39e84087a70857"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/08-04-分情形原文与多轮回归核验.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "0eb7943dbe37beb639eb5998422c10f2381fb41eb0bcada5c812b9bf07af6d19"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/09-01-工具诊断与实时问答核验.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "4608c1e0d6b3e652da5cde935ac5d3176d2f93fbfc23df911a87f78a286ad5ec"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/09-02-逐步限定工具范围的核验.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "e92431227ea15e9a658bc0e816d3251e4a6bb85cd8e6703ee035c7ca85b2a449"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/10-独立评估/articles.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "edea03cda824df7142c3117782a96c7108c54d53b578e5f35f23f676bba4d9cb"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/10-独立评估/cases.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "39a2bea585a801c3b1ac30db552c631e972cf0dfd5dbbede9ebc4c2a29b42f93"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/10-独立评估/diagnostics.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "e7f2e4ea4b91676dd28301c5ee1237b90727b8ab5ef1fae64eb735f1b6cb8572"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/10-独立评估/freeze.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "b46484e9fa73ab0b7e4addcd2c56bb52bf8d70826eac57c56d3b64b98fc7ca14"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/10-独立评估/launch.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "1295ec56489f4b6484a1a7148efd75b4a6ca7de4874a8de6deec9e0d25d1e810"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/10-独立评估/metrics.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "d9dade51c909a45e65488cbe5d5217c8a19c41423e4d8dd117b2355ba02537c6"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/10-独立评估/originals.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "9868c614ff3ec9af836caa35db26707c5f5e68537c10a570234feccebc200d1f"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/10-独立评估/page-notes.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "6e587625f21d74a1b7541582bf0be0dcca75172af32f7e5385a39bb08081bdb7"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/10-独立评估/review.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "37cb3dc03454a868408fa1c04fd8c0c02771552a7a64fb96953961a9a2a68213"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/10-独立评估/rubric.md",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "db89de5bef55f7a833e66373206b8a5820d2ec00ae9ab7391184a08dddf6c7f1"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/10-独立评估/run.jsonl",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "db571452503cdf0fee3085e5dd27761219660e6f8276e4c4b0321cfa0dbcd5a8"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/10-独立评估/scores.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "ff64072b53d937fa83decfea6344cbfda3187a07c1b5be6015ba15cc6c36f253"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/10-独立评估/sha256.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "be28bc20e90918504faef8ca369ca45639981107b7943bda8ffdd86634e3044f"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/10-独立评估/start-only.jsonl",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "c0c106ccb78037675e8b9370fe81e12c758568b882861761325dbcd05433a0bd"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/10-独立评估/逐题核对.html",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "7ba60c8535cbf381cbc926f4b8023160ef8918383cbef2992858a7e3ad64ee9f"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/11-上下文承接/articles.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "0fa3849650aa4ad50e3a94521a1edd98bccf82977067ec124ec913416d6167c0"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/11-上下文承接/metrics.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "66ec7b109a156f48619288146068baa48ee5477c3fdabb3cd115b3e850109bd5"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/11-上下文承接/originals.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "7a8ea691c20bed4d13c87664da0d14a73564754025245e47ff9827a3e5747290"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/11-上下文承接/page-notes.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "05c23edab1939dde8ca43424a0e91efc5b947aa4eda02301d0bbe82235e40b41"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/11-上下文承接/review.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "f3b66056a72844e2324691cda3212149e4de335827344df396bc9bb429785cb6"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/11-上下文承接/scores.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "a9a348abf1e4e020855073e1b06f700325c1edaa855f5cf906c6d78a2d4985c2"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/11-上下文承接/sha256.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "9d572887458dc5cf0f48df1da30900278acd01512a9ef965b3cc3550b1a864d1"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/11-上下文承接/transfer.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "a53c9720e2fa6aeba89297896a25a64557b99a8072716001ae26b0542ebd4329"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/11-上下文承接/v1-dialogue.jsonl",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "fb75d5ada054d67d70c679a2ce2e3511679019382b14e70865f9e78ed178b0b6"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/11-上下文承接/v2-control.jsonl",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "26995628c8030aa4802ed49b234ef6597466ff0fe534b488c3df338d3a4d3dce"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/11-上下文承接/v2-dialogue.jsonl",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "bb23ec42fe74082dfb6032317d4e4307a00e3c923757e20315c849075a41cbb4"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/11-上下文承接/v3-transfer.jsonl",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "33260109d9d24d5d6db96f06ce3288f3d39762a7938aea7bcd5193c3ebf0b464"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/11-上下文承接/v4-control.jsonl",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "0ee39c4919beaa644abb013f66e494ae9465f726dd92e84368bb25ec26b3c777"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/11-上下文承接/v4-dialogue.jsonl",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "a469824005eac315ce548480c7fc87b2e62a1f1093378a251b22236239d09dc5"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/11-上下文承接/v4-transfer.jsonl",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "b8b680e532ff8b27cff0d7016ef7976e38870b659a7023290fab732cc14f21b2"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/11-上下文承接/v5-control.jsonl",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "334780d833cc8e4aeaae7c18db755011c18bb9195197d7f8ea1614e9f4432c3d"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/11-上下文承接/v5-dialogue.jsonl",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "04aaefe5470e3cf93ee41d0fc82c7a1e33dfa7d9a78b3d90091ed3683a57ebe7"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/11-上下文承接/v5-transfer.jsonl",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "a1e021dd08dbfc6ca42b7deeeb1b6dc8b1670dedb04f7c450dc0cfbb88a6a923"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/11-上下文承接/逐题核对.html",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "da5a2fa022c22afb822dbf34e4d7b9566af98cf38b43e00ebdebe01766085737"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/12-稳定性验证/after.jsonl",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "9fdf827488ee15f9db5e56b64b292660746215ed35809dff1cc43a930615f741"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/12-稳定性验证/before.jsonl",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "a1550871e7aad7ae5455c04be95519ec684be8cac3edd7ad61ee6bf886964e94"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/12-稳定性验证/drill.jsonl",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "d4c467fdf44d17fc1be96792dcd74a0927dc7cad8afbbbcefcdd1daebfcbc604"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/12-稳定性验证/extras.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "d6498b14e7db4524a58aad7a678cc4f7699d4cac17c9355a26e9dbec53122e80"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/12-稳定性验证/final-drill.jsonl",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "03b5674707f9ec453aea1ab5fa94c731646b5ff60f007ceab533fe4fc5bfd6d1"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/12-稳定性验证/summary.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "b4c943583aa68b2ec0389ec9fc11f24c0748e13740836cd1974aba0a7e462a0e"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/12-稳定性验证/v1.jsonl",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "28971addbe940406e65f4237e6b35acdc0d9a58d765cd668c683883f4883870a"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/13-跨条验证/after.jsonl",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "9083392c26f991cf1f962da6820a58f648965f3e822e9b7bbe89e338d52344fb"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/13-跨条验证/before.jsonl",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "2bfeb89348c3773471259ee0c3dbd566e010d3406cdcb040cf3bb2359f39a563"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/13-跨条验证/delta.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "5b1d9d3e2d032a0f34d908643bd660d33307dde58e086def1e64e442e9a86b7e"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/13-跨条验证/extras.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "14a966f06756e3fe6b19fba853b1712cd9387d3af9da004c65bff8073105f80b"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/13-跨条验证/mixed.jsonl",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "f5fdc706744c952bd23a9ad4eb84f276375f6035c902dc1eb5886153f942edbc"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/13-跨条验证/probe.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "5b79f7bda714263764541c1d6ecd5c0592a8d757bf2f1ff770b15262df751ed4"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/13-跨条验证/probe.jsonl",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "86464de830a75ce894217aa5b913b8548f9bae5936dd7382e094386f01fa80e4"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/13-跨条验证/questions.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "8bdbdf5f01dff219161387fc63c9a47ac110bd5c910df6a100676b10a606b73a"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/13-跨条验证/results.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "cb15d7cfff1d571e6e03dae0578633827f4d7404c520faadad51668d6c3f8e98"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/13-跨条验证/ui.jsonl",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "93c61c74ef37767d09de76bd43fe0a384c989cfab93a18b9fb81e9d51484fc1e"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/13-跨条验证/v1.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "42de9f0a633028f4097e991115ab2fb51f46ab129e383d61db831d57442464d1"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/13-跨条验证/v2.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "75dad18860ac2fd8708b083df3a1e8749d6c16bf5d94201d1ea3938630a761e6"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/13-跨条验证/逐题核对.html",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "5a27334d0940835b0fba94093b8441bb00bc0c953ad1ab863132440c7448aac6"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/14-问候与使用帮助/after.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "ef7d44b8af1c7bf93f31052ec77f18b953e3c2cc9195b4aca53460fbbda81549"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/14-问候与使用帮助/before.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "de9a3e9a3796d1205f5d8125500cea90cee7a2d8656b11301edfd5143337604c"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/15-第二轮独立评估/after.jsonl",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "45ff0dbae1674afdc659e061254dde28ecebd1bc9892b6d1bd31fd73938d3be2"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/15-第二轮独立评估/articles.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "2f442f4fafdd21930754ea830b6a6d32bfbf1e394dfbc905405fbbcc616b0b8e"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/15-第二轮独立评估/before.jsonl",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "efb8a5ba110dcbe1537e5b1cbd02cb93b0ac246207425e961c4d2057b4b6d265"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/15-第二轮独立评估/cases.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "e8297aff7125b2d43baf480b3bcfc582a9007c7d6a96a73ce6dbf36c2a35277a"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/15-第二轮独立评估/drill-after.jsonl",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "55bfa47c91afe59fdded61a97d66f3338d5bd97f20d318d1f0ee4d81e4a0b658"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/15-第二轮独立评估/drill-before.jsonl",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "aec00894c9cdf7864d9624da10e2c51a8a6a85681dbeb4af066b64b38e5a4fba"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/15-第二轮独立评估/drill.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "4c73bf8d98c4e4ee9041030496c0b23aecb281e7a6ebc2e5b0ee385e79d05409"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/15-第二轮独立评估/extra.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "bcb10a5c464a8c6221546b02edcd6585b69467b014d6a3881253572d80d800b8"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/15-第二轮独立评估/freeze.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "0bec8bbb6cefddc2733a24cf6f3ed91ecf77dd4e89eb219e5c40d3dbb563f39b"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/15-第二轮独立评估/graph.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "c3c708f5b8415b9c122b5ffbaa9b3669ce6d21526858011125554b39a90789d9"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/15-第二轮独立评估/isolation.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "b0625d13346f8de926d1e2d7a9098e69535bac653895916f7eb9adf5fc654981"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/15-第二轮独立评估/metrics.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "2a257b5e5604a58b994f0cb4120cf3b977b3a38040a4c88a74064166eae5d49a"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/15-第二轮独立评估/originals.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "eee12c0b68251926a2fa9fefadcd9a395b8e02f3eeeeddb0654503c62e96a97b"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/15-第二轮独立评估/page-notes.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "71673ac3324e14e152ec4a90d981cd34921e31f7e996f182039e80a987e3e4cd"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/15-第二轮独立评估/prior.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "387751164463f134a182dc89573abac6197c4b25e4731e242c6e1b94c57484a9"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/15-第二轮独立评估/probe.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "7cf4c4e38f6e97f838ec2340e89979af11da2adffec2a9e0afbc3584c3764bc8"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/15-第二轮独立评估/review.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "2f38ae4f95a646c07c1804d9d35fa4098d579a4f0daa90f8e88d1f9ec2edbb75"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/15-第二轮独立评估/rubric.md",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "a2044b88a3e22588932b663fe345e85662e2f06512f09f2a9d7db5f657920b84"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/15-第二轮独立评估/scores.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "1923a95a1ab340aca94fc12a7c7de629561ab0d537303d4324c9b1ea6b213825"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/15-第二轮独立评估/sha256.json",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "6f6d9790cd6c6c706c73b6661f7556227b7da475a5b00e437596f8da538841b5"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/15-第二轮独立评估/逐题核对.html",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "7dfea536c54eca524bc21ad50621c5fc2e769f9b38c9d5414e37527cc938b58c"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/after-complete.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "7af97814cb48f1797cebe24c437cd0db288709c5ccbe16bd70d80ea4471187f5"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/after-controls.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "54b859da5821e05cc2c865310f5b6e45ffa93b7aaa16079c907809efcf147670"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/after-legacy.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "74cc3f3c06be99d1620cbf21c3b0d8fbe4fef2cfcf05493e953c2f8473d5070d"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/after-regression.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "6c0974a1413586f2edda84fd365b59f04eb6cea3f3183c8459689e358e4762b4"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/after-transfer.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "41b0c07bb224027cc55a769a2437b55fcc42f530023c7949b4c2441e5e4d17fe"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/articles.json",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "ca3de3fb2534568675ca20b3fb0e3c070baa62e24ef032a7c13f9aae24d12480"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/before-challenge.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "2643e0320d03b70a22fe827fd77a5e673a4a5db9fdba106de7db36dc233a56a0"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/before-complete.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "dc3d22a314894619bc162666e3f451c9d674764b4c7e68407bca1413d02fa096"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/before-confirmation.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "377e773661c0760863256142a8216ee9b1acbbdae4ea3c5bc687c1e3064a68e4"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/before-holdout.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "f26f34d2ae625a241e8386daf6902243a0b839884cbdbff629d7c53e5557bcb0"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/before-transfer.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "68fd605174250fbe473ad8a6150d8b73b935a3b6821e2eada8e719b19b643f79"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/confirmation.json",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "2086bf076c5cca84fad7e7e484d206c57215355a21088076a52d5c2d56eb1b9e"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/deployed-challenge.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "1fe5e56a65da759eba4eda61cbd7a45b5031a8e459a843a547b142a678448f72"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/deployed-complete.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "2bb2203ed03608f1747ca2af25c12780aba3ce1cc30a690583d209d062675c97"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/deployed-controls.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "63557bed2926c35c18c27bc380f33b979e1bc2454d5b9e668ee2282c6b0d982a"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/deployed-holdout.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "e1742dc22f6dbea68870b84ab894b6cee3ad8ec368e2a8585e76ca2455514fca"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/deployed-legacy.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "e3a42cb939a826153eb89fd60006c76d97356a85276a85cd8d534deee3719204"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/deployed-regression.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "85a494b39afeefc89564ae220b878407aa533145183aa9c6e32e80f7d0d61a56"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/deployed-transfer.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "f3734fdc21f10e36fc7c9ff664567b27a004ff57b7eb505a84b059b2bee0b944"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/fresh.json",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "b80968bade777c53d2d4551dc2fb87508b014148762c105bc963393f6be3b5c2"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/holdout.json",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "75d3f0fb4d895c142dbba11c6d62eabe1aef594aef2371f66b4e7caaddf0c0c8"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/live-challenge.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "6d9bb9d886cc28312359e1944558f2c157f5eacbfccbbcd8271cc9a835174b97"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/live-complete.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "54ee96ea7286930af7be1cc696dae6e14b9d3e67f9522de295c3a298c4db903e"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/live-confirmation.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "ea73be2b3856c2f0f98494f66ed10d4f6de73a5796df7837667109c962caed3f"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/live-controls.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "845b9791594b13cbb59cf43b983ee74c2f48135e2034d1ae7e98a5685af962e5"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/live-holdout.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "d7f26e14fdfea9f86198f976669632d88b322c527e4622519e989924cc0d0ccc"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/live-legacy.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "6bf05e7c745ae98b9c69f76a2f492524263d0d5eed613f6bd0e16f468168a42c"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/live-regression.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "af76112a5b2c92a747fdb7cbb92231c9ec95161d67135d7dafcda9a37db2e705"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/live-transfer.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "4d3e3c7ce7c0c77f7c55679f8ca242a932177e64a25d1b02153db413d95ccac5"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/metrics.json",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "970f28fa155d8c78ac8beaa29e91e1a9ba55c2d45a1bd73d4dfb0ef4c80bc889"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/originals.json",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "a1db29ff7cc46228f0a89e6f04d3eceec5105aa3e7a8368157a284d51c3c2505"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/page-notes.json",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "2bc7728fc478555c59ee270cc9a155fd1d1aa0002b662992db0a19ccb425a3ee"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/patch-conversations.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "915a504a10c9f8063e11f0bf7e32ae5b21fb3ca1220a1530e7bfcf0032b5d328"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/patch-singles.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "72308806a8d6ba1faee988af1bc4bc067b07cb36a7a521212a77560347ddf4b7"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/prepatch.json",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "4261fcc44746f48269bdaee7c94e7721ad24a835d3c19e31ca4c72a6b2801cc8"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/release-challenge.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "fcdda97a61e0c7be5879ed8721135e92e76c11156adbe66c42e1d9b1af832145"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/release-complete.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "16b0b172a6cf81f36eef3fe3bde276eb3735c2508ebf568bba806e456f4af717"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/release-controls.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "4da5107a43b5af881d5a456d4a80b2148e5758ac2320e3fd70cd702dfd953395"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/release-legacy.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "50c66481c664ba2fec8ccd3a4b0e8f4e4326f73fea134ceb16458c9bda7fcedf"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/release-regression.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "2a9117af8b29fb8d52bc36cb3e1a3535e6bc983e63cab9de079adbf808653fbe"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/release-transfer.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "7f32ec4541b51a9924f2497e3c126953aef0a4f1a6a52094b51fd6b576d16d78"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/review.json",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "359cd36d017578752f59cb01ad3c669e015d66fdd40ade2539c60d12dc23d7db"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/scores.json",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "705923dc1d9bf1b81bbe21a367e2d047c1a4f070062bea8c05c90aaf4a4e4498"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/sha256.json",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "492e6670552812394055a13401995e0631a85da4d03c1312330cff69d555bfa9"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/shipping-challenge.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "62e15d8d2771f82455449334cdcfd9e787eeee34412b06236fb98a2d18ae0d06"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/shipping-complete.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "1a324633aaf516ece3d3bace34ee9476f972bea7a930f84ba9ee2540c9dbff51"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/shipping-controls.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "a76de8912cd5fb143895b537bacb7eeb043f960711b0f2055c4d08c66e4e607a"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/shipping-legacy.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "e1f3f54d46ee68bb96d20350bb3bd2cac68300a254f9ef4052bd6b4f22d44abb"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/shipping-regression.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "b05252a3812646bc1c04b7090e331d2aff984a11f1a6e1998162c8ed7005a086"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/shipping-transfer.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "37dcde43248053258770561cb87b52523e45fdd8edcfa4931fd9d2c1204875d2"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/stable-challenge.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "7b1280d10abc2e952c7da6419f28547f19665347877868fba0581294b8c11547"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/stable-complete.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "91b411adef7b9ccd28d5b4d799d6b1cdcf307a52a460c86cc812fd7b71943833"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/stable-controls.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "feb7d62a7fa6801f96ba6dc4fee1f7d8df8dab5305cb076c0294a067ee839f8b"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/stable-holdout.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "01bf14510456f7266517def610b4bebd5fcee0b3f5805fe811022469c7fb23db"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/stable-legacy.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "de0aa47046cb38cac1d3b303c0f221dab4ddd571b43c09381619acd80f94cc31"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/stable-regression.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "a0b3e23dcbe709bd5fa816130acc88845eb1352e5cbaf3887bc178c801565cf4"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/stable-transfer.jsonl",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "0cbbdac6bf6e54917cbc6ce2dcb2933a84b4955554744c10f7ee7e6a49888202"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/transfer.json",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "003fca5e28a80523b9b9967020b7b09f717617b9acef491a00cd198b907d0cf0"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/复验口径.md",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "c3ee7a9ad80ae4099d83b1a09834438c78b61b6d3abd08d5aebdc6476778f08a"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/定版补测口径.md",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "0993ce63687815ccd25b4d6db6efbcea04620a8303374b5d84e8560f50e12d17"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/16-业务条件缺失识别与主动追问/逐题核对.md",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "3da7e1901693fc648e2352d4dd66b3f7afeed35fe803259b7d5a12232dab43df"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/17-文件与版本定位/articles.json",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "d67ef21a9d200bdda96a8d80775a237a87e823ea87c4aa40f0b92fbc13f2ad33"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/17-文件与版本定位/before-probe.jsonl",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "0d2af5753a192265257b2d1086f1033275f311bedb4fb6ebc82ead958bc8d8bd"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/17-文件与版本定位/before.jsonl",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "0250211116fb228cdcda9e0b4741e81b63b32fb7dc0bbf4448f44114d4702994"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/17-文件与版本定位/cases.json",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "32f6f3fcf8b5acb2db294521a53ffd14443d9783bf0ebcb063dfc2ba2c5fc32c"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/17-文件与版本定位/catalog.json",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "88117e02d86a45597ab75ddd6db43c484890974a66a38efb7e49d12eed624866"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/17-文件与版本定位/examples.json",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "0cc311dca336a936b9280483354ef384f302ac8db3668ce829b2982253186d82"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/17-文件与版本定位/manifest.json",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "783f2f975f1a04eb23d8f71e0d17a9f141b0fba33d726cc1a576d94e2f151b59"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/17-文件与版本定位/originals.json",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "5f62ba702fd7750a6e5586358d45615f15234837167e4be3e03e58614698e3b3"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/17-文件与版本定位/page-notes.json",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "712c5184ad0b751ea29f8275da98376f3be489ecae984cf36faf0980f083ddec"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/17-文件与版本定位/release-conversations.jsonl",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "c9b55448a7423e5278f882b951d9e11bc1b9043cfdd2ab0297f4b3036c5e785c"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/17-文件与版本定位/release-probe.jsonl",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "1bc6b80e9fdab3e90cd52cd3b7d432059104496c9cae5bae5cf3b1ba67fa2d84"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/17-文件与版本定位/release-singles.jsonl",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "ba2ef21ec6143be3a16f5ced3a53bd18ed416696ccff3ae8728be80375a3fcc9"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/17-文件与版本定位/release.jsonl",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "7d55859db13af4f3225ff1bc553fd3fac70a255c600a1277694b8c69c55965cc"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/17-文件与版本定位/report.json",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "80b11c1160eb73e02eec4bacfefa5d8fc5688596bccee7f9199937229bd95e90"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/17-文件与版本定位/results.json",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "60351cc31887c6f4ad65a0c15298b0b87d2a7899d9f6c37ff6ca155be5ff826b"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/17-文件与版本定位/transfer.json",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "9f7723b4d09a7f03c1b2444acc78bcb6a367c197197ba86036a947a0d189bf58"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/17-文件与版本定位/trial.jsonl",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "ccce53c2f9f8c1bf56dacd5ae5377d1177ae9d1e1d89c956da3943ddf6731a42"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/17-文件与版本定位/逐题核对.md",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "9084f2849838575005684e6f32e792c83299af077f0a7bb8e0f2a26d2d47cb6a"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/active-choice.jsonl",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "58ed6fe42a40d159ecc0c7423f6843f35a0f0775d342494c53f56aa93650af3c"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/active-focus.jsonl",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "77558167c5ade436f1aa2ba07ec3d33530ad8ec2606fa78ad66e168426f2022f"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/active-follow.jsonl",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "5c25f7636a8619da9cad1ef012059fa6d04fff13925aca35add9478f8449eb68"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/active-free.jsonl",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "ac9d3c67f1a2066d400b76db6dde376bbdba5b02f792cdd4e20396fb4c65a25f"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/active-freeze.json",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "c8837e32e3d01742add4a8f4bce772a66cbf9fc3c41850d5593e56fb4f6fc6a3"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/articles.json",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "f43aa341253814e743b0b5194a137ae370ef7ccc25d8eea0bd19c862bca41de8"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/before-focus.jsonl",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "38000590f8e411f6e2bdc8fa5b31bc304f1b17f0f6fd7f0ca199a20019566aee"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/cases.json",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "1cbb7a4910ff7298c67f3b2cb5c922728aa7eb2821a207f047a2cbec1aeccaf3"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/challenge.json",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "ca805d1e043bea18632b88f8e3988ec83fd2303cc2c10287eaace8287001e68e"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/examples.json",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "34375b722a75d7bd89ac05478aeb695bd4eb8ad9ca8df80f5b4ea5be6d5fb704"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/extra-challenge.jsonl",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "478aa9e042d944d9a813f1a7dea3f62f3c8b509712011f1b47b46b669560f842"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/final-challenge.jsonl",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "3dfa290ef0483471101de6631e760396488a7481c60744f728543c6393d15df2"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/final-conversations.jsonl",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "4fe550872a07e4a808c831a76b4c8c0a067d963cd43e46a91683b2d6ded0fa4b"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/final-documents.jsonl",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "bb0d84991237f892462413bce182df0d4ad98c3e870fbca93215861e31806ec7"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/final-editions.jsonl",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "5d81da0cdbde14c6c7e58f796b0ed36bb34e4c83e22032453d5d39a68e5297aa"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/final-focus.jsonl",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "c16f55c0660d5553bddb7af0537a9e34882c6feaf3ec87f5a44ea75b4c24df55"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/final-freeze.json",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "36d067ef4a7eaf92c0f2d59876252397eb499b655f8917bdda0085a07bfb8401"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/final-probe.jsonl",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "9e13e4be9b238b14a561707c4ccecac6a37767637b38eb850f2e1b7b13e1a81b"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/final-repeat.jsonl",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "c8d595920d685dedefb01cc5caabb4c644f20946864a77e34d3db6bf99e95bbe"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/final-singles.jsonl",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "87b6c6c0bb6560ba0348b81f68bd4976a1a0b47278e22df7402dcc27bc114812"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/final-stress.jsonl",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "fefa9ea0ba5f14c77550286b744b6e23acc42683acde54579ea721d741014fd3"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/follow.json",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "79eb98b545b3d090c27e74cccdcc2ff4e59e724c41c154fa467436f8e58b9dc1"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/free-free.jsonl",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "d6ec32dc1137a1835d5d5ad0ed1fd0b79211ac9582fa09cbde3f5ee911df652a"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/free.json",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "b97797e14146a84885cbde53716996b084ef41b1c79752710ecfbad6a60f69f6"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/freeze.json",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "ed191f95ea5a6a1dfa38cf1ae12620323f0a85b5d6c142b7003f51ac1ffe19ec"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/hold-probe.jsonl",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "297154f5d470a516a5ff5402079ae879b789e783ed13d293d69ce129e3430515"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/items.json",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "957708cb0cd816cc6c380941f951fa2d7cfd296513e49bfa9b91e8d11c735dfc"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/manifest.json",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "b4bcaf0123713cbb00c6882f1169c8e48e59ed2aa5c941862b43c82b6c3b69eb"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/originals.json",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "96d884c904d3c9bfea0f843d72501f0bd41eb45fa80c2b706922152adc636aac"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/page-notes.json",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "e41dca99acd0fa8a5c2ab365332d933ee950b2e17e1fba348125038e25c683b3"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/placement.json",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "c4c9aa9269b1e4540f0cb6db77caa238c388492066c62a94239c322333948141"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/priorhold-probe.jsonl",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "068fc8992a49da20ff78952e50a2763caba8cfa4f642eb91a36039071559c93b"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/release-conversations.jsonl",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "ea0f2974f29a6b9ec084cbc5777a26327151f0bc009b9714c92e98ac78d02d5f"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/release-documents.jsonl",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "c97a659e2d12fe956c83dc72c35a8189efac3a829c65c4e7194ba50c97954ce0"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/release-editions.jsonl",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "ec19547b41bb29a1cb1fdc96f3745e8bd19d5ef2658982f9023c78777b75fe87"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/release-focus.jsonl",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "1429be92ea116d75032e579e6fa18170db03811ba8b2e073d545c4fc398b6f0c"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/release-singles.jsonl",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "6604accd49241004f7e0ed8adbd94f58f10e228aa177cbdf5e0cae3700d9a156"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/release-stress.jsonl",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "261d9c2da3f09372e53a252409c5f3e82583a5a497af1e1c6a7289cfd5b0ed21"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/report.json",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "4bfa6ea26b93095fc6c600720fb7e78d95b82d7ee901053b9a806493c9c9adfe"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/scope-stress.jsonl",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "6b0b4afedf63f30739d5dbe02623ee1a9d7176ab85ce185116ab345af2c34409"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/shipping-conversations.jsonl",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "9ae0b33020a1c2eae4f17e022390850737fd5cf1e1652fd9e86c5caad18b1b9f"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/shipping-documents.jsonl",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "05c53213280633a960214977a96549e0a264541c4cd85691ad22800eacdb3fb7"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/shipping-editions.jsonl",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "e6d5bedc2afe8fae2c84d407b3fc61afb9bb3809a199b6190aaa784004cf85f5"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/shipping-focus.jsonl",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "3e1f78531efb9b539daaca4b867d60b07d27eb7f1711ae66af8736d7e9ff3f53"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/shipping-freeze.json",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "d623752604adb65543f352212daa8b739a171060bd700df2cd7c5f847b2afab0"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/shipping-probe.jsonl",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "8df0c469e306a720d577e82218729c36b238e3f177edd31489b182ea95190605"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/shipping-repeat.jsonl",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "f2c0b37f51efb3da4e1bd38a37902b870197b43c148ca5ff7026756214afefe0"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/shipping-singles.jsonl",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "cc0818969948655fc9a77e1579f8833f209f4aa6c6956c2e65544fc3cb749292"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/shipping-stress.jsonl",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "db193d6800872c19518883dca60122efbce35ef5dc84473da9311dfffaf3b709"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/stress-stress.jsonl",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "a31b1a0d4fc447d49d192f30b2742c7bf1dddde2a55adeb93f6dbadc1527f0a2"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/stress.json",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "0926cd3c643a1bc0a884058e02b7390c055eeb0352c72d7cd0e2dc3724453b47"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/transfer.json",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "283b7ca2978985abe609ecbe13fb323c9a5b819c39ccb442c1c3ad7ce74f8bde"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/web.json",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "f9bcc92eca48ed5b98d9191bc8e2599f6e5485d4b82339e085cf6ba0e01354b6"
+  },
+  {
+    "file": "docs/思路总结/问答系统/附件/18-比较型问题/逐题核对.md",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "81f092dfe3b8ad1512b2c430892f9b95fa65994d9182ad15e87a9b2667ae6afa"
+  },
+  {
+    "file": "scripts/audit_qa_decisions.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "1ec61777a3ad9ac61840cd2e85b6b5357b5ad75124d400e92c22214f13e8e3cb"
+  },
+  {
+    "file": "scripts/audit_qa_retrieval.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "a44c0c0da9e447a952113a258bbce9a35ebba87beb195e2fd675f6f406b63912"
+  },
+  {
+    "file": "scripts/build_qa_development.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "443c9afc71150a401fa2033d7158f5fd0764f52c8eb19d19994b0d9b02c7e723"
+  },
+  {
+    "file": "scripts/caac_ask.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "fe5a877ceb610cc81bafb9c0c5a703ad1740ede6d61a801fed96ae0cdc619829"
+  },
+  {
+    "file": "scripts/caac_qa_benchmark.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "cc72e5fe03e6f8c246bb6ba4697d934f8c28daac62c76dd26c08c394cb766694"
+  },
+  {
+    "file": "scripts/caac_qa_paths.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "84d5931055cf62371971c88d07ef75f77a8e3f0e84578deb7531f878949f7048"
+  },
+  {
+    "file": "scripts/caac_qa_reserve.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "b83344117d5924a86d07139e8e02d2a81999d1c13c3634ecd1d28a55e6ab84ee"
+  },
+  {
+    "file": "scripts/caac_qa_review_notes.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "91db6463ebe0739f86cd9238e4f8e5adb73ab98d15c7c0b1fcecb2b37bf34d62"
+  },
+  {
+    "file": "scripts/caac_qa_score.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "d5afff84f3aa8641233e691617cb759e57ae07bcf3e6bafade4e90fc678f73c8"
+  },
+  {
+    "file": "scripts/check_agent_api.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "72cabd72cd383bb2f4ef09c231157b30f727f5a5eeb8cc708c2691ee9c400ac9"
+  },
+  {
+    "file": "scripts/check_agent_comparison.py",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "46cc6fec8b8cada50791a57f1abd639735b3cd62052013703dd01dca8301309a"
+  },
+  {
+    "file": "scripts/check_agent_conditions.py",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "805a17ee8619df4dc0fbb7fd28723d60204169e53f763bf75fa8513b4feb7603"
+  },
+  {
+    "file": "scripts/check_agent_contrasts.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "7a30f34e5cbef7549d2d00ad09b36c8c46959585b1d0753af74ae1c98010a3f1"
+  },
+  {
+    "file": "scripts/check_agent_decision.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "d70194f58d2876f46864fb7869836bd3c679df3e5b17b15930f8ab74f5029432"
+  },
+  {
+    "file": "scripts/check_agent_deepseek.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "507dadec3bb506a93f81b6f18ad70ddc18294628db550b64c728ac89e84b86be"
+  },
+  {
+    "file": "scripts/check_agent_diagnostics.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "cb9825cd77a9fd87f319baa9553f5045859555ee18ba60491fe1152dbd0a27f8"
+  },
+  {
+    "file": "scripts/check_agent_documents.py",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "ec283702e5f5aaafeed12fd5d5ccf0efe4120cf148bd41b708acfd4dd32f803b"
+  },
+  {
+    "file": "scripts/check_agent_flow.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "1b41905eebbf67242ac80ce5b4357d932dd868b851fc9db55f2c98bad51c0613"
+  },
+  {
+    "file": "scripts/check_agent_resilience.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "d9e856b7ab02b75294ee7691913198e1198ebcd3f4943214cf67d4786b4e7ec6"
+  },
+  {
+    "file": "scripts/check_agent_tools.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "7756bfcba406e63b4f47ee745deb536cd58bde43cd7404d9a8323aebd455f82b"
+  },
+  {
+    "file": "scripts/check_caac_ask.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "d691ba62158a6a9cd85bdac79cd4eef602bcc00cd6491d9a39295f48275924fb"
+  },
+  {
+    "file": "scripts/check_caac_qa_benchmark.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "334f5d31ef566ba94c4f8182fde31ea2df50766a3109cc199a5d6f47f86ee301"
+  },
+  {
+    "file": "scripts/check_caac_qa_score.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "0a6bc1d30e61ed8930a54682ed1b634c02d577255acacb56ecff9baa40409e2b"
+  },
+  {
+    "file": "scripts/check_cross_api.py",
+    "revision": "local",
+    "sha256": "0c4b1e2b34f0e16c56a16c0c3386eb84bbe875a58252b7a0b23db1291837a067"
+  },
+  {
+    "file": "scripts/check_cross_coverage.py",
+    "revision": "local",
+    "sha256": "3f8e54e6fc36885797719816e662d1886fed5b41b55dde2bc7aa74068a81c8c0"
+  },
+  {
+    "file": "scripts/check_cross_index.py",
+    "revision": "local",
+    "sha256": "b1f3feb3c3a359e62525e9eab03cebb3c07f3b33267eb850c9865a1d7ade0d6f"
+  },
+  {
+    "file": "scripts/check_cross_search.py",
+    "revision": "local",
+    "sha256": "28cff09244a7a46efcb6aa535f3a8eeee190cd8a2948b39c37f55b3f82a52a9e"
+  },
+  {
+    "file": "scripts/check_cross_support.py",
+    "revision": "local",
+    "sha256": "d325dd1ff9f45d0ad6d5d40e74fcfb364c98166b55c712622bcaeb24e4a6333a"
+  },
+  {
+    "file": "scripts/check_development_retrieval.py",
+    "revision": "local",
+    "sha256": "a7a817fb9951bfcc13cb3dba8c400712e92c6b4a0d33b2681420d01e9ad9214c"
+  },
+  {
+    "file": "scripts/check_dialogue_api.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "5a0a7f02a726bcd11132745327bc142ff234c08a62150ac7f2474e0425fd167a"
+  },
+  {
+    "file": "scripts/check_dialogue_conversation.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "eedf2b5c82688672e6ff81e5272d1bec73c30105f507250d688627525b061f69"
+  },
+  {
+    "file": "scripts/check_dialogue_decision.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "c53c8276eb8a5f8a36ccf998b7bd16919e450d3b824f948066e448b66666fdc0"
+  },
+  {
+    "file": "scripts/check_dialogue_facts.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "576b54c57ed7e2b9822aad450d399156856df8778c6f4b04dea684205befea16"
+  },
+  {
+    "file": "scripts/check_dialogue_flow.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "f4c7884b2eb2a2d75c9c0fc82e8b025d4f7ecde153bdf436eef9df53802066c2"
+  },
+  {
+    "file": "scripts/check_dialogue_followup.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "b20590565f415920777574a89b7eec003de34ad9d1474b078f5af4743659d326"
+  },
+  {
+    "file": "scripts/check_dialogue_gateway.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "fb2bf60b89feeb53e0706ca1f25ba8b87d9d30c1fd37d95629395b5d7ad1cf0e"
+  },
+  {
+    "file": "scripts/check_dialogue_integration.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "e0e05d624aeb6a4ef281e60429181d9117761ce96cebeb6666584d6714d76832"
+  },
+  {
+    "file": "scripts/check_dialogue_lookup.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "a84c87467ff4df0fc7f19ea6a8db270c6f5200b18dd888c1cad827e3296bc898"
+  },
+  {
+    "file": "scripts/check_dialogue_references.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "0dcd731da7ac40e5baeeecf28407ef29dd1f73de99ebe5f3cab63ad8f622c368"
+  },
+  {
+    "file": "scripts/check_dialogue_reports.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "3c0bcdc903089bb79e4337e1bf24edded04bb009fef1dc5e1418bd1673a05f45"
+  },
+  {
+    "file": "scripts/check_dialogue_resilience.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "93b87c0a14918bc844580fdd7df13d804adcf8f44b31befc106071f1fc89fa56"
+  },
+  {
+    "file": "scripts/check_dialogue_routing.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "6d222c690813bf157870bf54e26f1e23484055ec6c1d56212e4471d06c7f7577"
+  },
+  {
+    "file": "scripts/check_dialogue_scope.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "66bd1c665c2cb6c793c5917d9c2e5bd91d65fde7f1f7e7add95c7d7e5163321d"
+  },
+  {
+    "file": "scripts/check_dialogue_sessions.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "f00d8f0570d00e1fdc3cc39f03a312929c9d92074d4bba91a063e775112a0c98"
+  },
+  {
+    "file": "scripts/check_qa_comparisons.py",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "29f225ff1bd1fcd524a0bf053e1148c9bcb7b6edc857bc1b6a9b141f53d1090f"
+  },
+  {
+    "file": "scripts/check_qa_conditions.py",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "fbdfe3b78e8dd2bdfc82886e531a1d2993ee540af8e9dee47c4adc9872a6793e"
+  },
+  {
+    "file": "scripts/check_qa_documents.py",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "8914573a9b4980d85fdce23cea852dd46ad9a810c253dea57c46e893a6129124"
+  },
+  {
+    "file": "scripts/check_qa_independent.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "95c91ced5fa5d7cf942ffc8fd5c36f544a4569dcd53f520e5eeb45d009c823aa"
+  },
+  {
+    "file": "scripts/check_qa_paired.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "40482d96c3a50e46bd9060272f959fe775309c1ce6ea14f045edd6500ad9ff14"
+  },
+  {
+    "file": "scripts/dialogue_gateway.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "7b307a48a58e7e735a97f56a5d15fe75c201446c5c87ba4d049a90ab122f1b6d"
+  },
+  {
+    "file": "scripts/qa_dev/__init__.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "9047cf890f70f3b94b50b1a7da641ba11bb9b7a7efd6b6bae183c104d69276f4"
+  },
+  {
+    "file": "scripts/qa_dev/agent.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "15e9d534bbe61cd92be2dcf41a60455e2252b7df85b0a097b13bc6a6411cb6dd"
+  },
+  {
+    "file": "scripts/qa_dev/agent.py",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "2ea9ac1041f7de5d38be4dca7877fbc32c86fb6d8b8dfb1830bcaf31f62dd2c2"
+  },
+  {
+    "file": "scripts/qa_dev/agent.py",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "7284da94856eb115823ae691f85b009bc0d1a3634d451e63587283213b03cbe8"
+  },
+  {
+    "file": "scripts/qa_dev/agent_contract.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "69f5ec1004d5105f8e90232c6cf243f92d2dde017f1d42443491b357acd2db89"
+  },
+  {
+    "file": "scripts/qa_dev/agent_planner.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "0e1069786404da643e4e9943cef4a4d7f8f0c063d0740dcb21f6816df4849544"
+  },
+  {
+    "file": "scripts/qa_dev/agent_tools.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "ec341946f030655cb13db789b736aa809a94646c6a8a835c5d61df06341322b6"
+  },
+  {
+    "file": "scripts/qa_dev/agent_tools.py",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "f36e55371828658aad8a836c03e70a09163f930be0c25277e5486ddccfc8b431"
+  },
+  {
+    "file": "scripts/qa_dev/answer.py",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "2558ca7d660caad96297567797de3d6c4cd3027e9fd7e8287a952f06f7d0e0eb"
+  },
+  {
+    "file": "scripts/qa_dev/answer.py",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "460bf9df1a82abfda6948fadbeaebf1ff91bdcae43ab28059161700eead9582a"
+  },
+  {
+    "file": "scripts/qa_dev/answer.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "e43130cea3a866aeeb924a88c2227c8a6861b105e5d66791d619d90bd115d506"
+  },
+  {
+    "file": "scripts/qa_dev/api.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "58fe12ccf2e370ecaf9b8d45987873b45b0ee92f17a1be9946650ff27235a5d4"
+  },
+  {
+    "file": "scripts/qa_dev/clarification.py",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "2f094d12ba94016e291b42815dfbf1e2d179fcc71515a71233e91e35873385ca"
+  },
+  {
+    "file": "scripts/qa_dev/clarification.py",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "328913a4189d25880532f2381dec98a2d32e0b4315eb7310e40f5a3b7f8e416d"
+  },
+  {
+    "file": "scripts/qa_dev/clarification.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "93630af6e9bf99304f8c71ad84ac5ecdba2c26eeca2765cec1bd93d7622daeba"
+  },
+  {
+    "file": "scripts/qa_dev/clarification.py",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "c5094fc07c8e291c46017781e377440e64ac4d0e6030141452ada5a107a79b90"
+  },
+  {
+    "file": "scripts/qa_dev/comparison.py",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "6398ab41c465fabc0492995480e0fd08a884d96bdea05ac471b973074b9ac3a3"
+  },
+  {
+    "file": "scripts/qa_dev/comparison_evidence.py",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "1845f68e22897e186ba950531b346d5a876fa0e0050a9edd2e6ea52a0c79b19d"
+  },
+  {
+    "file": "scripts/qa_dev/comparison_plan.py",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "b9ca460f2eefd091d59166b7f8c81cbc205b7470a88ef2a41243538f65019934"
+  },
+  {
+    "file": "scripts/qa_dev/condition_evidence.py",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "afed1a5ddfa5dafd54a950394b491f81ffd45366fc6fe56e1bf37faa4b30b271"
+  },
+  {
+    "file": "scripts/qa_dev/condition_evidence.py",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "bdc2404c70420b30025fb561491ddefaf89295a6139b9e5167089ffe36e49eee"
+  },
+  {
+    "file": "scripts/qa_dev/condition_lists.py",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "9f2e989ab8195d9dcf4585dfbb505847b25a3367ad5aad065615c3f9f6ac3924"
+  },
+  {
+    "file": "scripts/qa_dev/condition_patterns.py",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "2f7498563bfdb016f121aac895247e8d115387d11ccf354555199e98698fcb7b"
+  },
+  {
+    "file": "scripts/qa_dev/condition_patterns.py",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "8dba2c180988536f2dfb028f791357741c0581915fe52dfa295f42d563dc8870"
+  },
+  {
+    "file": "scripts/qa_dev/condition_predicates.py",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "962cd815d53b2f41354e7ecb75b964b034a7b1cb827adbbd95a35f28c078dbd1"
+  },
+  {
+    "file": "scripts/qa_dev/condition_rules.py",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "023f43c03b52eea5982e840f6399fb535ead1d04db5b5beca6c8288e30817702"
+  },
+  {
+    "file": "scripts/qa_dev/condition_rules.py",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "4bc163b76cb3fa792176a7f294db0dae2c4fb2830d510a9ac0050e1df5ec2ec9"
+  },
+  {
+    "file": "scripts/qa_dev/condition_rules.py",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "7c9898e25a951ba74940f11733bebfa72416599beee30ed63336dae026140309"
+  },
+  {
+    "file": "scripts/qa_dev/contrasts.py",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "7800ee278c7fe37b6d1e6c6e372e2448694736f8c63a3e97f02af4663437e394"
+  },
+  {
+    "file": "scripts/qa_dev/contrasts.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "8865f010bcfb771b574fd0135211c777ff96c966324f29151b8700d819400496"
+  },
+  {
+    "file": "scripts/qa_dev/conversation.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "1b06ad055d6da517192d9215bd0c2f3841caf044840c8002da503bab851cbb8a"
+  },
+  {
+    "file": "scripts/qa_dev/corpus.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "8adf240bcf6c5b63fc87184f38337eb0d6ecf779acff9df2333fbfe3cd1713b9"
+  },
+  {
+    "file": "scripts/qa_dev/cross_audit.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "50f3dc5d5b2bd49dd9aa01ee991f7bcc1b83d3b3c3618cfed2d74d463b7074e5"
+  },
+  {
+    "file": "scripts/qa_dev/cross_business.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "7d9c07068aac5eeb78f18cf701c5597a05fa1472bef16bf60da9bb638286648d"
+  },
+  {
+    "file": "scripts/qa_dev/cross_citations.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "040de83b75afb0735a32261ef7e753d430d30f344ae8f9a515d15047c2d7ea9a"
+  },
+  {
+    "file": "scripts/qa_dev/cross_content.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "b615662db47479df5ae8de7a846e14fba2fac3ceb73d185379001a97095d5e5a"
+  },
+  {
+    "file": "scripts/qa_dev/cross_index.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "c90d3e48e78292fb9b6f979f469c5cde4470adf95fc1b541e7dc8f124135a678"
+  },
+  {
+    "file": "scripts/qa_dev/cross_reply.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "9b229aebac0df47be0bc170d4e28710323f1760610c4778b1e3d390fd5d6f61b"
+  },
+  {
+    "file": "scripts/qa_dev/cross_route.py",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "039bfbc0e0f5de60fbdf73af50df2c23d2011dc9b5c6cb07cb94367d194e9cb0"
+  },
+  {
+    "file": "scripts/qa_dev/cross_route.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "93870a7f08c8ccb95615a9b16418213769281e29e1d15319ef637f16982d91c0"
+  },
+  {
+    "file": "scripts/qa_dev/cross_scope.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "e9518947632fa418173ab0ded60d1dbd022f0d6efcdf86aa543a8f6d128b5eda"
+  },
+  {
+    "file": "scripts/qa_dev/cross_search.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "e6eaee4e06ddb26526319a530f74feeae7dc09b24c5e7fc13396180451fc54cb"
+  },
+  {
+    "file": "scripts/qa_dev/cross_store.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "2fb22e09be3e00be0389277d41b95820ca04985d541829045149727bb816e3b0"
+  },
+  {
+    "file": "scripts/qa_dev/decision.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "4fdd2292eb0ff62b1b9c1e445a9231a48bfbdf937ae572ef045b0768652bbd6d"
+  },
+  {
+    "file": "scripts/qa_dev/decision.py",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "61c28a6a08e1093a3c404b2e28c304f1a31dafe99e34b772633f91abcb4779f2"
+  },
+  {
+    "file": "scripts/qa_dev/decision.py",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "8577a4db72f290bf2935f1270a55b808e0361becf6abfb7cae137aaf3d5fe3be"
+  },
+  {
+    "file": "scripts/qa_dev/demo.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "c6607efb4f8dc0f2d0a3bd9934070e8679ff9e7f341d2308b65b3ff2feabbdfe"
+  },
+  {
+    "file": "scripts/qa_dev/development.py",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "5092c3109b4fed64d6353cce4ddbca7d568a4d99c8235a02530f2a0357b9f8ef"
+  },
+  {
+    "file": "scripts/qa_dev/development.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "8af331d1442ec4fbb513a63da01b27d864c773e9d5d28e83350ddd3b8dde01d7"
+  },
+  {
+    "file": "scripts/qa_dev/development_index.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "22af6d071c392d9ad0cd20c9afe979f38bed482ea14f29df58693e3e9add8a9e"
+  },
+  {
+    "file": "scripts/qa_dev/dialogue.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "98717f557b3192be865ba615d4062fc12e5c3e60a00f44e1a1d5bd221508095a"
+  },
+  {
+    "file": "scripts/qa_dev/dialogue.py",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "b9e92747664a4288b337e53671a56304e8aab04566e259f4af30ced765ba4752"
+  },
+  {
+    "file": "scripts/qa_dev/dialogue.py",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "d92004f9da16df70773e060a63c131b1c15c9e320043e6650973ea587fc0175f"
+  },
+  {
+    "file": "scripts/qa_dev/dialogue_api.py",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "2cf6cc1baddc9ffdea6af4b18fb675b008368bc030ee35e6517e887d5d7b94be"
+  },
+  {
+    "file": "scripts/qa_dev/dialogue_api.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "c25e19fa08e24ce34162bde577577fb4cde3e72776e3ddf88214d4107bd471fe"
+  },
+  {
+    "file": "scripts/qa_dev/dialogue_api.py",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "f458a986420bfdbe16bbe5b59258c93ed6712ac1ce8d7c23d790d15a8812b7ef"
+  },
+  {
+    "file": "scripts/qa_dev/docnames.py",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "690f3990a3d3e3624bcf35914fca82b328f2a656eb902483df58ce3dd53769ca"
+  },
+  {
+    "file": "scripts/qa_dev/documents.py",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "b351abe0c6ce0498aeb4cd00ec90effe0bb7e952180fb8d08fc34e41c2c1ed00"
+  },
+  {
+    "file": "scripts/qa_dev/facts.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "6a7543ebb01866c41eda33ca15ff9330b074c846affa0d2392e94cc59c64db6d"
+  },
+  {
+    "file": "scripts/qa_dev/flow.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "1e828659756ef53bf87407c5bc38b8edd16b95bd027664dcdcb7be645fa1d348"
+  },
+  {
+    "file": "scripts/qa_dev/flow.py",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "fe11ab5d214ff2d65ba392e07840a44c134571bdb16d3576448187f54d976455"
+  },
+  {
+    "file": "scripts/qa_dev/followup.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "f10ab188b91b681165fea61ba7339710829f94253eb16f11a20f7113ab5943ac"
+  },
+  {
+    "file": "scripts/qa_dev/keywords.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "9b00056d1d09e7a70eedaee2af0b7747c76d01e35e4ebf646dd0578c8017648e"
+  },
+  {
+    "file": "scripts/qa_dev/local_lookup.py",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "46a93d9b4c6eed0b32c609c455f35a31dcdce76a585a815a78883bb73e862f2b"
+  },
+  {
+    "file": "scripts/qa_dev/local_lookup.py",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "61941fce072085f4802bb03f58de98c90a0623b90e6a864e6c3fa03268f11d16"
+  },
+  {
+    "file": "scripts/qa_dev/local_lookup.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "840f7f9e0b64156291206c72ba6bf17b73c0dcf3b4eef8317e60184e2827dcdb"
+  },
+  {
+    "file": "scripts/qa_dev/measurements.py",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "72911a9db9d493ab39aa207c7e2fa51dc11e160785d7b24299bc88d4a479bc88"
+  },
+  {
+    "file": "scripts/qa_dev/paths.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "25f4e912b378c589b09805d2c73d8f2c1ebcbc641862d027841f3a9226b5a1f6"
+  },
+  {
+    "file": "scripts/qa_dev/provider.py",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "00e29db2d802da500185993a987025af4a025fbb0013dcb97cc39d6397a21395"
+  },
+  {
+    "file": "scripts/qa_dev/provider.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "1ee9b5ea78f33dc51b0e39b646b001b34b6bed66a974f9152c8c3ce8e525098c"
+  },
+  {
+    "file": "scripts/qa_dev/references.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "192271320efe8178b8fc096639131f573f3179e65926e1db577d3c39888ceecd"
+  },
+  {
+    "file": "scripts/qa_dev/reports.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "debee14c71641c648d566a2a1a45e54fb8face92bc5671352577bc1941424901"
+  },
+  {
+    "file": "scripts/qa_dev/resilience.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "ba349c09ec76ffa35cfb18067fee5f4b082e1b88f28b119c5cc7d77c2f3cbcad"
+  },
+  {
+    "file": "scripts/qa_dev/retrieval.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "7288d66b376b511f110650116dd39e145b3472e8fcfae830f3159b53910ecbfa"
+  },
+  {
+    "file": "scripts/qa_dev/routing.py",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "0b8f4fb8e45af92adb302bb2b8e88f02a1fb2c72b8be1da5ff5d8959f6ca24c4"
+  },
+  {
+    "file": "scripts/qa_dev/routing.py",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "2ef170626d67d8bd1df99d2b3238aeb0045851d7a2beef00ed668eb3cd44dfb8"
+  },
+  {
+    "file": "scripts/qa_dev/routing.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "da7affc03dda05919029c7ad3c88ed446c23f7bf607453a2ac769e8c5bfe0424"
+  },
+  {
+    "file": "scripts/qa_dev/scope.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "7eb66302a5ed9790487efb05a284aedf0b3890ac439c1c2093731d250afbd161"
+  },
+  {
+    "file": "scripts/qa_dev/scope.py",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "92be7a43dc8606fe13a9eb9d0ba03460d35cde0e9fb330fe2a18b623002d1a4c"
+  },
+  {
+    "file": "scripts/qa_dev/scope.py",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "951c8152a905e096862161f59d1f624a4afa99da0d507893cd6d61442a6fb346"
+  },
+  {
+    "file": "scripts/qa_dev/sessions.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "738de934a950558e1f7c5f24ae2ec0cb12de9e5167147a42ad04c32ce403a8d4"
+  },
+  {
+    "file": "scripts/qa_dev/ui.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "c9ec0418055926006dfa778158aa05bcdd693567c50a509f20d9f6f0a2167882"
+  },
+  {
+    "file": "scripts/qa_dev/vector_cache.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "22d061ef42d994bd5359f38779ab955dfce9d681afa4f0b6c5501642969cc92a"
+  },
+  {
+    "file": "scripts/qa_dev/web/index.html",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "e86e5d05e20e4f33f823d269e60a843429c019fdc8c56d6a81afb7fec6b261f6"
+  },
+  {
+    "file": "scripts/qa_dev/web/main.js",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "1973576432590f40019c2c92aebe7405cb711341fae89ea893768ed96fe40276"
+  },
+  {
+    "file": "scripts/qa_dev/web/main.js",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "5d883a397804196252ebae9853441df0a46945d43aa979dae723edb3af6101cc"
+  },
+  {
+    "file": "scripts/qa_dev/web/main.js",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "8537b33a20d012e5449bce5faa7201a50d0a7a9c0cf507f71409ec071a0bdb90"
+  },
+  {
+    "file": "scripts/qa_dev/web/main.js",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "f8ba082484a17ed12b0fcc0ce9da29d12957d6f5fbca2ef538525b5b1fa06436"
+  },
+  {
+    "file": "scripts/qa_eval/__init__.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "e958fc1829e0b730e9ffba697f7f59360808439b332aaa62937c3203a458e27e"
+  },
+  {
+    "file": "scripts/qa_eval/comparison_audit.py",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "a07f76aab85ab9923f2373507a5ab19a0297b964f4b5a08fcd4215fdd1519ea7"
+  },
+  {
+    "file": "scripts/qa_eval/comparison_examples.py",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "9da6bd7d6449412de8d7c255431eb66954bfb69ce2bb86fc619577f03a88651f"
+  },
+  {
+    "file": "scripts/qa_eval/comparison_report.py",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "3652986480dc4f58c98930cfb3062348dcda75a1bee0ea4b0a310cc7c932f3d2"
+  },
+  {
+    "file": "scripts/qa_eval/comparison_run.py",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "26c60346031d8b80a75ae32d0dc80bf590fbb83da6b3f5153f1335909945d032"
+  },
+  {
+    "file": "scripts/qa_eval/comparison_score.py",
+    "revision": "063bbf2cf5a69006f30869a2b1ac27f7b676036e",
+    "sha256": "f3ad7c09fbbbbfa34a3912b03c1a45ac592db3d188505a2373a74c3c336e6006"
+  },
+  {
+    "file": "scripts/qa_eval/condition_audit.py",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "1cfe0c302e5840dd32c8bba0f142a1da94845adfee0ab29d46c1280a7c400ff3"
+  },
+  {
+    "file": "scripts/qa_eval/condition_challenge.py",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "d265e0da520ceaf5cc650659d97f51c682c5c04c7b454fc5db102ff05e06ae76"
+  },
+  {
+    "file": "scripts/qa_eval/condition_confirmation.py",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "ca06a28e1a9840b418c9309348bb4497013478c2965a29b3038e577cedd710e2"
+  },
+  {
+    "file": "scripts/qa_eval/condition_holdout.py",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "bc0e7c1721f35cb59ff8d7b9dcce18d8d6e5f7f5a79bd80fbff27a19dafa0ea8"
+  },
+  {
+    "file": "scripts/qa_eval/condition_recheck.py",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "f8cc7dbb1a219567f3d5f50785ce055f5a0fed68d3a91e82ba505c202d40668d"
+  },
+  {
+    "file": "scripts/qa_eval/condition_report.py",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "fff26761015832a0baa0178dfe9c547bf0feda94e6b47caa4169102069e07b80"
+  },
+  {
+    "file": "scripts/qa_eval/condition_run.py",
+    "revision": "04149f6bd8cee9442148599c58ae95530c165531",
+    "sha256": "73a80acff86f1906bbbfdcf9e5ae9760cb4b2de6e72e68463d4b2ef7c56da7ef"
+  },
+  {
+    "file": "scripts/qa_eval/diagnose.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "a6da1ffa35ba037bb4635f73c27ee1e378707f200a236b6be8177db08b54a905"
+  },
+  {
+    "file": "scripts/qa_eval/document_audit.py",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "3984a888a32f9992b23e063d32bbead178b1b1f0294aa9bb8acf9fbec8084f31"
+  },
+  {
+    "file": "scripts/qa_eval/document_catalog.py",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "550d7913c46fe90edd619b6f38cc3c225dc617964dcf9ce80bed749f996d60b4"
+  },
+  {
+    "file": "scripts/qa_eval/document_examples.py",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "fe4542086d2eab112978bf3d1c987e5744dc1d7ed1396437e2af7ac73a35598b"
+  },
+  {
+    "file": "scripts/qa_eval/document_report.py",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "64f200af8ee9bc2160ffdaca058fe12c2c2644f711e1f25de32a28fd0c043a09"
+  },
+  {
+    "file": "scripts/qa_eval/document_run.py",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "7b34e8711ad5c82f79aee954a3a4fb35073c1b00cacbf403fa1a07cc7b922014"
+  },
+  {
+    "file": "scripts/qa_eval/document_transfer.py",
+    "revision": "111db2ecc401112347897dae51ebf83ea73a2838",
+    "sha256": "2c2a563ba04f0820a0e1671ff8c308774a48523066e7598d67171fe348eac5c7"
+  },
+  {
+    "file": "scripts/qa_eval/freeze.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "9f487e9adec84a72e3d7791b0ff45f4398f5fdc9e88136acfd4197003255d0df"
+  },
+  {
+    "file": "scripts/qa_eval/judge.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "3364ee6143b60f90a4634739a2379c49b5bba9665240db23cad86920acfeb39a"
+  },
+  {
+    "file": "scripts/qa_eval/link_delta.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "463ddeefaa7ba542a8633881f6c8a6166b132ac132eb45c42b47eb1b036fcd4f"
+  },
+  {
+    "file": "scripts/qa_eval/link_probe.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "b2ea253738381ea3c6f4444a41f7dd5e01ec0bce20dc8c6228d6aad79d2ea75b"
+  },
+  {
+    "file": "scripts/qa_eval/link_regression.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "9b0de486e0d68c500f2330aef7169d59342f7d20958e724226aac3b5f2b9c64a"
+  },
+  {
+    "file": "scripts/qa_eval/link_report.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "0dc33e6276b126d449d8bae516d70da238178ca29c793335c901b761562ad663"
+  },
+  {
+    "file": "scripts/qa_eval/link_results.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "0898e7c76dd58092e40e4563dd35a98ea698726a3a038df281456be2b4952a91"
+  },
+  {
+    "file": "scripts/qa_eval/metrics.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "646cecd1314250e8c6f96d939ee407a50782921c418d288cdcce902e574ecd5e"
+  },
+  {
+    "file": "scripts/qa_eval/originals.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "00816737ca4703aae5428dd233f8b4ec478f04fbc9f57451b2cd4ea49ecb8fec"
+  },
+  {
+    "file": "scripts/qa_eval/paired_analysis.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "2421aa5d45196f8d82f764e5a3ffff27f5d9de55047bc75bccf9ae43c40fcff6"
+  },
+  {
+    "file": "scripts/qa_eval/paired_data.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "9f57d97a089da0c2b6598b99fc23a7e091b9c2316949860353e067d70154c42c"
+  },
+  {
+    "file": "scripts/qa_eval/paired_drill.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "1b8c85c87c91eefa38e798aa67381bc4d22d591f50bdace8b9c7589ebae367e0"
+  },
+  {
+    "file": "scripts/qa_eval/paired_graph.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "3ffa4131684a6524479e9d41779b953d7c1d51b7204e9b5e976bcd171eb4a476"
+  },
+  {
+    "file": "scripts/qa_eval/paired_lock.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "6162e6934e53107016804bd27967666e80849e0d10037ff150d1177bc12d6c5b"
+  },
+  {
+    "file": "scripts/qa_eval/paired_originals.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "3257288983dc8351f13aa8d51a186efa9f0fa326b6a69f9d8133a096a95089bc"
+  },
+  {
+    "file": "scripts/qa_eval/paired_page.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "3f83948e606fefa3f9364cca97fa3ba17a3d5cf7732bb5a4e1b2894192be2bdc"
+  },
+  {
+    "file": "scripts/qa_eval/paired_probe.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "63e7df9c245809113c2b8f4ce3ac4654a421d1e82f317f76d0029d1787131f5f"
+  },
+  {
+    "file": "scripts/qa_eval/paired_protocol.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "00f33f01f74398daac5c3a63f0551e73d1cb5a4230667bfdffbc476b90516cf5"
+  },
+  {
+    "file": "scripts/qa_eval/paired_replay.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "4fb94a17d6cf5085f3405b77dafdb4632e24ca2fb0580db6c6840943029ea9f4"
+  },
+  {
+    "file": "scripts/qa_eval/paired_review.html",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "002e59beb919a964d28f42376ce8e0d3443c619d05a66dd2d7456f21d64abb4f"
+  },
+  {
+    "file": "scripts/qa_eval/paired_run.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "24b13cc89bd620bca48dffd38523391bf0d426d7706ee4ecf71b4a471847bee0"
+  },
+  {
+    "file": "scripts/qa_eval/paired_score.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "a332b9e0d5717f4238eeac885956dcc55fb0803ce9c343b1fc8f78e0fca5c491"
+  },
+  {
+    "file": "scripts/qa_eval/protocol.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "93043e2183de1cb23d660531230ac3e146e6092dd03364a367774e4e110962cd"
+  },
+  {
+    "file": "scripts/qa_eval/replay.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "e60436f59f5cab110856913f398458fe28d72c756c66f6d7935399e2913ef1ee"
+  },
+  {
+    "file": "scripts/qa_eval/report.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "ba909af4e6b2c2fc15bfc4799c3ec6978fba6c3646150cf1e26a00972049a3d3"
+  },
+  {
+    "file": "scripts/qa_eval/resilience.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "bafd70de03c9a41b3d4ab59d8ec202ad04415fe220958feed60f55ce625a1385"
+  },
+  {
+    "file": "scripts/qa_eval/resilience_results.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "dd0dcc8086e37268f4bd91980ec209f3bef226c17f356cfef936854f21855b00"
+  },
+  {
+    "file": "scripts/qa_eval/review.html",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "b867641f74c8530ea6ede3afd1cb72bd85f356dc6a074fd38cf190e4005f9485"
+  },
+  {
+    "file": "scripts/qa_eval/run.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "8c306e4c21d467c5cc66d5750cea22f7af81dc467283be5f14133186ad18aa72"
+  },
+  {
+    "file": "scripts/qa_eval/scope_regression.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "17769e0131a5d1b7c5c343d064052928b1224690bde3e33957b607ce45446b05"
+  },
+  {
+    "file": "scripts/qa_eval/scope_report.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "b6fa65247ad142d3889d5df7b69f8398bae22cc79a9b017fd28b49149827bbbd"
+  },
+  {
+    "file": "scripts/qa_eval/scope_results.py",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "8836f883e2e906f5911b4c2b052ef53032d2759cd7ddc717c550dd46f4b6f91e"
+  },
+  {
+    "file": "scripts/qa_eval/scope_review.html",
+    "revision": "066753e93b4f6acd435a812835c36b84119685d5",
+    "sha256": "3fce7cb9363c248339aa0251cc701482e6dd4617586485c018717de3e226af55"
+  }
+]

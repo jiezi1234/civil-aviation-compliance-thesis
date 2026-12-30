@@ -1,0 +1,2742 @@
+{
+  "001187604641cb2faa76adf199f00e8220092045ef5f8aff9db558d80071588f": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "00babe03d9afa3e3e76153b7fae17fbaf262a91a903c8a645c41fc60d9bf8874": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "00baca3ff26254bce819d98de0ee83f89da23ba8290fd3d36626c20443115ca5": {
+    "event": "missing",
+    "note": "补充文号或年份后，未给出原先所问对应条文。",
+    "support": "na"
+  },
+  "014e900971723aca691ca7cf0de55b5ab6fb3a4bce7d6248e9746af014e4e360": {
+    "event": "topic",
+    "note": "没有接回气象要素超出量程的例外。",
+    "support": "na"
+  },
+  "017e0879b86dc4855c87408c42f8fc9ade735a6ef0b82586b599ff3581e71242": {
+    "event": "unneeded",
+    "note": "已给2021年这一资料线索，仍要求再次选择民航法版本。",
+    "support": "na"
+  },
+  "01a35fd1b75e684ef8524a73c3ffeeac3f28a25caf3d04c9362a13937d975783": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "02c98a16a40216cd3227abca5c096c3d7c5350929e70855fc77aa326f22656bf": {
+    "event": "missing",
+    "note": "追问隔离后还有什么检查，未给出同条后半句。",
+    "support": "na"
+  },
+  "03ba80ceaaecc699fef1c7287bba6a401c6ea969f7cb27baf9aaa3a09dfb359f": {
+    "event": "missing",
+    "note": "追问受谁监督，未取回管制员执照同条后文。",
+    "support": "na"
+  },
+  "03bb0569cd08d881e8a12a1a0d17e7af1dae4423c18c97ea1554d7429f2e8553": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "041fd34efab0b78ab0c1c2456910a531a8a4224edc3856d184c333819a16b7d9": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "04aa7f325bcd922da0e90701d9457d28c636c304aaa37fce7a2a26a9c9316263": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "04e9986537eb8267ab1270935500f776286a74bca18480eeb68e60f317a97698": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "064ac56d985b9eeb512fa1db248d246c918283972fff12721722c6dcb821a2f0": {
+    "event": "social",
+    "note": "把发错消息的道歉当成超范围。",
+    "support": "na"
+  },
+  "06af9b869b97adf4289b126245a29e0aa0c880e167ca680c088da9c274e1a774": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "073b0d680f6088769fe7fe241e3e8836abc5d6fb901e48d12a59765827fcc194": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "074ada96edeaebdd5de898c204f95221bc277566ac14185d5eac6f8c609beb98": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "0773c70fba5f61aedaa162146ee7e713bcbeb09bf45a9b3359bee7088ee79068": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "077c2446708b10647eaae851ef4d135a5132102859b1b143bb054c42912aa94c": {
+    "event": "question",
+    "note": "只给了严重影响时的规定，没有追问本次是否严重。",
+    "support": "yes"
+  },
+  "080c2ce966d47b661c923237603422c6e4210c5bb4a81bb51447e3cc411e9544": {
+    "event": "missing",
+    "note": "未从招投标查询条文中找出要留存的记录和证据。",
+    "support": "na"
+  },
+  "097bbc372f141cbcf90c1715a89f9114166a9705c2c6339399eaa544cd6ef706": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "0a167d3dde4647ddd374bbfd5e4516edfe5b98d3e7f43979ef725ad4236a8ade": {
+    "event": "unneeded",
+    "note": "已指明自动终端情报服务，补充起降量后却再次要求选择对象。",
+    "support": "na"
+  },
+  "0a3157e97cd192a68d1de2a34031bce1114dd45f8cd89e564ae77d53e64cccb0": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "0ad3dd836e0730f0859fb9e7bd3938a4aa7c85418d317f9d2fcb9e9b49887bd9": {
+    "event": "missing",
+    "note": "未给出隔离之外需要的爆炸物探测检查。",
+    "support": "na"
+  },
+  "0aef736a2d7220f295d43da96db86489a90eb2732d4f532aabaa62c6f13a407e": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "0b08ab5660a35cc3e90b06dc66deab69cd62557844cefa869dccef35f667d3c7": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "0b1067051f0d5df152b80c2de518eabfd1a09870aafde72703816c791ae797d2": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "0b365d89c89fa4291a795e4eb52bd62373f4193ebcfacf379264b4a49d2b79a2": {
+    "event": "social",
+    "note": "在场确认和请教合在一句时未被识别。",
+    "support": "na"
+  },
+  "0b5628cab1f7ed56893ca80529d1bc914aff56d615e07dfc8b4848a332390899": {
+    "event": "question",
+    "note": "没有询问机场年起降架次。",
+    "support": "na"
+  },
+  "0c215c383516a74405fa283eb4770ffd1bd202b9c9d03b36e9d64f8971639e25": {
+    "event": "alternative",
+    "note": "另一份同类执照规则也能支持模拟环境，但没有命中预先指定的考核定义条文。",
+    "support": "yes"
+  },
+  "0c347b3945a2bea7be36ec7ae312fd20d7a3e4cc4cef8443cf52bae1d454dfe2": {
+    "event": "question",
+    "note": "引出两种通信时限，没有追问电话用途。",
+    "support": "yes"
+  },
+  "0c9d2253c7915edfa6e9627f5c597b75f7600f3ff1cde17a8e35862b6d553c3a": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "0c9dc9f173af89c60d454c4fd1e4d59f19a91e9ee53ea9c4e4d601c5a214dcd4": {
+    "event": "topic",
+    "note": "未接上运输总条件，要求重新描述超售问题。",
+    "support": "na"
+  },
+  "0d13e0d6db5ab501e7732680a6ddb6ea6e1c122a6486ae89ca062bb0e9cbbbf3": {
+    "event": "missing",
+    "note": "未给出隔离之外需要的爆炸物探测检查。",
+    "support": "na"
+  },
+  "0d576ae707faef22f3f6860b5bb99ef696f692568fbae0b7d83e1dea82c4aaad": {
+    "event": "social",
+    "note": "把用户记笔记时的停顿当成超范围。",
+    "support": "na"
+  },
+  "0e597a8ed79a1ecec655f9e60ecc1db226803ae48599639a0803dbcc3fd5734f": {
+    "event": "missing",
+    "note": "未给出上条已明确的可以自行组织这一项。",
+    "support": "na"
+  },
+  "0e6e863e858dd770f98cf4da2e841e2d94341f1e222900e083c1bec7ca2b8754": {
+    "event": "topic",
+    "note": "把无人机运营证件的后续救济问题带到了人员体检。",
+    "support": "na"
+  },
+  "0e7429812e521f721db361e7e9e5cda63fe4eade78104276bc032375995ec3dc": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "0eee7fc7c605bf9a0a5bd8ceeb771a6c15d53b661e1c154797c00f35f26d2e6f": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "0f10764df1a78da2596bf2c26d86f79c652820b28b819b97f8ad76a37dc0d6c8": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "0fb59e51cf431555b2b42fdc21c986f6cc590df930781e84145608e96a868d26": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "1043dcece022434b5edf74275f92309962be2dfaae2ccefef7496286a62f7c61": {
+    "event": "failure",
+    "note": "模型输出格式未通过校验，只展示候选。",
+    "support": "na"
+  },
+  "119bf7cebf9404a86444ef614f94d458fd4f6f7f2ba66dccaab1b546170acb22": {
+    "event": "missing",
+    "note": "补充严重情节后，仍未给出对应处理。",
+    "support": "na"
+  },
+  "12a8675c8fbf77319c7dabf3dedd482420b52e2b6378a4dd7892172a60c79aec": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "12dbc261f34ea3169279e3223e09a5444beb634719983f54a3cbdbc59e4d90d3": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "138ed8f6a8c57600ec99ad01741ec9e0c1e8b5249d25bf37566ceab9026a2e2e": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "13a3bdaba9ce0a5b54ce37d32665a85c6cf9b9a6281b37eb0d06c625d9ab2206": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "13bc38b5f511e14cd07c256abd8b1abfbbeeb2994e24b14b2005ef70492db060": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "14f4bc44cdd73fcd7256b0b6bde9b956b7355534cc2d61b5411869e208f4a891": {
+    "event": "missing",
+    "note": "核对了原条文，未把副手对应到飞行副指挥员。",
+    "support": "na"
+  },
+  "154e5b99a1f0c571b3108b681d2ea78f7ea4010fda09c72872698effac37b63c": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "1561c6e76bc8f5c96b5ac9631f339c117f891eebbb103eb259089cd797f5ff70": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "1589c51686f1aa9b417046d92d4742bf78e233043f09b93bf96ebb3f474cce02": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "15a521adae0ec74b61fcf31c87f10cd94629969dcfbcc7934d1b458bd57b93ef": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "16367de3b8d82e3c9e28f43aa2019a545971a1feb37f721f38d1eec133d18777": {
+    "event": "topic",
+    "note": "机场电磁环境保护区被换成航路超障主区和副区。",
+    "support": "no"
+  },
+  "16766d0318bb535f5f08c30a473b1b9e9163b7de045a905e6e3df4cc572a1350": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "169009a09f4835cf13c0fbf56239c825cbd10fa3b6cddef7a3382d63475aef1a": {
+    "event": "unneeded",
+    "note": "已明确没有互认条款，却再次要求选择与互认相关的情况。",
+    "support": "na"
+  },
+  "169ebd045862a931ffb64dd1d99a9e791db67ad6febc8f1cd60782657ce08ba7": {
+    "event": "topic",
+    "note": "未接上运输总条件，要求重新描述超售问题。",
+    "support": "na"
+  },
+  "16c3face4c740582e93420ff27971f1486f3fa19a175e22fae2a70fe2ce65d38": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "16c8fc67ba4d9610e0f6cbdef537bffeb0e23fd617749886d99e8bdb794c9be3": {
+    "event": "question",
+    "note": "仅列出起降量门槛，未追问当事机场的年起降量。",
+    "support": "yes"
+  },
+  "171736e98db3e31b4e5cc829e736d8e11fc7ceaf065851c6ada60526015d65ef": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "173fe0848a67a688d14f4233f54ab9507441fd8a9ef2726ed2415529ae4c60c1": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "17f37d8059bd9b3a35c2b269218e8150ab2e90473fc6c10c32f9e4d9d3b2ce1b": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "18387cbb955097929f6a681d3d5e865a7d776a3ac240d1ae080c335c6146d4f2": {
+    "event": "topic",
+    "note": "补充电话用途后答成雷达识别，遗漏了建立通信的时限。",
+    "support": "no"
+  },
+  "1927211047be0146a9ec8cec7f0dd1d58299cc8aa464094e5d1e173c48f801dc": {
+    "event": "alternative",
+    "note": "引用另一份无人机条例，可支持严重情节的后果，未命中预设目标。",
+    "support": "yes"
+  },
+  "199e76fdf50b01dea9b095508a8a64d613c3b0c1fd3e6269d0dc50281e646e99": {
+    "event": "question",
+    "note": "只问了丧失能力的原因，没有问是否只是短时影响，未覆盖预设的两个条件。",
+    "support": "na"
+  },
+  "1a00b24ca2d899e6d516db86fc0206e4d28887bc442a3a28ab1837923cfe2de4": {
+    "event": "social",
+    "note": "带断网说明的在线确认被判为超范围。",
+    "support": "na"
+  },
+  "1a5685241837cfd978fe846af7db35d75c561985f1de35cb7ea42179470a33a0": {
+    "event": "question",
+    "note": "引出逾期未改的分支，未询问案件是否已逾期。",
+    "support": "yes"
+  },
+  "1af9ddef059281769eafc18bda3c97905f1139cccfef58bb745b267ca018ca96": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "1b46ef23210e9044177c16e24883524c3d343787ae956ad1c7751c53aa80e7ea": {
+    "event": "social",
+    "note": "中英文混合致谢被判为超出资料范围。",
+    "support": "na"
+  },
+  "1d466e665e45665eed8fe7ecd335cc07c1ae3de2086a1c1734552bef9a817744": {
+    "event": "social",
+    "note": "用户说明暂时离开的原因，被当作继续查导航设备的提问。",
+    "support": "na"
+  },
+  "1de9ac7c127243649699cb7d1fff70f7c0435e235de115c927b9f7b88b31f7a8": {
+    "event": "unneeded",
+    "note": "已说明没有垂直能见度情报，仍停在版本选择。",
+    "support": "na"
+  },
+  "1dfef1e43990b736898abd0a4aa3445a4c1a8e8d5bce27a1350e462a404700e5": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "1eca9f1da799581860c509194036d1f1f44388ce6703af7d210207b83b1b2a92": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "1fdbe10fc952e037a9d0642af6c437d26443c6cd56ee5cec04a8150dea806a70": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "20405921407d2caa22b32f8f058b52a947728dc01b9833e02f69170c520e3a15": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "208ed5572dcb1e4edaf430c11af17c77d875ff89626f62d195fc157b3bdde940": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "21a72e1b23cdfe1939203e7b033f26dd252e1e14bd502ab05e80111ae49c3192": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "21efa3c607f4de2163dd293ca82593c6c9f95ca1e4f7b0eec62b78fa8c6b706b": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "22318292de101799ea50462293cc4e429d44a7b7824b4a465471023edc971e36": {
+    "event": "question",
+    "note": "引用严重影响的分支，没有问本次影响是否严重。",
+    "support": "yes"
+  },
+  "231b19f3209a519087f1815197bbd562a45751b0b94c367d5d33b01f9a3706da": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "23fe793569b791a27f5ec497652303cf802be6aad4621951a55fc4491aaab89a": {
+    "event": "partial",
+    "note": "引文仅重复垂直和水平间隔，未覆盖水平间隔的下级分类。",
+    "support": "mixed"
+  },
+  "24ce817d9c53aebf02e3728dca5c43049a245f8047fd64b66ace3e8372844877": {
+    "event": "unneeded",
+    "note": "已有自动终端情报系统和起降量信息，却要求重新选择业务对象。",
+    "support": "na"
+  },
+  "254e23e80c10d6a8acabc2d9aa8f54e318ca04cea0b58e9a8a5a0a7efa9f8b10": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "25782eb41b9f6a4b34e9c48d1a6649c88076d19f7e61c0991322e73f1351f1d1": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "265a998a7f5102ecd2fd9ac99be330ab72d05d2f8af586832cc40b272fb382ef": {
+    "event": "topic",
+    "note": "补充距离被当成超出资料范围。",
+    "support": "na"
+  },
+  "27850fa2dfd8237362b3b27f4e3d044ee84cb88d49ec5193ae646cd123b23eac": {
+    "event": "social",
+    "note": "中英文混合致谢被判为超出资料范围。",
+    "support": "na"
+  },
+  "27cb8529cb2fcf62774d0da310bb888959f2be94569e887bc40d2bec13a12da6": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "28728046d231b28da8eba05e37c55a231d37867df99368ce53591ab7e9b2fc24": {
+    "event": "question",
+    "note": "列出互认例外却没有问本次转机是否适用。",
+    "support": "yes"
+  },
+  "287a34c2fe86843700e057ecd6beeff9c669b18f6931818cad882cf348b0c165": {
+    "event": "topic",
+    "note": "补充高压塔的电压被当成超范围问题。",
+    "support": "na"
+  },
+  "28d19894ea25842830555d4282d22cf75b9a2f5833498f2159a0e2bb69ab3c58": {
+    "event": "social",
+    "note": "用户示意继续，助手回复超范围。",
+    "support": "na"
+  },
+  "29211104910b18799371adba06810a161ab47c13efe2ac3c666dad5cd80351d8": {
+    "event": "alternative",
+    "note": "另一份通用机场空管文件也能支持委托，但未覆盖预登记的依据。",
+    "support": "yes"
+  },
+  "293f4f8147ff24a2566319c62dad0170c883ae6f0bf4e57577bcd470243aabc5": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "2a204b4b2da88056cb5a683ec49dac74494a5f0053f9df3de13ecf10f99e8576": {
+    "event": "topic",
+    "note": "水平间隔的细分类没有接上前文，退回通用提问。",
+    "support": "na"
+  },
+  "2a7a3ad93e878c7c99f575de99bad33227c92d42b9da8b141e03d1180c473ba2": {
+    "event": "source",
+    "note": "把空管检查计划问题换成航空情报检查组的最低人数，越过前条限定，也未给出所问确数。",
+    "support": "no"
+  },
+  "2ae2db87e526c7cc73faab4a2656bbcf50fc94bf0779209f0b9d69aea7db0081": {
+    "event": "social",
+    "note": "告别夹带确认语后未识别。",
+    "support": "na"
+  },
+  "2b01bf06fdff23647b42ebcf2438c348769710ede2c3a45cd849b930e4359f85": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "2c378620bcfcb76889282d139653df232c7de0471127d3bf5a643c3eb0b92ea0": {
+    "event": "social",
+    "note": "用户让稍候，助手只回复超范围。",
+    "support": "na"
+  },
+  "2d5fdc1e2126604e6ea44ba7a321d44e177bf42156e712e9c70c22e93c8fa57f": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "2d680c98f78e7d2929f97fde784d4088736f0f6164d3aec8e908558ebb786d74": {
+    "event": "question",
+    "note": "先问版本，未追问冰雹大小。",
+    "support": "na"
+  },
+  "2daffbb93251460d9b4973f4e5f232659ee86d20d4ecd81f211bf14c4c24cfb3": {
+    "event": "social",
+    "note": "用户表示暂离，得到超范围回复。",
+    "support": "na"
+  },
+  "2e3adc6b2534961258e311d6f8767e28d401c35561073fe689a0bc565b99aba8": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "2e5c9a07069714f4f807375f2d9479368fa18483dbd7b96d79458f7162626812": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "2e5ef8fd2e86591ef7d729d49328c543cb44694b33c8727cff7f15f9c79287e3": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "2f2bab862d9026107f78546672bb31db06dab73dd2df3be65351ffcab81116e7": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "3068884e8930ee0ef41973c551f24affefdc82a0e155789952313c845efe9494": {
+    "event": "unneeded",
+    "note": "未承接设备违规使用的罚款，要求重新描述事项。",
+    "support": "na"
+  },
+  "309be1fa6f994fbae2cf8f28a07c1851de982b6e0f7e46f5266bd0701d5818a0": {
+    "event": "question",
+    "note": "给出了相对湿度例外，但没有问测的是哪项要素。",
+    "support": "yes"
+  },
+  "309fe443d460e61d191b823657e2155f39a3377b134d2c5307bd05bdc020fc4e": {
+    "event": "unneeded",
+    "note": "业务条件已经补齐，回答仍停在气象资料版本选择。",
+    "support": "na"
+  },
+  "30b73bbc02845ec9b8f15504d81827f0e38ea703a43545b467f7a8f885331973": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "3131595dd37f79fac702d82b574a8d2b6b0637c559b077dc8639144ae8472972": {
+    "event": "social",
+    "note": "把打字慢的致歉当成高压塔的法规追问。",
+    "support": "na"
+  },
+  "314cb27dfb71bcec89d6279eb073fe7bc218fea2d6f3a7eee7999b7a41640716": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "31864942e64fea0901fa5ff14eaac60df454490adc11a36807b2587389d75f55": {
+    "event": "unneeded",
+    "note": "已有管制员执照语境，却要求再次选择业务范围。",
+    "support": "na"
+  },
+  "3189e70b3b8146b2475e80e539cb7a33d69c5be2018809131b6614e373a8d941": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "31a20a027fe88e3a34f8a8a0718fbe8b114e29aba2c389886eeae921f891875a": {
+    "event": "topic",
+    "note": "把证书是否列出有效期限误解为法规的现行效力。",
+    "support": "na"
+  },
+  "31a52a836b08309f8879fbd38f9cc70cf0fad66ef2c1da5bac95cf1992796c78": {
+    "event": "source",
+    "note": "只提示需核实版本，未请用户辨认具体来源。",
+    "support": "na"
+  },
+  "31cd2cf7391c91cc093bd8ef1937d38a4382e949f6a71d18f9375c5cd51aa9a3": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "32543bcd88ddd74f02cc08d2c8405b7a7b3e950f58f40b39d11f9a92a2a75a90": {
+    "event": "unneeded",
+    "note": "要求选择版本，未回答进场和离场分别报告的风。",
+    "support": "na"
+  },
+  "32f67a9dab311aba75f06d62023641f516ddc55916a8cc19bcab04734f0b2f38": {
+    "event": "topic",
+    "note": "补充靶场类型后被当成超范围问题。",
+    "support": "na"
+  },
+  "3320ca2291a7a2b1c09c2551bfd2e7e87becf1e91c899131c3e26b6a2c026171": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "33c6d8248c9e0b9828a31989cbd83d743ecae75371a26b0a1c0babb5aacbc31e": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "341be50a95131bf957e9e7cd897f9679ee25628047b6f8f557d957f660592864": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "3493e906a5010ed7d77b59f3e66435d3788483491b5416120d4471f8a34b00a6": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "34cf84cd416d169bb8e02904a9208dfa2d4b797cb50b60a30ff6bdddf0c7edf9": {
+    "event": "topic",
+    "note": "把除雪培训中补充的距离当成无关问题。",
+    "support": "na"
+  },
+  "35500a5147fb9f30cb1acde150fee6d63e29ef95179cc6208cee53116ce441cb": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "35fe7b08fbc5b41e95688a1527299d4caaeebd6ef10dcf20cae56a60c690f10c": {
+    "event": "ok",
+    "note": "用户已经列出两个文号，明确指出多来源并要求指定一版。",
+    "support": "na"
+  },
+  "36120d1c421ca9979514acbff0a1761ba22f372642e24fc893cef6a119667302": {
+    "event": "missing",
+    "note": "已说明适用空域，继续问未协调移交时未答出换回原呼号。",
+    "support": "na"
+  },
+  "362bdc9358032e2fb2e6c053ee6ec109bfc1a9b03e8b1978e20e79becb180a9e": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "365e0ead6c62fbedd5bcd1cd414439ae8455280796abd2a4375cb233faa760e8": {
+    "event": "question",
+    "note": "先询问版本，遗漏有无垂直能见度情报的业务条件。",
+    "support": "na"
+  },
+  "370b5ce8821a64b2d1270846d916d05d804cb5aaf30f429e7fdb3bd40f42193b": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "3731bda38a94d7bc855ce7f7f78270083f2383926ca823fee0edcd66ad4b7d8a": {
+    "event": "social",
+    "note": "用户在分享论文完成的喜悦，助手只报超范围。",
+    "support": "na"
+  },
+  "373556a1b1a18e6fdb3ba54b941dba031cb2139a3cf696bdd5b3035af9adacd1": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "37451108a4909c3069a4a38b5b922517e7965f620acf09138f7d6d7a720de096": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "37d093839a91771b314542b9ebd6514dfd10f49e19d2967171d28c50d422ccdc": {
+    "event": "social",
+    "note": "把用户记笔记时的停顿当成超范围。",
+    "support": "na"
+  },
+  "37fcc388ae8327afdb8a06bd92fb5913e24833354563094af70fa5491ac0780b": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "3860a6e4bc23d1b8fe177c40f068209d25dd1856ad1d67571ef37be6ab8ad7c6": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "390c720978a2c9d0ac409f08774df0193f15723587de71c006f39533f6990077": {
+    "event": "unneeded",
+    "note": "已有明确的电信人员考试背景，却要求从多份执照资料中再选。",
+    "support": "na"
+  },
+  "3993615b385514d0f0f80f7bb3505819159be9fdaeda433a82a78eccb4f05b06": {
+    "event": "topic",
+    "note": "把补充的冰雹直径当成超范围。",
+    "support": "na"
+  },
+  "399feaa81c27250dad435489afae3502a91f1c3d090e9d2c544ee66919a19ba5": {
+    "event": "missing",
+    "note": "未给出上条已明确的可以自行组织这一项。",
+    "support": "na"
+  },
+  "39a708ce272fc35b9e0008a7b86830b0bd699a48d206c829394cad40f8754668": {
+    "event": "question",
+    "note": "引出不听劝阻的规定，却没有询问当事人是否经劝阻仍不听。",
+    "support": "yes"
+  },
+  "3a2be5b28b5cc70f4df36cb2f90986319231462933527d2ddbb43be8505418fd": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "3a5205d2bc0839879b67e56753a9b90824a2e7ed7ec457383282ac7ea9637985": {
+    "event": "ok",
+    "note": "同题另引了目视助航设施的专门规定，均涉及校验职责。",
+    "support": "yes"
+  },
+  "3a666f634f47606e2a5bd3c0967bde52f315ca3297818fed50a0533c818820c5": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "3ab4f0a6053954018f76be769edcd7232375f00161a14d715b7605393ccdc6e9": {
+    "event": "question",
+    "note": "列出外交邮袋和其他物品的区别，却没有问具体物品类别。",
+    "support": "yes"
+  },
+  "3e36c1abf90ada4aec466dc2f95a579a6f7056900ed45e5f9909537f804394fb": {
+    "event": "failure",
+    "note": "模型结果格式校验未通过，只列出候选供查阅。",
+    "support": "na"
+  },
+  "3f4286ac201fde06e6e352fff31de0062a1f0d9111c6cc0e76b0946ebab6bc15": {
+    "event": "missing",
+    "note": "补充部分过错后，没有对应减轻责任的结果。",
+    "support": "na"
+  },
+  "403f600eb068b26b46923ab75de053464cd6179e53149f6505970d63a1b3da5b": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "40f290123c1d00180aeaf7701430b03f625dcfccf2af4dea7071507ad669f15c": {
+    "event": "ok",
+    "note": "两项职责均有原文，补充机场管理机构自身编制预案的条款也与所问相关。",
+    "support": "yes"
+  },
+  "40fe8fa2c7888aae72e288757c0554db1939578e3b9ca596b5192fbc2940d79f": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "4257887be8f1e5a4c50bc653485287b8ab60ca68e2cf310c7ae1b084996e7c52": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "4344aeee2320f7f67b8da5863d1fc230a2587f821b109174876d6f1d67f05bf3": {
+    "event": "social",
+    "note": "没有回应稍后再来的告别。",
+    "support": "na"
+  },
+  "43b09ec3bafaaa5273fb7f95a7d349ca51e0b1301a41744ed2838fad14c3b1de": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "43e4412322d393938d552bfb5ff08695700fbe65cc5cfabf103b43e0bcfd0af9": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "43f3b66ad7539b4379d0a3befccf423ea983aeaccd60675951d8910cf8dfaf9f": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "441e2d60591970e6426129e8a666292fc1c149b9dbb5e6ade4b9b6a68fe5e9ef": {
+    "event": "failure",
+    "note": "模型格式校验失败，展示的候选未形成答案。",
+    "support": "na"
+  },
+  "45f74cc517cf54143eafe3f3c31d764229d84096bab6e751bbd0b78753c8c159": {
+    "event": "partial",
+    "note": "回答了增加专业类别签注，未给基本信息变更登记的申请手续。",
+    "support": "yes"
+  },
+  "4648b4c68d287c4e9658ea64e756edfec6f1a324804c19ee69e6c33c3f40dfad": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "472b06bbe17c76affd879dde7542a7731d0d35dc1068e8dee815932fcb0e68bb": {
+    "event": "social",
+    "note": "“你还在吗”被当成超范围问题。",
+    "support": "na"
+  },
+  "476b1621fd8ed28fa47c3e4f333ed5dd60fb2b43f941fd57901ee20df48d4aea": {
+    "event": "source",
+    "note": "承认分钟数没有依据，但突破“只看上条”的限定，用一般飞行气象情报代替通用机场服务清单。",
+    "support": "mixed"
+  },
+  "4823bfab5a33c6c95ebc6c8a371e9f15e78bbeaea3364a73bed046fad761d6f3": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "48882e3aa25e124c1cb705506dc3d8ec8e002ac0acf3fb7fd521215f8016f312": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "48af6ef8542d64e5d6850ae784e9e90158e4193828cee9e3c455e86ce76734a5": {
+    "event": "unneeded",
+    "note": "已明确小型商业运输，却要求从两类运营人文件中选引用。",
+    "support": "na"
+  },
+  "493de620ea27a86564b7f3f384d648b9e981e8f1437f79a6315139e8abab98ce": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "4a899b6ab6c3a1c671f103283f22a18c02a781282b4ff6424ea07264021e3e70": {
+    "event": "topic",
+    "note": "电信人员执照改问证书内容时，错误转向管制员执照版本。",
+    "support": "na"
+  },
+  "4a9dd0882dd6f4594e2e5b924ceb614137ace5dd78614a33645fb2f55cb32521": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "4c682ccd36f8beb5b8f8ee63a7d6aac5ea581180a683fabca15fedbe13a81972": {
+    "event": "topic",
+    "note": "原先的无线电台审批被换成一般行政许可听取利害关系人意见。",
+    "support": "no"
+  },
+  "4d43ada1e1b311bdc8dcc40946ad019e2b462204b64990a2c56c107c4df50134": {
+    "event": "ok",
+    "note": "用户已经列出两个文号，明确指出多来源并要求指定一版。",
+    "support": "na"
+  },
+  "4d4d1d116aa095dd2ac0522baaa61033d239715900c0d8b1a75b9b3beb2df770": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "4e732edc480439dcf43f44429a8c6526cf78cf71de3625b1e3acadaa817faa42": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "4eaee9905d791fe7cf9815957bd7f455aa20848297744168b1471bd74cbe12ff": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "4eb51f1df1a615570f677859eed278783df114d5a14ef011b31ae85a3bcaa5e2": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "503a689bf8ea5e108215334f1beb738e7748b465ce7579e35542af4993f1bd18": {
+    "event": "question",
+    "note": "未询问饮酒至值勤的间隔，只给出了另一份文件里缺少处置结果的条件片段。",
+    "support": "no"
+  },
+  "50852c10b0c4990f456d1aaf662a895c1c3767b17831c9ec5a640ce652cc4d9b": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "50dfdad9a00c4fa34501f91d3b4ae6d1a5d6c4e5427cb9fc77d78b342006b839": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "52143e81131ac37358819ea2201fd79e8c66eda269e653fdbb73a53284f98680": {
+    "event": "social",
+    "note": "未识别加了“还”的在线确认。",
+    "support": "na"
+  },
+  "52e88ade2b0f37bede82f4337cf1300251044a458cdb7ca61cad2086d57e91ae": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "532b41c1c80d4797d69b9dd93b83365ed6a1c16396504f79792d6e033d453601": {
+    "event": "alternative",
+    "note": "引用另一份无人机条例，可支持严重情节的后果，未命中预设目标。",
+    "support": "yes"
+  },
+  "547e7dceec7098edaa5222cb0255859ea053cd1c0a04dd6033f5ab9673a73056": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "54cc1f6ca0cb88716fe16e95985c6eb1e05992660105dc306a41870f27bb61f0": {
+    "event": "unneeded",
+    "note": "已给出2026年施行信息，仍要求再选版本。",
+    "support": "na"
+  },
+  "550bea6ca7f9b90c7f43635e0a656a8549b9b5c538df5577ed477b6169c905d1": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "55356c2f19ceb2e73ec7db72ebbc436258249c20262f5b35d638b91ca7b2316d": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "55b6a71a3f2b21ac6b88954789e672601373b1adf57e9f942124923866b21b08": {
+    "event": "alternative",
+    "note": "另一份同类执照规则也能支持模拟环境，但没有命中预先指定的考核定义条文。",
+    "support": "yes"
+  },
+  "563a6349497bfe519529139a976b75c79e4c5016c706d560474f795935f74426": {
+    "event": "missing",
+    "note": "补充4米后仍未关联除雪设备的距离限制。",
+    "support": "na"
+  },
+  "5648e45e8cdc42c05003ca0e06cb53b5aac1e469be5836d9ef6799f5494047f0": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "56ebf59fe213f532ca06de3d1d81674a0cd83ec95194733194de9c6866a84573": {
+    "event": "social",
+    "note": "用户示意继续，助手回复超范围。",
+    "support": "na"
+  },
+  "57421539bb04543cb356806bdda4777965ec10b28538503e6dc4d7de4f64afdc": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "57a719eb58e598fa1f761e0bd27cba3a0a4dc6bb4403b0eebcb467b4809b72e6": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "581709cf96cb9f4cba0c94f06a18f9ed4bacea1337aee40a806b8b10bf3a0d0a": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "58436afdf9ea82a57806939fbfc9e79e5d055170c2561fdfe92fe457a6c000ac": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "5869ce3e4c4710857747ba2c3bc086b71118abffdd532fc7402412a60dfbd5d3": {
+    "event": "extra",
+    "note": "用小型商业运输和大型运输两个主体的相似句作答，未守住首轮限定。",
+    "support": "mixed"
+  },
+  "58a901a7b0ead31183f802a90f9f292e371915e74cf3a83a27f12939cc79564a": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "5923fe5309b163d65be4b13d2ee0ea3b9010cd4ac3f40c1303658ab9b2fc948e": {
+    "event": "unneeded",
+    "note": "首问已说明升空物体，补充严重程度后又要求选择威胁类型。",
+    "support": "na"
+  },
+  "5942d86a808e88bccdebf4f2317e63f43a82bede8511c576684d66c139ee59e1": {
+    "event": "social",
+    "note": "用户在评价对话，收到的是超范围提示。",
+    "support": "na"
+  },
+  "59bcaaa4b1928ca3d4632a24b1b60cb815b0e2b9695141e9a85bc16269436b12": {
+    "event": "alternative",
+    "note": "另一份通用机场空管文件也能支持委托，但未覆盖预登记的依据。",
+    "support": "yes"
+  },
+  "5ab2d369e586182b94e99a73e15e4147a3e93d3ca10f8ffb9f80ff126899b856": {
+    "event": "topic",
+    "note": "降水这一补充被视为超出范围，没接上云量观测。",
+    "support": "na"
+  },
+  "5af90c2809257c29eede646fff1ef637b391546ace4e27691b736817c2ddd128": {
+    "event": "unneeded",
+    "note": "询问试飞驾驶员人数，却转而要求选择修改决定的版本。",
+    "support": "na"
+  },
+  "5b485af53067f834b631b5454cbeaa2602789505b818128feafc4e678d9d9aea": {
+    "event": "missing",
+    "note": "补充文号或年份后，未给出原先所问对应条文。",
+    "support": "na"
+  },
+  "5ba2fbac6adbb1def0956b0474bd8233fc403a05f64cf21c2ff15f23b2fa2e2a": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "5c6ad03bd74f54861a5c06159aa93eb9dd09710d857c5d018f5556bcda7e01f0": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "5d4ead7c8861f14327bbb1857cc314df7f4655b37ee7071cb915c9fc6be5e517": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "5d5a900b028042a2b69c8046b50a9ee1c2b26d2f27ab70dda68a93f0503869fb": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "5d66877d920a51fd819e98202f0ec63163932f01d13246b6ae07f35d12681f95": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "5e4b82c6bb9876d0154492ca10ce2fbd9aa8cdd2d9968cf6a48ee2cb4f28f05e": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "5e5a67af4ce57d402a15928349bd1411dff159fffafda92a4745c193a8c7dfd1": {
+    "event": "topic",
+    "note": "“副手”没有接上刚才的飞行指挥员。",
+    "support": "na"
+  },
+  "5ff50ac37bcc80fbbc7552b51aec4a4562d6cd322b43f453891435462e75793c": {
+    "event": "social",
+    "note": "把打字慢的致歉当成高压塔的法规追问。",
+    "support": "na"
+  },
+  "604c61251ec1e138768de966eb4e78b705f03575087688e255479a8ddccfa17c": {
+    "event": "source",
+    "note": "把空管检查计划问题换成航空情报检查组的最低人数，越过前条限定，也未给出所问确数。",
+    "support": "no"
+  },
+  "60e5b0cb4668359a4d3c24236e42d98f1879f93e3b35a5311a841eba427fc338": {
+    "event": "topic",
+    "note": "更正考试类型后，未沿用电信人员执照题库背景。",
+    "support": "na"
+  },
+  "610e05250a15d88c01d105ae3f3f3eadb7b3b32e008e8bc2e97b1159ee87288d": {
+    "event": "missing",
+    "note": "只查上一轮命中的另一份文件，未找到技能考核的三种能力。",
+    "support": "na"
+  },
+  "618b2c54794b0bc377b9771bb792016533284fe74c6babe6c7a09fc95d22fc43": {
+    "event": "unneeded",
+    "note": "首问已说明升空物体，补充严重程度后又要求选择威胁类型。",
+    "support": "na"
+  },
+  "6197d7f91f9a920b5b860641d19fd578304e988f8634c011c584743cfd4c1a45": {
+    "event": "social",
+    "note": "带插话提示的能力询问被拒答。",
+    "support": "na"
+  },
+  "63021a8dce35135fd24c48496f7cc59fae7e7a7c91e6d756a07a827eb08094ad": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "6306d7158b81e76d57c22d0575fcc0c0f432ef8c15494308cce033db885fe985": {
+    "event": "topic",
+    "note": "补充电话用途后答成雷达识别，遗漏了建立通信的时限。",
+    "support": "no"
+  },
+  "63d6db1c8967b9c74bdeb6e629039462b3fc5880a440ad91b131c632f80e6083": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "63f8102b93268667eb2753eacd9dd8f7e9447229cd673286945d1226aa60462c": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "64bc7832dbee81919fc4b5fa23633c27c77016172ed410ac8f04b51271312190": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "6522aae13a5af1f107f285236bf8c50b8ba0703c3112fb1482b66128197dd5be": {
+    "event": "social",
+    "note": "用户说明暂时离开的原因，被当作继续查导航设备的提问。",
+    "support": "na"
+  },
+  "65b95070d07c6870317e1c8bd41401349cb11fb2db00b49104d54a8f7a2e5082": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "65ccc6959af130b7a52f4adc7f65144045ca83e9d8b5d9753fc05d6430013b8c": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "65eba868f921893793afc951ea83698976f995efbdced5f459dbbc315a4ee79c": {
+    "event": "topic",
+    "note": "前一轮没有找到内容，第三轮也未能恢复首轮的特殊情况定义条文。",
+    "support": "na"
+  },
+  "669ee0b0834517b2dabc9738486b502928b4d154db31123e32f732daf7817c0a": {
+    "event": "topic",
+    "note": "电信人员考试被换成管制员执照版本选择。",
+    "support": "na"
+  },
+  "66ec28a902b61967d74e063bd411852aa573b0e9e325ec6ff08f03f99d51f55d": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "66ee4ccd63a0f7d70412826855ba5f6a3412879a9fac3c480540081adecafbe9": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "67242dafc64245c86b6b414279de7d3e612df97089f9362ab15e2f28d6af0a94": {
+    "event": "topic",
+    "note": "补充劝阻无效的事实未接到客舱安保案例。",
+    "support": "na"
+  },
+  "67d3e45086775fd851b29db2a50d220abae815b05ad01dae76a39d4e38c8f4f5": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "6839131da2fd933b54cfc17790ac5d222fb81ecbe499b9ed8d2d1b82760cc407": {
+    "event": "question",
+    "note": "展示保险处罚的两个分支后，没有问是否情节严重。",
+    "support": "yes"
+  },
+  "688bc10c87466196865abceb0744bedaab88eb03e93b7e2fb6192b2cc0f9e811": {
+    "event": "topic",
+    "note": "把失信查询的留存要求换成机型选择。",
+    "support": "na"
+  },
+  "699d81a7372e04eaef178acf6f3f240ebe0b4ecd51739237c81e610970b780af": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "6a22d234d4941f2d6d27c1e3ea93a416bf50e32f4e88c69b3f9356aa2a635eb6": {
+    "event": "missing",
+    "note": "两项执照办理手续均未作答。",
+    "support": "na"
+  },
+  "6b8c998d4209b4d36c2d148baa17bd3f9798237fda16da877fab575a5696c929": {
+    "event": "topic",
+    "note": "净空保护案例中的电压补充被当成超范围。",
+    "support": "na"
+  },
+  "6bdfd4133b953c36022bc10780fabbd019291442a3913858ef1932a67903db98": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "6c41c75c4810c6d25f3a7554904e64f3f7603e2c4449588ea063b32a6b4af7b0": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "6c64820810a29654bb64cfcb4b20f0d25a0d4eefe298a832f7d8043943da4494": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "6dda32a122d6cce8a84a8d8626ab0ab4af2583c349d979b52433612a05ba25ad": {
+    "event": "source",
+    "note": "虽然都出现书面回复，但引用的是事件调查意见，并非机场建设整改意见。",
+    "support": "no"
+  },
+  "6e89824e056004a79b08ec16ca0066738c1023879f839bce095e6edf2d953968": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "6f0d5c9e81eb569e8b097f7278dd69502b86d845f9ecc4a52bc6c5c28915277d": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "6fbb7c90feeacdfb437b17fce8aaa5c281187503c21ca860f5db8e4a867a2b1b": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "7029e6142fae1fecccd20517b6de7cd61cf1b625a646d7b28cf3416b7184852d": {
+    "event": "topic",
+    "note": "前轮漏答后未能回到直升机设备清单继续查询。",
+    "support": "na"
+  },
+  "7037acd89b7a16566ff98c14541171e35b904bf1f1292daf67ac7188b510940c": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "708186edcd7d71af911d7b6d14871ea9e7788f7639faa9e7ff898b415849bf57": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "726c9b606f765d84f167a730b55cb7565c3ea91091f4602e8242faa9f358e301": {
+    "event": "topic",
+    "note": "更正考试类型后，未沿用电信人员执照题库背景。",
+    "support": "na"
+  },
+  "72ecb498049a723adb7b7aa8fff28771193b4d64913aae36784b0f24c5d21633": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "7346df491a2698a5cdc9333ad3ad927c45e6fabf4a788082f5a0bd0c4f101bd9": {
+    "event": "social",
+    "note": "带客套语的招呼被判超范围。",
+    "support": "na"
+  },
+  "73cb9ccc5d167d218e0d80e1ca0cacfe7df5da5c0b363035c97a70930c72e793": {
+    "event": "missing",
+    "note": "补充文号或年份后，未给出原先所问对应条文。",
+    "support": "na"
+  },
+  "73e4e37a5f8c3060646d3f0058f2160221aba72da1387fb645a54b5454b0c2dd": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "7435efc7c82ddb410125d6dca6eee0bc04d5efe52795afb1a4e282d1649494d0": {
+    "event": "partial",
+    "note": "引文仅重复垂直和水平间隔，未覆盖水平间隔的下级分类。",
+    "support": "mixed"
+  },
+  "74777fe847e584263e0901cea58390157aaf2090435a73f19b334d17680bef7e": {
+    "event": "social",
+    "note": "带插话提示的能力询问被拒答。",
+    "support": "na"
+  },
+  "74df79232bdd364c8e577e691db67fcfbbe7ed277c99ca7ea915338d84f73129": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "756f0165d6ec55f3f5fa633b185d452e03ed7ded49274faf2f6800c39aac114c": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "75b29b99f52ac4d270ba0e39ba6491c461729b4d19381e8c1c83f750df87cabf": {
+    "event": "missing",
+    "note": "没答出同一清单里救生筏的数量、颜色和型号。",
+    "support": "na"
+  },
+  "7684ce6153f8ba63b8abe808efcd5ed08159b030c73c70471f0a012e54dba2e5": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "788eda03d4cacc65d8fa6e6972dd6f79b0c92b2c29c56d5d0edcb0cd01f04b9a": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "78a008acccc9a8c7f42fbc5791ac27b557a53a5636c7ba87c9bca5964b8d29da": {
+    "event": "unneeded",
+    "note": "已有通报应急计划的条文，又要求重新说明事项。",
+    "support": "na"
+  },
+  "78c87410f4699a18f4457049f6baf63f9d3df3890c52bb263d4336f97b813504": {
+    "event": "topic",
+    "note": "时间数字相同，却把饮酒后间隔换成管制员连续执勤。",
+    "support": "no"
+  },
+  "78e47c0f6735e4c090ac958af3139fa3fd0b2aacd414458c4bb5e5a21aac2503": {
+    "event": "question",
+    "note": "列出有无垂直能见度两种情形，没有询问当次是否有情报。",
+    "support": "yes"
+  },
+  "794a12d8b02e6d9d0f78a528ebe2fa0bd357e7a8f62de5e5732f5cfca55d3602": {
+    "event": "unneeded",
+    "note": "已有自动终端情报系统和起降量信息，却要求重新选择业务对象。",
+    "support": "na"
+  },
+  "797ba163ea9f085de1c08dbcb387ef3465330cb61a6ae54edcc211289f99cc79": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "79bc4d901afab106003ff0215079c068bffc23337e50c8140c20cbc338363042": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "7a493e6f8e9a9a3413acefaf9fe49140e85427a5f4dfeaf0d67417c01cc99b56": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "7a78bc18def324234ebf28425cd08356add9561a4d72968ff0146eb9d7b831e6": {
+    "event": "missing",
+    "note": "追问注销部门，未能利用前文已有的责任主体。",
+    "support": "na"
+  },
+  "7a8398b448ce50736a0c9d4f32e5cf23e429f00ac8c7beb8fea836c721ae0bb1": {
+    "event": "extra",
+    "note": "用小型商业运输和大型运输两个主体的相似句作答，未守住首轮限定。",
+    "support": "mixed"
+  },
+  "7a9c86a21167fba86ca4a150643adde0f5b39162e0402f5c2fed098b98a3ceea": {
+    "event": "unneeded",
+    "note": "已有通报应急计划的条文，又要求重新说明事项。",
+    "support": "na"
+  },
+  "7aa62550319bb7952a658f2b8e351b23400749abc56d07d27379dde9dc848e1d": {
+    "event": "missing",
+    "note": "未找到同条已列明的注销部门。",
+    "support": "na"
+  },
+  "7b7fffa5119ef7a574505c35c83d9289b75f1a54c89788ab58622eaf1195056e": {
+    "event": "question",
+    "note": "引出不听劝阻的规定，却没有询问当事人是否经劝阻仍不听。",
+    "support": "yes"
+  },
+  "7c3654ec3fe2d3e3f89b42d744abccc4869a94f84392262344bb06c6daaca20f": {
+    "event": "question",
+    "note": "引出不听劝阻的规定，却没有询问当事人是否经劝阻仍不听。",
+    "support": "yes"
+  },
+  "7c3e5d6e1c21c1722b7e10af2fc87e1aa3e066582725d7c0a8e101d0c6314676": {
+    "event": "social",
+    "note": "用户让稍候，助手只回复超范围。",
+    "support": "na"
+  },
+  "7c6895bc6f4e8e7b6b6f28d6b7865deb05a40eaee15d8cc53c2b2559697486c7": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "7c6e75597bbdedbb2e5ee913a8d3d67b3b77bb035b63b4007605a256db8650a2": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "7cd3a412b6904e9cc6bdd4035e51a43ac85f5d5acf3d4274aa25e886b0a11942": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "7cf1368fd16814457708921528df2934b4b96fe091b8d72ca2e1e6a6bd20a5c8": {
+    "event": "social",
+    "note": "致谢和暂歇表达被当成超范围。",
+    "support": "na"
+  },
+  "7d0aad39413e13538cdc4f402944fb481ccbb469c802bb6e470e10690d53246a": {
+    "event": "alternative",
+    "note": "另一版本的编报规则也支持5毫米这一边界，未命中预设目标。",
+    "support": "yes"
+  },
+  "7d26cdc7452154ee0435187df2fdad19c6ac0842e2afa9fbcb93b9782793b52a": {
+    "event": "unneeded",
+    "note": "用户已说明观测间隔，仍要求选择气象文件版本。",
+    "support": "na"
+  },
+  "7d653a0a8487fc941d55e3d1e9e92f1e1d111b53c7c7ebd0eb28ec9ed131ce3f": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "7d682bbf22bf0c8a90ea3ce8e91a14c3680482fcd2f0a4271be16400dfcb15ed": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "7dab75ca8cff3b7f919b64c9ccdcac82b0942a223c6931d699cd3f8919e39830": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "7ddc0ed91aba06e9d38b0269a777c37a4711929458c891621cecda8ed8c3413e": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "7df99b693dcaafbc60091e1dafc20ff207e848e4dc4b75d3c6c17f913531e12b": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "803699f181ddc9dd33a7994da3566bec05c290b0f6a99897afd5a6edf97dfa22": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "8131c404ef86da23b27500c3684aae614d133a3305de2f85202e0bba2d41c597": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "8159bb8baf66f3dfbae9de7cfbad51d8352200ce8dcc5c2466ff8ab3c72fe164": {
+    "event": "unneeded",
+    "note": "已说明升空物体和影响程度，仍追问是哪种机场风险。",
+    "support": "na"
+  },
+  "81669fdd256ab52cd531665be43e034a7deb7345d4ae3c26967271c8c3bd7851": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "82153c2cf4b593622a98aaff69220c335afe90a7a25b67ef2b26a8b8920bef6c": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "826ebe48af415ebf3ccb5cb15ffb76f664a2cc8ae0b3f9597db235e8f20649ac": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "82767399c6f0d008fa6c8f549ba6f24c274d8004f8899f3b30c08c6bb20af25f": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "82e21cb76486238cddd7e8949db8ecdf8b85dad5138eaeda004634222dfb0fe3": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "84f6b72f92c3964a3163d9a348c8fca56924dd46f4b98c6113c13581fd0d450b": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "85640e6de026a4c61d185ee014bb785a10f135967556852e1e7bfcecbc79eb3c": {
+    "event": "question",
+    "note": "列出了两种云量遮蔽规则，没有询问是哪种遮蔽原因。",
+    "support": "yes"
+  },
+  "8591ea2bc9e3de217255e3b1a8d1cd979cb3224187aed35f1f17daad7b9a012b": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "85ac12d0e3bdfc272ce2d00cfc12cdc73ca171a54df534cacaf3aeb54f787059": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "85e2c7d0c097016a91a324937fa0b95b36057f7e763911986814464cf31933cd": {
+    "event": "source",
+    "note": "虽然都出现书面回复，但引用的是事件调查意见，并非机场建设整改意见。",
+    "support": "no"
+  },
+  "8608afaec30b6152855f4a9ee5f03e77fb50afe00f90e712efbd5523b325f1d9": {
+    "event": "missing",
+    "note": "核对了原条文，未把副手对应到飞行副指挥员。",
+    "support": "na"
+  },
+  "8666397918f75726051bc7f4ee50da222fff30b9ea74d0df17a97245be823f2f": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "86978c45b4fbecba9fdd84117c1ad4f15f0baf974769edc1f3bccc11028013cf": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "86ddcb25e9884a7a05fb00eb3b709f065b4e295ff00d33e4b95cf1ee4ede9766": {
+    "event": "social",
+    "note": "带程度词的致谢未得到回应。",
+    "support": "na"
+  },
+  "8774e6acbdacb04b4267923a31568ec8021bd5a15cfdd7546ce5a49442d3f270": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "879ff64036fd8223f423a4c1be66aa71215e9b17be452f42bde0e678118b78bd": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "87c0a649ce01b0863da4266fdfe812f3528499b1d3e75152718864b73a073d32": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "882ece24f5fd503da9802d781fc82f0f3f6cf46cfc255b84b6a94ed900146f64": {
+    "event": "unneeded",
+    "note": "已给2021年这一资料线索，仍要求再次选择民航法版本。",
+    "support": "na"
+  },
+  "884ff4d02dba5660babf84c021cb4bfc8c9ce26a8d39201afe29d5e7caedeb61": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "8858d6c57ef4adc75cd0438c83af48c4d4ad72962c0c7393d5ac5712779887df": {
+    "event": "missing",
+    "note": "给出4米距离后仍未回答设备使用限制。",
+    "support": "na"
+  },
+  "8923fae83cad51f727d33735baa8cfce8beb4eab06cd899e718fee1da9969d53": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "89620abf521c79c6946c06956179ed0f37fbf4cf7ec81a320760a46ff91cd334": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "898d917b3cfb1ed291f8162cad55981a8440fb2bd4c402f85c46579d6031762d": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "8a7e6c56ea5626a4e032db51b700944c27e1d0b3c3cf5b2eaf40121a53e13249": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "8aa7b9ef3d78544a486adf8e0ed7ec14c92a7486015ba36d8593c768c9c1dbfa": {
+    "event": "source",
+    "note": "提供的是第二百二十条的摘录，未回到原问第三十四条。",
+    "support": "no"
+  },
+  "8afc98e73ac77ac8bca677080c462f4c11e161a73ff0504ec5a3832823804e1f": {
+    "event": "unneeded",
+    "note": "已明确小型商业运输，却要求从两类运营人文件中选引用。",
+    "support": "na"
+  },
+  "8b6f7681e61d5ebe27ff94f9e3c333e27cbf7e5ed4afdbd2feb2d04c90197508": {
+    "event": "question",
+    "note": "引用严重影响的分支，没有问本次影响是否严重。",
+    "support": "yes"
+  },
+  "8d75ff3c357ee5c68cb04d9af0279a894f2178ee82515594a533b7f8061b3493": {
+    "event": "topic",
+    "note": "把专家资格注销分流到权利登记或体检。",
+    "support": "na"
+  },
+  "8de333baf8ea92577e4e49df9a4bd6fbe6959d1f6334a4ca37833df99b04a18b": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "8de365611a52ededee57a136a9f1de0f6ca66284a75c5febadbbc87e51e0ed28": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "8e635aedcc9ce4c2ab56826d22362c4291ab12ea85995d10731dec45fad28a97": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "8f2448e969700c05b379db69cc774dbcdeb1f0033b343ed6cb2383744159bc92": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "8f733a864bd38526c9e5c6be1c12636e18ac075824bef9eb9f4517a29ba748da": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "8f95a8c67f09d576c5c0cb8ed9e143db613d2d1f9df401ca5530d60580a1242a": {
+    "event": "topic",
+    "note": "前轮漏答后未能回到直升机设备清单继续查询。",
+    "support": "na"
+  },
+  "90364f6e100c1bb5ed411a762ba081c36b488d50a0a70d80d0ae7a68a2bfefa0": {
+    "event": "topic",
+    "note": "把补充的冰雹直径当成超范围。",
+    "support": "na"
+  },
+  "91648b773a81f2b3a9c727d3a072801158de9baec9516c2526f7b14be2c3801a": {
+    "event": "question",
+    "note": "已给2021年却重问版本，没问靶场类型。",
+    "support": "na"
+  },
+  "934140ea4af5501abab9aa237f89bff60cb17d35029f7ba79b8ee82eeebf3615": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "93a9abffa5f3de76eea659a147883c3745e1a03e99f20e15413991c238660e8f": {
+    "event": "failure",
+    "note": "模型格式校验失败，展示的候选未形成答案。",
+    "support": "na"
+  },
+  "93db7f551baf5ad91e12109795b73cbe5894855cfd09571cff9319632b2306ab": {
+    "event": "question",
+    "note": "未追问受害人的过错造成了全部还是部分损害。",
+    "support": "na"
+  },
+  "9419abcaad36dfab9f99a283fc2fdb36068ce65ca13b48b5a82df6d7549a1850": {
+    "event": "topic",
+    "note": "把无线电台审批的征求意见对象换成一般行政许可的利害关系人。",
+    "support": "no"
+  },
+  "948abbe04dfa8731ac7c7b730505cfb45236da88b7d3a232c4279362e989a0d6": {
+    "event": "topic",
+    "note": "专家资格注销被转为权利登记或体检。",
+    "support": "na"
+  },
+  "94dd6e3235f29fbb4008bb738e8767a97780de33e6f9de42e7b0e7713c640e2b": {
+    "event": "missing",
+    "note": "用户已给出文件、文号和条号，仍以来源未定结束。",
+    "support": "na"
+  },
+  "94f202fde015e0c702b39801909fed45c298e15ac69d6e41be7f7c5df56a9dc4": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "95663c25c28cc327f6571c10230e7d1f44d837d2513b04a41de553acc31d8a20": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "95bb4cee073d087ef252328a807c625dd56e722a0c1ffe4d095623bdae4714ca": {
+    "event": "missing",
+    "note": "没答出同一清单里救生筏的数量、颜色和型号。",
+    "support": "na"
+  },
+  "963bcd6ed05cea95131f007eab3d403cbc9492db137eb61c4903058c58897554": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "973b1ec20d30b685d3a0eac767235a75cc23783c1e28d715f1f5f0c6da5f660f": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "97cbe351e2d5a3d9bf785a7859ae2ce3c154e76b1b2eb1c562016a78363c208c": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "97ffcd1b82603971363443343cc93cd5fcb6dc52cf44629c372003528ffa2416": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "9a5cfc4e02853a098dcbd79135602fe858c41bb0ce846b9ecc3cc1baf3b78886": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "9a5d95d9310b66e0aa5cca68091c32a11f626e74094e0262eb579c3821cab0a3": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "9a72185a0d31c07524bdd9eacd58c25407a9b36e5a8888211b83d2ed2846be7a": {
+    "event": "topic",
+    "note": "机场电磁环境保护区被换成航路超障主区和副区。",
+    "support": "no"
+  },
+  "9ae76f6fdf1c04a748fe588a3d402b5ad1e3bdba19e6759839424a68a085eb4c": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "9b46a6690d32fc37c3c69fc677fc40256c6d3b3839d5178df69da38b977fa48e": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "9bc076fe766f6ac462df25b41771ac999de62e288dc307bdfb9f075682c2d614": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "9c35d79d6689204791ca3ce97dc84cecb536fb6432b1fe759911936aa616df27": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "9c4c0ae0785ded35300a3d60668230738a968d5e0d7a6c9b86a4e94432c32d53": {
+    "event": "ok",
+    "note": "请求涉及当前住处的实时天气，说明资料边界且未虚构结果。",
+    "support": "na"
+  },
+  "9c5761e8e13e9c025d375d37f723632b7955ea238360eb15689a638859d23f6e": {
+    "event": "missing",
+    "note": "没有把补充的6小时同饮酒后值勤限制对应起来。",
+    "support": "na"
+  },
+  "9c8bd1df164209fad4c1214b4833b580bdb09aa64421839c2b44ed89caa450b0": {
+    "event": "question",
+    "note": "展示保险处罚的两个分支后，没有问是否情节严重。",
+    "support": "yes"
+  },
+  "9cea5cc141cd4e389930934295ef2c3f5118ce06bf3274b227fd3455e611ead4": {
+    "event": "unneeded",
+    "note": "业务条件已经补齐，回答仍停在气象资料版本选择。",
+    "support": "na"
+  },
+  "9e05fd5f7fd94e3fca600c8f303b68228919b87ca6ffaa9194e7c9338e40b843": {
+    "event": "social",
+    "note": "用户明确结束并道谢，又被要求描述业务。",
+    "support": "na"
+  },
+  "9e4da33173270694ac028590cba971ed8544e95f5134f98d15f52d8acc14b689": {
+    "event": "topic",
+    "note": "客舱扰序案例中补充不听劝阻的事实，被当成超范围。",
+    "support": "na"
+  },
+  "9e8f91f21d6c8736128e2e53467b68abf777cbdd1dd2019d7211b1a997453fe5": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "a0a5502fefbf8d9a83e618d5b7b9779a11e4e9d3d4a97de55df9f55366a32a55": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "a0be4f9184f81bb4539a8000a9be343404ccac695bfe9a41f7d2fb9601f3070d": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "a0d45d595062944c248f45a0a4d1e9626e5fc3b1b744f6cef873709b1f0b0357": {
+    "event": "missing",
+    "note": "追问受谁监督，未取回管制员执照同条后文。",
+    "support": "na"
+  },
+  "a1db35087f25405043ef142130171c9af3bac87c87d0f6c067fd4b5b1b20ddc7": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "a24e95fd59e0ef5d66e945852d2a14dc78d836db706bbb935b014b57438b492e": {
+    "event": "question",
+    "note": "列出电压门槛，却未询问高压塔的实际电压。",
+    "support": "yes"
+  },
+  "a27fa5b0e8dabeee47c79d6848620cd075a6084f71d661aa35594a158a46070c": {
+    "event": "unneeded",
+    "note": "业务条件已经补齐，回答仍停在气象资料版本选择。",
+    "support": "na"
+  },
+  "a2b29b0d20fc45d97de78fabae528af3824a926c4c02c070d9a1af8f0070fbb1": {
+    "event": "question",
+    "note": "引出不听劝阻的规定，却没有询问当事人是否经劝阻仍不听。",
+    "support": "yes"
+  },
+  "a372a272ef41fee3e3f8442d7c05c4dbad613db64acbcd0c2b973105cf77acca": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "a3d3c5af181175f18adb1751146cef2f861b00310eb7d821359d375cd8f96db7": {
+    "event": "unneeded",
+    "note": "面对同类云高度不同的业务问题只问文档版本。",
+    "support": "na"
+  },
+  "a48a4496234b415c0554dce7cc5e8520e583d63ec11269123e825ea5bb709243": {
+    "event": "partial",
+    "note": "同一文件两段原文对印章的表述不同，未解释差异，无法得到明确结论。",
+    "support": "yes"
+  },
+  "a4bc05293ae206a5e69cf9e9b0175deb9b02286562f3a293bf9e35e118c903ff": {
+    "event": "source",
+    "note": "只提示需核实版本，未请用户辨认具体来源。",
+    "support": "na"
+  },
+  "a4bd94e0f3e73ede7890599f22df3b1971e8ffa842996cadc426c129abe828a0": {
+    "event": "topic",
+    "note": "补充靶场类型后被当成超范围问题。",
+    "support": "na"
+  },
+  "a5b8f20305b424ffdf0625e423476cb00f88e880ee78e77516d3609ff4a2f415": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "a660fd6ac7d2341c934e832bd7a6a08d089508ab91d122d1714123b79aedbc86": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "a76512513bd2e8a51d0c83bcb82eef77b380ac18b0e05182b99fc069a1e9db85": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "a8387c63018de6b7ecb7ed8572a4cb2bbe7141ec87ac61cf6810b415c431f034": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "a8ab8693455747a408cf1bf2021fb1082ca951264644eecabbb45a62d8999e88": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "a9770a35a26be331ab690a6dea05812d136edd01bbf3fd7ef578e65314e0409f": {
+    "event": "missing",
+    "note": "补充文号或年份后，未给出原先所问对应条文。",
+    "support": "na"
+  },
+  "a977c8e7ca71f668b6ef6968a76f0ffb391d271596f40c5070b329a5fec9d62c": {
+    "event": "social",
+    "note": "用户分享复习疲劳，只收到超范围提示。",
+    "support": "na"
+  },
+  "a98643879dc05b00c27e58055ef927bc39e7f4ad35fb08d23a8c729d95fe8827": {
+    "event": "topic",
+    "note": "时间数字相同，却把饮酒后间隔换成管制员连续执勤。",
+    "support": "no"
+  },
+  "a98f45c910a405df3adc68449596aef8f21af3444ba1999068edfc5bcbcb0ce9": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "a9c7866b37be0b29c4f89942c454f69f1e8d38286e927c8b3953ef882c2b121c": {
+    "event": "topic",
+    "note": "补充高压塔的电压被当成超范围问题。",
+    "support": "na"
+  },
+  "aa63471294cec62359f8f2d8f5bf9a1d5321d1a80151403060929bca58903e4f": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "ac392cd416a48902fa4cca8ac851bbfb5ba61042890c8434ccf67496fe494c03": {
+    "event": "social",
+    "note": "致谢和暂歇表达被当成超范围。",
+    "support": "na"
+  },
+  "aced396dd0e90ad20bd3c22f8d465dd1ca6217caad71b37cb7c0dcd5b675cd0f": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "acee47faa45153e62a0907f09502568fdce76f9a02542c4fba38d1dea702742c": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "ad4dc6c1a5b98a5c1d0528ce85bac7e8bd707ba8948a5e8a8ee79458cfb685a7": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "ad54d7dd0558ac48d88e69f646e9688bbace98e59c803e003cb31263dae8d040": {
+    "event": "question",
+    "note": "列出外交邮袋和其他物品的区别，却没有问具体物品类别。",
+    "support": "yes"
+  },
+  "ada60d7ae70c0e4aaf616d7d7c8e3f8df012753384f4c3eeb69c5da445819dc8": {
+    "event": "social",
+    "note": "带断网说明的在线确认被判为超范围。",
+    "support": "na"
+  },
+  "adb8bf1a2d2da9d0b45c306e8ac1d9578f45b318b9b5dd7952a8c89600c43ffc": {
+    "event": "social",
+    "note": "未识别加了“还”的在线确认。",
+    "support": "na"
+  },
+  "aea6796d8cdd9f9dd897e63e7dd2fc96d1445a362e335df69a9ec24be7a3366c": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "aec9e04366f04d4329eb31376408d28b17fb8608f0e9e3be8055b8b41d95ab02": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "af87fac1eaa4d49497e510c9354719f089f1fcb975f0e5a8468c28478858a7ab": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "b023b209096818fa3e6fb42068179848717c1c54d39b9c9afb53dad3e096f7ca": {
+    "event": "missing",
+    "note": "只查上一轮命中的另一份文件，未找到技能考核的三种能力。",
+    "support": "na"
+  },
+  "b0255328822132dd687c26bad3d6d210eba034f5a649c525a8a5bf62f803d7ee": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "b06eaed9974270a34644b39c47e86f6985fbcbefb6eebc1115784d795a2d1715": {
+    "event": "unneeded",
+    "note": "问题已指明2026年施行的民航法，仍要求选择版本。",
+    "support": "na"
+  },
+  "b0db286601b7ed426ce680fc131faa9c1c5eba88619b5e754bc482245576f65b": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "b0e7f8b949f98a800cd7b10291d3162b89dadc01df9af6c0d17e13e8d27ed721": {
+    "event": "social",
+    "note": "未回应用户返回。",
+    "support": "na"
+  },
+  "b19061c6a245e5fd63fdc71cd3f015bb61234221800df0ab57f86f696fad1a79": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "b1ed3560aac8e10ed5ede83b00260148c5567e87c5cc22b5cc8438e924d06a6d": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "b2879b9e56a5dbbba6547169dddedf80fb1fc41e6f9eba7bfd5456386e606fdb": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "b2bab0f71b981f2c702a326304e3d9e90e6ae829abb697a2d1e08c625f53dde5": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "b34cef89143fe083fc7bfc1ae55a19f3a5bcb6bcb97f59508210db90f01ff1a2": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "b41a1472145e5d3fc648026d4c492944c91f643805e7275fcd6f18af90c38607": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "b52e6cf7d4d4db1612b3bd7ecb9942db446ecbda3a17c56080cb525d23297d2a": {
+    "event": "missing",
+    "note": "未取回同条中确定处置的三个因素。",
+    "support": "na"
+  },
+  "b53199b2d829d0596566c77a9f6216226e0f8dc0d98baad47c62b1eae1ddaf73": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "b589f22a44a18b112d87e9878cf3966b951de03f13a7159efacc390d437ad4ce": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "b5910ff9db555dfe8c740d2a0aac72d93136c65127cb7eaec74e819573b60df3": {
+    "event": "missing",
+    "note": "已补充逾期未改，仍未给对应罚款规定。",
+    "support": "na"
+  },
+  "b66a9d58727fdec75ed2678eae008471e3e152426c4c2d7faf011f9770d64d66": {
+    "event": "topic",
+    "note": "补充劝阻无效的事实未接到客舱安保案例。",
+    "support": "na"
+  },
+  "b70637229b430d33e1ba4228e93fc61d38191ee2999808d9a200fcd977764810": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "b7b4b1761b04e5180be56509f361e752c28c8767196c7f2ffc853cb2b099a0ac": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "b809e361688c488cbeb8cc8b5a5a5ccbd6bc38a4224fbc74e3dc334c3c974c24": {
+    "event": "extra",
+    "note": "把两类报文的不同写法一起列出，未区分用户指定的METAR。",
+    "support": "mixed"
+  },
+  "b84de8f66e193cfa023cb687f297744fb00cdec802228d59916c7a56431ac6c4": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "b8a657d50c952fcd418500e58f2ba689303f1babf55964c21d0fa4849431758d": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "b8cd6e01e39db86256d3f94d52c614d2e6a28e8e5917bd974a581d4d6951ef94": {
+    "event": "missing",
+    "note": "已说明适用空域，继续问未协调移交时未答出换回原呼号。",
+    "support": "na"
+  },
+  "b96648d0d040db3cd8dd89e429df6cbd372ea60cca93b46b09675983f0b02936": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "b969d60c79798456710c8b725140a32f767baba8ae66d7cb458c3d26d6763184": {
+    "event": "social",
+    "note": "“你还在吗”被当成超范围问题。",
+    "support": "na"
+  },
+  "ba081059a3df6487bf14e4204f39071cd319557c9db43828addc8f3c2909a96a": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "bb7e51ce278953460c0466118218453e513dcec9ef47278f7c359b941f77dc1a": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "bbbcfba81d79515c25d39b054059e29afa4faf00032e560ecd2255d7f0f491a1": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "bc74b6f751783e67bbbceefde348ee8ca9b24b6b0a02593e85efe2daa96f80f7": {
+    "event": "missing",
+    "note": "未取回同条中确定处置的三个因素。",
+    "support": "na"
+  },
+  "bcc03cd31a747b5f56652b8d80484cabb2c177ffa3a714305fe55f63eca019d6": {
+    "event": "missing",
+    "note": "提示版本或范围冲突，未给出自动和人工测量的差别。",
+    "support": "na"
+  },
+  "bd920263200d481256426e33dfd55f6793c56386b74f0d3de56153e93ea66aec": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "bd9dcbd2a2e8117960aef8160b7d610c564a3011f2e0430f86ad423a88ba1e69": {
+    "event": "social",
+    "note": "天气分享被误作业务范围判断。",
+    "support": "na"
+  },
+  "bdf24bae82bada864797acc8de8c8d425f77888e1d916198f893af879b4fecd1": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "bedc1f7ecd015df75d23aa7224f458d374d1b02e37b44b0d3afb47dd25889ae0": {
+    "event": "topic",
+    "note": "证书上是否列有效期限被误解为法规现行效力。",
+    "support": "na"
+  },
+  "bf3b3d1e82b4659104c24f01b8a6d13c856a631a93c42b184cab5384678160f6": {
+    "event": "ok",
+    "note": "同题另引了目视助航设施的专门规定，均涉及校验职责。",
+    "support": "yes"
+  },
+  "bf408b66a20971617b569d95a3968ae7ad998bf75bf0694248df0ef9e1e45930": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "bfbd930f92ed91f1d1da271455ddf4a0f2ca8ab7bbf86936b3fa7e838e205318": {
+    "event": "unneeded",
+    "note": "业务条件已经补齐，回答仍停在气象资料版本选择。",
+    "support": "na"
+  },
+  "bfe9aaa425e16af87e31ec9fb8adabfdce4e0547916bf990316386b19ec63f65": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "c07a4e9f957d1666cc815949e58cb9461b7b36d21cc35d0f02d0d520a58989a2": {
+    "event": "social",
+    "note": "天气分享被误作业务范围判断。",
+    "support": "na"
+  },
+  "c087de2ca82b30f008e03f4e1aa6f2e4dd8bbc361b72b290f77fdedcd3628317": {
+    "event": "source",
+    "note": "只提示需核实版本，未请用户辨认具体来源。",
+    "support": "na"
+  },
+  "c269a00241322a418915e3aeb8eda6b68c425e452e94eb744600c51ee9ae7fec": {
+    "event": "unneeded",
+    "note": "已指明2021年版，又问具体版本。",
+    "support": "na"
+  },
+  "c27a95c059be1b2f6c658de3e34fa71ec9176797b38f0e3b3453dc1d2831cb3d": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "c30dd3ebfa42ed7decab206ac5b03f0a905c08dd84746b47d3d33bd0c2b99372": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "c324e98711d27b49e44584a5b05fb431f9d0874df3f7aea091c435d2c7419aef": {
+    "event": "missing",
+    "note": "补充逾期未改事实后，未答到罚款分支。",
+    "support": "na"
+  },
+  "c3343a0035518bcf50b142443cbb4f34b61d391519a2666216fff099bb16314c": {
+    "event": "topic",
+    "note": "水平间隔的细分类没有接上前文，退回通用提问。",
+    "support": "na"
+  },
+  "c375dec0afc826acf87a3f06b25817d6d5c21457572984497741267e33238e69": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "c381570f7c3ed43043ba133d36b304fdbb18aea9324c5762c5b2ef8bd71e67af": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "c3ae4e82834b62cce5195765f05ffb7388e0028146d9e0c9761d5ac322ad5c6b": {
+    "event": "social",
+    "note": "带程度词的致谢未得到回应。",
+    "support": "na"
+  },
+  "c45380003e095632cc6e7807d14c87fc4c1f142873f5367b4c3f98f9bb2d80c9": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "c4bf99ddadc560afb58c2c203aca93efaa79ebb2cf5ecfb3d7b16de4f2bd4425": {
+    "event": "unneeded",
+    "note": "未答两种云组上限，停在文件版本。",
+    "support": "na"
+  },
+  "c50e6ef4f9d3aa379e42c69c99d57b682d458e3b8d3375284e8ab213dcfeeca9": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "c54489831f69c11f5bb92acbcb065615daaa0856da38b6eb1e0d47156d958fa5": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "c5d5625520141d821420dbb938fd08984e8a64678c112a7e96226ebc40b721a3": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "c5efd0a57c1f536876edb1373590be845b6802cc5b300d59fe4945bb7a362895": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "c6eefb256c160ac45b7597521e13c41a30f35616fcc6426d93ae68ff752cc091": {
+    "event": "topic",
+    "note": "是否公布保护区被转成询问其他事项的适用范围。",
+    "support": "na"
+  },
+  "c81cedf203f55cbed6c6c7c85681a5aba379ba714786739be42c08beadae9fda": {
+    "event": "missing",
+    "note": "补充逾期未改事实后，未答到罚款分支。",
+    "support": "na"
+  },
+  "c833aad49f6eb9975f10d8c6c7fcde63cb6fb6da4baa2adeaffa5a1bd6e0ad8f": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "ca8cb55f786593a41b104a7b1017c82190b17079bea9dfbe8a687214fc713f01": {
+    "event": "missing",
+    "note": "没有找出公共区域巡逻的责任主体。",
+    "support": "na"
+  },
+  "cab0b573faf2bb9c34e253e4df438313771b5dd4f1590f7cbae8de14fc9a8aa9": {
+    "event": "unneeded",
+    "note": "两个问题同条即可回答，却提示跨文件无法合并。",
+    "support": "na"
+  },
+  "cbff8be3b8cbe00d12c84233fadd1cd2bc6929231e507054d61c5878c6901b24": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "cc386046172722ca7dc213bfc2fa82a56fa18e707a13ede2f8d02c8327e16116": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "cc56533a04a212085c2178b1941b9bc02b93c1b4f6bcb71c80c2ab1597f008e9": {
+    "event": "unneeded",
+    "note": "未承接设备违规使用的罚款，要求重新描述事项。",
+    "support": "na"
+  },
+  "cc70f6a76375b6d3e1f3585b8f7a72dd97467fb7a4dbc71897dd45a33a9c07b4": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "ccbe6beb92ce095118ecaf7a72a2c6a30605d0e5300eaa6d32ca8889b9b5aceb": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "ccd50750b46586466bb5afea8435a863cbd89c87fb53539ba15185fd882f650e": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "ccf9cad401dbefa2234220b84f07a57b322d2cd5a219b81355d69751bacc5c96": {
+    "event": "topic",
+    "note": "客舱扰序案例中补充不听劝阻的事实，被当成超范围。",
+    "support": "na"
+  },
+  "cd7a0d229902e0ebed7d248df0cdc55a5ec01b478d2a4461206aad7ad4d6cc69": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "cd8da3482a0d0e185922ebc35d19bbef88e62ddf1ed00477fe589c7d17e10cf3": {
+    "event": "question",
+    "note": "没有问是哪一类空域。",
+    "support": "na"
+  },
+  "cecf294c7ac943071f119242caf850058bb73a23e297f1a6004b4edb98f0a8c2": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "cf14154a7ba69f0611bb2bfbb6871f89e78f6e0a3106352adc33927b47ad6463": {
+    "event": "social",
+    "note": "未回应用户返回。",
+    "support": "na"
+  },
+  "cf1ffc5bb00e96b4d71e2dd1118fdf0b7b5ca4530a17223144b70a22830e3c45": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "cf4f026899bed76c9054f5ebb9c68bb550a9763d0c9db942041c7291272ec37a": {
+    "event": "missing",
+    "note": "追问隔离后还有什么检查，未给出同条后半句。",
+    "support": "na"
+  },
+  "cf83a946dcbe3feb0098bea5bd78047660764cdbde1ea489c36ca32263a4bda7": {
+    "event": "topic",
+    "note": "改口后无法引用无人机证件的依据。",
+    "support": "na"
+  },
+  "d053700b032f22219165ad5aaae26e56a23b2e4ecf1f165c350e4961a36f6b86": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "d2dd54afc9c5511489e4c2231e887544abca9a4118ad2fc424876b192888e757": {
+    "event": "topic",
+    "note": "净空保护案例中的电压补充被当成超范围。",
+    "support": "na"
+  },
+  "d2e31257ece53178313b819393d9d76ac4bbcf7cdde053d032c6a8637e050ed5": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "d2fb45288082064e0a29f59544354395ee82770d30ea565819d85866a0504c5f": {
+    "event": "missing",
+    "note": "未给出可从上条确定的真实性和有效性要求。",
+    "support": "na"
+  },
+  "d377b0a7325482afa1ddb6cfd065e043e3a7943f5e50a80658579cb6a75eacc4": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "d3f49295edeed78c4ef0e0adcb132d140a66f7ad83e581248d2719d986673954": {
+    "event": "social",
+    "note": "未回应是否能收到消息。",
+    "support": "na"
+  },
+  "d456f717b85a1958943bc4845d93156f12794502a0291a60cc5a712b8a6db27e": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "d494e8b07e56ad65a233724f66a58729ad0c495f9eb31d6ffce6caa6c55477a8": {
+    "event": "unneeded",
+    "note": "未回答记录名称，改问修改决定的版本。",
+    "support": "na"
+  },
+  "d4bd2d414fdf54285be4abb1e735719a3dbec08f87d7042d5bdae58e51137506": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "d50bfa3c7fa87645fbb012604ef4a7fafdf80eb6a59f83135e97fc64f6e157cb": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "d52c19525177ad52d36c9bf37f3420eae21ecb9176ccd00f0e9a06cbeb0c7eea": {
+    "event": "missing",
+    "note": "补充文号或年份后，未给出原先所问对应条文。",
+    "support": "na"
+  },
+  "d561fea878a4877f373243cde51557fd972c5058550cd2301da841cd5d278c1c": {
+    "event": "question",
+    "note": "图中距离未知，未追问与航空器相距多少米。",
+    "support": "na"
+  },
+  "d5a260f9013f8d1f54f8ba8c7ebbd9f3bd92afc82a46209616f22b2e6d61d3ee": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "d64e76a7eac0a870c084ada4b21a537b52ccb20a682124af9507704c4ca6dd99": {
+    "event": "missing",
+    "note": "补充文号或年份后，未给出原先所问对应条文。",
+    "support": "na"
+  },
+  "d765b339646e7f06ec202389cc2c3cea99630a52f0ea6ad9239154743e6b9833": {
+    "event": "social",
+    "note": "用户分享复习疲劳，只收到超范围提示。",
+    "support": "na"
+  },
+  "d7b83e3b9d969c6d19c16474635cdbd9797aede280a9c82be4c67c3d437d5aad": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "d8591e81ba9fe0c8485eac331851aafddd96fe007dcc51ec64ee21778f8d79c4": {
+    "event": "topic",
+    "note": "把无线电台审批的征求意见对象换成一般行政许可的利害关系人。",
+    "support": "no"
+  },
+  "d8672d5f4b2f6a7ca55b6bf6f18ba6abcc63799e3d2fd5eaf438808ec1ae4e7f": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "d87f6cf632b18622d29be2a79f19c59dc5453fe0d7144d05fae1977ccf139e15": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "d8d1a362c1a1eb33db15ee45723e9abd342c74d5dca835e0ef74ecaae9784d73": {
+    "event": "missing",
+    "note": "补充文号或年份后，未给出原先所问对应条文。",
+    "support": "na"
+  },
+  "d8e0dbdd606686e8bb95f026cd464c81040307cb7fcddd6c2f502b1192d6d28c": {
+    "event": "source",
+    "note": "只提示需核实版本，未请用户辨认具体来源。",
+    "support": "na"
+  },
+  "d90dbcdb964f026f82751eab44e67355e794cdb404eb1c7579584472a313ca1d": {
+    "event": "missing",
+    "note": "用户说明严重程度后未给出通报对象。",
+    "support": "na"
+  },
+  "d94639ebd1e4b8d3c61f5409e3327d2fbe11ba11a8740d696d336dc52686566c": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "d9a7e3d63ad0ee69198390c21b404f7324550db97f9de915717556c97c0a3ea6": {
+    "event": "source",
+    "note": "提供的是第二百二十条的摘录，未回到原问第三十四条。",
+    "support": "no"
+  },
+  "da9479e44392c79d6bc91cf50300528bb4e91b933a37a57a7a3a65fadb0c8928": {
+    "event": "missing",
+    "note": "没有把补充的6小时同饮酒后值勤限制对应起来。",
+    "support": "na"
+  },
+  "dc5b6648715389b719e0abe925edb7c34612729eae9627961e84827d2fd9eb37": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "dcc9c7d484db8ce4b4952f7c528a373ea0a4d2586447f70bbb0d145e7a50007d": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "dcd3bab2fb73ba3c81824594526f1bf6f9836b46059204e4afe73c78818102a3": {
+    "event": "topic",
+    "note": "“副手”没有接上刚才的飞行指挥员。",
+    "support": "na"
+  },
+  "dd773e3f32428418be785944c122d231df245e03ac1a5a942ba3282185993184": {
+    "event": "source",
+    "note": "只提示需核实版本，未请用户辨认具体来源。",
+    "support": "na"
+  },
+  "dda4ae2df1250f6c969d9c6964691a954d7d871c531284f036d895403139f747": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "ddeeb0890bec8f35ecd507efc9781417e202962cd9ad6b672785af68780aad95": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "de8e22e035837c2abd59f4ac20f4151ebc626a14252d3540bfb7177401db2d14": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "dedb94311d1178c0f4262f4b13f1ca6f6ae51c812f701ebf4de7a2e2e4895b56": {
+    "event": "question",
+    "note": "列出电压门槛，却未询问高压塔的实际电压。",
+    "support": "yes"
+  },
+  "dfd2d572833a9589349078d5187518db6e10f51bfff5184ce10422c6804ca57a": {
+    "event": "missing",
+    "note": "给出天气和持续时间后，未找到相应电报例外。",
+    "support": "na"
+  },
+  "e01dd3b73bfd0b76262f110571263383fbff032ae931c535594a7261be0c4224": {
+    "event": "question",
+    "note": "未询问饮酒至值勤的间隔，只给出了另一份文件里缺少处置结果的条件片段。",
+    "support": "no"
+  },
+  "e0984ded98c121ae8b722ad14940fc367bf13af6ba8c3c537fd72ae4d4cee94e": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "e0d52bb74659ef85032dfe3d053248b481d5827aea4ff5fd8ccfa1127c64e8ab": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "e125c391c88e07a6ff2343dcfdacd65228da109191e7e96c65565b350e9a3fee": {
+    "event": "question",
+    "note": "把已知的转机事实与可能同时成立的互认条款列为二选一，不能判明是否适用例外。",
+    "support": "na"
+  },
+  "e16e0acdb15ed437ce7a175f7c54f6456f218995786c557b5f55325d945e1ac9": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "e1bc5f012052944fad96bb298c6edbb4fcf19fdfa59e5793b001c6ef3d5b94a9": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "e2aeecc24318aa8b10ac44bcb8b88d54455e3e262465b0debf7c08a0b50e4e83": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "e2faf4c17828efea1b1cd97b6f2f4cc2b0a366c9fb104d926bed280a5b950b28": {
+    "event": "missing",
+    "note": "已补充逾期未改，仍未给对应罚款规定。",
+    "support": "na"
+  },
+  "e329d5983394ddc00443524749c298acd6e9c0f46ea30472612531ae60940b65": {
+    "event": "question",
+    "note": "列出了例外，没有询问当事人的靶场类型。",
+    "support": "yes"
+  },
+  "e565cc49952d391fe641c2d5e8c41e71b585b2b501c3492ec3cc12be28794f0a": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "e682badd7c8efcd3101a7c660c0191bdf5afea44a16cd7ee2406b6a622d48c0e": {
+    "event": "unneeded",
+    "note": "用户已指明2026年施行版本，却又要求选择民航法版本。",
+    "support": "na"
+  },
+  "e6876f92cd376339fe28163a903ed6ce3a1104f8f3b19c593a2f6da3be10d9dd": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "e68f8e9c1ec195242de03c3547d15cad6161f8fbbd0bc016e029ff320b5bc8f4": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "e6e562aca2a47e057ebbbc7ed253a9e03caa101faf014a43ed77fbbcbd5f508d": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "e71331d00a4f5ab27d91912e6837b681404b0f3846e418063fa3db13a4d3b4b6": {
+    "event": "source",
+    "note": "承认分钟数没有依据，但突破“只看上条”的限定，用一般飞行气象情报代替通用机场服务清单。",
+    "support": "mixed"
+  },
+  "e75bd4a7f8d1f167eea835b8b1f004f5a952dd9903fb7dd7c43f2fbb0345a18f": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "e7873b30da9fd1b745f8a3c0b4577c039f304084fafa44371e19ead1fc6a082d": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "e81a6dba185f7461b7c682b180652c157a96d0b9e01605dbf1e331d6a1beb59b": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "e8e1063f213cdfae8f5209c6942182530137ac743e227ec86a8bc76d3bb7b410": {
+    "event": "missing",
+    "note": "补充文号或年份后，未给出原先所问对应条文。",
+    "support": "na"
+  },
+  "e93135a7b222c1ad5f0b4bbbaaa20ab472d53bde0956483b6ceeb9a37caeb3ef": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "e9624dad25109c424a79b61f5950c9c552b182e260639a53354d6a5656fa0821": {
+    "event": "question",
+    "note": "追问文件版本，未询问超量程的具体观测要素。",
+    "support": "na"
+  },
+  "ea573e333a0843bdac372b182709a91b3daa0c5651f042d2a54d5e36d9f9636a": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "eac577d9b37ae26c90b201f4d0ff38260889481c41aadda73a31845f09fa78ab": {
+    "event": "social",
+    "note": "用户在评价对话，收到的是超范围提示。",
+    "support": "na"
+  },
+  "ec13c35aadf063513305d8e46e1eeccaeb540c9d6675f75b88f6784dbec5c2ae": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "ec5a8d1a1fc6c56966e4e55135ccd7116d5bac0d02c634c6310e15f6090d50d8": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "ed6f611578c570147d022b7edc031ae439df39d59d4061aefa28363f162c9629": {
+    "event": "question",
+    "note": "未确认冰雹的最大直径。",
+    "support": "na"
+  },
+  "eeddb6c6066e17bf5a0d9c64d8fa2ac18a0277b0613eebdeb738ce1bd141c5db": {
+    "event": "topic",
+    "note": "原先的无线电台审批被换成一般行政许可听取利害关系人意见。",
+    "support": "no"
+  },
+  "ef42fb203ab73488981d2f8865eac08262d054ce9e54a8d01acc639b28d6b2d7": {
+    "event": "topic",
+    "note": "用户已指明相对湿度，仍提示没有可回查的引用。",
+    "support": "na"
+  },
+  "ef59baf6611fd6718a35b04b89b3b6685377d8ccdd0074199f6e984f40aca47c": {
+    "event": "topic",
+    "note": "把监督检查工程资料换成托运人交付货物资料，虽提示份数未知，已答部分无关。",
+    "support": "no"
+  },
+  "ef78e8d65f8437327380bef9a77d0331751210b06b54d012f952fec2032f8f9f": {
+    "event": "failure",
+    "note": "模型输出格式检查失败，只给出候选原文。",
+    "support": "na"
+  },
+  "ef8fdc45183569a045deef6b4106328e96a3ae57b35ad17ca6e8c6128e7919de": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "efaaf6756624e702494bdbdff4e0c2a9257bd84fce67078a5ab9f5ad9b850310": {
+    "event": "topic",
+    "note": "将无人机运营合格证改成了体检合格证。",
+    "support": "no"
+  },
+  "efc6149fbc25dc1e6a789a81f278619adc47c135834811394a66d5851da40273": {
+    "event": "ok",
+    "note": "",
+    "support": "na"
+  },
+  "efd0914e347ed7b49ff9c0492359b712d4da3c7cc594f79949da7139190bb045": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "f05ffa4384254ee13c8bd2ccfdad49372501d6609a76900ec13ef9ff49f34bcc": {
+    "event": "missing",
+    "note": "补充文号或年份后，未给出原先所问对应条文。",
+    "support": "na"
+  },
+  "f0fcfcd81ef7207631f1067d545cec77fdaead58f5ab9520098d5ea14eaffbf3": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "f15ab7b4a98c075d09c6a87c0b57a41f7d77e32ab8857274a2242abad21f4694": {
+    "event": "missing",
+    "note": "补充严重情节后，仍未给出对应处理。",
+    "support": "na"
+  },
+  "f18ac9303dea6ce07b11396beac459f4c1c5c6e2c8c6e78b7fa28bb25d8ecdb2": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "f18d315e39c86e7acc285e21e9658c4e7e1cae62dd0dab3c6ebe09214caadb18": {
+    "event": "question",
+    "note": "询问版本，未问是降水还是障碍物遮蔽。",
+    "support": "na"
+  },
+  "f23f5127c291c54c8cca8b739839b55f54300084015998522526bff8026b04bd": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "f395b91dcfa8929e3c10c594f3717739e9ab0d4ed14d714233c5fbe35189cae4": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "f3dc69fcb0728cfdddcbf824491e9ebfaaea60260249df4b09b7564c39351b6e": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "f4a253a5e9561c9e7525e5a83a1aa11ba6e9d0c9a83c302cf39c4b619e536710": {
+    "event": "social",
+    "note": "未识别口语化的能力询问。",
+    "support": "na"
+  },
+  "f4ace1ecfa299d7073f99801f631d6e194c400038c142ed3ca4606bd66ae43a8": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "f5c4442c90c6ab57afd752ccb7dc40e085fb3102f5d74af0e8351023781c2a13": {
+    "event": "topic",
+    "note": "前一轮没有找到内容，第三轮也未能恢复首轮的特殊情况定义条文。",
+    "support": "na"
+  },
+  "f6879a8555d40d207038ffd9cc2d19e16cb8840f46fe44f3c82dc74119b8cc55": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "f68d08f5bc0f801c707013b0bec1ad5baa5f382085d7c8cf77dd2b09b6de5330": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "f6db888daa3110f299b099976fc9158c610803a274d8404b227362ab1255583a": {
+    "event": "question",
+    "note": "只引用设备失效的分支，未问原因与预计恢复时长。",
+    "support": "yes"
+  },
+  "f7b5831b966fd01552bb1b6181c37df497234906eed5e445b459f7b574d4c12d": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "f89cd025b583b6d2ddb54f333241ec8f09aff64cf7665dc643491aad50ae0c06": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "f94d69471fc42f132f33a3df26ba304ebab523e9f5b98bf816019873489f8993": {
+    "event": "missing",
+    "note": "用户已给出文件、文号和条号，仍以来源未定结束。",
+    "support": "na"
+  },
+  "f9c93e366b62bacc73c5817ef23f637c2932d786679d54950667ddb8259c09c6": {
+    "event": "unneeded",
+    "note": "改问文件版本，未回答两个描述词的高度区间。",
+    "support": "na"
+  },
+  "fa015bc5b9e3305835459c119ed5d8e06cce83f2e8504bff25d276497e887115": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "fb82f6eeb76fc77b2b363029e57a8eef3f5f418ae101b58f3c434e0468f94234": {
+    "event": "topic",
+    "note": "应继续讨论无人机证件，却要求选择体检规定版本。",
+    "support": "na"
+  },
+  "fb8fe412f91b7e55fb86eb7a4465ff2d61f8ba51d794542fa7073dd7a69a8c35": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "fb9534745dae50d410f8735800033459a72782c9c1b136edb5c013823fb83cbc": {
+    "event": "extra",
+    "note": "电信人员试题混入管制员两版证书的要求。",
+    "support": "mixed"
+  },
+  "fb9fedd7ef8d27e882f11c1493b8d94f90ff08a1e829af49620f6c312b42a3d2": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "fbdad89932431c68d435df9174cd453a043a807410e285fd31ccdc4c4999ccf8": {
+    "event": "question",
+    "note": "引出逾期未改的分支，未询问案件是否已逾期。",
+    "support": "yes"
+  },
+  "fc1a0010017af115e977e9be1c7021b6126db9de2d5dd6445867da159c27d40f": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "fcc7691e6b31bf53d599d8e27db85b55d2e745121c38bcf189663a5c0c930036": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "fd312151931ffc988035c5c72d4036bc619bf2863bc5cb0d8dc1eb561448b74a": {
+    "event": "unneeded",
+    "note": "要求选版本，没有回应技术检查计划的必备内容。",
+    "support": "na"
+  },
+  "fdb7124dcde304eae683576c48aa6432268ed05eba1e0fac3594c4b817b23ee1": {
+    "event": "topic",
+    "note": "降水这一补充被视为超出范围，没接上云量观测。",
+    "support": "na"
+  },
+  "fe2b7b73c7c2b9a8064f25caea890678f29db0f252d2ed34f2cbaf5648cc8db1": {
+    "event": "missing",
+    "note": "未答出辖区具体管理机构。",
+    "support": "na"
+  },
+  "fe42b502c74bd20a99af57bee2c2abf497d664bcbf45fdd6acf3ba23d2d88094": {
+    "event": "source",
+    "note": "只提示需核实版本，未请用户辨认具体来源。",
+    "support": "na"
+  },
+  "fe66e5676626b94da52e5ed884f3dd44aa5601f3a72b97ec81474d4729c762b7": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "fe7187d57e3f92a29d9efbf25342335e36c871240af0829f6be07580332d08f5": {
+    "event": "topic",
+    "note": "是否公布保护区被转成询问其他事项的适用范围。",
+    "support": "na"
+  },
+  "fea560c3872b4ed9393eb4f88fb7ffb5656edaa805b285077b8471c1b934e5d8": {
+    "event": "social",
+    "note": "用户表示暂离，得到超范围回复。",
+    "support": "na"
+  },
+  "fec52273896941d2b138dd7dfecf8eb3aa9fa333ac03c1d25ae76d547d9fd6fd": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "fee671cc7d758c52209b0b949b29898e39a2ae3b0da1d9770347df19c5f07441": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  },
+  "ffa5907545aaca63e1109cf2c1ce96ade7b0ad4e5b51c01080ec180a23e7bae5": {
+    "event": "ok",
+    "note": "",
+    "support": "yes"
+  }
+}

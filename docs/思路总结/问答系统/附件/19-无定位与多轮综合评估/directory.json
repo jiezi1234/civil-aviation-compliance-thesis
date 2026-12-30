@@ -1,0 +1,147 @@
+{
+  "C01": {
+    "by_message": null,
+    "by_reference": {
+      "caac-gfxwj-20151102_8169:F001:1b73528e881b:U00045": "version"
+    },
+    "selectors": [
+      [],
+      [],
+      []
+    ]
+  },
+  "L12": {
+    "by_message": null,
+    "by_reference": {
+      "caac-gfxwj-20151102_8169:F001:1b73528e881b:U00065": "version",
+      "caac-gfxwj-20211231_210719:F001:277d8849cb11:U00126": "version"
+    },
+    "selectors": [
+      [],
+      [],
+      []
+    ]
+  },
+  "M01": {
+    "by_message": null,
+    "by_reference": {
+      "caac-flfg-20251227_229597:F000:a9e95890633a:U00092": "version"
+    },
+    "selectors": [
+      [],
+      [],
+      []
+    ]
+  },
+  "M04": {
+    "by_message": null,
+    "by_reference": {
+      "caac-gfxwj-20151102_8169:F001:1b73528e881b:U00171": "version",
+      "caac-gfxwj-20211231_210719:F001:277d8849cb11:U00158": "version"
+    },
+    "selectors": [
+      [],
+      [],
+      []
+    ]
+  },
+  "M05": {
+    "by_message": null,
+    "by_reference": {
+      "caac-gfxwj-20151102_8169:F001:1b73528e881b:U00164": "version",
+      "caac-gfxwj-20211231_210719:F001:277d8849cb11:U00051": "version"
+    },
+    "selectors": [
+      [],
+      [],
+      []
+    ]
+  },
+  "M06": {
+    "by_message": null,
+    "by_reference": {
+      "caac-gfxwj-20211231_210719:F001:277d8849cb11:U00133": "version"
+    },
+    "selectors": [
+      [],
+      [],
+      []
+    ]
+  },
+  "M07": {
+    "by_message": null,
+    "by_reference": {
+      "caac-flfg-20251227_229597:F000:a9e95890633a:U00024": "version"
+    },
+    "selectors": [
+      [],
+      [],
+      []
+    ]
+  },
+  "M11": {
+    "by_message": null,
+    "by_reference": {
+      "caac-gfxwj-20211231_210719:F001:277d8849cb11:U00105": "version",
+      "caac-gfxwj-20211231_210719:F001:277d8849cb11:U00106": "version"
+    },
+    "selectors": [
+      [],
+      [],
+      []
+    ]
+  },
+  "M14": {
+    "by_message": null,
+    "by_reference": {
+      "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00020": null,
+      "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00119": null
+    },
+    "selectors": [
+      [],
+      [],
+      []
+    ]
+  },
+  "M16": {
+    "by_message": null,
+    "by_reference": {
+      "caac-flfg-20151029_2777:F001:81e3a25cb7a6:U00085": "version",
+      "caac-flfg-20151029_2777:F001:81e3a25cb7a6:U00086": "version"
+    },
+    "selectors": [
+      [],
+      [],
+      [
+        [
+          "year",
+          "2021"
+        ]
+      ]
+    ]
+  },
+  "N10": {
+    "by_message": null,
+    "by_reference": {
+      "caac-flfg-20251227_229597:F000:a9e95890633a:U00257": "version"
+    },
+    "selectors": [
+      [],
+      [],
+      []
+    ]
+  },
+  "N13": {
+    "by_message": null,
+    "by_reference": {
+      "caac-mhgz-20170717_45368:F000:8336fd39f5b4:U00025": null,
+      "caac-mhgz-20240313_223201:F001:51b8f078c64d:U00028": "version",
+      "caac-mhgz-20261201_232155:F000:e93189473c1b:U00028": "version"
+    },
+    "selectors": [
+      [],
+      [],
+      []
+    ]
+  }
+}

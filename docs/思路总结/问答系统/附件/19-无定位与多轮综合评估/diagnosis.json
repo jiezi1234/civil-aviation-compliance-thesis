@@ -1,0 +1,1058 @@
+{
+  "after": {
+    "alternative": [
+      "T10.2",
+      "N14.1"
+    ],
+    "first_issue": {
+      "alternative": 2,
+      "extra": 1,
+      "failure": 1,
+      "missing": 8,
+      "partial": 1,
+      "question": 17,
+      "social": 19,
+      "source": 2,
+      "topic": 4,
+      "unneeded": 14
+    },
+    "flip_reasons": {
+      "ambiguous_version": 10,
+      "conflicting_sources": 1,
+      "invalid_response": 1
+    },
+    "flips": [
+      {
+        "arm": "after",
+        "cited": false,
+        "event": "unneeded",
+        "key": "C01",
+        "ranks": {
+          "any5": true,
+          "first": true,
+          "full20": true,
+          "full5": true,
+          "ranks": [
+            1
+          ],
+          "recall5": 1.0,
+          "rr20": 1.0
+        },
+        "read": true,
+        "reason": "ambiguous_version",
+        "status": "clarify",
+        "turn": 2
+      },
+      {
+        "arm": "after",
+        "cited": false,
+        "event": "unneeded",
+        "key": "L12",
+        "ranks": {
+          "any5": true,
+          "first": true,
+          "full20": true,
+          "full5": true,
+          "ranks": [
+            1
+          ],
+          "recall5": 1.0,
+          "rr20": 1.0
+        },
+        "read": true,
+        "reason": "ambiguous_version",
+        "status": "clarify",
+        "turn": 1
+      },
+      {
+        "arm": "after",
+        "cited": false,
+        "event": "unneeded",
+        "key": "M01",
+        "ranks": {
+          "any5": true,
+          "first": true,
+          "full20": true,
+          "full5": true,
+          "ranks": [
+            1
+          ],
+          "recall5": 1.0,
+          "rr20": 1.0
+        },
+        "read": true,
+        "reason": "ambiguous_version",
+        "status": "clarify",
+        "turn": 1
+      },
+      {
+        "arm": "after",
+        "cited": false,
+        "event": "missing",
+        "key": "M04",
+        "ranks": {
+          "any5": true,
+          "first": true,
+          "full20": true,
+          "full5": true,
+          "ranks": [
+            1
+          ],
+          "recall5": 1.0,
+          "rr20": 1.0
+        },
+        "read": true,
+        "reason": "conflicting_sources",
+        "status": "empty",
+        "turn": 1
+      },
+      {
+        "arm": "after",
+        "cited": false,
+        "event": "unneeded",
+        "key": "M05",
+        "ranks": {
+          "any5": true,
+          "first": true,
+          "full20": true,
+          "full5": true,
+          "ranks": [
+            1
+          ],
+          "recall5": 1.0,
+          "rr20": 1.0
+        },
+        "read": true,
+        "reason": "ambiguous_version",
+        "status": "clarify",
+        "turn": 1
+      },
+      {
+        "arm": "after",
+        "cited": false,
+        "event": "unneeded",
+        "key": "M06",
+        "ranks": {
+          "any5": true,
+          "first": true,
+          "full20": true,
+          "full5": true,
+          "ranks": [
+            1
+          ],
+          "recall5": 1.0,
+          "rr20": 1.0
+        },
+        "read": true,
+        "reason": "ambiguous_version",
+        "status": "clarify",
+        "turn": 1
+      },
+      {
+        "arm": "after",
+        "cited": false,
+        "event": "unneeded",
+        "key": "M07",
+        "ranks": {
+          "any5": true,
+          "first": true,
+          "full20": true,
+          "full5": true,
+          "ranks": [
+            1
+          ],
+          "recall5": 1.0,
+          "rr20": 1.0
+        },
+        "read": true,
+        "reason": "ambiguous_version",
+        "status": "clarify",
+        "turn": 1
+      },
+      {
+        "arm": "after",
+        "cited": false,
+        "event": "unneeded",
+        "key": "M11",
+        "ranks": {
+          "any5": true,
+          "first": true,
+          "full20": true,
+          "full5": true,
+          "ranks": [
+            1,
+            2
+          ],
+          "recall5": 1.0,
+          "rr20": 1.0
+        },
+        "read": true,
+        "reason": "ambiguous_version",
+        "status": "clarify",
+        "turn": 1
+      },
+      {
+        "arm": "after",
+        "cited": true,
+        "event": "failure",
+        "key": "M14",
+        "ranks": {
+          "any5": true,
+          "first": true,
+          "full20": true,
+          "full5": true,
+          "ranks": [
+            1,
+            2
+          ],
+          "recall5": 1.0,
+          "rr20": 1.0
+        },
+        "read": true,
+        "reason": "invalid_response",
+        "status": "unavailable",
+        "turn": 1
+      },
+      {
+        "arm": "after",
+        "cited": false,
+        "event": "unneeded",
+        "key": "M16",
+        "ranks": {
+          "any5": true,
+          "first": true,
+          "full20": true,
+          "full5": true,
+          "ranks": [
+            2,
+            1
+          ],
+          "recall5": 1.0,
+          "rr20": 1.0
+        },
+        "read": true,
+        "reason": "ambiguous_version",
+        "status": "clarify",
+        "turn": 1
+      },
+      {
+        "arm": "after",
+        "cited": false,
+        "event": "unneeded",
+        "key": "N10",
+        "ranks": {
+          "any5": true,
+          "first": true,
+          "full20": true,
+          "full5": true,
+          "ranks": [
+            1
+          ],
+          "recall5": 1.0,
+          "rr20": 1.0
+        },
+        "read": true,
+        "reason": "ambiguous_version",
+        "status": "clarify",
+        "turn": 1
+      },
+      {
+        "arm": "after",
+        "cited": false,
+        "event": "unneeded",
+        "key": "N13",
+        "ranks": {
+          "any5": true,
+          "first": true,
+          "full20": true,
+          "full5": true,
+          "ranks": [
+            1
+          ],
+          "recall5": 1.0,
+          "rr20": 1.0
+        },
+        "read": true,
+        "reason": "ambiguous_version",
+        "status": "clarify",
+        "turn": 1
+      }
+    ],
+    "format_fails": 1,
+    "lexical": {
+      "n": 38,
+      "pct": 73.08,
+      "total": 52
+    },
+    "overask_answer": [
+      "T05.2",
+      "T05.3",
+      "I07.3",
+      "I19.3",
+      "N13.1",
+      "T07.2",
+      "T02.2",
+      "T06.2",
+      "C01.2",
+      "I21.3",
+      "M11.1",
+      "U03.1",
+      "I16.3",
+      "C08.2",
+      "C05.2",
+      "T09.1",
+      "L12.1",
+      "M07.1",
+      "M01.1",
+      "M16.1",
+      "T01.3",
+      "I17.3",
+      "I01.3",
+      "M06.1",
+      "M10.1",
+      "I18.4",
+      "I20.3",
+      "I05.3",
+      "N10.1",
+      "M05.1"
+    ],
+    "paired": [
+      {
+        "clean": "B01",
+        "control_initial": false,
+        "control_next": false,
+        "error": "unneeded",
+        "initial": false,
+        "key": "I01",
+        "next": false,
+        "preserved": false,
+        "returned": "missing_scope",
+        "social": false
+      },
+      {
+        "clean": "B02",
+        "control_initial": false,
+        "control_next": false,
+        "error": "missing",
+        "initial": false,
+        "key": "I02",
+        "next": false,
+        "preserved": true,
+        "returned": "no_direct_evidence",
+        "social": true
+      },
+      {
+        "clean": "B03",
+        "control_initial": false,
+        "control_next": false,
+        "error": "missing",
+        "initial": false,
+        "key": "I03",
+        "next": false,
+        "preserved": false,
+        "returned": "no_direct_evidence",
+        "social": false
+      },
+      {
+        "clean": "B04",
+        "control_initial": false,
+        "control_next": false,
+        "error": "missing",
+        "initial": false,
+        "key": "I04",
+        "next": false,
+        "preserved": true,
+        "returned": "no_direct_evidence",
+        "social": true
+      },
+      {
+        "clean": "B05",
+        "control_initial": false,
+        "control_next": false,
+        "error": "unneeded",
+        "initial": false,
+        "key": "I05",
+        "next": false,
+        "preserved": true,
+        "returned": "missing_scope",
+        "social": true
+      },
+      {
+        "clean": "B06",
+        "control_initial": false,
+        "control_next": false,
+        "error": "topic",
+        "initial": false,
+        "key": "I06",
+        "next": false,
+        "preserved": false,
+        "returned": "outside",
+        "social": false
+      },
+      {
+        "clean": "B07",
+        "control_initial": false,
+        "control_next": false,
+        "error": "topic",
+        "initial": false,
+        "key": "I07",
+        "next": false,
+        "preserved": true,
+        "returned": "unclear_request",
+        "social": true
+      },
+      {
+        "clean": "B08",
+        "control_initial": false,
+        "control_next": false,
+        "error": "topic",
+        "initial": false,
+        "key": "I08",
+        "next": false,
+        "preserved": true,
+        "returned": "outside",
+        "social": true
+      },
+      {
+        "clean": "B09",
+        "control_initial": true,
+        "control_next": true,
+        "error": "ok",
+        "initial": true,
+        "key": "I09",
+        "next": true,
+        "preserved": true,
+        "returned": "verified_source",
+        "social": true
+      },
+      {
+        "clean": "B10",
+        "control_initial": true,
+        "control_next": false,
+        "error": "missing",
+        "initial": true,
+        "key": "I10",
+        "next": false,
+        "preserved": false,
+        "returned": "no_direct_evidence",
+        "social": false
+      },
+      {
+        "clean": "B11",
+        "control_initial": true,
+        "control_next": true,
+        "error": "ok",
+        "initial": true,
+        "key": "I11",
+        "next": true,
+        "preserved": true,
+        "returned": "verified_source",
+        "social": true
+      },
+      {
+        "clean": "B12",
+        "control_initial": true,
+        "control_next": true,
+        "error": "ok",
+        "initial": true,
+        "key": "I12",
+        "next": true,
+        "preserved": true,
+        "returned": "verified_source",
+        "social": true
+      },
+      {
+        "clean": "B13",
+        "control_initial": true,
+        "control_next": false,
+        "error": "missing",
+        "initial": true,
+        "key": "I13",
+        "next": false,
+        "preserved": false,
+        "returned": "no_direct_evidence",
+        "social": false
+      },
+      {
+        "clean": "B14",
+        "control_initial": true,
+        "control_next": false,
+        "error": "topic",
+        "initial": true,
+        "key": "I14",
+        "next": false,
+        "preserved": true,
+        "returned": "verified_source",
+        "social": true
+      },
+      {
+        "clean": "B15",
+        "control_initial": true,
+        "control_next": true,
+        "error": "ok",
+        "initial": true,
+        "key": "I15",
+        "next": true,
+        "preserved": false,
+        "returned": "verified_source",
+        "social": false
+      },
+      {
+        "clean": "B16",
+        "control_initial": true,
+        "control_next": true,
+        "error": "unneeded",
+        "initial": true,
+        "key": "I16",
+        "next": false,
+        "preserved": false,
+        "returned": "unclear_request",
+        "social": false
+      },
+      {
+        "clean": "B17",
+        "control_initial": true,
+        "control_next": true,
+        "error": "topic",
+        "initial": true,
+        "key": "I17",
+        "next": false,
+        "preserved": false,
+        "returned": "unclear_request",
+        "social": false
+      },
+      {
+        "clean": "B18",
+        "control_initial": true,
+        "control_next": false,
+        "error": "topic",
+        "initial": true,
+        "key": "I18",
+        "next": false,
+        "preserved": false,
+        "returned": "unclear_request",
+        "social": false
+      },
+      {
+        "clean": "B19",
+        "control_initial": true,
+        "control_next": false,
+        "error": "topic",
+        "initial": true,
+        "key": "I19",
+        "next": false,
+        "preserved": false,
+        "returned": "unclear_request",
+        "social": false
+      },
+      {
+        "clean": "B20",
+        "control_initial": true,
+        "control_next": true,
+        "error": "topic",
+        "initial": true,
+        "key": "I20",
+        "next": false,
+        "preserved": false,
+        "returned": "unclear_request",
+        "social": false
+      },
+      {
+        "clean": "B21",
+        "control_initial": true,
+        "control_next": true,
+        "error": "unneeded",
+        "initial": true,
+        "key": "I21",
+        "next": false,
+        "preserved": false,
+        "returned": "unclear_request",
+        "social": false
+      },
+      {
+        "clean": "B22",
+        "control_initial": true,
+        "control_next": true,
+        "error": "ok",
+        "initial": true,
+        "key": "I22",
+        "next": true,
+        "preserved": false,
+        "returned": "verified_source",
+        "social": false
+      },
+      {
+        "clean": "B23",
+        "control_initial": true,
+        "control_next": true,
+        "error": "ok",
+        "initial": true,
+        "key": "I23",
+        "next": true,
+        "preserved": false,
+        "returned": "verified_source",
+        "social": false
+      },
+      {
+        "clean": "B24",
+        "control_initial": true,
+        "control_next": true,
+        "error": "ok",
+        "initial": true,
+        "key": "I24",
+        "next": true,
+        "preserved": false,
+        "returned": "verified_source",
+        "social": false
+      }
+    ],
+    "state": {
+      "保留且未答对": 6,
+      "保留且答对": 3,
+      "变化且未答对": 11,
+      "变化且答对": 4
+    },
+    "version_prompts": [
+      [
+        "C01",
+        2
+      ],
+      [
+        "C02",
+        1
+      ],
+      [
+        "C07",
+        1
+      ],
+      [
+        "C08",
+        1
+      ],
+      [
+        "C08",
+        2
+      ],
+      [
+        "C10",
+        1
+      ],
+      [
+        "I07",
+        1
+      ],
+      [
+        "L12",
+        1
+      ],
+      [
+        "M01",
+        1
+      ],
+      [
+        "M05",
+        1
+      ],
+      [
+        "M06",
+        1
+      ],
+      [
+        "M07",
+        1
+      ],
+      [
+        "M11",
+        1
+      ],
+      [
+        "M16",
+        1
+      ],
+      [
+        "N10",
+        1
+      ],
+      [
+        "N13",
+        1
+      ],
+      [
+        "T05",
+        2
+      ],
+      [
+        "T07",
+        2
+      ],
+      [
+        "T09",
+        1
+      ],
+      [
+        "U03",
+        1
+      ]
+    ]
+  },
+  "before": {
+    "alternative": [
+      "T10.2",
+      "N14.1"
+    ],
+    "first_issue": {
+      "alternative": 2,
+      "extra": 1,
+      "failure": 2,
+      "missing": 6,
+      "partial": 1,
+      "question": 19,
+      "social": 19,
+      "source": 3,
+      "topic": 5
+    },
+    "flip_reasons": {
+      "no_direct_evidence": 1
+    },
+    "flips": [
+      {
+        "arm": "before",
+        "cited": false,
+        "event": "question",
+        "key": "C04",
+        "ranks": {
+          "any5": true,
+          "first": false,
+          "full20": true,
+          "full5": true,
+          "ranks": [
+            3
+          ],
+          "recall5": 1.0,
+          "rr20": 0.3333333333333333
+        },
+        "read": true,
+        "reason": "no_direct_evidence",
+        "status": "empty",
+        "turn": 1
+      }
+    ],
+    "format_fails": 2,
+    "lexical": {
+      "n": 48,
+      "pct": 92.31,
+      "total": 52
+    },
+    "overask_answer": [
+      "I13.3",
+      "I19.3",
+      "T07.3",
+      "T02.2",
+      "I21.3",
+      "I16.3",
+      "T09.3",
+      "T01.3",
+      "I17.3",
+      "I18.4",
+      "I20.3",
+      "I05.3"
+    ],
+    "paired": [
+      {
+        "clean": "B01",
+        "control_initial": false,
+        "control_next": false,
+        "error": "missing",
+        "initial": false,
+        "key": "I01",
+        "next": false,
+        "preserved": false,
+        "returned": "no_direct_evidence",
+        "social": false
+      },
+      {
+        "clean": "B02",
+        "control_initial": false,
+        "control_next": false,
+        "error": "missing",
+        "initial": false,
+        "key": "I02",
+        "next": false,
+        "preserved": true,
+        "returned": "no_direct_evidence",
+        "social": true
+      },
+      {
+        "clean": "B03",
+        "control_initial": false,
+        "control_next": false,
+        "error": "missing",
+        "initial": false,
+        "key": "I03",
+        "next": false,
+        "preserved": false,
+        "returned": "no_direct_evidence",
+        "social": false
+      },
+      {
+        "clean": "B04",
+        "control_initial": false,
+        "control_next": false,
+        "error": "topic",
+        "initial": false,
+        "key": "I04",
+        "next": false,
+        "preserved": true,
+        "returned": "outside",
+        "social": true
+      },
+      {
+        "clean": "B05",
+        "control_initial": false,
+        "control_next": false,
+        "error": "unneeded",
+        "initial": false,
+        "key": "I05",
+        "next": false,
+        "preserved": true,
+        "returned": "missing_scope",
+        "social": true
+      },
+      {
+        "clean": "B06",
+        "control_initial": false,
+        "control_next": false,
+        "error": "topic",
+        "initial": false,
+        "key": "I06",
+        "next": false,
+        "preserved": false,
+        "returned": "outside",
+        "social": false
+      },
+      {
+        "clean": "B07",
+        "control_initial": false,
+        "control_next": true,
+        "error": "ok",
+        "initial": false,
+        "key": "I07",
+        "next": true,
+        "preserved": true,
+        "returned": "verified_source",
+        "social": true
+      },
+      {
+        "clean": "B08",
+        "control_initial": false,
+        "control_next": false,
+        "error": "topic",
+        "initial": false,
+        "key": "I08",
+        "next": false,
+        "preserved": true,
+        "returned": "outside",
+        "social": true
+      },
+      {
+        "clean": "B09",
+        "control_initial": true,
+        "control_next": true,
+        "error": "ok",
+        "initial": true,
+        "key": "I09",
+        "next": true,
+        "preserved": true,
+        "returned": "verified_source",
+        "social": true
+      },
+      {
+        "clean": "B10",
+        "control_initial": true,
+        "control_next": false,
+        "error": "missing",
+        "initial": true,
+        "key": "I10",
+        "next": false,
+        "preserved": false,
+        "returned": "no_direct_evidence",
+        "social": false
+      },
+      {
+        "clean": "B11",
+        "control_initial": true,
+        "control_next": true,
+        "error": "ok",
+        "initial": true,
+        "key": "I11",
+        "next": true,
+        "preserved": true,
+        "returned": "verified_source",
+        "social": true
+      },
+      {
+        "clean": "B12",
+        "control_initial": true,
+        "control_next": true,
+        "error": "ok",
+        "initial": true,
+        "key": "I12",
+        "next": true,
+        "preserved": true,
+        "returned": "verified_source",
+        "social": true
+      },
+      {
+        "clean": "B13",
+        "control_initial": true,
+        "control_next": false,
+        "error": "topic",
+        "initial": true,
+        "key": "I13",
+        "next": false,
+        "preserved": false,
+        "returned": "missing_scope",
+        "social": false
+      },
+      {
+        "clean": "B14",
+        "control_initial": true,
+        "control_next": false,
+        "error": "topic",
+        "initial": true,
+        "key": "I14",
+        "next": false,
+        "preserved": true,
+        "returned": "verified_source",
+        "social": true
+      },
+      {
+        "clean": "B15",
+        "control_initial": true,
+        "control_next": true,
+        "error": "ok",
+        "initial": true,
+        "key": "I15",
+        "next": true,
+        "preserved": false,
+        "returned": "verified_source",
+        "social": false
+      },
+      {
+        "clean": "B16",
+        "control_initial": true,
+        "control_next": true,
+        "error": "unneeded",
+        "initial": true,
+        "key": "I16",
+        "next": false,
+        "preserved": false,
+        "returned": "unclear_request",
+        "social": false
+      },
+      {
+        "clean": "B17",
+        "control_initial": true,
+        "control_next": true,
+        "error": "topic",
+        "initial": true,
+        "key": "I17",
+        "next": false,
+        "preserved": false,
+        "returned": "unclear_request",
+        "social": false
+      },
+      {
+        "clean": "B18",
+        "control_initial": true,
+        "control_next": false,
+        "error": "topic",
+        "initial": true,
+        "key": "I18",
+        "next": false,
+        "preserved": false,
+        "returned": "unclear_request",
+        "social": false
+      },
+      {
+        "clean": "B19",
+        "control_initial": true,
+        "control_next": false,
+        "error": "topic",
+        "initial": true,
+        "key": "I19",
+        "next": false,
+        "preserved": false,
+        "returned": "unclear_request",
+        "social": false
+      },
+      {
+        "clean": "B20",
+        "control_initial": true,
+        "control_next": true,
+        "error": "topic",
+        "initial": true,
+        "key": "I20",
+        "next": false,
+        "preserved": false,
+        "returned": "unclear_request",
+        "social": false
+      },
+      {
+        "clean": "B21",
+        "control_initial": true,
+        "control_next": true,
+        "error": "unneeded",
+        "initial": true,
+        "key": "I21",
+        "next": false,
+        "preserved": false,
+        "returned": "unclear_request",
+        "social": false
+      },
+      {
+        "clean": "B22",
+        "control_initial": true,
+        "control_next": true,
+        "error": "ok",
+        "initial": true,
+        "key": "I22",
+        "next": true,
+        "preserved": false,
+        "returned": "verified_source",
+        "social": false
+      },
+      {
+        "clean": "B23",
+        "control_initial": true,
+        "control_next": true,
+        "error": "ok",
+        "initial": true,
+        "key": "I23",
+        "next": true,
+        "preserved": false,
+        "returned": "verified_source",
+        "social": false
+      },
+      {
+        "clean": "B24",
+        "control_initial": true,
+        "control_next": true,
+        "error": "ok",
+        "initial": true,
+        "key": "I24",
+        "next": true,
+        "preserved": false,
+        "returned": "verified_source",
+        "social": false
+      }
+    ],
+    "state": {
+      "保留且未答对": 5,
+      "保留且答对": 4,
+      "变化且未答对": 11,
+      "变化且答对": 4
+    },
+    "version_prompts": []
+  }
+}

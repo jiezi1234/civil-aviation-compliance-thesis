@@ -1,0 +1,147 @@
+{
+  "additional": {
+    "caac-gfxwj-20151102_8169:F001:1b73528e881b:U00071": {
+      "article": {
+        "body_sha256": "4833ae7b978972bd87afba11576d80e35628d398ced5b6b3a36e050772b7a95a",
+        "body_text": "第五十九条　云组可编报不同的云层或云块，一般不超过三组，除非观测到一定要编报的强对流云，当观测到几层或几块对飞行有重要影响的云时，应当按云高从低到高的顺序编报各层云的云量和云高，并符合下列要求报告：\n（一） 最低的云层或云块，云量为1/8 或以上，应当相应地编报FEW、SCT、BKN 或OVC；\n（二） 较高一层的云层或云块，云量为3/8 或以上，应当相应地编报SCT、BKN 或OVC；\n（三） 更高一层的云层或云块，云量为5/8 或以上，应当相应地编报BKN 或OVC；\n（四） 附加组：当观测到强对流云（CB或TCU），且未在上述3组中编报时，应当按云高顺序在相应位置加报本组；云量不足1/8时，报告FEW。",
+        "catalog_code": "AP-117-TM-02R1",
+        "doc_version_id": "caac-gfxwj-20151102_8169:F001:1b73528e881b",
+        "file_sha256": "1b73528e881bb9d01ae36944122580312da68b0b0d51cb3dd96e16c9c1b2cd6c",
+        "label": "第五十九条",
+        "page_end": 19,
+        "page_start": 18,
+        "publication_url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8169.html",
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20151102_8169",
+        "title": "民用航空气象地面观测规范",
+        "unit_id": "caac-gfxwj-20151102_8169:F001:1b73528e881b:U00071",
+        "url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103347112314689.pdf"
+      },
+      "insertions": [
+        [
+          143,
+          "",
+          "—13—"
+        ]
+      ],
+      "page_sha256": "1191ab504da19b50e7ad700c482233ca8ee904a70773216352bb16939070c807"
+    },
+    "caac-gfxwj-20151102_8169:F001:1b73528e881b:U00135": {
+      "article": {
+        "body_sha256": "fc9c8d80c34412c9574c5c851ce6a539e694fc406a7e766bc0f3ac60074a911d",
+        "body_text": "第一百二十三条　BL（被风吹起的高的）只能与DU、SA和SN简语结合使用，表示天气现象被风吹到距离地面2米或以上高度。如果既观测到从云中降下来的雪，又观测到地面上的雪被风吹离地面2米或以上，则雪和高吹雪都应当报告。",
+        "catalog_code": "AP-117-TM-02R1",
+        "doc_version_id": "caac-gfxwj-20151102_8169:F001:1b73528e881b",
+        "file_sha256": "1b73528e881bb9d01ae36944122580312da68b0b0d51cb3dd96e16c9c1b2cd6c",
+        "label": "第一百二十三条",
+        "page_end": 36,
+        "page_start": 36,
+        "publication_url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8169.html",
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20151102_8169",
+        "title": "民用航空气象地面观测规范",
+        "unit_id": "caac-gfxwj-20151102_8169:F001:1b73528e881b:U00135",
+        "url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103347112314689.pdf"
+      },
+      "insertions": [],
+      "page_sha256": "0748111451e7f904071535e89d9d478aeab4bd2058285c2fee9ac86f68534e5a"
+    },
+    "caac-gfxwj-20151102_8169:F001:1b73528e881b:U00136": {
+      "article": {
+        "body_sha256": "f12328965557014355cf0b1e271319578ded9bfa26b4d18cfadb7e1ad45ddc01",
+        "body_text": "第一百二十四条　DR（被风吹起的低的）只能与DU、SA和SN简语结合使用，表示天气现象被风吹到距离地面不足2米高度。如果既观测到从云中降下来的雪，又观测到地面上的雪被风吹离地面不足2米，则雪和低吹雪都应当报告。",
+        "catalog_code": "AP-117-TM-02R1",
+        "doc_version_id": "caac-gfxwj-20151102_8169:F001:1b73528e881b",
+        "file_sha256": "1b73528e881bb9d01ae36944122580312da68b0b0d51cb3dd96e16c9c1b2cd6c",
+        "label": "第一百二十四条",
+        "page_end": 37,
+        "page_start": 36,
+        "publication_url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8169.html",
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20151102_8169",
+        "title": "民用航空气象地面观测规范",
+        "unit_id": "caac-gfxwj-20151102_8169:F001:1b73528e881b:U00136",
+        "url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103347112314689.pdf"
+      },
+      "insertions": [
+        [
+          96,
+          "",
+          "—31—"
+        ]
+      ],
+      "page_sha256": "d90a50e3e7ad07112a28367212a1d3856cc2a5b0ad16e6ef37eaef236df8ee88"
+    },
+    "caac-gfxwj-20211231_210719:F001:277d8849cb11:U00030": {
+      "article": {
+        "body_sha256": "2dc6c6f555eef4c312b5ebacd8cfde77889bfdcd840a039d0b9abe67ad50612b",
+        "body_text": "第二十九条　当例行观测时段内未进行观测时，应当及时进行补测，记录应测的正点时间，并加记方括号“ [ ]” 。每小时一次的例行观测，超过正点3 0 分钟的按缺测处理；每半小时一次的例行观测，超过正点1 5 分钟的按缺测处理。\n补测时，应当将自动观测设备的有关正点数据抄入《地面观测簿（例行）》中，目测要素按补测结果记录，并补发该时次的机场例行天气报告。\n缺测时，应当将自动观测设备的有关正点数据抄入《地面观测簿（例行）》中，目测要素和无法从自动观测设备中获取的要素应当在相应栏内记“ — ” ，并将有关情况在纪要栏内说明。",
+        "catalog_code": "AP-117-TM-2021-01R2",
+        "doc_version_id": "caac-gfxwj-20211231_210719:F001:277d8849cb11",
+        "file_sha256": "277d8849cb11221642df0cc47b1f3c06ee12cd1e1d38443a1b7444617746fe56",
+        "label": "第二十九条",
+        "page_end": 12,
+        "page_start": 12,
+        "publication_url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202112/t20211231_210719.html",
+        "section": "GFXWJ",
+        "source_id": "caac-gfxwj-20211231_210719",
+        "title": "民用航空气象地面观测规范",
+        "unit_id": "caac-gfxwj-20211231_210719:F001:277d8849cb11:U00030",
+        "url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202112/P020220209588831109510.pdf"
+      },
+      "insertions": [],
+      "page_sha256": "ec00e8155ffb51bd379f25529fefa78b86b1f538cc95961758ae8a2dda3e5c5f"
+    }
+  },
+  "groups": {
+    "C01": [
+      [
+        "caac-gfxwj-20151102_8169:F001:1b73528e881b:U00045",
+        "caac-gfxwj-20211231_210719:F001:277d8849cb11:U00030"
+      ]
+    ],
+    "L12": [
+      [
+        "caac-gfxwj-20151102_8169:F001:1b73528e881b:U00065",
+        "caac-gfxwj-20211231_210719:F001:277d8849cb11:U00126"
+      ]
+    ],
+    "M04": [
+      [
+        "caac-gfxwj-20151102_8169:F001:1b73528e881b:U00171",
+        "caac-gfxwj-20211231_210719:F001:277d8849cb11:U00158"
+      ]
+    ],
+    "M05": [
+      [
+        "caac-gfxwj-20151102_8169:F001:1b73528e881b:U00164",
+        "caac-gfxwj-20211231_210719:F001:277d8849cb11:U00051"
+      ]
+    ],
+    "M06": [
+      [
+        "caac-gfxwj-20211231_210719:F001:277d8849cb11:U00133",
+        "caac-gfxwj-20151102_8169:F001:1b73528e881b:U00071"
+      ]
+    ],
+    "M11": [
+      [
+        "caac-gfxwj-20211231_210719:F001:277d8849cb11:U00105",
+        "caac-gfxwj-20151102_8169:F001:1b73528e881b:U00135"
+      ],
+      [
+        "caac-gfxwj-20211231_210719:F001:277d8849cb11:U00106",
+        "caac-gfxwj-20151102_8169:F001:1b73528e881b:U00136"
+      ]
+    ],
+    "N13": [
+      [
+        "caac-mhgz-20170717_45368:F000:8336fd39f5b4:U00025",
+        "caac-mhgz-20240313_223201:F001:51b8f078c64d:U00028",
+        "caac-mhgz-20261201_232155:F000:e93189473c1b:U00028"
+      ]
+    ]
+  },
+  "scope": "事后检查，仅用于比较命中的条文及同题名其他来源。补查四条不参与检索、计分、原件总数及样本筛选。",
+  "study": "18335861eaf3d4c703e12aa28f039f8faafbb4bdf88ffebfdb81aae8838ecc79"
+}

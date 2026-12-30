@@ -1,0 +1,114 @@
+{
+  "blind": "29f1a7cbeca4811b50d8d2ae82ce6324a52744bcd1d512a653815abbb42f27bd",
+  "cases": "e774766661239a4a9ba96fbc786adf87472d9a8e5ce567a1adda16b9c022b88e",
+  "freeze": "84f6c294f47992e6174c070ec6932b3a894d3645e98d9d16d98544facf78a29c",
+  "instruments": {
+    "comparison_score": "f3ad7c09fbbbbfa34a3912b03c1a45ac592db3d188505a2373a74c3c336e6006",
+    "condition_audit": "1cfe0c302e5840dd32c8bba0f142a1da94845adfee0ab29d46c1280a7c400ff3",
+    "field_lock": "574a05adbd208febf0b0e7a882fe30a4f3de039dede9bd339a0dd1217910babf",
+    "field_protocol": "95de7b6d314e3616806092c0932f697e889a394721fc47de1f50c6dcda2fd1c9",
+    "field_run": "6e56f7426e4f82e749a43932dd30321fe6353e976e69fddb2a8d14d54d70005f",
+    "field_score": "32d13ad87e282c87001957620b239b686c38a9485cba3de3fafc6d56b3e8b933",
+    "judge": "3364ee6143b60f90a4634739a2379c49b5bba9665240db23cad86920acfeb39a",
+    "link_regression": "9b0de486e0d68c500f2330aef7169d59342f7d20958e724226aac3b5f2b9c64a",
+    "paired_data": "9f57d97a089da0c2b6598b99fc23a7e091b9c2316949860353e067d70154c42c",
+    "paired_lock": "6162e6934e53107016804bd27967666e80849e0d10037ff150d1177bc12d6c5b",
+    "paired_run": "24b13cc89bd620bca48dffd38523391bf0d426d7706ee4ecf71b4a471847bee0",
+    "protocol": "93043e2183de1cb23d660531230ac3e146e6092dd03364a367774e4e110962cd",
+    "run": "8c306e4c21d467c5cc66d5750cea22f7af81dc467283be5f14133186ad18aa72",
+    "scope_regression": "17769e0131a5d1b7c5c343d064052928b1224690bde3e33957b607ce45446b05"
+  },
+  "inventory": "f9c106be9be60dcfa6fe5b412478a3dfd59788fd87bcdab81a253f02ec2a3bbc",
+  "isolation": "53556a940cf494554fe5961ba279d97858eb8003ddba794788f93b859c48b372",
+  "order": [
+    [
+      "before",
+      "main1"
+    ],
+    [
+      "after",
+      "main1"
+    ],
+    [
+      "after",
+      "main2"
+    ],
+    [
+      "before",
+      "main2"
+    ],
+    [
+      "before",
+      "main3"
+    ],
+    [
+      "after",
+      "main3"
+    ],
+    [
+      "after",
+      "main4"
+    ],
+    [
+      "before",
+      "main4"
+    ],
+    [
+      "before",
+      "main5"
+    ],
+    [
+      "after",
+      "main5"
+    ],
+    [
+      "after",
+      "main6"
+    ],
+    [
+      "before",
+      "main6"
+    ],
+    [
+      "before",
+      "B"
+    ],
+    [
+      "after",
+      "B"
+    ],
+    [
+      "after",
+      "S"
+    ],
+    [
+      "before",
+      "S"
+    ],
+    [
+      "before",
+      "R"
+    ],
+    [
+      "after",
+      "R"
+    ],
+    [
+      "after",
+      "V"
+    ],
+    [
+      "before",
+      "V"
+    ],
+    [
+      "before",
+      "G"
+    ],
+    [
+      "after",
+      "G"
+    ]
+  ],
+  "registered": "2026-12-30T09:08:43.892+00:00"
+}
