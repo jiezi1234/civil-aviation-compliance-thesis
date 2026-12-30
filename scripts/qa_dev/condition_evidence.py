@@ -123,13 +123,18 @@ class Branch:
         return dict(unit=self.row["unit_id"], body=self.row["body_sha256"], when=when, then=then)
 
 
-def direct_label(label, *, listed=False):
+def direct_label(label, *, listed=False, responsibility=False):
+    # In a verified issuer/organizer contrast, 批准 is a quoted procedural step.
+    # Never relax the command filter on model proposals or arbitrary requests.
+    action = responsibility and (label=="批准" or
+        re.fullmatch(r"(?:组织|具体|统一)办理[\u3400-\u9fff]{2,20}批准的(?:具体事宜|相关事宜|有关事项)",label))
+    checked = label.replace("批准","") if action else label
     revoked = listed and re.fullmatch(r"[\u3400-\u9fff]{1,14}(?:证|证书|执照|许可)被吊销", label)
     return (
         LABEL.fullmatch(label)
         and label not in GENERIC
         and not (
-            clarification.UNSAFE.search(label)
+            clarification.UNSAFE.search(checked)
             or DANGER.search(label)
             or scope.COMMANDS.search(label)
             or OUTCOME.search(label.removesuffix("被吊销") if revoked else label)
@@ -179,7 +184,7 @@ def build(question, slot, branches, *, measure=None, lead=None, reason="differen
         return None
     labels = [scope.compact(b.condition) for b in branches]
     if len(set(labels)) != len(labels) or not all(
-        direct_label(v, listed=reason == "enumerated") for v in labels
+        direct_label(v, listed=reason == "enumerated", responsibility=reason == "responsibility") for v in labels
     ):
         return None
     proofs = [b.bind() for b in branches]

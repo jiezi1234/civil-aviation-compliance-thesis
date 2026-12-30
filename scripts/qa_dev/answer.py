@@ -36,9 +36,11 @@ def parse(models, question):
         t for t in terms if isinstance(t,str) and 2<=len(t)<=30 and t in question))[:6])
 
 
-def anchor(question, corpus):
+def anchor(question, corpus, publication=None):
     """Apply explicit references equally in both arms. Never resolve ambiguous versions by rank."""
     if hasattr(corpus, "match_address"):
+        if publication:
+            return corpus.match_address(question,publication=publication)
         return corpus.match_address(question)
     titles = re.findall("《([^》]+)》",question)
     labels = re.findall(r"第[〇零一二三四五六七八九十百千万0-9.]+条",question)

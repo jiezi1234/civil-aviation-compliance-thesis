@@ -49,8 +49,12 @@ def depth(question, default):
     return next(iter(depths),default)
 
 
-def parse(message, default=2):
+def parse(message, default=2, *, base=None):
     if not INTENT.search(message):
+        return None
+    from .docnames import graph_text
+    message = graph_text(message,base)
+    if not message:
         return None
     message = canonical_scope(message)
     names = list(ADDRESS.finditer(message))
@@ -152,6 +156,50 @@ def command(message):
         return "filter",FILTERS[text]
     if text in {"重新查询","重试","刷新路径"}:
         return "retry",None
+
+
+def bind_publication(path, question, publication, directory, catalog):
+    """Resolve both ends using the same edition for a short endpoint. Never drop an item qualifier."""
+    from . import clarification, docnames
+    from .cross_search import locate
+    first = ADDRESS.match(path.start)
+    if not first:
+        return path, None  # A previously verified E reference is already bound by its ID.
+    marked = docnames.marked(canonical_scope(question),directory.names)
+    if clarification.CURRENT.search(marked):
+        return path, "unverified_version"
+    separate = path.end and (last := ADDRESS.match(path.end)) and last[1]!=first[1]
+    if separate and (publication or any(docnames.selectors(marked))):
+        return path, "multiple_addresses"
+    updates = {}
+    for field in ("start","end"):
+        value = getattr(path,field)
+        if not value or not (match := ADDRESS.match(value)):
+            continue
+        if separate:
+            query = match[0]
+        else:
+            # The only other label is the path endpoint. It is resolved below, never ignored.
+            query = re.sub(LABEL,lambda _:match[2],marked)
+        result = directory.locate(query, publication)
+        if result.pending:
+            if separate or result.pending["slot"]!="version":
+                return path, "multiple_addresses"
+            return path, result.pending
+        if result.state:
+            return path, result.state
+        if len(result.uids)!=1:
+            return path, "empty"
+        uid = result.uids[0]
+        current, suffix = locate(catalog,value)
+        if current==[uid]:
+            continue
+        if suffix:
+            return path, "unsupported_scope"
+        if uid not in catalog.members:
+            return path, "insufficient_path"
+        updates[field] = uid
+    return path.model_copy(update=updates), None
 
 
 def adjust(previous, change):

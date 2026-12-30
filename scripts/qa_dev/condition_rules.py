@@ -9,7 +9,9 @@ from .condition_patterns import (
     documented_status,
     handoff,
     parallel_limits,
+    position_limits,
     presence,
+    responsibilities,
     qualification,
     tiered_measure,
 )
@@ -474,6 +476,8 @@ def discover(question, rows):
         if group and (listing := condition_lists.discover(q, group[0].row)):
             return listing
         for find in (
+            responsibilities,
+            position_limits,
             quantity,
             documented_status,
             additional_duty,

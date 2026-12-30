@@ -214,7 +214,7 @@ class Toolset:
             if not self.allow_local or str(exc)!="cache_miss":
                 raise
             backend = "lexical"
-            uids,_,self.local_status = local_lookup.candidates(self.base,args.query)
+            uids,_,self.local_status = local_lookup.candidates(self.base,args.query,self.req._publication)
             candidates = [dict(unit_id=uid,score=None,chunk_id=None) for uid in uids]
         return candidates, backend, {}
 
@@ -241,8 +241,14 @@ class Toolset:
         self.check()
         if not hybrid and vector is None:
             raise ProviderError("cache_miss")
-        hits, trace = self.index.retrieve(args.query, vector, allowed=allowed, hybrid=hybrid,
-                                          limit=args.top_k)
+        query = args.query
+        if (self.force_lexical and allowed and len(allowed)==1 and
+                local_lookup.original_request(query,self.base)):
+            # A catalog code may not occur in the text, and 第53条 may be indexed as 第五十三条.
+            # Expand a verified singleton only, preserving the same UID constraint.
+            row = self.base.rows[next(iter(allowed))]
+            query = query+" "+row["title"]+" "+row["label"]
+        hits, trace = self.index.retrieve(query, vector, allowed=allowed, hybrid=hybrid,limit=args.top_k)
         if local:
             self.local_status = "local"
         self.degraded = trace.get("degraded",self.degraded)

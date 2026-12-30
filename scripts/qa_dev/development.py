@@ -1,7 +1,6 @@
 """Expanded retrieval scope built from the exact cross-clause development allowlist."""
 from contextlib import closing
 from hashlib import sha256
-import re
 
 import caac_source_graph as sg
 from .corpus import Corpus, MODEL, WIDTH, WORK
@@ -45,12 +44,14 @@ class DevelopmentCorpus(Corpus):
     """Retain the original pilot and graph projection without enlarging the graph's claims."""
     def __init__(self):
         from .cross_route import active_catalog
+        from .documents import Directory
         catalog = active_catalog()
         self.pilot = Corpus()
         self.plan, self.samples, self.records = self.pilot.plan, self.pilot.samples, self.pilot.records
         self.rows = catalog.rows
         self.addresses = catalog.titles
         self.titles = {title for title, _ in self.addresses}
+        self.directory = Directory(self)
         with closing(sg.readonly()) as db:
             self.pieces = read_pieces(db, self.rows)
         sg.ensure(all(self.pieces.get(k) == p for k, p in self.pilot.pieces.items()), "Pilot mismatch")
@@ -60,29 +61,8 @@ class DevelopmentCorpus(Corpus):
             signature.update(sg.pack([key, self.pieces[key]]).encode())
         self.release = signature.hexdigest()
 
-    def match_address(self, question):
-        """Apply explicit document/number constraints before either retrieval channel truncates."""
-        from .cross_index import article, LABEL
-        from .clarification import NAMES, editions, marked_address
-        query = marked_address(question,self)
-        titles = NAMES.findall(query)
-        labels = re.findall(LABEL, query)
-        if not titles and not labels:
-            return [], None
-        if len(titles) > 1 or len(labels) > 1:
-            return [], "clarify"
-        title = titles[0] if titles else None
-        number = article(labels[0]) if labels else None
-        if title and number and title in self.titles:
-            uids = list(self.addresses.get((title, number), []))
-        else:
-            uids = [u for (name, label), keys in self.addresses.items()
-                    if (not number or number == label) and
-                    (not title or (name == title if title in self.titles else title in name))
-                    for u in keys]
-        if not uids:
-            return [], "empty"
-        # A number missing from one edition must not silently select a different year.
-        if (number and len(uids)>1) or len(editions(title,self))>1:
-            return [], "clarify"
-        return uids, None
+    def match_address(self, question, *, publication=None):
+        """Use the same publication filter before lexical or vector ranking."""
+        from .documents import directory
+        match = directory(self).locate(question, publication)
+        return match.uids, match.state

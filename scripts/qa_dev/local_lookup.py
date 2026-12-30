@@ -1,7 +1,15 @@
 """When replay has no model result, offer local text matches for the user to inspect."""
 import re
 
-from . import answer, clarification, decision, references
+from . import answer, clarification, decision, docnames, references
+
+
+# Match the whole residual request. "原文有没有金额" is not a request for a verbatim dump.
+VERBATIM = re.compile(
+    r"(?:我(?:得|想|需要|要)?|核(?:对)?一下|核对|麻烦|一下|能|可以|请|就|查|给我|帮我|把|的|是|看|调出|提供|复制|贴出?|列出?|给出?|[,?])*+"
+    r"(?:怎么写的[?，,]?(?:给我?)?)?(?:完整|全部|整条|整段)?(?:表述|正文|条文|条款|原文|全文|内容|整条)(?:的文字)?"
+    r"(?:怎么写的|是什么|可以|复制|发|给我|吗|呢|吧|[?,]|先别解读|不用解读|不要解释)*"
+)
 
 
 def original_request(question, base=None):
@@ -9,9 +17,8 @@ def original_request(question, base=None):
     q = clarification.marked_address(question,base)
     if not re.search(clarification.LABEL,q):
         return False
-    rest = re.sub(clarification.LABEL,"",clarification.NAMES.sub("",q))
-    rest = clarification.REQUEST_PREFIX.sub("",rest)
-    return not rest.strip("。，,?!！？") or references.looks_like_source(rest)
+    rest = docnames.bare_request(q)
+    return not rest or references.looks_like_source(rest) or bool(VERBATIM.fullmatch(rest))
 
 
 def _terms(text):
@@ -21,9 +28,9 @@ def _terms(text):
                for i in range(len(s)-1))
 
 
-def candidates(base,question):
-    named, state = answer.anchor(question, base)
-    if state in {"empty","clarify"}:
+def candidates(base,question,publication=None):
+    named, state = answer.anchor(question, base,publication)
+    if state:
         return [],False,state
     exact = bool(named and re.search(clarification.LABEL, clarification.normalized(question)))
     terms = _terms(question)
@@ -36,17 +43,17 @@ def candidates(base,question):
     return [uid for _,uid in sorted(candidates)[:3]],exact,None
 
 
-def lookup(base, question, *, selected=None):
+def lookup(base, question, *, selected=None, publication=None):
     if selected is not None and hasattr(base,"match_address"):
         # The checked FTS5 hits are authoritative here. Do not search a second,
         # smaller set or replace them with unverified substring matches.
-        named,state = answer.anchor(question,base)
+        named,state = answer.anchor(question,base,publication)
         exact = bool(named and len(named)==1 and set(named)==set(selected) and original_request(question,base))
         candidates_list = list(selected)
     else:
-        candidates_list,exact,state = candidates(base,question)
+        candidates_list,exact,state = candidates(base,question,publication)
     if state:
-        return references.result(state,answer.MESSAGES[state],model_mode="local")
+        return decision.address_issue(base,question,state) | {"model_mode":"local"}
     terms = _terms(question)
     if not candidates_list:
         return references.result("empty", "开发样本中没有找到匹配度足够的原文。"

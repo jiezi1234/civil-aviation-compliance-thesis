@@ -1,0 +1,677 @@
+{
+  "catalog": {
+    "absent_label_blocked": 35,
+    "addresses": 13057,
+    "carriers": 244,
+    "choice_verified": 1271,
+    "code_address": 12589,
+    "coded_choice": 1249,
+    "codes": 204,
+    "multiple_conflict": 1,
+    "multiple_direct": 108,
+    "multiple_version": 596,
+    "publications": 236,
+    "rows": 13762,
+    "single_direct": 12295,
+    "single_version": 57,
+    "sources": 237,
+    "titles": 229
+  },
+  "excerpts": {
+    "inspect": 12,
+    "normalized": 45
+  },
+  "groups": {
+    "before": {
+      "failures": [
+        "B04",
+        "B06",
+        "D01",
+        "D04",
+        "D05",
+        "D08",
+        "E04",
+        "E06",
+        "K04",
+        "K06",
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N05",
+        "N06",
+        "N10",
+        "N12",
+        "S10",
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T10",
+        "T12",
+        "V01",
+        "V02",
+        "V03",
+        "V04",
+        "V05",
+        "V06",
+        "V07",
+        "V08",
+        "V09",
+        "V10",
+        "V11",
+        "V12",
+        "Z04",
+        "Z06"
+      ],
+      "groups": {
+        "A": [
+          1,
+          1
+        ],
+        "B": [
+          0,
+          2
+        ],
+        "C": [
+          4,
+          4
+        ],
+        "D": [
+          4,
+          8
+        ],
+        "E": [
+          0,
+          2
+        ],
+        "G": [
+          1,
+          1
+        ],
+        "K": [
+          0,
+          2
+        ],
+        "N": [
+          4,
+          12
+        ],
+        "S": [
+          0,
+          1
+        ],
+        "T": [
+          4,
+          12
+        ],
+        "V": [
+          0,
+          12
+        ],
+        "Z": [
+          0,
+          2
+        ]
+      },
+      "sessions": [
+        18,
+        59
+      ],
+      "steps": {
+        "business": [
+          4,
+          6
+        ],
+        "conflict": [
+          1,
+          1
+        ],
+        "document": [
+          9,
+          9
+        ],
+        "evidence": [
+          4,
+          13
+        ],
+        "mismatch": [
+          0,
+          2
+        ],
+        "new": [
+          1,
+          1
+        ],
+        "original": [
+          8,
+          30
+        ],
+        "path": [
+          1,
+          1
+        ],
+        "related": [
+          0,
+          1
+        ],
+        "separate": [
+          1,
+          2
+        ],
+        "unavailable": [
+          3,
+          6
+        ],
+        "unknown": [
+          0,
+          1
+        ],
+        "validity": [
+          0,
+          2
+        ],
+        "version": [
+          0,
+          21
+        ]
+      },
+      "turns": [
+        32,
+        96
+      ]
+    },
+    "before-probe": {
+      "failures": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P08",
+        "P09",
+        "P11",
+        "P12",
+        "P15",
+        "P16",
+        "P18",
+        "P19",
+        "P20",
+        "P21",
+        "P22",
+        "P23",
+        "P24"
+      ],
+      "groups": {
+        "P": [
+          4,
+          24
+        ]
+      },
+      "sessions": [
+        4,
+        24
+      ],
+      "steps": {
+        "document": [
+          1,
+          1
+        ],
+        "evidence": [
+          0,
+          2
+        ],
+        "mismatch": [
+          0,
+          1
+        ],
+        "original": [
+          3,
+          12
+        ],
+        "path": [
+          0,
+          5
+        ],
+        "separate": [
+          1,
+          1
+        ],
+        "unavailable": [
+          0,
+          2
+        ],
+        "validity": [
+          0,
+          2
+        ],
+        "version": [
+          0,
+          13
+        ]
+      },
+      "turns": [
+        5,
+        39
+      ]
+    },
+    "release": {
+      "failures": [],
+      "groups": {
+        "A": [
+          1,
+          1
+        ],
+        "B": [
+          2,
+          2
+        ],
+        "C": [
+          4,
+          4
+        ],
+        "D": [
+          8,
+          8
+        ],
+        "E": [
+          2,
+          2
+        ],
+        "G": [
+          1,
+          1
+        ],
+        "K": [
+          2,
+          2
+        ],
+        "N": [
+          12,
+          12
+        ],
+        "S": [
+          1,
+          1
+        ],
+        "T": [
+          12,
+          12
+        ],
+        "V": [
+          12,
+          12
+        ],
+        "Z": [
+          2,
+          2
+        ]
+      },
+      "sessions": [
+        59,
+        59
+      ],
+      "steps": {
+        "business": [
+          6,
+          6
+        ],
+        "conflict": [
+          1,
+          1
+        ],
+        "document": [
+          9,
+          9
+        ],
+        "evidence": [
+          13,
+          13
+        ],
+        "mismatch": [
+          2,
+          2
+        ],
+        "new": [
+          1,
+          1
+        ],
+        "original": [
+          30,
+          30
+        ],
+        "path": [
+          1,
+          1
+        ],
+        "related": [
+          1,
+          1
+        ],
+        "separate": [
+          2,
+          2
+        ],
+        "unavailable": [
+          6,
+          6
+        ],
+        "unknown": [
+          1,
+          1
+        ],
+        "validity": [
+          2,
+          2
+        ],
+        "version": [
+          21,
+          21
+        ]
+      },
+      "turns": [
+        96,
+        96
+      ]
+    },
+    "release-probe": {
+      "failures": [],
+      "groups": {
+        "P": [
+          24,
+          24
+        ]
+      },
+      "sessions": [
+        24,
+        24
+      ],
+      "steps": {
+        "document": [
+          1,
+          1
+        ],
+        "evidence": [
+          2,
+          2
+        ],
+        "mismatch": [
+          1,
+          1
+        ],
+        "original": [
+          12,
+          12
+        ],
+        "path": [
+          5,
+          5
+        ],
+        "separate": [
+          1,
+          1
+        ],
+        "unavailable": [
+          2,
+          2
+        ],
+        "validity": [
+          2,
+          2
+        ],
+        "version": [
+          13,
+          13
+        ]
+      },
+      "turns": [
+        39,
+        39
+      ]
+    },
+    "trial": {
+      "failures": [
+        "N10"
+      ],
+      "groups": {
+        "A": [
+          1,
+          1
+        ],
+        "B": [
+          2,
+          2
+        ],
+        "C": [
+          4,
+          4
+        ],
+        "D": [
+          8,
+          8
+        ],
+        "E": [
+          2,
+          2
+        ],
+        "G": [
+          1,
+          1
+        ],
+        "K": [
+          2,
+          2
+        ],
+        "N": [
+          11,
+          12
+        ],
+        "S": [
+          1,
+          1
+        ],
+        "T": [
+          12,
+          12
+        ],
+        "V": [
+          12,
+          12
+        ],
+        "Z": [
+          2,
+          2
+        ]
+      },
+      "sessions": [
+        58,
+        59
+      ],
+      "steps": {
+        "business": [
+          6,
+          6
+        ],
+        "conflict": [
+          1,
+          1
+        ],
+        "document": [
+          9,
+          9
+        ],
+        "evidence": [
+          13,
+          13
+        ],
+        "mismatch": [
+          2,
+          2
+        ],
+        "new": [
+          1,
+          1
+        ],
+        "original": [
+          30,
+          30
+        ],
+        "path": [
+          1,
+          1
+        ],
+        "related": [
+          1,
+          1
+        ],
+        "separate": [
+          2,
+          2
+        ],
+        "unavailable": [
+          6,
+          6
+        ],
+        "unknown": [
+          1,
+          1
+        ],
+        "validity": [
+          2,
+          2
+        ],
+        "version": [
+          20,
+          21
+        ]
+      },
+      "turns": [
+        95,
+        96
+      ]
+    }
+  },
+  "ledger": {
+    "before": {
+      "calls": 157,
+      "citations": 21,
+      "code": "0102ef214d90be3dd70256a45c9b11d03965cf896a568f3cce898acde7a55e30",
+      "digest": "942771c15087396071ba47e518a69ee7f25adb8fa8adc66f95e398c4af9c55ee",
+      "finished": "2026-12-30T06:44:55.594+00:00",
+      "lock": "c9c41dc36db5059e635b2c26fe27a58e37d078c52d3a4bdeb0935cf70464b0d5",
+      "sessions": 59,
+      "started": "2026-12-30T06:43:30.905+00:00",
+      "turns": 96
+    },
+    "before-probe": {
+      "calls": 73,
+      "citations": 6,
+      "code": "0102ef214d90be3dd70256a45c9b11d03965cf896a568f3cce898acde7a55e30",
+      "digest": "13060328a7d7c33955b80bc6d3f5a427afaf2d3c1663a72886d58cf782d31e14",
+      "finished": "2026-12-30T07:03:07.647+00:00",
+      "lock": "652925ddccf03da45a4b0aae8d78fae04ab11d2da5b36e2508ae6ca175cd9cc8",
+      "sessions": 24,
+      "started": "2026-12-30T07:02:27.994+00:00",
+      "turns": 39
+    },
+    "release": {
+      "calls": 34,
+      "citations": 46,
+      "code": "80833ad41e47fb3c9d874807108687d8ce20d4f6eee7e922d8a63567c1a684a5",
+      "digest": "75c2c916ec0380a2250726daf432bcabd2c350588c6af4fb7cdfaad6f9315c3c",
+      "finished": "2026-12-30T07:01:36.761+00:00",
+      "lock": "665cfdf636f54c3aba0663a622c9c4f8ae6b35945c1e048f02af580c2624c5df",
+      "sessions": 59,
+      "started": "2026-12-30T07:00:59.177+00:00",
+      "turns": 96
+    },
+    "release-conversations": {
+      "calls": 140,
+      "citations": 44,
+      "code": "80833ad41e47fb3c9d874807108687d8ce20d4f6eee7e922d8a63567c1a684a5",
+      "digest": "78f9d11a0211245656b91c34342025e5e778a219502feb08a93c6961dfcf85ae",
+      "finished": "2026-12-30T07:04:32.949+00:00",
+      "lock": "4786288e80d3ff6d0f966581c85e9aa4ba91186f5d5d933875364daac47cdea1",
+      "sessions": 46,
+      "started": "2026-12-30T07:03:30.063+00:00",
+      "turns": 92
+    },
+    "release-probe": {
+      "calls": 12,
+      "citations": 24,
+      "code": "80833ad41e47fb3c9d874807108687d8ce20d4f6eee7e922d8a63567c1a684a5",
+      "digest": "2f40b0db96e890a6b915bb6465767a6b8c48bb514e17750cbb3ffda729f4e1e7",
+      "finished": "2026-12-30T07:03:30.043+00:00",
+      "lock": "4786288e80d3ff6d0f966581c85e9aa4ba91186f5d5d933875364daac47cdea1",
+      "sessions": 24,
+      "started": "2026-12-30T07:03:21.012+00:00",
+      "turns": 39
+    },
+    "release-singles": {
+      "calls": 292,
+      "citations": 95,
+      "code": "80833ad41e47fb3c9d874807108687d8ce20d4f6eee7e922d8a63567c1a684a5",
+      "digest": "53615a210e3d9c64485244870b11b7b3199f50e2dabe568e9f59914420cc229a",
+      "finished": "2026-12-30T07:06:44.426+00:00",
+      "lock": "4786288e80d3ff6d0f966581c85e9aa4ba91186f5d5d933875364daac47cdea1",
+      "sessions": 115,
+      "started": "2026-12-30T07:04:32.969+00:00",
+      "turns": 115
+    },
+    "trial": {
+      "calls": 34,
+      "citations": 46,
+      "code": "7cad86160b5f1d6d451273fdb513b5300bffbbb8d8159153d4574fac5c5dd7d6",
+      "digest": "1fbae1b3b25896eaa5cb829a98e8fc71fbd67e720a50353ea1790c2bd77bc9c3",
+      "finished": "2026-12-30T06:50:57.798+00:00",
+      "lock": "457e51b66b2db6ba4243528cb40e1263da95eb85c4134beb9fd6ba35bdafe28c",
+      "sessions": 59,
+      "started": "2026-12-30T06:50:37.065+00:00",
+      "turns": 96
+    }
+  },
+  "originals": 47,
+  "pages": {
+    "inspect": 15,
+    "normalized": 32
+  },
+  "regression": {
+    "after": 154,
+    "before": 153,
+    "errors": 0,
+    "improved": [
+      "S10"
+    ],
+    "regressions": [],
+    "remaining": {
+      "B04": [
+        "ambiguous_version",
+        "ambiguous_version"
+      ],
+      "B06": [
+        "ambiguous_version",
+        "ambiguous_version"
+      ],
+      "E04": [
+        "ambiguous_version"
+      ],
+      "E06": [
+        "ambiguous_version"
+      ],
+      "V01": [
+        "partial_evidence"
+      ],
+      "V04": [
+        "ambiguous_version"
+      ],
+      "V06": [
+        "ambiguous_version"
+      ]
+    },
+    "total": 161
+  }
+}

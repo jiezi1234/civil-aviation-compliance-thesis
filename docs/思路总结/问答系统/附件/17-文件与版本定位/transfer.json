@@ -1,0 +1,372 @@
+{
+  "cases": [
+    {
+      "expect": [
+        "version",
+        "original"
+      ],
+      "key": "P01",
+      "messages": [
+        "请把《民用航空气象地面观测规范》第十五条全文给我。",
+        "R1"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-gfxwj-20151102_8169:F001:1b73528e881b:U00027"
+      ]
+    },
+    {
+      "expect": [
+        "version",
+        "original"
+      ],
+      "key": "P02",
+      "messages": [
+        "民用航空气象地面观测规范第15条原文",
+        "选2021年版"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-gfxwj-20211231_210719:F001:277d8849cb11:U00016"
+      ]
+    },
+    {
+      "expect": [
+        "version",
+        "unavailable"
+      ],
+      "key": "P03",
+      "messages": [
+        "请查民用航空空中交通管制检查员管理办法第40条的原文",
+        "2010年版"
+      ],
+      "options": [],
+      "required": [],
+      "targets": []
+    },
+    {
+      "expect": [
+        "version",
+        "original"
+      ],
+      "key": "P04",
+      "messages": [
+        "《民用航空空中交通管制检查员管理办法》第四十条全文",
+        "2023-12-08"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-gfxwj-20231221_222392:F001:322de570ffe3:U00054"
+      ]
+    },
+    {
+      "expect": [
+        "version",
+        "original"
+      ],
+      "key": "P05",
+      "messages": [
+        "我在2023年参加过考试，查《民用航空空中交通管制检查员管理办法》第八条原文",
+        "2010年"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-gfxwj-20151102_8014:F001:1efa2f919c5c:U00010"
+      ]
+    },
+    {
+      "expect": [
+        "version",
+        "evidence"
+      ],
+      "key": "P06",
+      "messages": [
+        "按《民用航空空中交通管制检查员管理办法》第八条，民航局空管局管制业务管理部门人员申请检查员，应向谁申请？",
+        "2010年"
+      ],
+      "options": [],
+      "required": [
+        "民航局空管行业管理办公室"
+      ],
+      "targets": [
+        "caac-gfxwj-20151102_8014:F001:1efa2f919c5c:U00010"
+      ]
+    },
+    {
+      "expect": [
+        "version",
+        "evidence"
+      ],
+      "key": "P07",
+      "messages": [
+        "按《民用航空空中交通管制检查员管理办法》第八条，民航局空管局管制业务管理部门人员申请检查员，应向谁申请？",
+        "2023年"
+      ],
+      "options": [],
+      "required": [
+        "民航局空管办"
+      ],
+      "targets": [
+        "caac-gfxwj-20231221_222392:F001:322de570ffe3:U00017"
+      ]
+    },
+    {
+      "expect": [
+        "original"
+      ],
+      "key": "P08",
+      "messages": [
+        "AP-65Ⅲ-TM-2010-02第1条原文"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-gfxwj-20151102_8018:F001:d9180ee4eae4:U00003"
+      ]
+    },
+    {
+      "expect": [
+        "original"
+      ],
+      "key": "P09",
+      "messages": [
+        "请给我国务院令第233号第五条全文"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-flfg-20151029_2789:F000:89f08aefd78e:U00005"
+      ]
+    },
+    {
+      "expect": [
+        "original"
+      ],
+      "key": "P10",
+      "messages": [
+        "《民用航空人员体检合格证管理规则》第６７．１５条全文"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-mhgz-20160530_37649:F000:05acf85b6ffb:U00009"
+      ]
+    },
+    {
+      "expect": [
+        "version",
+        "original"
+      ],
+      "key": "P11",
+      "messages": [
+        "交通运输部关于修改《民用航空人员体检合格证管理规则》的决定第67.15条原文",
+        "2018年版"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-mhgz-20181219_193572:F000:30f4cd2e50c0:U00009"
+      ]
+    },
+    {
+      "expect": [
+        "document",
+        "version",
+        "original"
+      ],
+      "key": "P12",
+      "messages": [
+        "第67.15条原文",
+        "是《交通运输部关于修改《民用航空人员体检合格证管理规则》的决定》里的。",
+        "ccar-67fs-r3"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-mhgz-20170612_44708:F001:991c946c209b:U00054"
+      ]
+    },
+    {
+      "expect": [
+        "original"
+      ],
+      "key": "P13",
+      "messages": [
+        "《民用航空货物运输管理规定》第四十条原文"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-mhgz-20240709_224699:F001:0c7704c9a898:U00041"
+      ]
+    },
+    {
+      "expect": [
+        "original"
+      ],
+      "key": "P14",
+      "messages": [
+        "《民用航空货物运输管理规定》第一条原文"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-mhgz-20240709_224699:F002:789d6c54f8ff:U00002"
+      ]
+    },
+    {
+      "expect": [
+        "mismatch"
+      ],
+      "key": "P15",
+      "messages": [
+        "《民用航空气象地面观测规范》（AP-66I-TM-2023-04）第八条原文"
+      ],
+      "options": [],
+      "required": [],
+      "targets": []
+    },
+    {
+      "expect": [
+        "validity"
+      ],
+      "key": "P16",
+      "messages": [
+        "现行民用航空气象地面观测规范第一条原文"
+      ],
+      "options": [],
+      "required": [],
+      "targets": []
+    },
+    {
+      "expect": [
+        "separate"
+      ],
+      "key": "P17",
+      "messages": [
+        "《民用航空人员体检合格证管理规则》和《交通运输部关于修改《民用航空人员体检合格证管理规则》的决定》第67.15条哪个标准更严格？"
+      ],
+      "options": [],
+      "required": [],
+      "targets": []
+    },
+    {
+      "expect": [
+        "version",
+        "unavailable",
+        "original"
+      ],
+      "key": "P18",
+      "messages": [
+        "《民用航空气象地面观测规范》第一条原文",
+        "2027年版",
+        "选第一个"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-gfxwj-20151102_8169:F001:1b73528e881b:U00013"
+      ]
+    },
+    {
+      "expect": [
+        "version",
+        "path"
+      ],
+      "key": "P19",
+      "messages": [
+        "《民用航空空中交通管制检查员管理办法》第八条直接引用了第七条吗？请给出一跳路径。",
+        "2010年版"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-gfxwj-20151102_8014:F001:1efa2f919c5c:U00010",
+        "caac-gfxwj-20151102_8014:F001:1efa2f919c5c:U00009"
+      ]
+    },
+    {
+      "expect": [
+        "version",
+        "path"
+      ],
+      "key": "P20",
+      "messages": [
+        "《民用航空空中交通管制检查员管理办法》第八条直接引用了第七条吗？请给出一跳路径。",
+        "2023年版"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-gfxwj-20231221_222392:F001:322de570ffe3:U00017",
+        "caac-gfxwj-20231221_222392:F001:322de570ffe3:U00016"
+      ]
+    },
+    {
+      "expect": [
+        "version",
+        "path"
+      ],
+      "key": "P21",
+      "messages": [
+        "《交通运输部关于修改《民用航空人员体检合格证管理规则》的决定》第67.15条直接引用了第67.43条吗？",
+        "R4"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-mhgz-20181219_193572:F000:30f4cd2e50c0:U00009",
+        "caac-mhgz-20181219_193572:F000:30f4cd2e50c0:U00023"
+      ]
+    },
+    {
+      "expect": [
+        "path"
+      ],
+      "key": "P22",
+      "messages": [
+        "《交通运输部关于修改《民用航空人员体检合格证管理规则》的决定》（ccar－67fs－r3）第67.15条直接引用第67.43条吗？"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-mhgz-20170612_44708:F001:991c946c209b:U00054",
+        "caac-mhgz-20170612_44708:F001:991c946c209b:U00068"
+      ]
+    },
+    {
+      "expect": [
+        "path"
+      ],
+      "key": "P23",
+      "messages": [
+        "AP-66I-TM-2023-04 第八条直接引用了哪些条款？"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-gfxwj-20231221_222392:F001:322de570ffe3:U00017",
+        "caac-gfxwj-20231221_222392:F001:322de570ffe3:U00016"
+      ]
+    },
+    {
+      "expect": [
+        "validity"
+      ],
+      "key": "P24",
+      "messages": [
+        "现行《民用航空空中交通管制检查员管理办法》第八条引用了哪些条款？"
+      ],
+      "options": [],
+      "required": [],
+      "targets": []
+    }
+  ],
+  "created": "2026-12-30T07:01:27.486+00:00",
+  "previous": "0102ef214d90be3dd70256a45c9b11d03965cf896a568f3cce898acde7a55e30",
+  "runtime": "80833ad41e47fb3c9d874807108687d8ce20d4f6eee7e922d8a63567c1a684a5"
+}

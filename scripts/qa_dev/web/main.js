@@ -11,6 +11,7 @@ const reasons = {ambiguous_goal:"确认问题方向", ambiguous_document:"确认
   ambiguous_version:"确认法规版本", version_not_found:"未定位到所选版本", unverified_version:"版本效力待核对",
   tool_rejected:"工具参数未通过核验",
   missing_fact:"待补充条件", missing_event:"确认事件情况", conflicting_facts:"条件冲突", choose_reference:"选择引用",
+  conflicting_identity:"文件信息不一致", multiple_addresses:"请分开核对", indistinguishable_sources:"来源待核对",
   conflicting_sources:"依据待核对", no_candidates:"未检索到依据", document_not_found:"未定位到条文",
   keyword_only:"仅有关键词候选", chat_timeout:"模型响应超时", model_budget:"本轮时间不足",
   model_unavailable:"模型暂不可用", chat_circuit:"模型调用已暂停", invalid_response:"模型返回格式异常",
@@ -161,6 +162,12 @@ function sourceDetails(t,c) {
   const label = node("span",c.title+" · "+c.label);
   if (t.candidate_only) label.append(node("small","候选","support warning"));
   else if (c.origin==="support") label.append(node("small","佐证","support"));
+  const pub = t.document_info?.[c.ref];
+  if (pub) {
+    const parts = [pub.amendment && "修改决定", pub.code, pub.listed && "目录日期 "+pub.listed,
+                   pub.copies>1 && pub.copies+" 处正文一致"].filter(Boolean);
+    if (parts.length) label.append(node("small",parts.join(" · "),"publication"));
+  }
   title.append(node("b",c.ref),label,node("span","查原文","hint"));
   const body = node("div",undefined,"sourceText");
   box.append(title,body);
@@ -519,6 +526,28 @@ function renderTurn(t) {
     content = "本轮核对范围为“"+chosen.value+"”。\n"+content;
   const submitted = Object.entries(t.submitted_facts || {}).map(([k,v])=>factText(k,v));
   wrap.append(node("p",[t.message,...submitted].join("\n"),"message"),meta,answerBody(wrap,t,content));
+  if (t.source_variants?.length) {
+    const variants = node("div",undefined,"variants");
+    const first = t.source_variants[0];
+    variants.append(node("small",[first.title,first.label,first.code].filter(Boolean).join(" · ")));
+    t.source_variants.forEach((source,index)=>{
+      const url = new URL(source.url);
+      if (url.protocol!=="https:" || !/(^|\.)caac\.gov\.cn$/i.test(url.hostname)) return;
+      const page = source.page_start;
+      let where = "";
+      if (page) {
+        const end = source.page_end;
+        where = " · 第 "+page+(end && end!==page ? "–"+end : "")+" 页";
+        if (/\.pdf$/i.test(url.pathname)) url.hash = "page="+page;
+      }
+      const a = node("a","核对原件 "+(index+1)+where);
+      a.href = url.href;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      variants.append(a);
+    });
+    wrap.append(variants);
+  }
   if (t.degraded && t.degraded!=="selection_unavailable") {
     const reason = {insufficient_path:"图谱路径不足，仅展示原文。",
       vector_unavailable:"向量服务暂时不可用，本轮已改用关键词检索。",
@@ -665,8 +694,8 @@ function renderPanel(c) {
   if (c.retry_query || c.retry_turn)
     $("quick").prepend(button("重试本题",()=>send("重试本题",{action:"auto"})));
   $("question").placeholder = c.clarification ?
-    (c.clarification.slot==="document" ? "直接回复文件名，或选择新话题…" :
-     c.clarification.slot==="version" ? "选择一个版本，或直接输入年份…" :
+    (c.clarification.slot==="document" ? "回复文件全名或文号，也可开启新话题…" :
+     c.clarification.slot==="version" ? "选择版本，或输入年份、文号…" :
      c.clarification.measure ? "输入实际数值和单位，也可以说不确定…" : "点选上方选项，或直接补充查询范围…") :
     "输入民航问题、文件名或需要核对的条号…";
   $("conditions").replaceChildren();

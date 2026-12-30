@@ -4,7 +4,7 @@ import re
 
 from .facts import BOOLEAN, HYPOTHETICAL, Changes, extract
 from .references import LABEL, ORDINAL, REFERENCE, looks_like_source
-from . import clarification, cross_route, scope
+from . import clarification, cross_route, docnames, scope
 from .cross_search import PathRequest
 
 NEW = re.compile(r"^(?:另(?:外)?(?:问|一个问题)|换个(?:话题|问题)|换一?件事|新话题|新问题|重新提问|新案例|(?:这是)?另(?:外)?一(?:起|架|件)|第二起)[，,:：。\s]*")
@@ -35,7 +35,7 @@ class Plan:
     resumed: dict | None = None
 
 
-def decide(context, turn):
+def decide(context, turn, *, base=None):
     message = turn.message
     force_new = turn.action == "new" or bool(NEW.match(message))
     if force_new:
@@ -55,6 +55,14 @@ def decide(context, turn):
     # a new event always take priority over a short reply such as “第二个”.
     pending = active.get("clarification")
     if active and turn.action!="source" and not turn.ref and not REFERENCE.search(text) and not report:
+        if m := docnames.CORRECT.fullmatch(text):
+            # A version correction may only re-open the options verified for this root.
+            for item in active.get("refinements",[]):
+                if item.get("publication_choice"):
+                    choice = item["publication_choice"]
+                    update = clarification.resolve(choice,m[1])
+                    if update and update[0] in {"refine","version_not_found","unverified_version"}:
+                        return Plan("refine",message,Changes(),refinement=update,resumed=choice)
         refinement = None if changed else clarification.switch_goal(active,message)
         if not refinement and pending and (clarification.NUMBER.fullmatch(text) or not looks_like_source(message)):
             answer = scope.reply_text(root,message) if pending["slot"] in scope.BUSINESS else message
@@ -89,7 +97,7 @@ def decide(context, turn):
             if active.get("topic")!="cross" and not (active.get("topic")=="report" and active.get("path_keys")):
                 raise cross_route.InvalidRequest("请先指定《文件全名》第几条，开始跨条追溯。")
             return Plan("cross_continue",message,delta,change=change)
-        request = cross_route.parse(message)
+        request = cross_route.parse(message,base=base)
         if request:
             return Plan("cross_new",message,extract(turn),path=request)
     if not force_new and (turn.action == "source" or looks_like_source(message)

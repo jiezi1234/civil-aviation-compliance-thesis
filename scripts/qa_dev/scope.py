@@ -198,6 +198,15 @@ def stated(options,text,kind=""):
             return supplied.pop()
     if kind=="start_event":
         text=re.sub(r"(?:拿到|收到了|接到)","收到",text)
+    if kind=="responsibility" and not NEGATIVE.search(text) and not UNCERTAIN.search(text):
+        if options[1][:4] in text or options[1][-4:] in text:
+            return options[1]
+        if re.search(r"(?:只问|指的是|我问的是|谁来|负责|正式|直接)"+re.escape(options[0]),text):
+            return options[0]
+    if kind=="position_limit" and not NEGATIVE.search(text):
+        hits=[label for label in options if any(k in text and len(k)>=2 for k in re.split("及|、|和",label))]
+        if len(hits)==1:
+            return hits[0]
     if kind=="process_step":
         text=re.split(r"[,。](?:我|只|想|我想|只想)?(?:问|查|核对|关心|关注)",text)[-1]
         picked=[label for label in options if label.startswith("将") and label[-2:] in text]

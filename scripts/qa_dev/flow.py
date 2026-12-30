@@ -13,6 +13,7 @@ class Question(BaseModel):
     model_config = ConfigDict(extra="forbid",str_strip_whitespace=True)
     # Filled by the dialogue controller only. Never accept a client-supplied scope or ID.
     _scope: dict | None = PrivateAttr(default=None)
+    _publication: str | None = PrivateAttr(default=None)
     question: str = Field(min_length=1,max_length=500)
     mode: Literal["vector","hybrid"] = "hybrid"
     hops: int = Field(default=2,ge=1,le=3,strict=True)
@@ -53,7 +54,7 @@ def run_scoped(sources,request,*,kind="query",index=None,settings=None,models=No
             request = request.model_copy(update={"question":body})
     if kind=="query" and not local_intent and request.mode=="hybrid":
         try:
-            path = cross_route.parse(request.question,request.hops)
+            path = cross_route.parse(request.question,request.hops,base=sources.base)
         except cross_route.InvalidRequest as exc:
             problem = str(exc)
         if path:

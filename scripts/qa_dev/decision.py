@@ -9,7 +9,10 @@ GAPS = {
     "no_candidates": "在当前开发库的检索范围内没有找到匹配条文。不能据此认定没有相关规定。",
     "no_direct_evidence": "本轮核对的条文不能直接回答这个问题。不能据此认定没有相关规定。",
     "document_not_found": "当前开发库未定位到指定的文件或条号，无法核对原文。不能据此认定该规定不存在。",
-    "version_not_found": "当前开发库未能定位到所选年份的版本，不能直接改用其他版本作答。",
+    "version_not_found": "未匹配到这个版本。请核对年份或文号，也可以重新选择上面的版本。",
+    "conflicting_identity": "文件名、文号或版本日期指向不同的记录。请核对后，重新给出要查的文件和条号。",
+    "indistinguishable_sources": "收录的文件标识不足以区分来源，暂时不能选定版本。请提供准确的文号。",
+    "multiple_addresses": "问题涉及多份文件、多个版本或条号。请先指定一份文件的一个版本和条号，分开核对。",
     "unverified_version": "仅凭开发库的版本名称无法判定现行效力或个案适用性。可以按明确的年份和条号查阅收录的原文。",
     "conflicting_sources": "本次查到的资料无法确定应采用哪项规定，暂不作出结论。需要进一步核对版本和适用范围。",
     "unresolved_scope": "目前还不能确定适用范围，不能把不同情形的规定合并成一个答案。",
@@ -99,14 +102,19 @@ def ask(prompt, reason=None):
 def address_issue(base, question, state):
     if state == "empty":
         return gap("document_not_found")
-    if hasattr(base,"addresses"):
-        pending = clarification.address(question, base)
-        if pending:
-            if pending["slot"]=="version" and clarification.CURRENT.search(question):
-                return gap("unverified_version")
-            return ask(pending)
-        if len(re.findall(clarification.LABEL, question)) == 1 and len(clarification.NAMES.findall(question)) <= 1:
-            return gap("conflicting_sources")
+    if state=="conflicting_sources":
+        from . import documents
+        out = gap(state, "同一条文的两份提取文本有差异，可能涉及排版或解析。暂不自动引用，请对照原件核对。")
+        match = documents.directory(base).locate(question)
+        if pointers := documents.variants(base,match.variants):
+            out["source_variants"] = pointers
+        return out
+    if state=="multiple_addresses":
+        return annotate(result("clarify", GAPS[state]), reason=state)
+    if state in GAPS:
+        return gap(state)
+    if hasattr(base,"addresses") and (pending := clarification.address(question,base)):
+        return ask(pending)
     return annotate(result("clarify", "本轮不能唯一确定条文。你要先核对哪一份文件的哪一条？"),
                     reason="ambiguous_document")
 

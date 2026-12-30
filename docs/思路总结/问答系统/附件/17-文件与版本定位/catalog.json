@@ -1,0 +1,28 @@
+{
+  "admitted": "14b505533772fe01a742f5a734b11e1ee0ceb3d19d6a4b8839e6eb6d118f81bd",
+  "catalog": "8b787d1e643e370e1ab924cb03fc17da308e22a46490ec334e7ff8d557a771fc",
+  "conflicts": {
+    "民用航空使用空域办法第99条": [
+      "caac-mhgz-20151102_8510:F001:7bc140c2f9bf:U00100",
+      "caac-mhgz-20171116_47595:F001:e4e65614bd19:U00104"
+    ]
+  },
+  "stats": {
+    "absent_label_blocked": 35,
+    "addresses": 13057,
+    "carriers": 244,
+    "choice_verified": 1271,
+    "code_address": 12589,
+    "coded_choice": 1249,
+    "codes": 204,
+    "multiple_conflict": 1,
+    "multiple_direct": 108,
+    "multiple_version": 596,
+    "publications": 236,
+    "rows": 13762,
+    "single_direct": 12295,
+    "single_version": 57,
+    "sources": 237,
+    "titles": 229
+  }
+}

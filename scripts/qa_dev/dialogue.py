@@ -4,7 +4,7 @@ from . import clarification, conversation, decision, facts, measurements, refere
 from .answer import FACT_NAMES, MESSAGES
 from .flow import Question, run_scoped
 from .routing import NEW, decide
-from . import cross_route
+from . import cross_route, docnames
 
 
 def _point(sources, previous, turn, plan,agent):
@@ -65,12 +65,20 @@ def _answer(sources, previous, turn, plan, run,agent):
             asked = plan.resumed or current.get("clarification")
             if asked and asked["slot"] in scope.BUSINESS:
                 frame["resolved_scope"] = asked
+            if asked and asked["slot"]=="version":
+                frame["clarification"] = asked
+                if state=="unknown":
+                    return frame, decision.gap(reason,"还不能确定你指的版本。核对到年份或文号后，可以继续回复。")
             return frame, decision.gap(reason)
         if state == "replace":
             refinements = [dict(slot="purpose",value=value,turn=turn.revision+1)]
             resolved = None
         else:
             pending = plan.resumed or current["clarification"]
+            if state == "detail":
+                prompt = dict(pending, supplement=value,
+                              question="已记下你补充的业务条件。还需要确认文件版本，请选一个版本或回复文号、年份。")
+                return current | {"clarification":prompt}, decision.ask(prompt)
             if state == "unclear":
                 pending = scope.narrower_prompt(pending,turn.message)
                 reminder = measurements.remind(pending,turn.message) if pending.get("measure") else pending
@@ -83,6 +91,15 @@ def _answer(sources, previous, turn, plan, run,agent):
                         refinements = refinements[:i]
                         break
             item = dict(slot=pending["slot"],value=value,turn=turn.revision+1)
+            if pending.get("publications"):
+                choice = pending["publications"][pending["options"].index(value)]
+                _,supplement = docnames.split_supplement(turn.message)
+                item.update(name="《"+choice["title"]+"》",publication=choice["source"],
+                            publication_choice=pending, supplement=supplement or pending.get("supplement"))
+                # Do not carry a business-branch proof across a change of publication.
+                refinements = refinements[:next((i for i,r in enumerate(refinements)
+                                                  if r["slot"]=="version"),len(refinements))]
+                resolved = None
             if pending["slot"] in scope.BUSINESS and (detail := scope.qualifier(turn.message,value)):
                 item["detail"] = detail
             refinements = [*refinements, item]
@@ -98,6 +115,9 @@ def _answer(sources, previous, turn, plan, run,agent):
             frame.update(path=plan.path.model_dump(),business=True)
         return frame, references.result("clarify", message, conflicts=sorted(delta.conflicts))
     values, basis = facts.merge(current, delta, turn.revision+1)
+    publication = next((r["publication"] for r in refinements if r.get("publication")),None)
+    if plan.kind=="refine" and current.get("topic")=="cross" and publication:
+        topic = "cross"
     if topic == "cross":
         if plan.kind=="cross_ref":
             handle,problem = references.choose(current,turn)
@@ -113,7 +133,9 @@ def _answer(sources, previous, turn, plan, run,agent):
             # A correction can invalidate the selected branch. Re-run from the start.
             request = request.model_copy(update={"option":1,"offset":0})
             prefix = []
-        out = agent(Question(question=root,facts=values),kind="cross",path=request,prefix=prefix)
+        question = Question(question=root,facts=values)
+        question._publication = publication
+        out = agent(question,kind="cross",path=request,prefix=prefix)
         if (plan.change and plan.change[0] in {"branch","extend","next","previous"} and current.get("path_keys")
                 and out["status"] in {"insufficient_path","option_unavailable"}):
             out["answer"] += "仍保留上次选中的路径。"
@@ -127,6 +149,7 @@ def _answer(sources, previous, turn, plan, run,agent):
             return current, decision.annotate(references.result("clarify",
                 "原问题和补充内容合计过长。请把查询范围和问题合成一句较短的新问题。"),reason="query_length")
         request = Question(question=query, facts=values)
+        request._publication = publication
         if refinements and refinements[-1]["slot"] in scope.BUSINESS:
             condition = resolved or {}
             key = "" if condition.get("measure") else refinements[-1]["value"]
@@ -140,7 +163,10 @@ def _answer(sources, previous, turn, plan, run,agent):
                 and any(t.get("error") == "cache_miss" for t in out.get("trace",[]))):
             out = agent(request,kind="local")
         pending = out.get("clarification")
-        if pending and (len(refinements) >= 2 or any(r["slot"] == pending["slot"] for r in refinements)):
+        # Address clarifications have their own bounded slots. They do not consume
+        # the two permitted business/purpose refinements.
+        used = sum(r["slot"] not in clarification.DOC_SLOTS for r in refinements)
+        if pending and (used >= 2 or any(r["slot"] == pending["slot"] for r in refinements)):
             # A repeated question is not evidence that the user omitted another fact.
             out.pop("clarification")
             if out.get("decision",{}).get("partial"):
@@ -273,7 +299,7 @@ def transition(sources, previous, turn, run,*,agent=None):
         return previous,out | dict(action="clarify",model_mode="local")
     action = "clarify"
     try:
-        plan = decide(previous, turn)
+        plan = decide(previous, turn, base=getattr(sources,"base",None))
         action = plan.kind
         scoped = agent or (lambda q,**ctx: run_scoped(sources,q,**ctx))
         current, reply = _answer(sources, previous, turn, plan, run,scoped)

@@ -316,3 +316,43 @@ def documented_status(q, parts):
                 support={b.condition: [b.row["unit_id"]] for b in pair},
                 proofs=proofs,
             )
+
+
+ISSUER = re.compile(r"([^,]{2,20}?)由([^,]{2,28}?)(颁发|签发|批准|核发|审批|审定)")
+ORGANIZER = re.compile(r"([^,]{2,28}?)负责((?:组织|具体|统一)办理.{2,25}?(?:具体事宜|相关事宜|有关事项))")
+DIMENSION = re.compile(
+    r"(?:^|,)([\u3400-\u9fff、]{2,20}?)(?:上|处|部位)(?:每个字的|的)?"
+    r"(字高|字宽|高度|宽度|间距|长度|尺寸)((?:不小于|不低于|不超过|至少为|不得大于)\d+(?:\.\d+)?(?:厘米|毫米|米))"
+)
+
+
+def responsibilities(q, parts):
+    """A formal issuer and the office organizing the same transaction can be distinct."""
+    if not re.search(r"谁|哪个(?:单位|机构|部门)|哪一方|谁负责", q):
+        return None
+    for a, b in zip(parts, parts[1:]):
+        issue = ISSUER.fullmatch(a.text)
+        org = ORGANIZER.fullmatch(b.text)
+        if not issue or not org or issue[1]+issue[3] not in org[2] or issue[3] not in q:
+            continue
+        if issue[1] not in q or org[1] == issue[2]:
+            continue
+        return build(q, "phase", [a.branch(issue[3], issue[2]), b.branch(org[2], org[1])],
+                     reason="responsibility")
+    return None
+
+
+def position_limits(q, parts):
+    """Compare parallel location-specific bounds of the same quantity in one sentence."""
+    for part in parts:
+        found = list(DIMENSION.finditer(part.text))
+        if not 2 <= len(found) <= 3 or len({m[2] for m in found}) != 1 or found[0][2] not in q:
+            continue
+        if len({re.search(r"[毫厘]?米$",m[3])[0] for m in found}) != 1:
+            continue
+        labels = [m[1].rsplit("在",1)[-1] for m in found]
+        if any("除" in label or label.endswith("外") for label in labels):
+            continue
+        return build(q, "location", [part.branch(label,m[3]) for label,m in zip(labels,found,strict=True)],
+                     lead="你指的是哪个部位？", reason="position_limit")
+    return None

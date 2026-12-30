@@ -1,0 +1,3928 @@
+{
+  "finished": "2026-12-30T07:09:40.267+00:00",
+  "health": {
+    "agent": {
+      "decision_policy": "evidence-v1",
+      "engine": "LangGraph",
+      "read_only": true,
+      "tool_diagnostics": "v1",
+      "tools": [
+        "search_clauses",
+        "lookup_entities",
+        "find_clause_paths",
+        "get_clauses"
+      ]
+    },
+    "chat_model": "deepseek-flash",
+    "clauses": 13762,
+    "cross": {
+      "by_rule": {
+        "bare": 660,
+        "chapter": 27,
+        "event_form": 1,
+        "form_channel": 2,
+        "internal": 2037,
+        "listed": 731,
+        "named": 22,
+        "system_time": 2
+      },
+      "by_type": {
+        "REFERS_TO": 3477,
+        "REFINES_PROCEDURE": 3,
+        "SPECIFIES_DEADLINE": 2
+      },
+      "carriers": 244,
+      "clauses": 13762,
+      "edges": 3482,
+      "excluded": {
+        "article_missing_or_ambiguous": 187,
+        "no_local_cue": 81,
+        "self": 19,
+        "title_missing_or_ambiguous": 70,
+        "unparsed_scope": 4,
+        "unqualified_decimal": 2,
+        "unresolved_list": 11,
+        "version_code_unconfirmed": 27
+      },
+      "linked_and_support": 3145,
+      "published": false,
+      "release_id": "80975f8843ca0ac28ce22b643386384565fcb4a792dae34df6255d393b0224ae",
+      "sources": 237,
+      "starts": 1549
+    },
+    "dialogue_release": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+    "embedding_model": "text-embedding-v3",
+    "live_models": true,
+    "pieces": 21694,
+    "published": false,
+    "release_id": "f13c8f4dbc0f2996d8fc9035fd9978b250a2a2219d96ccd6e579be943a1f7f06",
+    "retrieval": {
+      "fusion": "rrf",
+      "keyword_clauses": 13762,
+      "methods": [
+        "chroma",
+        "fts5"
+      ],
+      "scope": "development",
+      "vector_pieces": 21694
+    }
+  },
+  "lock": "6a676b7f6cf7a20a63d5dd83c859017a922666f0aed1a0816421a09100958980",
+  "runs": {
+    "B04": [
+      {
+        "context": {
+          "basis": {},
+          "clarification": {
+            "options": [
+              "AP-66I-TM-2010-01 · 目录日期 2010-10-22",
+              "AP-66I-TM-2023-03 · 目录日期 2023-12-08"
+            ],
+            "publications": [
+              {
+                "code": "AP-66I-TM-2010-01",
+                "effective": "",
+                "listed": "2010-10-22",
+                "source": "caac-gfxwj-20151102_8015",
+                "title": "民用航空空中交通管制员执照管理办法",
+                "year": "2010"
+              },
+              {
+                "code": "AP-66I-TM-2023-03",
+                "effective": "",
+                "listed": "2023-12-08",
+                "source": "caac-gfxwj-20231221_222393",
+                "title": "民用航空空中交通管制员执照管理办法",
+                "year": "2023"
+              }
+            ],
+            "question": "《民用航空空中交通管制员执照管理办法》有多个版本。你要核对哪个版本的第五十三条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+            "slot": "version"
+          },
+          "facts": {},
+          "pending": [],
+          "refs": [],
+          "root": "按《民用航空空中交通管制员执照管理办法》第五十三条，办理管制员执照颁发，我只问其中一个环节，具体是哪个机构负责？",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "new",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 6.19,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 0,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": []
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "clarify",
+            "tools": [],
+            "validity": "unknown"
+          },
+          "answer": "《民用航空空中交通管制员执照管理办法》有多个版本。你要核对哪个版本的第五十三条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+          "citations": [],
+          "clarification": {
+            "options": [
+              "AP-66I-TM-2010-01 · 目录日期 2010-10-22",
+              "AP-66I-TM-2023-03 · 目录日期 2023-12-08"
+            ],
+            "publications": [
+              {
+                "code": "AP-66I-TM-2010-01",
+                "effective": "",
+                "listed": "2010-10-22",
+                "source": "caac-gfxwj-20151102_8015",
+                "title": "民用航空空中交通管制员执照管理办法",
+                "year": "2010"
+              },
+              {
+                "code": "AP-66I-TM-2023-03",
+                "effective": "",
+                "listed": "2023-12-08",
+                "source": "caac-gfxwj-20231221_222393",
+                "title": "民用航空空中交通管制员执照管理办法",
+                "year": "2023"
+              }
+            ],
+            "question": "《民用航空空中交通管制员执照管理办法》有多个版本。你要核对哪个版本的第五十三条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+            "slot": "version"
+          },
+          "decision": {
+            "action": "clarify",
+            "partial": false,
+            "reason": "ambiguous_version"
+          },
+          "message": "按《民用航空空中交通管制员执照管理办法》第五十三条，办理管制员执照颁发，我只问其中一个环节，具体是哪个机构负责？",
+          "model_mode": "local",
+          "paths": [],
+          "revision": 1,
+          "status": "clarify"
+        },
+        "sources": {}
+      },
+      {
+        "context": {
+          "basis": {},
+          "clarification": {
+            "options": [
+              "AP-66I-TM-2010-01 · 目录日期 2010-10-22",
+              "AP-66I-TM-2023-03 · 目录日期 2023-12-08"
+            ],
+            "publications": [
+              {
+                "code": "AP-66I-TM-2010-01",
+                "effective": "",
+                "listed": "2010-10-22",
+                "source": "caac-gfxwj-20151102_8015",
+                "title": "民用航空空中交通管制员执照管理办法",
+                "year": "2010"
+              },
+              {
+                "code": "AP-66I-TM-2023-03",
+                "effective": "",
+                "listed": "2023-12-08",
+                "source": "caac-gfxwj-20231221_222393",
+                "title": "民用航空空中交通管制员执照管理办法",
+                "year": "2023"
+              }
+            ],
+            "question": "已记下你补充的业务条件。还需要确认文件版本，请选一个版本或回复文号、年份。",
+            "slot": "version",
+            "supplement": "问的是组织办理颁发的具体事宜"
+          },
+          "facts": {},
+          "pending": [],
+          "refs": [],
+          "root": "按《民用航空空中交通管制员执照管理办法》第五十三条，办理管制员执照颁发，我只问其中一个环节，具体是哪个机构负责？",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "refine",
+          "answer": "已记下你补充的业务条件。还需要确认文件版本，请选一个版本或回复文号、年份。",
+          "citations": [],
+          "clarification": {
+            "options": [
+              "AP-66I-TM-2010-01 · 目录日期 2010-10-22",
+              "AP-66I-TM-2023-03 · 目录日期 2023-12-08"
+            ],
+            "publications": [
+              {
+                "code": "AP-66I-TM-2010-01",
+                "effective": "",
+                "listed": "2010-10-22",
+                "source": "caac-gfxwj-20151102_8015",
+                "title": "民用航空空中交通管制员执照管理办法",
+                "year": "2010"
+              },
+              {
+                "code": "AP-66I-TM-2023-03",
+                "effective": "",
+                "listed": "2023-12-08",
+                "source": "caac-gfxwj-20231221_222393",
+                "title": "民用航空空中交通管制员执照管理办法",
+                "year": "2023"
+              }
+            ],
+            "question": "已记下你补充的业务条件。还需要确认文件版本，请选一个版本或回复文号、年份。",
+            "slot": "version",
+            "supplement": "问的是组织办理颁发的具体事宜"
+          },
+          "decision": {
+            "action": "clarify",
+            "partial": false,
+            "reason": "ambiguous_version"
+          },
+          "message": "问的是组织办理颁发的具体事宜。",
+          "model_mode": "local",
+          "paths": [],
+          "revision": 2,
+          "status": "clarify"
+        },
+        "sources": {}
+      },
+      {
+        "context": {
+          "basis": {},
+          "facts": {},
+          "pending": [],
+          "refinements": [
+            {
+              "name": "《民用航空空中交通管制员执照管理办法》",
+              "publication": "caac-gfxwj-20151102_8015",
+              "publication_choice": {
+                "options": [
+                  "AP-66I-TM-2010-01 · 目录日期 2010-10-22",
+                  "AP-66I-TM-2023-03 · 目录日期 2023-12-08"
+                ],
+                "publications": [
+                  {
+                    "code": "AP-66I-TM-2010-01",
+                    "effective": "",
+                    "listed": "2010-10-22",
+                    "source": "caac-gfxwj-20151102_8015",
+                    "title": "民用航空空中交通管制员执照管理办法",
+                    "year": "2010"
+                  },
+                  {
+                    "code": "AP-66I-TM-2023-03",
+                    "effective": "",
+                    "listed": "2023-12-08",
+                    "source": "caac-gfxwj-20231221_222393",
+                    "title": "民用航空空中交通管制员执照管理办法",
+                    "year": "2023"
+                  }
+                ],
+                "question": "已记下你补充的业务条件。还需要确认文件版本，请选一个版本或回复文号、年份。",
+                "slot": "version",
+                "supplement": "问的是组织办理颁发的具体事宜"
+              },
+              "slot": "version",
+              "supplement": "问的是组织办理颁发的具体事宜",
+              "turn": 3,
+              "value": "AP-66I-TM-2010-01 · 目录日期 2010-10-22"
+            }
+          ],
+          "refs": [
+            {
+              "end": 49,
+              "file": "c02cb55f3997d0c542b2f4fe83720d318e916f4a731b66b05c1f2939f3b7db52",
+              "label": "第五十三条",
+              "quote_sha": "d8c3930c4469dce869751b00cec66db2b0b3976ab314e9ca24df292fa43fc9d3",
+              "ref": "E1",
+              "sha": "10b517518168b6ffc29e58c7bccd6685253720fb28a0eab49555a78d2ae2b581",
+              "start": 18,
+              "title": "民用航空空中交通管制员执照管理办法",
+              "unit_id": "caac-gfxwj-20151102_8015:F001:c02cb55f3997:U00056",
+              "version": "caac-gfxwj-20151102_8015:F001:c02cb55f3997"
+            }
+          ],
+          "root": "按《民用航空空中交通管制员执照管理办法》第五十三条，办理管制员执照颁发，我只问其中一个环节，具体是哪个机构负责？",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "refine",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 2120.61,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [
+                "select"
+              ],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 1,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": [
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 931.3,
+                  "limit_ms": 4306,
+                  "stage": "embedding",
+                  "status": "ok"
+                },
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 351.29,
+                  "limit_ms": 14994,
+                  "stage": "select",
+                  "status": "ok"
+                }
+              ]
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "source_only",
+            "tools": [
+              {
+                "backend": "chroma+fts5",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 1744.49,
+                "keyword_count": 1,
+                "order": 1,
+                "overlap": 1,
+                "status": "ok",
+                "tool": "search_clauses",
+                "vector_count": 1
+              },
+              {
+                "backend": "sqlite",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 2.44,
+                "order": 2,
+                "proofs": 0,
+                "status": "ok",
+                "tool": "get_clauses"
+              }
+            ],
+            "validity": "unknown"
+          },
+          "answer": "以下为法规原文摘录，适用版本与个案条件尚未核定。\n[E1] 《民用航空空中交通管制员执照管理办法》第五十三条\n民航局空管行业管理办公室负责组织办理管制员执照颁发的具体事宜。",
+          "citations": [
+            {
+              "body_sha256": "10b517518168b6ffc29e58c7bccd6685253720fb28a0eab49555a78d2ae2b581",
+              "doc_version_id": "caac-gfxwj-20151102_8015:F001:c02cb55f3997",
+              "end": 49,
+              "file_sha256": "c02cb55f3997d0c542b2f4fe83720d318e916f4a731b66b05c1f2939f3b7db52",
+              "flags": "",
+              "focus": "民航局空管行业管理办公室负责组织办理管制员执照颁发的具体事宜。",
+              "label": "第五十三条",
+              "origin": "selection",
+              "ref": "E1",
+              "start": 18,
+              "title": "民用航空空中交通管制员执照管理办法",
+              "unit_id": "caac-gfxwj-20151102_8015:F001:c02cb55f3997:U00056",
+              "url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103346787918575.pdf"
+            }
+          ],
+          "decision": {
+            "action": "answer",
+            "partial": false,
+            "reason": "verified_source"
+          },
+          "document_info": {
+            "E1": {
+              "amendment": false,
+              "code": "AP-66I-TM-2010-01",
+              "conflict": false,
+              "copies": 1,
+              "listed": "2010-10-22"
+            }
+          },
+          "message": "2010年版",
+          "model_mode": "online",
+          "paths": [],
+          "revision": 3,
+          "status": "source_only"
+        },
+        "sources": {
+          "E1": {
+            "end": 49,
+            "focus": "民航局空管行业管理办公室负责组织办理管制员执照颁发的具体事宜。",
+            "source": {
+              "authority": "source_only",
+              "body_sha256": "10b517518168b6ffc29e58c7bccd6685253720fb28a0eab49555a78d2ae2b581",
+              "doc_version_id": "caac-gfxwj-20151102_8015:F001:c02cb55f3997",
+              "file_sha256": "c02cb55f3997d0c542b2f4fe83720d318e916f4a731b66b05c1f2939f3b7db52",
+              "flags": "",
+              "label": "第五十三条",
+              "page_end": 17,
+              "page_start": 16,
+              "review_status": "pending",
+              "source_id": "caac-gfxwj-20151102_8015",
+              "span": [
+                0,
+                49,
+                "第五十三条　管制员执照由民航局颁发。民航局空管行业管理办公室负责组织办理管制员执照颁发的具体事宜。"
+              ],
+              "title": "民用航空空中交通管制员执照管理办法",
+              "unit_id": "caac-gfxwj-20151102_8015:F001:c02cb55f3997:U00056",
+              "url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103346787918575.pdf"
+            },
+            "start": 18
+          }
+        }
+      }
+    ],
+    "B06": [
+      {
+        "context": {
+          "basis": {},
+          "clarification": {
+            "options": [
+              "CCAR-45-R3 · 目录日期 2022-07-12",
+              "CCAR-45-R4 · 目录日期 2026-11-11"
+            ],
+            "publications": [
+              {
+                "code": "CCAR-45-R3",
+                "effective": "",
+                "listed": "2022-07-12",
+                "source": "caac-mhgz-20220815_214953",
+                "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                "year": "2022"
+              },
+              {
+                "code": "CCAR-45-R4",
+                "effective": "",
+                "listed": "2026-11-11",
+                "source": "caac-mhgz-20261201_232154",
+                "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                "year": "2026"
+              }
+            ],
+            "question": "《交通运输部关于修改《民用航空器国籍登记规定》的决定》有多个版本。你要核对哪个版本的第二十五条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+            "slot": "version"
+          },
+          "facts": {},
+          "pending": [],
+          "refs": [],
+          "root": "按《交通运输部关于修改《民用航空器国籍登记规定》的决定》第二十五条，我们在喷涂飞机的国籍标志和登记标志，除了短横线，我这处的字高至少要多少厘米？",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "new",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 2.24,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 0,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": []
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "clarify",
+            "tools": [],
+            "validity": "unknown"
+          },
+          "answer": "《交通运输部关于修改《民用航空器国籍登记规定》的决定》有多个版本。你要核对哪个版本的第二十五条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+          "citations": [],
+          "clarification": {
+            "options": [
+              "CCAR-45-R3 · 目录日期 2022-07-12",
+              "CCAR-45-R4 · 目录日期 2026-11-11"
+            ],
+            "publications": [
+              {
+                "code": "CCAR-45-R3",
+                "effective": "",
+                "listed": "2022-07-12",
+                "source": "caac-mhgz-20220815_214953",
+                "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                "year": "2022"
+              },
+              {
+                "code": "CCAR-45-R4",
+                "effective": "",
+                "listed": "2026-11-11",
+                "source": "caac-mhgz-20261201_232154",
+                "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                "year": "2026"
+              }
+            ],
+            "question": "《交通运输部关于修改《民用航空器国籍登记规定》的决定》有多个版本。你要核对哪个版本的第二十五条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+            "slot": "version"
+          },
+          "decision": {
+            "action": "clarify",
+            "partial": false,
+            "reason": "ambiguous_version"
+          },
+          "message": "按《交通运输部关于修改《民用航空器国籍登记规定》的决定》第二十五条，我们在喷涂飞机的国籍标志和登记标志，除了短横线，我这处的字高至少要多少厘米？",
+          "model_mode": "local",
+          "paths": [],
+          "revision": 1,
+          "status": "clarify"
+        },
+        "sources": {}
+      },
+      {
+        "context": {
+          "basis": {},
+          "clarification": {
+            "options": [
+              "CCAR-45-R3 · 目录日期 2022-07-12",
+              "CCAR-45-R4 · 目录日期 2026-11-11"
+            ],
+            "publications": [
+              {
+                "code": "CCAR-45-R3",
+                "effective": "",
+                "listed": "2022-07-12",
+                "source": "caac-mhgz-20220815_214953",
+                "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                "year": "2022"
+              },
+              {
+                "code": "CCAR-45-R4",
+                "effective": "",
+                "listed": "2026-11-11",
+                "source": "caac-mhgz-20261201_232154",
+                "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                "year": "2026"
+              }
+            ],
+            "question": "已记下你补充的业务条件。还需要确认文件版本，请选一个版本或回复文号、年份。",
+            "slot": "version",
+            "supplement": "我说的是机身上的字"
+          },
+          "facts": {},
+          "pending": [],
+          "refs": [],
+          "root": "按《交通运输部关于修改《民用航空器国籍登记规定》的决定》第二十五条，我们在喷涂飞机的国籍标志和登记标志，除了短横线，我这处的字高至少要多少厘米？",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "refine",
+          "answer": "已记下你补充的业务条件。还需要确认文件版本，请选一个版本或回复文号、年份。",
+          "citations": [],
+          "clarification": {
+            "options": [
+              "CCAR-45-R3 · 目录日期 2022-07-12",
+              "CCAR-45-R4 · 目录日期 2026-11-11"
+            ],
+            "publications": [
+              {
+                "code": "CCAR-45-R3",
+                "effective": "",
+                "listed": "2022-07-12",
+                "source": "caac-mhgz-20220815_214953",
+                "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                "year": "2022"
+              },
+              {
+                "code": "CCAR-45-R4",
+                "effective": "",
+                "listed": "2026-11-11",
+                "source": "caac-mhgz-20261201_232154",
+                "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                "year": "2026"
+              }
+            ],
+            "question": "已记下你补充的业务条件。还需要确认文件版本，请选一个版本或回复文号、年份。",
+            "slot": "version",
+            "supplement": "我说的是机身上的字"
+          },
+          "decision": {
+            "action": "clarify",
+            "partial": false,
+            "reason": "ambiguous_version"
+          },
+          "message": "我说的是机身上的字。",
+          "model_mode": "local",
+          "paths": [],
+          "revision": 2,
+          "status": "clarify"
+        },
+        "sources": {}
+      },
+      {
+        "context": {
+          "basis": {},
+          "facts": {},
+          "pending": [],
+          "refinements": [
+            {
+              "name": "《交通运输部关于修改《民用航空器国籍登记规定》的决定》",
+              "publication": "caac-mhgz-20261201_232154",
+              "publication_choice": {
+                "options": [
+                  "CCAR-45-R3 · 目录日期 2022-07-12",
+                  "CCAR-45-R4 · 目录日期 2026-11-11"
+                ],
+                "publications": [
+                  {
+                    "code": "CCAR-45-R3",
+                    "effective": "",
+                    "listed": "2022-07-12",
+                    "source": "caac-mhgz-20220815_214953",
+                    "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                    "year": "2022"
+                  },
+                  {
+                    "code": "CCAR-45-R4",
+                    "effective": "",
+                    "listed": "2026-11-11",
+                    "source": "caac-mhgz-20261201_232154",
+                    "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                    "year": "2026"
+                  }
+                ],
+                "question": "已记下你补充的业务条件。还需要确认文件版本，请选一个版本或回复文号、年份。",
+                "slot": "version",
+                "supplement": "我说的是机身上的字"
+              },
+              "slot": "version",
+              "supplement": "我说的是机身上的字",
+              "turn": 3,
+              "value": "CCAR-45-R4 · 目录日期 2026-11-11"
+            }
+          ],
+          "refs": [
+            {
+              "end": 126,
+              "file": "4cf08414458ee032d42a9ed71da34bef022e2235fb365141e07578a88fd1a846",
+              "label": "第二十五条",
+              "quote_sha": "12fcd7d6ba7e277598a2cd21892b40e68ed4400e1e1faaaf03d66a4a34ab2c5b",
+              "ref": "E1",
+              "sha": "a4a9aff7113693ea85fa3063881610f85457a3fd5b6cae6ee8c571ee73c85db0",
+              "start": 69,
+              "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+              "unit_id": "caac-mhgz-20261201_232154:F000:4cf08414458e:U00029",
+              "version": "caac-mhgz-20261201_232154:F000:4cf08414458e"
+            }
+          ],
+          "root": "按《交通运输部关于修改《民用航空器国籍登记规定》的决定》第二十五条，我们在喷涂飞机的国籍标志和登记标志，除了短横线，我这处的字高至少要多少厘米？",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "refine",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 1069.77,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [
+                "select"
+              ],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 1,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": [
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 171.72,
+                  "limit_ms": 4994,
+                  "stage": "embedding",
+                  "status": "ok"
+                },
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 738.33,
+                  "limit_ms": 14994,
+                  "stage": "select",
+                  "status": "ok"
+                }
+              ]
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "source_only",
+            "tools": [
+              {
+                "backend": "chroma+fts5",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 316.28,
+                "keyword_count": 1,
+                "order": 1,
+                "overlap": 1,
+                "status": "ok",
+                "tool": "search_clauses",
+                "vector_count": 1
+              },
+              {
+                "backend": "sqlite",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 1.47,
+                "order": 2,
+                "proofs": 0,
+                "status": "ok",
+                "tool": "get_clauses"
+              }
+            ],
+            "validity": "unknown"
+          },
+          "answer": "以下为法规原文摘录，适用版本与个案条件尚未核定。\n[E1] 《交通运输部关于修改《民用航空器国籍登记规定》的决定》第二十五条\n（二）除短横线外，机翼及飞艇、气球上每个字的字高不小于５０厘米，机身、垂直尾翼、尾梁上每个字的字高不小于３０厘米；",
+          "citations": [
+            {
+              "body_sha256": "a4a9aff7113693ea85fa3063881610f85457a3fd5b6cae6ee8c571ee73c85db0",
+              "doc_version_id": "caac-mhgz-20261201_232154:F000:4cf08414458e",
+              "end": 126,
+              "file_sha256": "4cf08414458ee032d42a9ed71da34bef022e2235fb365141e07578a88fd1a846",
+              "flags": "",
+              "focus": "（二）除短横线外，机翼及飞艇、气球上每个字的字高不小于５０厘米，机身、垂直尾翼、尾梁上每个字的字高不小于３０厘米；",
+              "label": "第二十五条",
+              "origin": "selection",
+              "ref": "E1",
+              "start": 69,
+              "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+              "unit_id": "caac-mhgz-20261201_232154:F000:4cf08414458e:U00029",
+              "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202612/t20261201_232154.html"
+            }
+          ],
+          "decision": {
+            "action": "answer",
+            "partial": false,
+            "reason": "verified_source"
+          },
+          "document_info": {
+            "E1": {
+              "amendment": true,
+              "code": "CCAR-45-R4",
+              "conflict": false,
+              "copies": 1,
+              "listed": "2026-11-11"
+            }
+          },
+          "message": "CCAR-45-R4",
+          "model_mode": "online",
+          "paths": [],
+          "revision": 3,
+          "status": "source_only"
+        },
+        "sources": {
+          "E1": {
+            "end": 126,
+            "focus": "（二）除短横线外，机翼及飞艇、气球上每个字的字高不小于５０厘米，机身、垂直尾翼、尾梁上每个字的字高不小于３０厘米；",
+            "source": {
+              "authority": "source_only",
+              "body_sha256": "a4a9aff7113693ea85fa3063881610f85457a3fd5b6cae6ee8c571ee73c85db0",
+              "doc_version_id": "caac-mhgz-20261201_232154:F000:4cf08414458e",
+              "file_sha256": "4cf08414458ee032d42a9ed71da34bef022e2235fb365141e07578a88fd1a846",
+              "flags": "",
+              "label": "第二十五条",
+              "page_end": null,
+              "page_start": null,
+              "review_status": "pending",
+              "source_id": "caac-mhgz-20261201_232154",
+              "span": [
+                0,
+                277,
+                "第二十五条　民用航空器上国籍标志和登记标志的字体和尺寸应当符合下列规定：\n（一）字母、数字、短横线（以下简称字）均由不加装饰的实线构成；\n（二）除短横线外，机翼及飞艇、气球上每个字的字高不小于５０厘米，机身、垂直尾翼、尾梁上每个字的字高不小于３０厘米；\n（三）每个字的字宽和短横线的长度为字高的三分之二；\n（四）每个字的笔画的宽度为字高的六分之一；\n（五）每两个字的间隔不小于字宽的四分之一，不大于字宽的四分之三；\n（六）每个单独一组的国籍标志和登记标志的字高应相等。\n民用航空器上国籍标志和登记标志的字体或尺寸不符合本条前款规定的，应当经过民航局核准。"
+              ],
+              "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+              "unit_id": "caac-mhgz-20261201_232154:F000:4cf08414458e:U00029",
+              "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202612/t20261201_232154.html"
+            },
+            "start": 69
+          }
+        }
+      }
+    ],
+    "E04": [
+      {
+        "context": {
+          "basis": {},
+          "clarification": {
+            "options": [
+              "AP-66I-TM-2010-01 · 目录日期 2010-10-22",
+              "AP-66I-TM-2023-03 · 目录日期 2023-12-08"
+            ],
+            "publications": [
+              {
+                "code": "AP-66I-TM-2010-01",
+                "effective": "",
+                "listed": "2010-10-22",
+                "source": "caac-gfxwj-20151102_8015",
+                "title": "民用航空空中交通管制员执照管理办法",
+                "year": "2010"
+              },
+              {
+                "code": "AP-66I-TM-2023-03",
+                "effective": "",
+                "listed": "2023-12-08",
+                "source": "caac-gfxwj-20231221_222393",
+                "title": "民用航空空中交通管制员执照管理办法",
+                "year": "2023"
+              }
+            ],
+            "question": "《民用航空空中交通管制员执照管理办法》有多个版本。你要核对哪个版本的第五十三条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+            "slot": "version"
+          },
+          "facts": {},
+          "pending": [],
+          "refs": [],
+          "root": "按《民用航空空中交通管制员执照管理办法》第五十三条，问的是组织办理颁发的具体事宜。办理管制员执照颁发，我只问其中一个环节，具体是哪个机构负责？",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "new",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 1.7,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 0,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": []
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "clarify",
+            "tools": [],
+            "validity": "unknown"
+          },
+          "answer": "《民用航空空中交通管制员执照管理办法》有多个版本。你要核对哪个版本的第五十三条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+          "citations": [],
+          "clarification": {
+            "options": [
+              "AP-66I-TM-2010-01 · 目录日期 2010-10-22",
+              "AP-66I-TM-2023-03 · 目录日期 2023-12-08"
+            ],
+            "publications": [
+              {
+                "code": "AP-66I-TM-2010-01",
+                "effective": "",
+                "listed": "2010-10-22",
+                "source": "caac-gfxwj-20151102_8015",
+                "title": "民用航空空中交通管制员执照管理办法",
+                "year": "2010"
+              },
+              {
+                "code": "AP-66I-TM-2023-03",
+                "effective": "",
+                "listed": "2023-12-08",
+                "source": "caac-gfxwj-20231221_222393",
+                "title": "民用航空空中交通管制员执照管理办法",
+                "year": "2023"
+              }
+            ],
+            "question": "《民用航空空中交通管制员执照管理办法》有多个版本。你要核对哪个版本的第五十三条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+            "slot": "version"
+          },
+          "decision": {
+            "action": "clarify",
+            "partial": false,
+            "reason": "ambiguous_version"
+          },
+          "message": "按《民用航空空中交通管制员执照管理办法》第五十三条，问的是组织办理颁发的具体事宜。办理管制员执照颁发，我只问其中一个环节，具体是哪个机构负责？",
+          "model_mode": "local",
+          "paths": [],
+          "revision": 1,
+          "status": "clarify"
+        },
+        "sources": {}
+      },
+      {
+        "context": {
+          "basis": {},
+          "facts": {},
+          "pending": [],
+          "refinements": [
+            {
+              "name": "《民用航空空中交通管制员执照管理办法》",
+              "publication": "caac-gfxwj-20151102_8015",
+              "publication_choice": {
+                "options": [
+                  "AP-66I-TM-2010-01 · 目录日期 2010-10-22",
+                  "AP-66I-TM-2023-03 · 目录日期 2023-12-08"
+                ],
+                "publications": [
+                  {
+                    "code": "AP-66I-TM-2010-01",
+                    "effective": "",
+                    "listed": "2010-10-22",
+                    "source": "caac-gfxwj-20151102_8015",
+                    "title": "民用航空空中交通管制员执照管理办法",
+                    "year": "2010"
+                  },
+                  {
+                    "code": "AP-66I-TM-2023-03",
+                    "effective": "",
+                    "listed": "2023-12-08",
+                    "source": "caac-gfxwj-20231221_222393",
+                    "title": "民用航空空中交通管制员执照管理办法",
+                    "year": "2023"
+                  }
+                ],
+                "question": "《民用航空空中交通管制员执照管理办法》有多个版本。你要核对哪个版本的第五十三条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+                "slot": "version"
+              },
+              "slot": "version",
+              "supplement": null,
+              "turn": 2,
+              "value": "AP-66I-TM-2010-01 · 目录日期 2010-10-22"
+            }
+          ],
+          "refs": [
+            {
+              "end": 49,
+              "file": "c02cb55f3997d0c542b2f4fe83720d318e916f4a731b66b05c1f2939f3b7db52",
+              "label": "第五十三条",
+              "quote_sha": "d8c3930c4469dce869751b00cec66db2b0b3976ab314e9ca24df292fa43fc9d3",
+              "ref": "E1",
+              "sha": "10b517518168b6ffc29e58c7bccd6685253720fb28a0eab49555a78d2ae2b581",
+              "start": 18,
+              "title": "民用航空空中交通管制员执照管理办法",
+              "unit_id": "caac-gfxwj-20151102_8015:F001:c02cb55f3997:U00056",
+              "version": "caac-gfxwj-20151102_8015:F001:c02cb55f3997"
+            }
+          ],
+          "root": "按《民用航空空中交通管制员执照管理办法》第五十三条，问的是组织办理颁发的具体事宜。办理管制员执照颁发，我只问其中一个环节，具体是哪个机构负责？",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "refine",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 820.46,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [
+                "select"
+              ],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 1,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": [
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 196.49,
+                  "limit_ms": 4994,
+                  "stage": "embedding",
+                  "status": "ok"
+                },
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 480.43,
+                  "limit_ms": 14994,
+                  "stage": "select",
+                  "status": "ok"
+                }
+              ]
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "source_only",
+            "tools": [
+              {
+                "backend": "chroma+fts5",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 325.65,
+                "keyword_count": 1,
+                "order": 1,
+                "overlap": 1,
+                "status": "ok",
+                "tool": "search_clauses",
+                "vector_count": 1
+              },
+              {
+                "backend": "sqlite",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 2.5,
+                "order": 2,
+                "proofs": 0,
+                "status": "ok",
+                "tool": "get_clauses"
+              }
+            ],
+            "validity": "unknown"
+          },
+          "answer": "以下为法规原文摘录，适用版本与个案条件尚未核定。\n[E1] 《民用航空空中交通管制员执照管理办法》第五十三条\n民航局空管行业管理办公室负责组织办理管制员执照颁发的具体事宜。",
+          "citations": [
+            {
+              "body_sha256": "10b517518168b6ffc29e58c7bccd6685253720fb28a0eab49555a78d2ae2b581",
+              "doc_version_id": "caac-gfxwj-20151102_8015:F001:c02cb55f3997",
+              "end": 49,
+              "file_sha256": "c02cb55f3997d0c542b2f4fe83720d318e916f4a731b66b05c1f2939f3b7db52",
+              "flags": "",
+              "focus": "民航局空管行业管理办公室负责组织办理管制员执照颁发的具体事宜。",
+              "label": "第五十三条",
+              "origin": "selection",
+              "ref": "E1",
+              "start": 18,
+              "title": "民用航空空中交通管制员执照管理办法",
+              "unit_id": "caac-gfxwj-20151102_8015:F001:c02cb55f3997:U00056",
+              "url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103346787918575.pdf"
+            }
+          ],
+          "decision": {
+            "action": "answer",
+            "partial": false,
+            "reason": "verified_source"
+          },
+          "document_info": {
+            "E1": {
+              "amendment": false,
+              "code": "AP-66I-TM-2010-01",
+              "conflict": false,
+              "copies": 1,
+              "listed": "2010-10-22"
+            }
+          },
+          "message": "2010年版",
+          "model_mode": "online",
+          "paths": [],
+          "revision": 2,
+          "status": "source_only"
+        },
+        "sources": {
+          "E1": {
+            "end": 49,
+            "focus": "民航局空管行业管理办公室负责组织办理管制员执照颁发的具体事宜。",
+            "source": {
+              "authority": "source_only",
+              "body_sha256": "10b517518168b6ffc29e58c7bccd6685253720fb28a0eab49555a78d2ae2b581",
+              "doc_version_id": "caac-gfxwj-20151102_8015:F001:c02cb55f3997",
+              "file_sha256": "c02cb55f3997d0c542b2f4fe83720d318e916f4a731b66b05c1f2939f3b7db52",
+              "flags": "",
+              "label": "第五十三条",
+              "page_end": 17,
+              "page_start": 16,
+              "review_status": "pending",
+              "source_id": "caac-gfxwj-20151102_8015",
+              "span": [
+                0,
+                49,
+                "第五十三条　管制员执照由民航局颁发。民航局空管行业管理办公室负责组织办理管制员执照颁发的具体事宜。"
+              ],
+              "title": "民用航空空中交通管制员执照管理办法",
+              "unit_id": "caac-gfxwj-20151102_8015:F001:c02cb55f3997:U00056",
+              "url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103346787918575.pdf"
+            },
+            "start": 18
+          }
+        }
+      }
+    ],
+    "E06": [
+      {
+        "context": {
+          "basis": {},
+          "clarification": {
+            "options": [
+              "CCAR-45-R3 · 目录日期 2022-07-12",
+              "CCAR-45-R4 · 目录日期 2026-11-11"
+            ],
+            "publications": [
+              {
+                "code": "CCAR-45-R3",
+                "effective": "",
+                "listed": "2022-07-12",
+                "source": "caac-mhgz-20220815_214953",
+                "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                "year": "2022"
+              },
+              {
+                "code": "CCAR-45-R4",
+                "effective": "",
+                "listed": "2026-11-11",
+                "source": "caac-mhgz-20261201_232154",
+                "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                "year": "2026"
+              }
+            ],
+            "question": "《交通运输部关于修改《民用航空器国籍登记规定》的决定》有多个版本。你要核对哪个版本的第二十五条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+            "slot": "version"
+          },
+          "facts": {},
+          "pending": [],
+          "refs": [],
+          "root": "按《交通运输部关于修改《民用航空器国籍登记规定》的决定》第二十五条，我说的是机身上的字。我们在喷涂飞机的国籍标志和登记标志，除了短横线，我这处的字高至少要多少厘米？",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "new",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 1.66,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 0,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": []
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "clarify",
+            "tools": [],
+            "validity": "unknown"
+          },
+          "answer": "《交通运输部关于修改《民用航空器国籍登记规定》的决定》有多个版本。你要核对哪个版本的第二十五条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+          "citations": [],
+          "clarification": {
+            "options": [
+              "CCAR-45-R3 · 目录日期 2022-07-12",
+              "CCAR-45-R4 · 目录日期 2026-11-11"
+            ],
+            "publications": [
+              {
+                "code": "CCAR-45-R3",
+                "effective": "",
+                "listed": "2022-07-12",
+                "source": "caac-mhgz-20220815_214953",
+                "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                "year": "2022"
+              },
+              {
+                "code": "CCAR-45-R4",
+                "effective": "",
+                "listed": "2026-11-11",
+                "source": "caac-mhgz-20261201_232154",
+                "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                "year": "2026"
+              }
+            ],
+            "question": "《交通运输部关于修改《民用航空器国籍登记规定》的决定》有多个版本。你要核对哪个版本的第二十五条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+            "slot": "version"
+          },
+          "decision": {
+            "action": "clarify",
+            "partial": false,
+            "reason": "ambiguous_version"
+          },
+          "message": "按《交通运输部关于修改《民用航空器国籍登记规定》的决定》第二十五条，我说的是机身上的字。我们在喷涂飞机的国籍标志和登记标志，除了短横线，我这处的字高至少要多少厘米？",
+          "model_mode": "local",
+          "paths": [],
+          "revision": 1,
+          "status": "clarify"
+        },
+        "sources": {}
+      },
+      {
+        "context": {
+          "basis": {},
+          "facts": {},
+          "pending": [],
+          "refinements": [
+            {
+              "name": "《交通运输部关于修改《民用航空器国籍登记规定》的决定》",
+              "publication": "caac-mhgz-20261201_232154",
+              "publication_choice": {
+                "options": [
+                  "CCAR-45-R3 · 目录日期 2022-07-12",
+                  "CCAR-45-R4 · 目录日期 2026-11-11"
+                ],
+                "publications": [
+                  {
+                    "code": "CCAR-45-R3",
+                    "effective": "",
+                    "listed": "2022-07-12",
+                    "source": "caac-mhgz-20220815_214953",
+                    "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                    "year": "2022"
+                  },
+                  {
+                    "code": "CCAR-45-R4",
+                    "effective": "",
+                    "listed": "2026-11-11",
+                    "source": "caac-mhgz-20261201_232154",
+                    "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                    "year": "2026"
+                  }
+                ],
+                "question": "《交通运输部关于修改《民用航空器国籍登记规定》的决定》有多个版本。你要核对哪个版本的第二十五条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+                "slot": "version"
+              },
+              "slot": "version",
+              "supplement": null,
+              "turn": 2,
+              "value": "CCAR-45-R4 · 目录日期 2026-11-11"
+            }
+          ],
+          "refs": [
+            {
+              "end": 126,
+              "file": "4cf08414458ee032d42a9ed71da34bef022e2235fb365141e07578a88fd1a846",
+              "label": "第二十五条",
+              "quote_sha": "12fcd7d6ba7e277598a2cd21892b40e68ed4400e1e1faaaf03d66a4a34ab2c5b",
+              "ref": "E1",
+              "sha": "a4a9aff7113693ea85fa3063881610f85457a3fd5b6cae6ee8c571ee73c85db0",
+              "start": 69,
+              "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+              "unit_id": "caac-mhgz-20261201_232154:F000:4cf08414458e:U00029",
+              "version": "caac-mhgz-20261201_232154:F000:4cf08414458e"
+            }
+          ],
+          "root": "按《交通运输部关于修改《民用航空器国籍登记规定》的决定》第二十五条，我说的是机身上的字。我们在喷涂飞机的国籍标志和登记标志，除了短横线，我这处的字高至少要多少厘米？",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "refine",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 799.97,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [
+                "select"
+              ],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 1,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": [
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 139.58,
+                  "limit_ms": 4994,
+                  "stage": "embedding",
+                  "status": "ok"
+                },
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 513.67,
+                  "limit_ms": 14994,
+                  "stage": "select",
+                  "status": "ok"
+                }
+              ]
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "source_only",
+            "tools": [
+              {
+                "backend": "chroma+fts5",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 272.8,
+                "keyword_count": 1,
+                "order": 1,
+                "overlap": 1,
+                "status": "ok",
+                "tool": "search_clauses",
+                "vector_count": 1
+              },
+              {
+                "backend": "sqlite",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 1.46,
+                "order": 2,
+                "proofs": 0,
+                "status": "ok",
+                "tool": "get_clauses"
+              }
+            ],
+            "validity": "unknown"
+          },
+          "answer": "以下为法规原文摘录，适用版本与个案条件尚未核定。\n[E1] 《交通运输部关于修改《民用航空器国籍登记规定》的决定》第二十五条\n（二）除短横线外，机翼及飞艇、气球上每个字的字高不小于５０厘米，机身、垂直尾翼、尾梁上每个字的字高不小于３０厘米；",
+          "citations": [
+            {
+              "body_sha256": "a4a9aff7113693ea85fa3063881610f85457a3fd5b6cae6ee8c571ee73c85db0",
+              "doc_version_id": "caac-mhgz-20261201_232154:F000:4cf08414458e",
+              "end": 126,
+              "file_sha256": "4cf08414458ee032d42a9ed71da34bef022e2235fb365141e07578a88fd1a846",
+              "flags": "",
+              "focus": "（二）除短横线外，机翼及飞艇、气球上每个字的字高不小于５０厘米，机身、垂直尾翼、尾梁上每个字的字高不小于３０厘米；",
+              "label": "第二十五条",
+              "origin": "selection",
+              "ref": "E1",
+              "start": 69,
+              "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+              "unit_id": "caac-mhgz-20261201_232154:F000:4cf08414458e:U00029",
+              "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202612/t20261201_232154.html"
+            }
+          ],
+          "decision": {
+            "action": "answer",
+            "partial": false,
+            "reason": "verified_source"
+          },
+          "document_info": {
+            "E1": {
+              "amendment": true,
+              "code": "CCAR-45-R4",
+              "conflict": false,
+              "copies": 1,
+              "listed": "2026-11-11"
+            }
+          },
+          "message": "CCAR-45-R4",
+          "model_mode": "online",
+          "paths": [],
+          "revision": 2,
+          "status": "source_only"
+        },
+        "sources": {
+          "E1": {
+            "end": 126,
+            "focus": "（二）除短横线外，机翼及飞艇、气球上每个字的字高不小于５０厘米，机身、垂直尾翼、尾梁上每个字的字高不小于３０厘米；",
+            "source": {
+              "authority": "source_only",
+              "body_sha256": "a4a9aff7113693ea85fa3063881610f85457a3fd5b6cae6ee8c571ee73c85db0",
+              "doc_version_id": "caac-mhgz-20261201_232154:F000:4cf08414458e",
+              "file_sha256": "4cf08414458ee032d42a9ed71da34bef022e2235fb365141e07578a88fd1a846",
+              "flags": "",
+              "label": "第二十五条",
+              "page_end": null,
+              "page_start": null,
+              "review_status": "pending",
+              "source_id": "caac-mhgz-20261201_232154",
+              "span": [
+                0,
+                277,
+                "第二十五条　民用航空器上国籍标志和登记标志的字体和尺寸应当符合下列规定：\n（一）字母、数字、短横线（以下简称字）均由不加装饰的实线构成；\n（二）除短横线外，机翼及飞艇、气球上每个字的字高不小于５０厘米，机身、垂直尾翼、尾梁上每个字的字高不小于３０厘米；\n（三）每个字的字宽和短横线的长度为字高的三分之二；\n（四）每个字的笔画的宽度为字高的六分之一；\n（五）每两个字的间隔不小于字宽的四分之一，不大于字宽的四分之三；\n（六）每个单独一组的国籍标志和登记标志的字高应相等。\n民用航空器上国籍标志和登记标志的字体或尺寸不符合本条前款规定的，应当经过民航局核准。"
+              ],
+              "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+              "unit_id": "caac-mhgz-20261201_232154:F000:4cf08414458e:U00029",
+              "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202612/t20261201_232154.html"
+            },
+            "start": 69
+          }
+        }
+      }
+    ],
+    "V04": [
+      {
+        "context": {
+          "basis": {},
+          "clarification": {
+            "options": [
+              "AP-66I-TM-2010-01 · 目录日期 2010-10-22",
+              "AP-66I-TM-2023-03 · 目录日期 2023-12-08"
+            ],
+            "publications": [
+              {
+                "code": "AP-66I-TM-2010-01",
+                "effective": "",
+                "listed": "2010-10-22",
+                "source": "caac-gfxwj-20151102_8015",
+                "title": "民用航空空中交通管制员执照管理办法",
+                "year": "2010"
+              },
+              {
+                "code": "AP-66I-TM-2023-03",
+                "effective": "",
+                "listed": "2023-12-08",
+                "source": "caac-gfxwj-20231221_222393",
+                "title": "民用航空空中交通管制员执照管理办法",
+                "year": "2023"
+              }
+            ],
+            "question": "《民用航空空中交通管制员执照管理办法》有多个版本。你要核对哪个版本的第五十三条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+            "slot": "version"
+          },
+          "facts": {},
+          "pending": [],
+          "refs": [],
+          "root": "按《民用航空空中交通管制员执照管理办法》第五十三条，管制员执照由谁颁发，颁发的具体事宜又由谁负责组织办理？",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "new",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 2.08,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 0,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": []
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "clarify",
+            "tools": [],
+            "validity": "unknown"
+          },
+          "answer": "《民用航空空中交通管制员执照管理办法》有多个版本。你要核对哪个版本的第五十三条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+          "citations": [],
+          "clarification": {
+            "options": [
+              "AP-66I-TM-2010-01 · 目录日期 2010-10-22",
+              "AP-66I-TM-2023-03 · 目录日期 2023-12-08"
+            ],
+            "publications": [
+              {
+                "code": "AP-66I-TM-2010-01",
+                "effective": "",
+                "listed": "2010-10-22",
+                "source": "caac-gfxwj-20151102_8015",
+                "title": "民用航空空中交通管制员执照管理办法",
+                "year": "2010"
+              },
+              {
+                "code": "AP-66I-TM-2023-03",
+                "effective": "",
+                "listed": "2023-12-08",
+                "source": "caac-gfxwj-20231221_222393",
+                "title": "民用航空空中交通管制员执照管理办法",
+                "year": "2023"
+              }
+            ],
+            "question": "《民用航空空中交通管制员执照管理办法》有多个版本。你要核对哪个版本的第五十三条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+            "slot": "version"
+          },
+          "decision": {
+            "action": "clarify",
+            "partial": false,
+            "reason": "ambiguous_version"
+          },
+          "message": "按《民用航空空中交通管制员执照管理办法》第五十三条，管制员执照由谁颁发，颁发的具体事宜又由谁负责组织办理？",
+          "model_mode": "local",
+          "paths": [],
+          "revision": 1,
+          "status": "clarify"
+        },
+        "sources": {}
+      },
+      {
+        "context": {
+          "basis": {},
+          "facts": {},
+          "pending": [],
+          "refinements": [
+            {
+              "name": "《民用航空空中交通管制员执照管理办法》",
+              "publication": "caac-gfxwj-20151102_8015",
+              "publication_choice": {
+                "options": [
+                  "AP-66I-TM-2010-01 · 目录日期 2010-10-22",
+                  "AP-66I-TM-2023-03 · 目录日期 2023-12-08"
+                ],
+                "publications": [
+                  {
+                    "code": "AP-66I-TM-2010-01",
+                    "effective": "",
+                    "listed": "2010-10-22",
+                    "source": "caac-gfxwj-20151102_8015",
+                    "title": "民用航空空中交通管制员执照管理办法",
+                    "year": "2010"
+                  },
+                  {
+                    "code": "AP-66I-TM-2023-03",
+                    "effective": "",
+                    "listed": "2023-12-08",
+                    "source": "caac-gfxwj-20231221_222393",
+                    "title": "民用航空空中交通管制员执照管理办法",
+                    "year": "2023"
+                  }
+                ],
+                "question": "《民用航空空中交通管制员执照管理办法》有多个版本。你要核对哪个版本的第五十三条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+                "slot": "version"
+              },
+              "slot": "version",
+              "supplement": null,
+              "turn": 2,
+              "value": "AP-66I-TM-2010-01 · 目录日期 2010-10-22"
+            }
+          ],
+          "refs": [
+            {
+              "end": 49,
+              "file": "c02cb55f3997d0c542b2f4fe83720d318e916f4a731b66b05c1f2939f3b7db52",
+              "label": "第五十三条",
+              "quote_sha": "10b517518168b6ffc29e58c7bccd6685253720fb28a0eab49555a78d2ae2b581",
+              "ref": "E1",
+              "sha": "10b517518168b6ffc29e58c7bccd6685253720fb28a0eab49555a78d2ae2b581",
+              "start": 0,
+              "title": "民用航空空中交通管制员执照管理办法",
+              "unit_id": "caac-gfxwj-20151102_8015:F001:c02cb55f3997:U00056",
+              "version": "caac-gfxwj-20151102_8015:F001:c02cb55f3997"
+            }
+          ],
+          "root": "按《民用航空空中交通管制员执照管理办法》第五十三条，管制员执照由谁颁发，颁发的具体事宜又由谁负责组织办理？",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "refine",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 1935.87,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [
+                "parse",
+                "agent",
+                "select"
+              ],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 1,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": [
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 525.78,
+                  "limit_ms": 14994,
+                  "stage": "parse",
+                  "status": "ok"
+                },
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 120.48,
+                  "limit_ms": 4994,
+                  "stage": "embedding",
+                  "status": "ok"
+                },
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 597.58,
+                  "limit_ms": 8000,
+                  "stage": "agent",
+                  "status": "ok"
+                },
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 551.29,
+                  "limit_ms": 15000,
+                  "stage": "select",
+                  "status": "ok"
+                }
+              ]
+            },
+            "mode": "model",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "source_only",
+            "tools": [
+              {
+                "backend": "chroma+fts5",
+                "by": "policy",
+                "candidate_ids": [
+                  "caac-gfxwj-20151102_8015:F001:c02cb55f3997:U00056"
+                ],
+                "count": 1,
+                "elapsed_ms": 244.64,
+                "keyword_count": 1,
+                "order": 1,
+                "overlap": 1,
+                "status": "ok",
+                "tool": "search_clauses",
+                "vector_count": 1
+              },
+              {
+                "backend": "sqlite",
+                "by": "model",
+                "count": 1,
+                "elapsed_ms": 2.48,
+                "order": 2,
+                "proofs": 0,
+                "status": "ok",
+                "tool": "get_clauses"
+              }
+            ],
+            "validity": "unknown"
+          },
+          "answer": "以下为法规原文摘录，适用版本与个案条件尚未核定。\n[E1] 《民用航空空中交通管制员执照管理办法》第五十三条\n第五十三条　管制员执照由民航局颁发。民航局空管行业管理办公室负责组织办理管制员执照颁发的具体事宜。",
+          "citations": [
+            {
+              "body_sha256": "10b517518168b6ffc29e58c7bccd6685253720fb28a0eab49555a78d2ae2b581",
+              "doc_version_id": "caac-gfxwj-20151102_8015:F001:c02cb55f3997",
+              "end": 49,
+              "file_sha256": "c02cb55f3997d0c542b2f4fe83720d318e916f4a731b66b05c1f2939f3b7db52",
+              "flags": "",
+              "focus": "第五十三条　管制员执照由民航局颁发。民航局空管行业管理办公室负责组织办理管制员执照颁发的具体事宜。",
+              "label": "第五十三条",
+              "origin": "selection",
+              "ref": "E1",
+              "start": 0,
+              "title": "民用航空空中交通管制员执照管理办法",
+              "unit_id": "caac-gfxwj-20151102_8015:F001:c02cb55f3997:U00056",
+              "url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103346787918575.pdf"
+            }
+          ],
+          "decision": {
+            "action": "answer",
+            "partial": false,
+            "reason": "verified_source"
+          },
+          "document_info": {
+            "E1": {
+              "amendment": false,
+              "code": "AP-66I-TM-2010-01",
+              "conflict": false,
+              "copies": 1,
+              "listed": "2010-10-22"
+            }
+          },
+          "message": "2010年版",
+          "model_mode": "online",
+          "paths": [],
+          "revision": 2,
+          "status": "source_only"
+        },
+        "sources": {
+          "E1": {
+            "end": 49,
+            "focus": "第五十三条　管制员执照由民航局颁发。民航局空管行业管理办公室负责组织办理管制员执照颁发的具体事宜。",
+            "source": {
+              "authority": "source_only",
+              "body_sha256": "10b517518168b6ffc29e58c7bccd6685253720fb28a0eab49555a78d2ae2b581",
+              "doc_version_id": "caac-gfxwj-20151102_8015:F001:c02cb55f3997",
+              "file_sha256": "c02cb55f3997d0c542b2f4fe83720d318e916f4a731b66b05c1f2939f3b7db52",
+              "flags": "",
+              "label": "第五十三条",
+              "page_end": 17,
+              "page_start": 16,
+              "review_status": "pending",
+              "source_id": "caac-gfxwj-20151102_8015",
+              "span": [
+                0,
+                49,
+                "第五十三条　管制员执照由民航局颁发。民航局空管行业管理办公室负责组织办理管制员执照颁发的具体事宜。"
+              ],
+              "title": "民用航空空中交通管制员执照管理办法",
+              "unit_id": "caac-gfxwj-20151102_8015:F001:c02cb55f3997:U00056",
+              "url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103346787918575.pdf"
+            },
+            "start": 0
+          }
+        }
+      }
+    ],
+    "V06": [
+      {
+        "context": {
+          "basis": {},
+          "clarification": {
+            "options": [
+              "CCAR-45-R3 · 目录日期 2022-07-12",
+              "CCAR-45-R4 · 目录日期 2026-11-11"
+            ],
+            "publications": [
+              {
+                "code": "CCAR-45-R3",
+                "effective": "",
+                "listed": "2022-07-12",
+                "source": "caac-mhgz-20220815_214953",
+                "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                "year": "2022"
+              },
+              {
+                "code": "CCAR-45-R4",
+                "effective": "",
+                "listed": "2026-11-11",
+                "source": "caac-mhgz-20261201_232154",
+                "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                "year": "2026"
+              }
+            ],
+            "question": "《交通运输部关于修改《民用航空器国籍登记规定》的决定》有多个版本。你要核对哪个版本的第二十五条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+            "slot": "version"
+          },
+          "facts": {},
+          "pending": [],
+          "refs": [],
+          "root": "按《交通运输部关于修改《民用航空器国籍登记规定》的决定》第二十五条，国籍标志和登记标志中，除短横线外，机翼和机身的最低字高分别是多少？",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "new",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 1.59,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 0,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": []
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "clarify",
+            "tools": [],
+            "validity": "unknown"
+          },
+          "answer": "《交通运输部关于修改《民用航空器国籍登记规定》的决定》有多个版本。你要核对哪个版本的第二十五条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+          "citations": [],
+          "clarification": {
+            "options": [
+              "CCAR-45-R3 · 目录日期 2022-07-12",
+              "CCAR-45-R4 · 目录日期 2026-11-11"
+            ],
+            "publications": [
+              {
+                "code": "CCAR-45-R3",
+                "effective": "",
+                "listed": "2022-07-12",
+                "source": "caac-mhgz-20220815_214953",
+                "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                "year": "2022"
+              },
+              {
+                "code": "CCAR-45-R4",
+                "effective": "",
+                "listed": "2026-11-11",
+                "source": "caac-mhgz-20261201_232154",
+                "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                "year": "2026"
+              }
+            ],
+            "question": "《交通运输部关于修改《民用航空器国籍登记规定》的决定》有多个版本。你要核对哪个版本的第二十五条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+            "slot": "version"
+          },
+          "decision": {
+            "action": "clarify",
+            "partial": false,
+            "reason": "ambiguous_version"
+          },
+          "message": "按《交通运输部关于修改《民用航空器国籍登记规定》的决定》第二十五条，国籍标志和登记标志中，除短横线外，机翼和机身的最低字高分别是多少？",
+          "model_mode": "local",
+          "paths": [],
+          "revision": 1,
+          "status": "clarify"
+        },
+        "sources": {}
+      },
+      {
+        "context": {
+          "basis": {},
+          "facts": {},
+          "pending": [],
+          "refinements": [
+            {
+              "name": "《交通运输部关于修改《民用航空器国籍登记规定》的决定》",
+              "publication": "caac-mhgz-20261201_232154",
+              "publication_choice": {
+                "options": [
+                  "CCAR-45-R3 · 目录日期 2022-07-12",
+                  "CCAR-45-R4 · 目录日期 2026-11-11"
+                ],
+                "publications": [
+                  {
+                    "code": "CCAR-45-R3",
+                    "effective": "",
+                    "listed": "2022-07-12",
+                    "source": "caac-mhgz-20220815_214953",
+                    "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                    "year": "2022"
+                  },
+                  {
+                    "code": "CCAR-45-R4",
+                    "effective": "",
+                    "listed": "2026-11-11",
+                    "source": "caac-mhgz-20261201_232154",
+                    "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                    "year": "2026"
+                  }
+                ],
+                "question": "《交通运输部关于修改《民用航空器国籍登记规定》的决定》有多个版本。你要核对哪个版本的第二十五条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+                "slot": "version"
+              },
+              "slot": "version",
+              "supplement": null,
+              "turn": 2,
+              "value": "CCAR-45-R4 · 目录日期 2026-11-11"
+            }
+          ],
+          "refs": [
+            {
+              "end": 126,
+              "file": "4cf08414458ee032d42a9ed71da34bef022e2235fb365141e07578a88fd1a846",
+              "label": "第二十五条",
+              "quote_sha": "12fcd7d6ba7e277598a2cd21892b40e68ed4400e1e1faaaf03d66a4a34ab2c5b",
+              "ref": "E1",
+              "sha": "a4a9aff7113693ea85fa3063881610f85457a3fd5b6cae6ee8c571ee73c85db0",
+              "start": 69,
+              "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+              "unit_id": "caac-mhgz-20261201_232154:F000:4cf08414458e:U00029",
+              "version": "caac-mhgz-20261201_232154:F000:4cf08414458e"
+            }
+          ],
+          "root": "按《交通运输部关于修改《民用航空器国籍登记规定》的决定》第二十五条，国籍标志和登记标志中，除短横线外，机翼和机身的最低字高分别是多少？",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "refine",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 1679.07,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [
+                "parse",
+                "agent",
+                "select"
+              ],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 1,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": [
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 439.77,
+                  "limit_ms": 14993,
+                  "stage": "parse",
+                  "status": "ok"
+                },
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 223.96,
+                  "limit_ms": 4994,
+                  "stage": "embedding",
+                  "status": "ok"
+                },
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 485.19,
+                  "limit_ms": 8000,
+                  "stage": "agent",
+                  "status": "ok"
+                },
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 378.37,
+                  "limit_ms": 15000,
+                  "stage": "select",
+                  "status": "ok"
+                }
+              ]
+            },
+            "mode": "model",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "source_only",
+            "tools": [
+              {
+                "backend": "chroma+fts5",
+                "by": "policy",
+                "candidate_ids": [
+                  "caac-mhgz-20261201_232154:F000:4cf08414458e:U00029"
+                ],
+                "count": 1,
+                "elapsed_ms": 360.22,
+                "keyword_count": 1,
+                "order": 1,
+                "overlap": 1,
+                "status": "ok",
+                "tool": "search_clauses",
+                "vector_count": 1
+              },
+              {
+                "backend": "sqlite",
+                "by": "model",
+                "count": 1,
+                "elapsed_ms": 1.53,
+                "order": 2,
+                "proofs": 0,
+                "status": "ok",
+                "tool": "get_clauses"
+              }
+            ],
+            "validity": "unknown"
+          },
+          "answer": "以下为法规原文摘录，适用版本与个案条件尚未核定。\n[E1] 《交通运输部关于修改《民用航空器国籍登记规定》的决定》第二十五条\n（二）除短横线外，机翼及飞艇、气球上每个字的字高不小于５０厘米，机身、垂直尾翼、尾梁上每个字的字高不小于３０厘米；",
+          "citations": [
+            {
+              "body_sha256": "a4a9aff7113693ea85fa3063881610f85457a3fd5b6cae6ee8c571ee73c85db0",
+              "doc_version_id": "caac-mhgz-20261201_232154:F000:4cf08414458e",
+              "end": 126,
+              "file_sha256": "4cf08414458ee032d42a9ed71da34bef022e2235fb365141e07578a88fd1a846",
+              "flags": "",
+              "focus": "（二）除短横线外，机翼及飞艇、气球上每个字的字高不小于５０厘米，机身、垂直尾翼、尾梁上每个字的字高不小于３０厘米；",
+              "label": "第二十五条",
+              "origin": "selection",
+              "ref": "E1",
+              "start": 69,
+              "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+              "unit_id": "caac-mhgz-20261201_232154:F000:4cf08414458e:U00029",
+              "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202612/t20261201_232154.html"
+            }
+          ],
+          "decision": {
+            "action": "answer",
+            "partial": false,
+            "reason": "verified_source"
+          },
+          "document_info": {
+            "E1": {
+              "amendment": true,
+              "code": "CCAR-45-R4",
+              "conflict": false,
+              "copies": 1,
+              "listed": "2026-11-11"
+            }
+          },
+          "message": "CCAR-45-R4",
+          "model_mode": "online",
+          "paths": [],
+          "revision": 2,
+          "status": "source_only"
+        },
+        "sources": {
+          "E1": {
+            "end": 126,
+            "focus": "（二）除短横线外，机翼及飞艇、气球上每个字的字高不小于５０厘米，机身、垂直尾翼、尾梁上每个字的字高不小于３０厘米；",
+            "source": {
+              "authority": "source_only",
+              "body_sha256": "a4a9aff7113693ea85fa3063881610f85457a3fd5b6cae6ee8c571ee73c85db0",
+              "doc_version_id": "caac-mhgz-20261201_232154:F000:4cf08414458e",
+              "file_sha256": "4cf08414458ee032d42a9ed71da34bef022e2235fb365141e07578a88fd1a846",
+              "flags": "",
+              "label": "第二十五条",
+              "page_end": null,
+              "page_start": null,
+              "review_status": "pending",
+              "source_id": "caac-mhgz-20261201_232154",
+              "span": [
+                0,
+                277,
+                "第二十五条　民用航空器上国籍标志和登记标志的字体和尺寸应当符合下列规定：\n（一）字母、数字、短横线（以下简称字）均由不加装饰的实线构成；\n（二）除短横线外，机翼及飞艇、气球上每个字的字高不小于５０厘米，机身、垂直尾翼、尾梁上每个字的字高不小于３０厘米；\n（三）每个字的字宽和短横线的长度为字高的三分之二；\n（四）每个字的笔画的宽度为字高的六分之一；\n（五）每两个字的间隔不小于字宽的四分之一，不大于字宽的四分之三；\n（六）每个单独一组的国籍标志和登记标志的字高应相等。\n民用航空器上国籍标志和登记标志的字体或尺寸不符合本条前款规定的，应当经过民航局核准。"
+              ],
+              "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+              "unit_id": "caac-mhgz-20261201_232154:F000:4cf08414458e:U00029",
+              "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202612/t20261201_232154.html"
+            },
+            "start": 69
+          }
+        }
+      }
+    ],
+    "click": [
+      {
+        "context": {
+          "basis": {},
+          "clarification": {
+            "options": [
+              "CCAR-45-R3 · 目录日期 2022-07-12",
+              "CCAR-45-R4 · 目录日期 2026-11-11"
+            ],
+            "publications": [
+              {
+                "code": "CCAR-45-R3",
+                "effective": "",
+                "listed": "2022-07-12",
+                "source": "caac-mhgz-20220815_214953",
+                "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                "year": "2022"
+              },
+              {
+                "code": "CCAR-45-R4",
+                "effective": "",
+                "listed": "2026-11-11",
+                "source": "caac-mhgz-20261201_232154",
+                "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                "year": "2026"
+              }
+            ],
+            "question": "《交通运输部关于修改《民用航空器国籍登记规定》的决定》有多个版本。你要核对哪个版本的第二十五条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+            "slot": "version"
+          },
+          "facts": {},
+          "pending": [],
+          "refs": [],
+          "root": "按《交通运输部关于修改《民用航空器国籍登记规定》的决定》第二十五条，我们在喷涂飞机的国籍标志和登记标志，除了短横线，我这处的字高至少要多少厘米？",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "new",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 1.58,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 0,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": []
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "clarify",
+            "tools": [],
+            "validity": "unknown"
+          },
+          "answer": "《交通运输部关于修改《民用航空器国籍登记规定》的决定》有多个版本。你要核对哪个版本的第二十五条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+          "citations": [],
+          "clarification": {
+            "options": [
+              "CCAR-45-R3 · 目录日期 2022-07-12",
+              "CCAR-45-R4 · 目录日期 2026-11-11"
+            ],
+            "publications": [
+              {
+                "code": "CCAR-45-R3",
+                "effective": "",
+                "listed": "2022-07-12",
+                "source": "caac-mhgz-20220815_214953",
+                "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                "year": "2022"
+              },
+              {
+                "code": "CCAR-45-R4",
+                "effective": "",
+                "listed": "2026-11-11",
+                "source": "caac-mhgz-20261201_232154",
+                "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                "year": "2026"
+              }
+            ],
+            "question": "《交通运输部关于修改《民用航空器国籍登记规定》的决定》有多个版本。你要核对哪个版本的第二十五条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+            "slot": "version"
+          },
+          "decision": {
+            "action": "clarify",
+            "partial": false,
+            "reason": "ambiguous_version"
+          },
+          "message": "按《交通运输部关于修改《民用航空器国籍登记规定》的决定》第二十五条，我们在喷涂飞机的国籍标志和登记标志，除了短横线，我这处的字高至少要多少厘米？",
+          "model_mode": "local",
+          "paths": [],
+          "revision": 1,
+          "status": "clarify"
+        },
+        "sources": {}
+      },
+      {
+        "context": {
+          "basis": {},
+          "clarification": {
+            "basis": "position_limit",
+            "options": [
+              "机翼及飞艇、气球",
+              "机身、垂直尾翼、尾梁"
+            ],
+            "proofs": [
+              {
+                "body": "a4a9aff7113693ea85fa3063881610f85457a3fd5b6cae6ee8c571ee73c85db0",
+                "then": [
+                  93,
+                  100
+                ],
+                "unit": "caac-mhgz-20261201_232154:F000:4cf08414458e:U00029",
+                "when": [
+                  78,
+                  86
+                ]
+              },
+              {
+                "body": "a4a9aff7113693ea85fa3063881610f85457a3fd5b6cae6ee8c571ee73c85db0",
+                "then": [
+                  118,
+                  125
+                ],
+                "unit": "caac-mhgz-20261201_232154:F000:4cf08414458e:U00029",
+                "when": [
+                  101,
+                  111
+                ]
+              }
+            ],
+            "question": "你指的是哪个部位？“机翼及飞艇、气球”，还是“机身、垂直尾翼、尾梁”？",
+            "slot": "location",
+            "support": {
+              "机翼及飞艇、气球": [
+                "caac-mhgz-20261201_232154:F000:4cf08414458e:U00029"
+              ],
+              "机身、垂直尾翼、尾梁": [
+                "caac-mhgz-20261201_232154:F000:4cf08414458e:U00029"
+              ]
+            },
+            "version": "caac-mhgz-20261201_232154:F000:4cf08414458e"
+          },
+          "facts": {},
+          "pending": [],
+          "refinements": [
+            {
+              "name": "《交通运输部关于修改《民用航空器国籍登记规定》的决定》",
+              "publication": "caac-mhgz-20261201_232154",
+              "publication_choice": {
+                "options": [
+                  "CCAR-45-R3 · 目录日期 2022-07-12",
+                  "CCAR-45-R4 · 目录日期 2026-11-11"
+                ],
+                "publications": [
+                  {
+                    "code": "CCAR-45-R3",
+                    "effective": "",
+                    "listed": "2022-07-12",
+                    "source": "caac-mhgz-20220815_214953",
+                    "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                    "year": "2022"
+                  },
+                  {
+                    "code": "CCAR-45-R4",
+                    "effective": "",
+                    "listed": "2026-11-11",
+                    "source": "caac-mhgz-20261201_232154",
+                    "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                    "year": "2026"
+                  }
+                ],
+                "question": "《交通运输部关于修改《民用航空器国籍登记规定》的决定》有多个版本。你要核对哪个版本的第二十五条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+                "slot": "version"
+              },
+              "slot": "version",
+              "supplement": null,
+              "turn": 2,
+              "value": "CCAR-45-R4 · 目录日期 2026-11-11"
+            }
+          ],
+          "refs": [],
+          "root": "按《交通运输部关于修改《民用航空器国籍登记规定》的决定》第二十五条，我们在喷涂飞机的国籍标志和登记标志，除了短横线，我这处的字高至少要多少厘米？",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "refine",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 325.67,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 1,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": [
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 183.69,
+                  "limit_ms": 4992,
+                  "stage": "embedding",
+                  "status": "ok"
+                }
+              ]
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "clarify",
+            "tools": [
+              {
+                "backend": "chroma+fts5",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 316.96,
+                "keyword_count": 1,
+                "order": 1,
+                "overlap": 1,
+                "status": "ok",
+                "tool": "search_clauses",
+                "vector_count": 1
+              },
+              {
+                "backend": "sqlite",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 1.44,
+                "order": 2,
+                "proofs": 0,
+                "status": "ok",
+                "tool": "get_clauses"
+              }
+            ],
+            "validity": "unknown"
+          },
+          "answer": "你指的是哪个部位？“机翼及飞艇、气球”，还是“机身、垂直尾翼、尾梁”？",
+          "citations": [],
+          "clarification": {
+            "basis": "position_limit",
+            "options": [
+              "机翼及飞艇、气球",
+              "机身、垂直尾翼、尾梁"
+            ],
+            "proofs": [
+              {
+                "body": "a4a9aff7113693ea85fa3063881610f85457a3fd5b6cae6ee8c571ee73c85db0",
+                "then": [
+                  93,
+                  100
+                ],
+                "unit": "caac-mhgz-20261201_232154:F000:4cf08414458e:U00029",
+                "when": [
+                  78,
+                  86
+                ]
+              },
+              {
+                "body": "a4a9aff7113693ea85fa3063881610f85457a3fd5b6cae6ee8c571ee73c85db0",
+                "then": [
+                  118,
+                  125
+                ],
+                "unit": "caac-mhgz-20261201_232154:F000:4cf08414458e:U00029",
+                "when": [
+                  101,
+                  111
+                ]
+              }
+            ],
+            "question": "你指的是哪个部位？“机翼及飞艇、气球”，还是“机身、垂直尾翼、尾梁”？",
+            "slot": "location",
+            "support": {
+              "机翼及飞艇、气球": [
+                "caac-mhgz-20261201_232154:F000:4cf08414458e:U00029"
+              ],
+              "机身、垂直尾翼、尾梁": [
+                "caac-mhgz-20261201_232154:F000:4cf08414458e:U00029"
+              ]
+            },
+            "version": "caac-mhgz-20261201_232154:F000:4cf08414458e"
+          },
+          "decision": {
+            "action": "clarify",
+            "partial": false,
+            "reason": "missing_scope"
+          },
+          "message": "CCAR-45-R4 · 目录日期 2026-11-11",
+          "model_mode": "local",
+          "paths": [],
+          "revision": 2,
+          "status": "clarify",
+          "submitted_action": "followup"
+        },
+        "sources": {}
+      },
+      {
+        "context": {
+          "basis": {},
+          "facts": {},
+          "pending": [],
+          "refinements": [
+            {
+              "name": "《交通运输部关于修改《民用航空器国籍登记规定》的决定》",
+              "publication": "caac-mhgz-20261201_232154",
+              "publication_choice": {
+                "options": [
+                  "CCAR-45-R3 · 目录日期 2022-07-12",
+                  "CCAR-45-R4 · 目录日期 2026-11-11"
+                ],
+                "publications": [
+                  {
+                    "code": "CCAR-45-R3",
+                    "effective": "",
+                    "listed": "2022-07-12",
+                    "source": "caac-mhgz-20220815_214953",
+                    "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                    "year": "2022"
+                  },
+                  {
+                    "code": "CCAR-45-R4",
+                    "effective": "",
+                    "listed": "2026-11-11",
+                    "source": "caac-mhgz-20261201_232154",
+                    "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                    "year": "2026"
+                  }
+                ],
+                "question": "《交通运输部关于修改《民用航空器国籍登记规定》的决定》有多个版本。你要核对哪个版本的第二十五条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+                "slot": "version"
+              },
+              "slot": "version",
+              "supplement": null,
+              "turn": 2,
+              "value": "CCAR-45-R4 · 目录日期 2026-11-11"
+            },
+            {
+              "slot": "location",
+              "turn": 3,
+              "value": "机身、垂直尾翼、尾梁"
+            }
+          ],
+          "refs": [
+            {
+              "end": 126,
+              "file": "4cf08414458ee032d42a9ed71da34bef022e2235fb365141e07578a88fd1a846",
+              "label": "第二十五条",
+              "quote_sha": "12fcd7d6ba7e277598a2cd21892b40e68ed4400e1e1faaaf03d66a4a34ab2c5b",
+              "ref": "E1",
+              "sha": "a4a9aff7113693ea85fa3063881610f85457a3fd5b6cae6ee8c571ee73c85db0",
+              "start": 69,
+              "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+              "unit_id": "caac-mhgz-20261201_232154:F000:4cf08414458e:U00029",
+              "version": "caac-mhgz-20261201_232154:F000:4cf08414458e"
+            }
+          ],
+          "resolved_scope": {
+            "basis": "position_limit",
+            "options": [
+              "机翼及飞艇、气球",
+              "机身、垂直尾翼、尾梁"
+            ],
+            "proofs": [
+              {
+                "body": "a4a9aff7113693ea85fa3063881610f85457a3fd5b6cae6ee8c571ee73c85db0",
+                "then": [
+                  93,
+                  100
+                ],
+                "unit": "caac-mhgz-20261201_232154:F000:4cf08414458e:U00029",
+                "when": [
+                  78,
+                  86
+                ]
+              },
+              {
+                "body": "a4a9aff7113693ea85fa3063881610f85457a3fd5b6cae6ee8c571ee73c85db0",
+                "then": [
+                  118,
+                  125
+                ],
+                "unit": "caac-mhgz-20261201_232154:F000:4cf08414458e:U00029",
+                "when": [
+                  101,
+                  111
+                ]
+              }
+            ],
+            "question": "你指的是哪个部位？“机翼及飞艇、气球”，还是“机身、垂直尾翼、尾梁”？",
+            "slot": "location",
+            "support": {
+              "机翼及飞艇、气球": [
+                "caac-mhgz-20261201_232154:F000:4cf08414458e:U00029"
+              ],
+              "机身、垂直尾翼、尾梁": [
+                "caac-mhgz-20261201_232154:F000:4cf08414458e:U00029"
+              ]
+            },
+            "version": "caac-mhgz-20261201_232154:F000:4cf08414458e"
+          },
+          "root": "按《交通运输部关于修改《民用航空器国籍登记规定》的决定》第二十五条，我们在喷涂飞机的国籍标志和登记标志，除了短横线，我这处的字高至少要多少厘米？",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "refine",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 686.05,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [
+                "select"
+              ],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 1,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": [
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 139.89,
+                  "limit_ms": 4993,
+                  "stage": "embedding",
+                  "status": "ok"
+                },
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 397.57,
+                  "limit_ms": 14994,
+                  "stage": "select",
+                  "status": "ok"
+                }
+              ]
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "source_only",
+            "tools": [
+              {
+                "backend": "chroma+fts5",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 274.46,
+                "keyword_count": 1,
+                "order": 1,
+                "overlap": 1,
+                "status": "ok",
+                "tool": "search_clauses",
+                "vector_count": 1
+              },
+              {
+                "backend": "sqlite",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 1.51,
+                "order": 2,
+                "proofs": 0,
+                "status": "ok",
+                "tool": "get_clauses"
+              }
+            ],
+            "validity": "unknown"
+          },
+          "answer": "以下为法规原文摘录，适用版本与个案条件尚未核定。\n[E1] 《交通运输部关于修改《民用航空器国籍登记规定》的决定》第二十五条\n（二）除短横线外，机翼及飞艇、气球上每个字的字高不小于５０厘米，机身、垂直尾翼、尾梁上每个字的字高不小于３０厘米；",
+          "citations": [
+            {
+              "body_sha256": "a4a9aff7113693ea85fa3063881610f85457a3fd5b6cae6ee8c571ee73c85db0",
+              "doc_version_id": "caac-mhgz-20261201_232154:F000:4cf08414458e",
+              "end": 126,
+              "file_sha256": "4cf08414458ee032d42a9ed71da34bef022e2235fb365141e07578a88fd1a846",
+              "flags": "",
+              "focus": "（二）除短横线外，机翼及飞艇、气球上每个字的字高不小于５０厘米，机身、垂直尾翼、尾梁上每个字的字高不小于３０厘米；",
+              "label": "第二十五条",
+              "origin": "selection",
+              "ref": "E1",
+              "start": 69,
+              "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+              "unit_id": "caac-mhgz-20261201_232154:F000:4cf08414458e:U00029",
+              "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202612/t20261201_232154.html"
+            }
+          ],
+          "decision": {
+            "action": "answer",
+            "partial": false,
+            "reason": "verified_source"
+          },
+          "document_info": {
+            "E1": {
+              "amendment": true,
+              "code": "CCAR-45-R4",
+              "conflict": false,
+              "copies": 1,
+              "listed": "2026-11-11"
+            }
+          },
+          "message": "机身、垂直尾翼、尾梁",
+          "model_mode": "online",
+          "paths": [],
+          "revision": 3,
+          "status": "source_only",
+          "submitted_action": "followup"
+        },
+        "sources": {
+          "E1": {
+            "end": 126,
+            "focus": "（二）除短横线外，机翼及飞艇、气球上每个字的字高不小于５０厘米，机身、垂直尾翼、尾梁上每个字的字高不小于３０厘米；",
+            "source": {
+              "authority": "source_only",
+              "body_sha256": "a4a9aff7113693ea85fa3063881610f85457a3fd5b6cae6ee8c571ee73c85db0",
+              "doc_version_id": "caac-mhgz-20261201_232154:F000:4cf08414458e",
+              "file_sha256": "4cf08414458ee032d42a9ed71da34bef022e2235fb365141e07578a88fd1a846",
+              "flags": "",
+              "label": "第二十五条",
+              "page_end": null,
+              "page_start": null,
+              "review_status": "pending",
+              "source_id": "caac-mhgz-20261201_232154",
+              "span": [
+                0,
+                277,
+                "第二十五条　民用航空器上国籍标志和登记标志的字体和尺寸应当符合下列规定：\n（一）字母、数字、短横线（以下简称字）均由不加装饰的实线构成；\n（二）除短横线外，机翼及飞艇、气球上每个字的字高不小于５０厘米，机身、垂直尾翼、尾梁上每个字的字高不小于３０厘米；\n（三）每个字的字宽和短横线的长度为字高的三分之二；\n（四）每个字的笔画的宽度为字高的六分之一；\n（五）每两个字的间隔不小于字宽的四分之一，不大于字宽的四分之三；\n（六）每个单独一组的国籍标志和登记标志的字高应相等。\n民用航空器上国籍标志和登记标志的字体或尺寸不符合本条前款规定的，应当经过民航局核准。"
+              ],
+              "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+              "unit_id": "caac-mhgz-20261201_232154:F000:4cf08414458e:U00029",
+              "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202612/t20261201_232154.html"
+            },
+            "start": 69
+          }
+        }
+      }
+    ],
+    "combined": [
+      {
+        "context": {
+          "basis": {},
+          "clarification": {
+            "options": [
+              "AP-66I-TM-2010-01 · 目录日期 2010-10-22",
+              "AP-66I-TM-2023-03 · 目录日期 2023-12-08"
+            ],
+            "publications": [
+              {
+                "code": "AP-66I-TM-2010-01",
+                "effective": "",
+                "listed": "2010-10-22",
+                "source": "caac-gfxwj-20151102_8015",
+                "title": "民用航空空中交通管制员执照管理办法",
+                "year": "2010"
+              },
+              {
+                "code": "AP-66I-TM-2023-03",
+                "effective": "",
+                "listed": "2023-12-08",
+                "source": "caac-gfxwj-20231221_222393",
+                "title": "民用航空空中交通管制员执照管理办法",
+                "year": "2023"
+              }
+            ],
+            "question": "《民用航空空中交通管制员执照管理办法》有多个版本。你要核对哪个版本的第五十三条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+            "slot": "version"
+          },
+          "facts": {},
+          "pending": [],
+          "refs": [],
+          "root": "按《民用航空空中交通管制员执照管理办法》第五十三条，办理管制员执照颁发，我只问其中一个环节，具体是哪个机构负责？",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "new",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 1.64,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 0,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": []
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "clarify",
+            "tools": [],
+            "validity": "unknown"
+          },
+          "answer": "《民用航空空中交通管制员执照管理办法》有多个版本。你要核对哪个版本的第五十三条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+          "citations": [],
+          "clarification": {
+            "options": [
+              "AP-66I-TM-2010-01 · 目录日期 2010-10-22",
+              "AP-66I-TM-2023-03 · 目录日期 2023-12-08"
+            ],
+            "publications": [
+              {
+                "code": "AP-66I-TM-2010-01",
+                "effective": "",
+                "listed": "2010-10-22",
+                "source": "caac-gfxwj-20151102_8015",
+                "title": "民用航空空中交通管制员执照管理办法",
+                "year": "2010"
+              },
+              {
+                "code": "AP-66I-TM-2023-03",
+                "effective": "",
+                "listed": "2023-12-08",
+                "source": "caac-gfxwj-20231221_222393",
+                "title": "民用航空空中交通管制员执照管理办法",
+                "year": "2023"
+              }
+            ],
+            "question": "《民用航空空中交通管制员执照管理办法》有多个版本。你要核对哪个版本的第五十三条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+            "slot": "version"
+          },
+          "decision": {
+            "action": "clarify",
+            "partial": false,
+            "reason": "ambiguous_version"
+          },
+          "message": "按《民用航空空中交通管制员执照管理办法》第五十三条，办理管制员执照颁发，我只问其中一个环节，具体是哪个机构负责？",
+          "model_mode": "local",
+          "paths": [],
+          "revision": 1,
+          "status": "clarify"
+        },
+        "sources": {}
+      },
+      {
+        "context": {
+          "basis": {},
+          "facts": {},
+          "pending": [],
+          "refinements": [
+            {
+              "name": "《民用航空空中交通管制员执照管理办法》",
+              "publication": "caac-gfxwj-20151102_8015",
+              "publication_choice": {
+                "options": [
+                  "AP-66I-TM-2010-01 · 目录日期 2010-10-22",
+                  "AP-66I-TM-2023-03 · 目录日期 2023-12-08"
+                ],
+                "publications": [
+                  {
+                    "code": "AP-66I-TM-2010-01",
+                    "effective": "",
+                    "listed": "2010-10-22",
+                    "source": "caac-gfxwj-20151102_8015",
+                    "title": "民用航空空中交通管制员执照管理办法",
+                    "year": "2010"
+                  },
+                  {
+                    "code": "AP-66I-TM-2023-03",
+                    "effective": "",
+                    "listed": "2023-12-08",
+                    "source": "caac-gfxwj-20231221_222393",
+                    "title": "民用航空空中交通管制员执照管理办法",
+                    "year": "2023"
+                  }
+                ],
+                "question": "《民用航空空中交通管制员执照管理办法》有多个版本。你要核对哪个版本的第五十三条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+                "slot": "version"
+              },
+              "slot": "version",
+              "supplement": "问的是组织办理颁发的具体事宜",
+              "turn": 2,
+              "value": "AP-66I-TM-2010-01 · 目录日期 2010-10-22"
+            }
+          ],
+          "refs": [
+            {
+              "end": 49,
+              "file": "c02cb55f3997d0c542b2f4fe83720d318e916f4a731b66b05c1f2939f3b7db52",
+              "label": "第五十三条",
+              "quote_sha": "d8c3930c4469dce869751b00cec66db2b0b3976ab314e9ca24df292fa43fc9d3",
+              "ref": "E1",
+              "sha": "10b517518168b6ffc29e58c7bccd6685253720fb28a0eab49555a78d2ae2b581",
+              "start": 18,
+              "title": "民用航空空中交通管制员执照管理办法",
+              "unit_id": "caac-gfxwj-20151102_8015:F001:c02cb55f3997:U00056",
+              "version": "caac-gfxwj-20151102_8015:F001:c02cb55f3997"
+            }
+          ],
+          "root": "按《民用航空空中交通管制员执照管理办法》第五十三条，办理管制员执照颁发，我只问其中一个环节，具体是哪个机构负责？",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "refine",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 899.71,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [
+                "select"
+              ],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 1,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": [
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 162.08,
+                  "limit_ms": 4994,
+                  "stage": "embedding",
+                  "status": "ok"
+                },
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 593.03,
+                  "limit_ms": 14994,
+                  "stage": "select",
+                  "status": "ok"
+                }
+              ]
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "source_only",
+            "tools": [
+              {
+                "backend": "chroma+fts5",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 292.15,
+                "keyword_count": 1,
+                "order": 1,
+                "overlap": 1,
+                "status": "ok",
+                "tool": "search_clauses",
+                "vector_count": 1
+              },
+              {
+                "backend": "sqlite",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 2.48,
+                "order": 2,
+                "proofs": 0,
+                "status": "ok",
+                "tool": "get_clauses"
+              }
+            ],
+            "validity": "unknown"
+          },
+          "answer": "以下为法规原文摘录，适用版本与个案条件尚未核定。\n[E1] 《民用航空空中交通管制员执照管理办法》第五十三条\n民航局空管行业管理办公室负责组织办理管制员执照颁发的具体事宜。",
+          "citations": [
+            {
+              "body_sha256": "10b517518168b6ffc29e58c7bccd6685253720fb28a0eab49555a78d2ae2b581",
+              "doc_version_id": "caac-gfxwj-20151102_8015:F001:c02cb55f3997",
+              "end": 49,
+              "file_sha256": "c02cb55f3997d0c542b2f4fe83720d318e916f4a731b66b05c1f2939f3b7db52",
+              "flags": "",
+              "focus": "民航局空管行业管理办公室负责组织办理管制员执照颁发的具体事宜。",
+              "label": "第五十三条",
+              "origin": "selection",
+              "ref": "E1",
+              "start": 18,
+              "title": "民用航空空中交通管制员执照管理办法",
+              "unit_id": "caac-gfxwj-20151102_8015:F001:c02cb55f3997:U00056",
+              "url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103346787918575.pdf"
+            }
+          ],
+          "decision": {
+            "action": "answer",
+            "partial": false,
+            "reason": "verified_source"
+          },
+          "document_info": {
+            "E1": {
+              "amendment": false,
+              "code": "AP-66I-TM-2010-01",
+              "conflict": false,
+              "copies": 1,
+              "listed": "2010-10-22"
+            }
+          },
+          "message": "2010年版，问的是组织办理颁发的具体事宜。",
+          "model_mode": "online",
+          "paths": [],
+          "revision": 2,
+          "status": "source_only"
+        },
+        "sources": {
+          "E1": {
+            "end": 49,
+            "focus": "民航局空管行业管理办公室负责组织办理管制员执照颁发的具体事宜。",
+            "source": {
+              "authority": "source_only",
+              "body_sha256": "10b517518168b6ffc29e58c7bccd6685253720fb28a0eab49555a78d2ae2b581",
+              "doc_version_id": "caac-gfxwj-20151102_8015:F001:c02cb55f3997",
+              "file_sha256": "c02cb55f3997d0c542b2f4fe83720d318e916f4a731b66b05c1f2939f3b7db52",
+              "flags": "",
+              "label": "第五十三条",
+              "page_end": 17,
+              "page_start": 16,
+              "review_status": "pending",
+              "source_id": "caac-gfxwj-20151102_8015",
+              "span": [
+                0,
+                49,
+                "第五十三条　管制员执照由民航局颁发。民航局空管行业管理办公室负责组织办理管制员执照颁发的具体事宜。"
+              ],
+              "title": "民用航空空中交通管制员执照管理办法",
+              "unit_id": "caac-gfxwj-20151102_8015:F001:c02cb55f3997:U00056",
+              "url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103346787918575.pdf"
+            },
+            "start": 18
+          }
+        }
+      }
+    ],
+    "demo-P20": [
+      {
+        "context": {
+          "basis": {},
+          "business": false,
+          "clarification": {
+            "options": [
+              "AP-66I-TM-2010-02 · 目录日期 2010-11-01",
+              "AP-66I-TM-2023-04 · 目录日期 2023-12-08"
+            ],
+            "publications": [
+              {
+                "code": "AP-66I-TM-2010-02",
+                "effective": "",
+                "listed": "2010-11-01",
+                "source": "caac-gfxwj-20151102_8014",
+                "title": "民用航空空中交通管制检查员管理办法",
+                "year": "2010"
+              },
+              {
+                "code": "AP-66I-TM-2023-04",
+                "effective": "",
+                "listed": "2023-12-08",
+                "source": "caac-gfxwj-20231221_222392",
+                "title": "民用航空空中交通管制检查员管理办法",
+                "year": "2023"
+              }
+            ],
+            "question": "《民用航空空中交通管制检查员管理办法》有多个版本。你要核对哪个版本的第八条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+            "slot": "version"
+          },
+          "facts": {},
+          "options": [],
+          "path": {
+            "end": "《民用航空空中交通管制检查员管理办法》第七条",
+            "exact": true,
+            "focus": "",
+            "hops": 1,
+            "list_all": false,
+            "max_paths": 5,
+            "offset": 0,
+            "option": 1,
+            "relations": [
+              "REFERS_TO"
+            ],
+            "start": "《民用航空空中交通管制检查员管理办法》第八条",
+            "timeout_ms": 4000
+          },
+          "path_keys": [],
+          "pending": [],
+          "prefix": [],
+          "refs": [],
+          "root": "《民用航空空中交通管制检查员管理办法》第八条直接引用了第七条吗？请给出一跳路径。",
+          "topic": "cross"
+        },
+        "entry": {
+          "action": "cross_new",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 1.44,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 0,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": []
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "clarify",
+            "tools": [],
+            "validity": "unknown"
+          },
+          "answer": "《民用航空空中交通管制检查员管理办法》有多个版本。你要核对哪个版本的第八条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+          "citations": [],
+          "clarification": {
+            "options": [
+              "AP-66I-TM-2010-02 · 目录日期 2010-11-01",
+              "AP-66I-TM-2023-04 · 目录日期 2023-12-08"
+            ],
+            "publications": [
+              {
+                "code": "AP-66I-TM-2010-02",
+                "effective": "",
+                "listed": "2010-11-01",
+                "source": "caac-gfxwj-20151102_8014",
+                "title": "民用航空空中交通管制检查员管理办法",
+                "year": "2010"
+              },
+              {
+                "code": "AP-66I-TM-2023-04",
+                "effective": "",
+                "listed": "2023-12-08",
+                "source": "caac-gfxwj-20231221_222392",
+                "title": "民用航空空中交通管制检查员管理办法",
+                "year": "2023"
+              }
+            ],
+            "question": "《民用航空空中交通管制检查员管理办法》有多个版本。你要核对哪个版本的第八条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+            "slot": "version"
+          },
+          "decision": {
+            "action": "clarify",
+            "partial": false,
+            "reason": "ambiguous_version"
+          },
+          "message": "《民用航空空中交通管制检查员管理办法》第八条直接引用了第七条吗？请给出一跳路径。",
+          "model_mode": "local",
+          "paths": [],
+          "revision": 1,
+          "status": "clarify"
+        },
+        "sources": {}
+      },
+      {
+        "context": {
+          "basis": {},
+          "business": false,
+          "facts": {},
+          "options": [
+            {
+              "labels": [
+                "《民用航空空中交通管制检查员管理办法》第八条",
+                "《民用航空空中交通管制检查员管理办法》第七条"
+              ],
+              "option": 1,
+              "positions": [
+                82
+              ]
+            }
+          ],
+          "path": {
+            "end": "《民用航空空中交通管制检查员管理办法》第七条",
+            "exact": true,
+            "focus": "",
+            "hops": 1,
+            "list_all": false,
+            "max_paths": 5,
+            "offset": 0,
+            "option": 1,
+            "relations": [
+              "REFERS_TO"
+            ],
+            "start": "《民用航空空中交通管制检查员管理办法》第八条",
+            "timeout_ms": 4000
+          },
+          "path_keys": [
+            "cl-7c18bda94e0fd2b065c7f52edcc997d2833260f2380e167e3b66bbc1e0272ab7"
+          ],
+          "pending": [],
+          "prefix": [],
+          "refinements": [
+            {
+              "name": "《民用航空空中交通管制检查员管理办法》",
+              "publication": "caac-gfxwj-20231221_222392",
+              "publication_choice": {
+                "options": [
+                  "AP-66I-TM-2010-02 · 目录日期 2010-11-01",
+                  "AP-66I-TM-2023-04 · 目录日期 2023-12-08"
+                ],
+                "publications": [
+                  {
+                    "code": "AP-66I-TM-2010-02",
+                    "effective": "",
+                    "listed": "2010-11-01",
+                    "source": "caac-gfxwj-20151102_8014",
+                    "title": "民用航空空中交通管制检查员管理办法",
+                    "year": "2010"
+                  },
+                  {
+                    "code": "AP-66I-TM-2023-04",
+                    "effective": "",
+                    "listed": "2023-12-08",
+                    "source": "caac-gfxwj-20231221_222392",
+                    "title": "民用航空空中交通管制检查员管理办法",
+                    "year": "2023"
+                  }
+                ],
+                "question": "《民用航空空中交通管制检查员管理办法》有多个版本。你要核对哪个版本的第八条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+                "slot": "version"
+              },
+              "slot": "version",
+              "supplement": null,
+              "turn": 2,
+              "value": "AP-66I-TM-2023-04 · 目录日期 2023-12-08"
+            }
+          ],
+          "refs": [
+            {
+              "end": 88,
+              "file": "322de570ffe376755309cd7387c7f9fd6c8453898c68d4369372897531f66821",
+              "label": "第八条",
+              "quote_sha": "2382f166bec206cdfaf38c3638c2fab16aad51169046f463f081767fde813e99",
+              "ref": "E1",
+              "sha": "cd5f3e18f055d2703015a28d921a7afe1dfd34c6b6a18d58fd508829ed98ad97",
+              "start": 82,
+              "title": "民用航空空中交通管制检查员管理办法",
+              "unit_id": "caac-gfxwj-20231221_222392:F001:322de570ffe3:U00017",
+              "version": "caac-gfxwj-20231221_222392:F001:322de570ffe3"
+            },
+            {
+              "end": 20,
+              "file": "322de570ffe376755309cd7387c7f9fd6c8453898c68d4369372897531f66821",
+              "label": "第七条",
+              "quote_sha": "3e6e2685554d591825e6205ee630c17bf75e113ecf929bdf7b0d75f91d0b8fd3",
+              "ref": "E2",
+              "sha": "19c1e37cbc7b7aeedb4f053bd99c45bc772d9d63568c89328f26cbf08415e299",
+              "start": 0,
+              "title": "民用航空空中交通管制检查员管理办法",
+              "unit_id": "caac-gfxwj-20231221_222392:F001:322de570ffe3:U00016",
+              "version": "caac-gfxwj-20231221_222392:F001:322de570ffe3"
+            }
+          ],
+          "root": "《民用航空空中交通管制检查员管理办法》第八条直接引用了第七条吗？请给出一跳路径。",
+          "topic": "cross"
+        },
+        "entry": {
+          "action": "refine",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 109.79,
+            "fallback": false,
+            "graph_hops": 1,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 0,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": []
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "source_only",
+            "tools": [
+              {
+                "backend": "fts5",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 86.71,
+                "keyword_count": 1,
+                "order": 1,
+                "overlap": 0,
+                "status": "ok",
+                "tool": "search_clauses",
+                "vector_count": 0
+              },
+              {
+                "backend": "entity_index",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 0.14,
+                "entity_matches": {
+                  "ambiguous": 0,
+                  "empty": 0,
+                  "ok": 1
+                },
+                "order": 2,
+                "roles": 0,
+                "status": "ok",
+                "tool": "lookup_entities"
+              },
+              {
+                "backend": "neo4j",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 8.78,
+                "hops": 1,
+                "max_hops": 1,
+                "order": 3,
+                "queries": 1,
+                "status": "ok",
+                "tool": "find_clause_paths"
+              },
+              {
+                "backend": "sqlite",
+                "by": "policy",
+                "count": 2,
+                "elapsed_ms": 4.87,
+                "order": 4,
+                "proofs": 2,
+                "status": "ok",
+                "tool": "get_clauses"
+              }
+            ],
+            "validity": "unknown"
+          },
+          "answer": "1 跳明文引用　《民用航空空中交通管制检查员管理办法》第八条 [E1] → 第七条 [E2]\n引用只说明原文指向，不能据此认定终点规定适用。\n部分条文带有解析复核标记。",
+          "citations": [
+            {
+              "body_sha256": "cd5f3e18f055d2703015a28d921a7afe1dfd34c6b6a18d58fd508829ed98ad97",
+              "doc_version_id": "caac-gfxwj-20231221_222392:F001:322de570ffe3",
+              "end": 88,
+              "file_sha256": "322de570ffe376755309cd7387c7f9fd6c8453898c68d4369372897531f66821",
+              "flags": "字体或乱码待查",
+              "focus": "本办法第七条",
+              "label": "第八条",
+              "origin": "cross",
+              "ref": "E1",
+              "start": 82,
+              "title": "民用航空空中交通管制检查员管理办法",
+              "unit_id": "caac-gfxwj-20231221_222392:F001:322de570ffe3:U00017",
+              "url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202312/P020231221330898370560.pdf"
+            },
+            {
+              "body_sha256": "19c1e37cbc7b7aeedb4f053bd99c45bc772d9d63568c89328f26cbf08415e299",
+              "doc_version_id": "caac-gfxwj-20231221_222392:F001:322de570ffe3",
+              "end": 20,
+              "file_sha256": "322de570ffe376755309cd7387c7f9fd6c8453898c68d4369372897531f66821",
+              "flags": "字体或乱码待查",
+              "focus": "第七条检查员的申请工作，按下列程序办理：",
+              "label": "第七条",
+              "origin": "cross",
+              "ref": "E2",
+              "start": 0,
+              "title": "民用航空空中交通管制检查员管理办法",
+              "unit_id": "caac-gfxwj-20231221_222392:F001:322de570ffe3:U00016",
+              "url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202312/P020231221330898370560.pdf"
+            }
+          ],
+          "coverage": {
+            "chains": [
+              "《民用航空空中交通管制检查员管理办法》第八条 [E1] → 第七条 [E2]"
+            ],
+            "complete": true,
+            "distinct": 1,
+            "next_offset": null,
+            "occurrences": 1,
+            "offset": 0,
+            "options": [
+              1
+            ],
+            "requested_all": false,
+            "unresolved_scope": false,
+            "verified": 1
+          },
+          "decision": {
+            "action": "answer",
+            "partial": false,
+            "reason": "verified_source"
+          },
+          "document_info": {
+            "E1": {
+              "amendment": false,
+              "code": "AP-66I-TM-2023-04",
+              "conflict": false,
+              "copies": 1,
+              "listed": "2023-12-08"
+            },
+            "E2": {
+              "amendment": false,
+              "code": "AP-66I-TM-2023-04",
+              "conflict": false,
+              "copies": 1,
+              "listed": "2023-12-08"
+            }
+          },
+          "link_release": "80975f8843ca0ac28ce22b643386384565fcb4a792dae34df6255d393b0224ae",
+          "message": "2023年版",
+          "model_mode": "local",
+          "paths": [
+            {
+              "option": 1,
+              "review": "pending",
+              "source": "neo4j_cross",
+              "start": "E1 第八条",
+              "steps": [
+                {
+                  "assertion": "cl-7c18bda94e0fd2b065c7f52edcc997d2833260f2380e167e3b66bbc1e0272ab7",
+                  "conditions": {},
+                  "evidence": [
+                    {
+                      "end": 88,
+                      "evidence_id": "cl-7c18bda94e0fd2b065c7f52edcc997d2833260f2380e167e3b66bbc1e0272ab7:1",
+                      "ref": "E1",
+                      "role": "引用原文",
+                      "start": 82
+                    },
+                    {
+                      "end": 20,
+                      "evidence_id": "cl-7c18bda94e0fd2b065c7f52edcc997d2833260f2380e167e3b66bbc1e0272ab7:2",
+                      "ref": "E2",
+                      "role": "目标条文开头",
+                      "start": 0
+                    }
+                  ],
+                  "qualifier": "",
+                  "reason": "同一文件版本中的明确条号",
+                  "relation": "REFERS_TO",
+                  "rule": "internal",
+                  "target": "E2 第七条"
+                }
+              ]
+            }
+          ],
+          "revision": 2,
+          "route": "cross",
+          "search": {
+            "cycles": 0,
+            "distinct": 1,
+            "elapsed_ms": 17.38,
+            "excluded_by_facts": 0,
+            "expanded": 1,
+            "queries": 1,
+            "reached": 1,
+            "scope_stops": 0,
+            "total": 1
+          },
+          "status": "source_only"
+        },
+        "sources": {
+          "E1": {
+            "end": 88,
+            "focus": "本办法第七条",
+            "source": {
+              "authority": "source_only",
+              "body_sha256": "cd5f3e18f055d2703015a28d921a7afe1dfd34c6b6a18d58fd508829ed98ad97",
+              "doc_version_id": "caac-gfxwj-20231221_222392:F001:322de570ffe3",
+              "file_sha256": "322de570ffe376755309cd7387c7f9fd6c8453898c68d4369372897531f66821",
+              "flags": "字体或乱码待查",
+              "label": "第八条",
+              "page_end": 7,
+              "page_start": 7,
+              "review_status": "pending",
+              "source_id": "caac-gfxwj-20231221_222392",
+              "span": [
+                0,
+                91,
+                "第八条地区空管局管制业务管理部门人员申请检查员的，应当向民航局空管局提出申请。民航局空管局管制业务管理部门人员申请检查员的，应当向民航局空管办提出申请。办理程序参照本办法第七条执行。"
+              ],
+              "title": "民用航空空中交通管制检查员管理办法",
+              "unit_id": "caac-gfxwj-20231221_222392:F001:322de570ffe3:U00017",
+              "url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202312/P020231221330898370560.pdf"
+            },
+            "start": 82
+          },
+          "E2": {
+            "end": 20,
+            "focus": "第七条检查员的申请工作，按下列程序办理：",
+            "source": {
+              "authority": "source_only",
+              "body_sha256": "19c1e37cbc7b7aeedb4f053bd99c45bc772d9d63568c89328f26cbf08415e299",
+              "doc_version_id": "caac-gfxwj-20231221_222392:F001:322de570ffe3",
+              "file_sha256": "322de570ffe376755309cd7387c7f9fd6c8453898c68d4369372897531f66821",
+              "flags": "字体或乱码待查",
+              "label": "第七条",
+              "page_end": 7,
+              "page_start": 6,
+              "review_status": "pending",
+              "source_id": "caac-gfxwj-20231221_222392",
+              "span": [
+                0,
+                540,
+                "第七条检查员的申请工作，按下列程序办理：\n（一）符合检查员条件的申请人向所在管制单位提出申请，管制单位按照比例要求提名推荐，填写《民用航空空中交通管制检查员申请表》（具体见附件一），空管系统推荐人选报所在地的地区空管局，空管系统以外检查员以机场集团为单位开展检查员推荐，推荐人选报所在地区管理局。提名推荐人数的比例不得超过本管制单位管制员人数的5%，管制员人数不足20人的，推荐1人；\n（二）地区空管局、地区管理局按照各自范围对申请人进行资格初审，对申请人技能水平进行考核。根据本地区持各类执照管制员的比例、申请人执照类别、申请人考核情况和地点分布情况提出推荐意见，地区空管局将推荐意见报民航局空管局并抄送给所在地的地区管理局复核，地区管理局将空管系统以外检查员推荐人选报民航局空管行业管理办公室，各地区推荐人数不得超过本地区管制员人数的4%；\n（三）民航局空管局对地区空管局上报材料进行审核，符合聘任条件的，应当组织聘任前业务培训并考核；空管系统以外检查员聘任前业务培训和考核，由民航局空管局一并实施；\n（四）对于符合条件，考核合格的，由民航局空管局报民航局空管办；\n（五）民航局空管办对申请人材料进行审查，并征求拟聘任人员所属地区管理局的意见后，提出聘任的意见，报民航局批准。"
+              ],
+              "title": "民用航空空中交通管制检查员管理办法",
+              "unit_id": "caac-gfxwj-20231221_222392:F001:322de570ffe3:U00016",
+              "url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202312/P020231221330898370560.pdf"
+            },
+            "start": 0
+          }
+        }
+      }
+    ],
+    "demo-T10": [
+      {
+        "context": {
+          "basis": {},
+          "facts": {},
+          "pending": [],
+          "refs": [
+            {
+              "end": 31,
+              "file": "7bc140c2f9bfa28a5a688d82a4f24f166de4cb43c1c69ca12dacf70e59ae296c",
+              "label": "第七条",
+              "quote_sha": "b1a709d6afc875fd3a33d39ad1b4c46f80c09303d6b503d9adcdabefb31a3c51",
+              "ref": "E1",
+              "sha": "b1a709d6afc875fd3a33d39ad1b4c46f80c09303d6b503d9adcdabefb31a3c51",
+              "start": 0,
+              "title": "民用航空使用空域办法",
+              "unit_id": "caac-mhgz-20151102_8510:F001:7bc140c2f9bf:U00008",
+              "version": "caac-mhgz-20151102_8510:F001:7bc140c2f9bf"
+            }
+          ],
+          "root": "《民用航空使用空域办法》第七条原文",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "new",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 88.98,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 0,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": []
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "source_only",
+            "tools": [
+              {
+                "backend": "fts5",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 78.13,
+                "keyword_count": 1,
+                "order": 1,
+                "overlap": 0,
+                "status": "ok",
+                "tool": "search_clauses",
+                "vector_count": 0
+              },
+              {
+                "backend": "sqlite",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 2.71,
+                "order": 2,
+                "proofs": 0,
+                "status": "ok",
+                "tool": "get_clauses"
+              }
+            ],
+            "validity": "unknown"
+          },
+          "answer": "已按指定条号定位到原文。",
+          "citations": [
+            {
+              "body_sha256": "b1a709d6afc875fd3a33d39ad1b4c46f80c09303d6b503d9adcdabefb31a3c51",
+              "doc_version_id": "caac-mhgz-20151102_8510:F001:7bc140c2f9bf",
+              "end": 31,
+              "file_sha256": "7bc140c2f9bfa28a5a688d82a4f24f166de4cb43c1c69ca12dacf70e59ae296c",
+              "flags": "",
+              "focus": "第七条　本办法使用的术语的含义，在本办法附件一《定义》中规定。",
+              "label": "第七条",
+              "origin": "local_lookup",
+              "ref": "E1",
+              "start": 0,
+              "title": "民用航空使用空域办法",
+              "unit_id": "caac-mhgz-20151102_8510:F001:7bc140c2f9bf:U00008",
+              "url": "https://www.caac.gov.cn/XXGK/XXGK/MHGZ/201511/P020151103350074692735.pdf"
+            }
+          ],
+          "decision": {
+            "action": "answer",
+            "partial": false,
+            "reason": "verified_source"
+          },
+          "document_info": {
+            "E1": {
+              "amendment": false,
+              "code": "CCAR-71",
+              "conflict": false,
+              "copies": 2,
+              "listed": "2004-05-26"
+            }
+          },
+          "message": "《民用航空使用空域办法》第七条原文",
+          "model_mode": "local",
+          "paths": [],
+          "revision": 1,
+          "route": "local_lookup",
+          "status": "source_only"
+        },
+        "sources": {
+          "E1": {
+            "end": 31,
+            "focus": "第七条　本办法使用的术语的含义，在本办法附件一《定义》中规定。",
+            "source": {
+              "authority": "source_only",
+              "body_sha256": "b1a709d6afc875fd3a33d39ad1b4c46f80c09303d6b503d9adcdabefb31a3c51",
+              "doc_version_id": "caac-mhgz-20151102_8510:F001:7bc140c2f9bf",
+              "file_sha256": "7bc140c2f9bfa28a5a688d82a4f24f166de4cb43c1c69ca12dacf70e59ae296c",
+              "flags": "",
+              "label": "第七条",
+              "page_end": 5,
+              "page_start": 5,
+              "review_status": "pending",
+              "source_id": "caac-mhgz-20151102_8510",
+              "span": [
+                0,
+                31,
+                "第七条　本办法使用的术语的含义，在本办法附件一《定义》中规定。"
+              ],
+              "title": "民用航空使用空域办法",
+              "unit_id": "caac-mhgz-20151102_8510:F001:7bc140c2f9bf:U00008",
+              "url": "https://www.caac.gov.cn/XXGK/XXGK/MHGZ/201511/P020151103350074692735.pdf"
+            },
+            "start": 0
+          }
+        }
+      }
+    ],
+    "demo-T11": [
+      {
+        "context": {
+          "basis": {},
+          "facts": {},
+          "gap_reason": "conflicting_sources",
+          "pending": [],
+          "refinements": [],
+          "refs": [],
+          "root": "《民用航空使用空域办法》第九十九条原文",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "new",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 1.86,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 0,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": []
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "empty",
+            "tools": [],
+            "validity": "unknown"
+          },
+          "answer": "同一条文的两份提取文本有差异，可能涉及排版或解析。暂不自动引用，请对照原件核对。",
+          "citations": [],
+          "decision": {
+            "action": "insufficient_evidence",
+            "partial": false,
+            "reason": "conflicting_sources"
+          },
+          "message": "《民用航空使用空域办法》第九十九条原文",
+          "model_mode": "local",
+          "paths": [],
+          "revision": 1,
+          "source_variants": [
+            {
+              "code": "CCAR-71",
+              "label": "第九十九条",
+              "page_end": 31,
+              "page_start": 30,
+              "title": "民用航空使用空域办法",
+              "url": "https://www.caac.gov.cn/XXGK/XXGK/MHGZ/201511/P020151103350074692735.pdf"
+            },
+            {
+              "code": "CCAR-71",
+              "label": "第九十九条",
+              "page_end": 14,
+              "page_start": 14,
+              "title": "民用航空使用空域办法",
+              "url": "https://www.caac.gov.cn/XXGK/XXGK/MHGZ/201711/P020171116364443644986.pdf"
+            }
+          ],
+          "status": "empty"
+        },
+        "sources": {}
+      }
+    ],
+    "demo-V09": [
+      {
+        "context": {
+          "basis": {},
+          "clarification": {
+            "options": [
+              "AP-66I-TM-2010-01 · 目录日期 2010-10-22",
+              "AP-66I-TM-2023-03 · 目录日期 2023-12-08"
+            ],
+            "publications": [
+              {
+                "code": "AP-66I-TM-2010-01",
+                "effective": "",
+                "listed": "2010-10-22",
+                "source": "caac-gfxwj-20151102_8015",
+                "title": "民用航空空中交通管制员执照管理办法",
+                "year": "2010"
+              },
+              {
+                "code": "AP-66I-TM-2023-03",
+                "effective": "",
+                "listed": "2023-12-08",
+                "source": "caac-gfxwj-20231221_222393",
+                "title": "民用航空空中交通管制员执照管理办法",
+                "year": "2023"
+              }
+            ],
+            "question": "《民用航空空中交通管制员执照管理办法》有多个版本。你要核对哪个版本的第五十三条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+            "slot": "version"
+          },
+          "facts": {},
+          "pending": [],
+          "refs": [],
+          "root": "请把《民用航空空中交通管制员执照管理办法》第五十三条原文给我。",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "new",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 1.91,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 0,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": []
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "clarify",
+            "tools": [],
+            "validity": "unknown"
+          },
+          "answer": "《民用航空空中交通管制员执照管理办法》有多个版本。你要核对哪个版本的第五十三条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+          "citations": [],
+          "clarification": {
+            "options": [
+              "AP-66I-TM-2010-01 · 目录日期 2010-10-22",
+              "AP-66I-TM-2023-03 · 目录日期 2023-12-08"
+            ],
+            "publications": [
+              {
+                "code": "AP-66I-TM-2010-01",
+                "effective": "",
+                "listed": "2010-10-22",
+                "source": "caac-gfxwj-20151102_8015",
+                "title": "民用航空空中交通管制员执照管理办法",
+                "year": "2010"
+              },
+              {
+                "code": "AP-66I-TM-2023-03",
+                "effective": "",
+                "listed": "2023-12-08",
+                "source": "caac-gfxwj-20231221_222393",
+                "title": "民用航空空中交通管制员执照管理办法",
+                "year": "2023"
+              }
+            ],
+            "question": "《民用航空空中交通管制员执照管理办法》有多个版本。你要核对哪个版本的第五十三条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+            "slot": "version"
+          },
+          "decision": {
+            "action": "clarify",
+            "partial": false,
+            "reason": "ambiguous_version"
+          },
+          "message": "请把《民用航空空中交通管制员执照管理办法》第五十三条原文给我。",
+          "model_mode": "local",
+          "paths": [],
+          "revision": 1,
+          "status": "clarify"
+        },
+        "sources": {}
+      },
+      {
+        "context": {
+          "basis": {},
+          "facts": {},
+          "pending": [],
+          "refinements": [
+            {
+              "name": "《民用航空空中交通管制员执照管理办法》",
+              "publication": "caac-gfxwj-20151102_8015",
+              "publication_choice": {
+                "options": [
+                  "AP-66I-TM-2010-01 · 目录日期 2010-10-22",
+                  "AP-66I-TM-2023-03 · 目录日期 2023-12-08"
+                ],
+                "publications": [
+                  {
+                    "code": "AP-66I-TM-2010-01",
+                    "effective": "",
+                    "listed": "2010-10-22",
+                    "source": "caac-gfxwj-20151102_8015",
+                    "title": "民用航空空中交通管制员执照管理办法",
+                    "year": "2010"
+                  },
+                  {
+                    "code": "AP-66I-TM-2023-03",
+                    "effective": "",
+                    "listed": "2023-12-08",
+                    "source": "caac-gfxwj-20231221_222393",
+                    "title": "民用航空空中交通管制员执照管理办法",
+                    "year": "2023"
+                  }
+                ],
+                "question": "《民用航空空中交通管制员执照管理办法》有多个版本。你要核对哪个版本的第五十三条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+                "slot": "version"
+              },
+              "slot": "version",
+              "supplement": null,
+              "turn": 2,
+              "value": "AP-66I-TM-2010-01 · 目录日期 2010-10-22"
+            }
+          ],
+          "refs": [
+            {
+              "end": 49,
+              "file": "c02cb55f3997d0c542b2f4fe83720d318e916f4a731b66b05c1f2939f3b7db52",
+              "label": "第五十三条",
+              "quote_sha": "10b517518168b6ffc29e58c7bccd6685253720fb28a0eab49555a78d2ae2b581",
+              "ref": "E1",
+              "sha": "10b517518168b6ffc29e58c7bccd6685253720fb28a0eab49555a78d2ae2b581",
+              "start": 0,
+              "title": "民用航空空中交通管制员执照管理办法",
+              "unit_id": "caac-gfxwj-20151102_8015:F001:c02cb55f3997:U00056",
+              "version": "caac-gfxwj-20151102_8015:F001:c02cb55f3997"
+            }
+          ],
+          "root": "请把《民用航空空中交通管制员执照管理办法》第五十三条原文给我。",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "refine",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 93.89,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 0,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": []
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "source_only",
+            "tools": [
+              {
+                "backend": "fts5",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 85.36,
+                "keyword_count": 1,
+                "order": 1,
+                "overlap": 0,
+                "status": "ok",
+                "tool": "search_clauses",
+                "vector_count": 0
+              },
+              {
+                "backend": "sqlite",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 2.78,
+                "order": 2,
+                "proofs": 0,
+                "status": "ok",
+                "tool": "get_clauses"
+              }
+            ],
+            "validity": "unknown"
+          },
+          "answer": "已按指定条号定位到原文。",
+          "citations": [
+            {
+              "body_sha256": "10b517518168b6ffc29e58c7bccd6685253720fb28a0eab49555a78d2ae2b581",
+              "doc_version_id": "caac-gfxwj-20151102_8015:F001:c02cb55f3997",
+              "end": 49,
+              "file_sha256": "c02cb55f3997d0c542b2f4fe83720d318e916f4a731b66b05c1f2939f3b7db52",
+              "flags": "",
+              "focus": "第五十三条　管制员执照由民航局颁发。民航局空管行业管理办公室负责组织办理管制员执照颁发的具体事宜。",
+              "label": "第五十三条",
+              "origin": "local_lookup",
+              "ref": "E1",
+              "start": 0,
+              "title": "民用航空空中交通管制员执照管理办法",
+              "unit_id": "caac-gfxwj-20151102_8015:F001:c02cb55f3997:U00056",
+              "url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103346787918575.pdf"
+            }
+          ],
+          "decision": {
+            "action": "answer",
+            "partial": false,
+            "reason": "verified_source"
+          },
+          "document_info": {
+            "E1": {
+              "amendment": false,
+              "code": "AP-66I-TM-2010-01",
+              "conflict": false,
+              "copies": 1,
+              "listed": "2010-10-22"
+            }
+          },
+          "message": "2010",
+          "model_mode": "local",
+          "paths": [],
+          "revision": 2,
+          "route": "local_lookup",
+          "status": "source_only"
+        },
+        "sources": {
+          "E1": {
+            "end": 49,
+            "focus": "第五十三条　管制员执照由民航局颁发。民航局空管行业管理办公室负责组织办理管制员执照颁发的具体事宜。",
+            "source": {
+              "authority": "source_only",
+              "body_sha256": "10b517518168b6ffc29e58c7bccd6685253720fb28a0eab49555a78d2ae2b581",
+              "doc_version_id": "caac-gfxwj-20151102_8015:F001:c02cb55f3997",
+              "file_sha256": "c02cb55f3997d0c542b2f4fe83720d318e916f4a731b66b05c1f2939f3b7db52",
+              "flags": "",
+              "label": "第五十三条",
+              "page_end": 17,
+              "page_start": 16,
+              "review_status": "pending",
+              "source_id": "caac-gfxwj-20151102_8015",
+              "span": [
+                0,
+                49,
+                "第五十三条　管制员执照由民航局颁发。民航局空管行业管理办公室负责组织办理管制员执照颁发的具体事宜。"
+              ],
+              "title": "民用航空空中交通管制员执照管理办法",
+              "unit_id": "caac-gfxwj-20151102_8015:F001:c02cb55f3997:U00056",
+              "url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/P020151103346787918575.pdf"
+            },
+            "start": 0
+          }
+        }
+      },
+      {
+        "context": {
+          "basis": {},
+          "facts": {},
+          "pending": [],
+          "refinements": [
+            {
+              "name": "《民用航空空中交通管制员执照管理办法》",
+              "publication": "caac-gfxwj-20231221_222393",
+              "publication_choice": {
+                "options": [
+                  "AP-66I-TM-2010-01 · 目录日期 2010-10-22",
+                  "AP-66I-TM-2023-03 · 目录日期 2023-12-08"
+                ],
+                "publications": [
+                  {
+                    "code": "AP-66I-TM-2010-01",
+                    "effective": "",
+                    "listed": "2010-10-22",
+                    "source": "caac-gfxwj-20151102_8015",
+                    "title": "民用航空空中交通管制员执照管理办法",
+                    "year": "2010"
+                  },
+                  {
+                    "code": "AP-66I-TM-2023-03",
+                    "effective": "",
+                    "listed": "2023-12-08",
+                    "source": "caac-gfxwj-20231221_222393",
+                    "title": "民用航空空中交通管制员执照管理办法",
+                    "year": "2023"
+                  }
+                ],
+                "question": "《民用航空空中交通管制员执照管理办法》有多个版本。你要核对哪个版本的第五十三条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+                "slot": "version"
+              },
+              "slot": "version",
+              "supplement": null,
+              "turn": 3,
+              "value": "AP-66I-TM-2023-03 · 目录日期 2023-12-08"
+            }
+          ],
+          "refs": [
+            {
+              "end": 97,
+              "file": "40a6a8ade6d1a868001d754f557c45ff14c1b996b9abebb464555159e21230ad",
+              "label": "第五十三条",
+              "quote_sha": "b9e9547ad651044214d6a45d718088ecaa0bf66c233ce0a6909a148d80d99e54",
+              "ref": "E1",
+              "sha": "b9e9547ad651044214d6a45d718088ecaa0bf66c233ce0a6909a148d80d99e54",
+              "start": 0,
+              "title": "民用航空空中交通管制员执照管理办法",
+              "unit_id": "caac-gfxwj-20231221_222393:F001:40a6a8ade6d1:U00057",
+              "version": "caac-gfxwj-20231221_222393:F001:40a6a8ade6d1"
+            }
+          ],
+          "root": "请把《民用航空空中交通管制员执照管理办法》第五十三条原文给我。",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "refine",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 98.22,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 0,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": []
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "source_only",
+            "tools": [
+              {
+                "backend": "fts5",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 86.82,
+                "keyword_count": 1,
+                "order": 1,
+                "overlap": 0,
+                "status": "ok",
+                "tool": "search_clauses",
+                "vector_count": 0
+              },
+              {
+                "backend": "sqlite",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 5.81,
+                "order": 2,
+                "proofs": 0,
+                "status": "ok",
+                "tool": "get_clauses"
+              }
+            ],
+            "validity": "unknown"
+          },
+          "answer": "已按指定条号定位到原文。",
+          "citations": [
+            {
+              "body_sha256": "b9e9547ad651044214d6a45d718088ecaa0bf66c233ce0a6909a148d80d99e54",
+              "doc_version_id": "caac-gfxwj-20231221_222393:F001:40a6a8ade6d1",
+              "end": 97,
+              "file_sha256": "40a6a8ade6d1a868001d754f557c45ff14c1b996b9abebb464555159e21230ad",
+              "flags": "字体或乱码待查",
+              "focus": "第五十三条民航局空管办在收到上报的完整申请材料后，在20个工作日内完成最终审核，并由民航局做出行政许可决定。\n对不予许可的，应说明理由，并通知申请人所在的地区管理局，由民航地区管理局通知申请人。",
+              "label": "第五十三条",
+              "origin": "local_lookup",
+              "ref": "E1",
+              "start": 0,
+              "title": "民用航空空中交通管制员执照管理办法",
+              "unit_id": "caac-gfxwj-20231221_222393:F001:40a6a8ade6d1:U00057",
+              "url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202312/P020231221341240113807.pdf"
+            }
+          ],
+          "decision": {
+            "action": "answer",
+            "partial": false,
+            "reason": "verified_source"
+          },
+          "document_info": {
+            "E1": {
+              "amendment": false,
+              "code": "AP-66I-TM-2023-03",
+              "conflict": false,
+              "copies": 1,
+              "listed": "2023-12-08"
+            }
+          },
+          "message": "换成2023年版",
+          "model_mode": "local",
+          "paths": [],
+          "revision": 3,
+          "route": "local_lookup",
+          "status": "source_only"
+        },
+        "sources": {
+          "E1": {
+            "end": 97,
+            "focus": "第五十三条民航局空管办在收到上报的完整申请材料后，在20个工作日内完成最终审核，并由民航局做出行政许可决定。\n对不予许可的，应说明理由，并通知申请人所在的地区管理局，由民航地区管理局通知申请人。",
+            "source": {
+              "authority": "source_only",
+              "body_sha256": "b9e9547ad651044214d6a45d718088ecaa0bf66c233ce0a6909a148d80d99e54",
+              "doc_version_id": "caac-gfxwj-20231221_222393:F001:40a6a8ade6d1",
+              "file_sha256": "40a6a8ade6d1a868001d754f557c45ff14c1b996b9abebb464555159e21230ad",
+              "flags": "字体或乱码待查",
+              "label": "第五十三条",
+              "page_end": 17,
+              "page_start": 17,
+              "review_status": "pending",
+              "source_id": "caac-gfxwj-20231221_222393",
+              "span": [
+                0,
+                97,
+                "第五十三条民航局空管办在收到上报的完整申请材料后，在20个工作日内完成最终审核，并由民航局做出行政许可决定。\n对不予许可的，应说明理由，并通知申请人所在的地区管理局，由民航地区管理局通知申请人。"
+              ],
+              "title": "民用航空空中交通管制员执照管理办法",
+              "unit_id": "caac-gfxwj-20231221_222393:F001:40a6a8ade6d1:U00057",
+              "url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202312/P020231221341240113807.pdf"
+            },
+            "start": 0
+          }
+        }
+      }
+    ]
+  },
+  "runtime": "80833ad41e47fb3c9d874807108687d8ce20d4f6eee7e922d8a63567c1a684a5",
+  "started": "2026-12-30T07:09:29.039+00:00"
+}

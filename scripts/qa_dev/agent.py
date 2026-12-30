@@ -12,7 +12,7 @@ from .agent_planner import Action, Planner
 from .agent_contract import observed_hits
 from .agent_tools import Toolset, excerpt_of
 from .cross_business import TRIGGER
-from .cross_route import INTENT as CROSS_INTENT, substantive
+from .cross_route import INTENT as CROSS_INTENT, bind_publication, substantive
 from .cross_search import ADDRESS, read_suffix, readings
 from .cross_store import LimitReached
 from .provider import FAILURES, Models, ProviderError, reason
@@ -76,6 +76,19 @@ class TurnAgent:
             return
         if t.path:
             self.intent,self.graph_required = "multi",True
+            if t.explorer and (directory := getattr(t.base,"directory",None)):
+                t.path,issue = bind_publication(t.path,q,req._publication,directory,t.explorer.catalog)
+                if issue:
+                    if isinstance(issue,dict):
+                        self.reply = decision.ask(issue)
+                    elif issue in ("unsupported_scope","insufficient_path"):
+                        self.stop(issue)
+                    else:
+                        self.reply = decision.address_issue(t.base,q,issue)
+                    self.reply["model_mode"] = "local"
+                    return
+                if t.path.start in t.explorer.catalog.members:
+                    t.anchors = [t.path.start]
             t.mentions = [t.path.start]
             # An explicit versioned address is resolved by lookup_entities.
             # The required recall tool can use the local index without an embedding.
@@ -107,12 +120,12 @@ class TurnAgent:
         elif self.kind=="local":
             self.intent = "lookup"
             t.force_lexical = True
-            t.anchors, problem = answer.anchor(q,t.base)
+            t.anchors, problem = answer.anchor(q,t.base,req._publication)
             if problem:
                 self.reply = decision.address_issue(t.base,q,problem)
                 return
         else:
-            anchors, problem = answer.anchor(q,t.base)
+            anchors, problem = answer.anchor(q,t.base,req._publication)
             if hasattr(t.base,"match_address"):
                 if problem:
                     self.reply = decision.address_issue(t.base,q,problem)
@@ -522,7 +535,7 @@ class TurnAgent:
             if pending:
                 return decision.ask(pending) | dict(model_mode="local")
         if t.lookup_mode=="lexical" or self.lookup_failure:
-            matches = local_lookup.lookup(t.base,t.req.question,selected=t.read)
+            matches = local_lookup.lookup(t.base,t.req.question,selected=t.read,publication=t.req._publication)
             return decision.failure(self.lookup_failure,matches) if self.lookup_failure else matches
         try:
             out = decision.assess(t.models,t.req.question,sources,development=hasattr(t.base,"pilot"),
@@ -530,7 +543,7 @@ class TurnAgent:
         except ProviderError as exc:
             if not hasattr(t.base,"pilot") or t.req.mode!="hybrid" or str(exc) not in FAILURES-{"cache_miss"}:
                 raise
-            return decision.failure(model_failure(exc),local_lookup.lookup(t.base,t.req.question,selected=t.read))
+            return decision.failure(model_failure(exc),local_lookup.lookup(t.base,t.req.question,selected=t.read,publication=t.req._publication))
         cites = out["citations"]
         if not cites:
             if (out["status"]=="empty" and t.degraded in {"vector_unavailable","keyword_unavailable"}
@@ -576,6 +589,23 @@ class TurnAgent:
         out.setdefault("model_mode","online" if getattr(t.models,"live",False) else "replay")
         if self.kind in {"source","followup"}:
             out["model_mode"] = "local"
+        directory = getattr(t.base,"directory",None)
+        if (directory and self.kind in {"query","local"} and not t.anchors and not t.path
+                and out["status"] in {"source_only","clarify","partial"}):
+            ids = {c["unit_id"] for c in out["citations"]}
+            ids.update(p["unit"] for p in (out.get("clarification") or {}).get("proofs",[]))
+            if issue := directory.citation_check(ids,t.req.question):
+                mode = out["model_mode"]
+                out = (decision.ask(issue.pending) if issue.pending else
+                       decision.address_issue(t.base,t.req.question,issue.state))
+                out["model_mode"] = mode
+        if out["citations"] and directory:
+            details = {c["ref"]:directory.information(c["unit_id"],c["label"]) for c in out["citations"]}
+            if any(d.get("conflict") for d in details.values()):
+                out = decision.address_issue(t.base,t.req.question,"conflicting_sources")
+                out["model_mode"] = "local"
+            elif any(details.values()):
+                out["document_info"] = details
         if out["status"] in decision.FAILURES and out["citations"]:
             out["candidate_only"] = True
         if t.degraded:

@@ -127,8 +127,12 @@ summary {cursor:pointer}
 .source summary::-webkit-details-marker {display:none}
 .source summary b,.hint {color:var(--brand);white-space:nowrap}
 .hint {font-size:.82rem}
+.source .publication {display:block;margin-top:3px;font-size:.82rem;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
 .sourceText {padding:10px 3px 14px;font-size:.94rem;line-height:1.9}
 .sourceText p {white-space:pre-wrap}
+.variants {margin-top:10px;display:flex;flex-wrap:wrap;gap:7px 18px;font-size:.92rem}
+.variants small {width:100%}
+.variants a {color:var(--brand);text-underline-offset:3px}
 mark {background:var(--mark);color:var(--ink)}
 .origin {display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;
   color:var(--sub);font-size:.86rem;margin-top:12px}

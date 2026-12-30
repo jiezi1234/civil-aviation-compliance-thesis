@@ -1,0 +1,931 @@
+{
+  "cases": [
+    {
+      "expect": [
+        "document",
+        "original"
+      ],
+      "key": "D01",
+      "messages": [
+        "能给我第四条的原文吗？",
+        "我说的是《民用机场飞行程序设计报告编制要求》。"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-gfxwj-20151102_8084:F001:c6dad3bc380c:U00005"
+      ]
+    },
+    {
+      "expect": [
+        "document",
+        "original"
+      ],
+      "key": "D02",
+      "messages": [
+        "我得核一下第二十六条，请贴整条。",
+        "《民用航空空中交通管理监察员培训管理规定》"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-gfxwj-20151102_8116:F001:faf18ba2ac26:U00028"
+      ]
+    },
+    {
+      "expect": [
+        "document",
+        "original"
+      ],
+      "key": "D03",
+      "messages": [
+        "请查第二条全文，先别解读。",
+        "文件是《通用航空机场空管运行保障管理办法》。"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-gfxwj-20151102_8212:F001:7de649ef4256:U00003"
+      ]
+    },
+    {
+      "expect": [
+        "document",
+        "original"
+      ],
+      "key": "D04",
+      "messages": [
+        "想看第七条的完整表述。",
+        "是《民用航空情报员执照技能考核管理办法》里的。"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-gfxwj-20151102_8274:F001:b95a60b11ff8:U00007"
+      ]
+    },
+    {
+      "expect": [
+        "document",
+        "original"
+      ],
+      "key": "D05",
+      "messages": [
+        "第二条原文可以复制给我吗？",
+        "就查《民航统计数据质量责任管理办法》。"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-gfxwj-20210207_206396:F001:276d9837350d:U00003"
+      ]
+    },
+    {
+      "expect": [
+        "document",
+        "original"
+      ],
+      "key": "D06",
+      "messages": [
+        "请列第四条整条的文字。",
+        "空中交通服务协调工作补充规范。"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-gfxwj-20231204_222222:F001:fe99fb4ef89f:U00007"
+      ]
+    },
+    {
+      "expect": [
+        "document",
+        "original"
+      ],
+      "key": "D07",
+      "messages": [
+        "第七条是怎么写的？给整条原文。",
+        "我查的是《民用航空通信导航监视工作规则》。"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-mhgz-20160530_37623:F000:c679cd50801e:U00007"
+      ]
+    },
+    {
+      "expect": [
+        "document",
+        "original"
+      ],
+      "key": "D08",
+      "messages": [
+        "帮我调出第十一条的完整内容。",
+        "查《通用航空安全保卫规则》这份。"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-mhgz-20220429_213093:F000:aeca75c08816:U00011"
+      ]
+    },
+    {
+      "expect": [
+        "version",
+        "business",
+        "evidence"
+      ],
+      "key": "B04",
+      "messages": [
+        "按《民用航空空中交通管制员执照管理办法》第五十三条，办理管制员执照颁发，我只问其中一个环节，具体是哪个机构负责？",
+        "AP-66I-TM-2010-01",
+        "问的是组织办理颁发的具体事宜。"
+      ],
+      "options": [],
+      "required": [
+        "民航局空管行业管理办公室负责组织办理管制员执照颁发的具体事宜"
+      ],
+      "targets": [
+        "caac-gfxwj-20151102_8015:F001:c02cb55f3997:U00056"
+      ]
+    },
+    {
+      "expect": [
+        "version",
+        "version",
+        "evidence"
+      ],
+      "key": "K04",
+      "messages": [
+        "按《民用航空空中交通管制员执照管理办法》第五十三条，办理管制员执照颁发，我只问其中一个环节，具体是哪个机构负责？",
+        "问的是组织办理颁发的具体事宜。",
+        "2010年"
+      ],
+      "options": [],
+      "required": [
+        "民航局空管行业管理办公室负责组织办理管制员执照颁发的具体事宜"
+      ],
+      "targets": [
+        "caac-gfxwj-20151102_8015:F001:c02cb55f3997:U00056"
+      ]
+    },
+    {
+      "expect": [
+        "version",
+        "evidence"
+      ],
+      "key": "E04",
+      "messages": [
+        "按《民用航空空中交通管制员执照管理办法》第五十三条，问的是组织办理颁发的具体事宜。办理管制员执照颁发，我只问其中一个环节，具体是哪个机构负责？",
+        "2010年"
+      ],
+      "options": [],
+      "required": [
+        "民航局空管行业管理办公室负责组织办理管制员执照颁发的具体事宜"
+      ],
+      "targets": [
+        "caac-gfxwj-20151102_8015:F001:c02cb55f3997:U00056"
+      ]
+    },
+    {
+      "expect": [
+        "evidence"
+      ],
+      "key": "Z04",
+      "messages": [
+        "按《民用航空空中交通管制员执照管理办法》（AP-66I-TM-2010-01）第五十三条，问的是组织办理颁发的具体事宜。办理管制员执照颁发，我只问其中一个环节，具体是哪个机构负责？"
+      ],
+      "options": [],
+      "required": [
+        "民航局空管行业管理办公室负责组织办理管制员执照颁发的具体事宜"
+      ],
+      "targets": [
+        "caac-gfxwj-20151102_8015:F001:c02cb55f3997:U00056"
+      ]
+    },
+    {
+      "expect": [
+        "version",
+        "business",
+        "evidence"
+      ],
+      "key": "B06",
+      "messages": [
+        "按《交通运输部关于修改《民用航空器国籍登记规定》的决定》第二十五条，我们在喷涂飞机的国籍标志和登记标志，除了短横线，我这处的字高至少要多少厘米？",
+        "CCAR-45-R4",
+        "我说的是机身上的字。"
+      ],
+      "options": [],
+      "required": [
+        "机身、垂直尾翼、尾梁上每个字的字高不小于30厘米"
+      ],
+      "targets": [
+        "caac-mhgz-20261201_232154:F000:4cf08414458e:U00029"
+      ]
+    },
+    {
+      "expect": [
+        "version",
+        "version",
+        "evidence"
+      ],
+      "key": "K06",
+      "messages": [
+        "按《交通运输部关于修改《民用航空器国籍登记规定》的决定》第二十五条，我们在喷涂飞机的国籍标志和登记标志，除了短横线，我这处的字高至少要多少厘米？",
+        "我说的是机身上的字。",
+        "R4"
+      ],
+      "options": [],
+      "required": [
+        "机身、垂直尾翼、尾梁上每个字的字高不小于30厘米"
+      ],
+      "targets": [
+        "caac-mhgz-20261201_232154:F000:4cf08414458e:U00029"
+      ]
+    },
+    {
+      "expect": [
+        "version",
+        "evidence"
+      ],
+      "key": "E06",
+      "messages": [
+        "按《交通运输部关于修改《民用航空器国籍登记规定》的决定》第二十五条，我说的是机身上的字。我们在喷涂飞机的国籍标志和登记标志，除了短横线，我这处的字高至少要多少厘米？",
+        "R4"
+      ],
+      "options": [],
+      "required": [
+        "机身、垂直尾翼、尾梁上每个字的字高不小于30厘米"
+      ],
+      "targets": [
+        "caac-mhgz-20261201_232154:F000:4cf08414458e:U00029"
+      ]
+    },
+    {
+      "expect": [
+        "evidence"
+      ],
+      "key": "Z06",
+      "messages": [
+        "按《交通运输部关于修改《民用航空器国籍登记规定》的决定》（CCAR-45-R4）第二十五条，我说的是机身上的字。我们在喷涂飞机的国籍标志和登记标志，除了短横线，我这处的字高至少要多少厘米？"
+      ],
+      "options": [],
+      "required": [
+        "机身、垂直尾翼、尾梁上每个字的字高不小于30厘米"
+      ],
+      "targets": [
+        "caac-mhgz-20261201_232154:F000:4cf08414458e:U00029"
+      ]
+    },
+    {
+      "expect": [
+        "evidence"
+      ],
+      "key": "S10",
+      "messages": [
+        "民用航空空中交通管理规则对高于7500米的高度层调整水平速度规定用什么倍数表示？"
+      ],
+      "options": [],
+      "required": [
+        "7500米以上",
+        "0.01马赫数的倍数"
+      ],
+      "targets": [
+        "caac-mhgz-20171221_48126:F001:5ce5140fa23a:U00278"
+      ]
+    },
+    {
+      "expect": [
+        "business",
+        "evidence"
+      ],
+      "key": "C10",
+      "messages": [
+        "只核对空中交通管理规则的表述。在我所指的高度层，调整水平速度用什么单位和步长表示？",
+        "我说的是高于7500米的高度层。"
+      ],
+      "options": [],
+      "required": [
+        "7500米以上",
+        "0.01马赫数的倍数"
+      ],
+      "targets": [
+        "caac-mhgz-20171221_48126:F001:5ce5140fa23a:U00278"
+      ]
+    },
+    {
+      "expect": [
+        "business",
+        "evidence"
+      ],
+      "key": "C03",
+      "messages": [
+        "民航专业工程出了质量事故，只按直接经济损失分级，我这个项目是哪一级？",
+        "材料设备人工等直接损失合计两千万元。"
+      ],
+      "options": [],
+      "required": [
+        "较大质量事故",
+        "1000万元以上(含)5000万元以下"
+      ],
+      "targets": [
+        "caac-gfxwj-20260417_230571:F001:44597905624b:U00006"
+      ]
+    },
+    {
+      "expect": [
+        "business",
+        "evidence"
+      ],
+      "key": "C07",
+      "messages": [
+        "我们通用机场准备永久关闭，运营人向地区管理局办的那一步，要在什么时候完成？我只查一个环节。",
+        "我说的是交回机场使用许可证。"
+      ],
+      "options": [],
+      "required": [
+        "关闭运营后的5日内",
+        "机场使用许可证交回民航地区管理局"
+      ],
+      "targets": [
+        "caac-mhgz-20241218_226157:F001:d91eae0b1cf4:U00043"
+      ]
+    },
+    {
+      "expect": [
+        "business",
+        "evidence"
+      ],
+      "key": "C13",
+      "messages": [
+        "按《中华人民共和国民用航空法》2026年7月1日起施行的版本，我这架非租赁的民用航空器是应当登记中国国籍还是可以登记？",
+        "归中华人民共和国国家机构所有。"
+      ],
+      "options": [],
+      "required": [
+        "中华人民共和国国家机构的民用航空器应当进行中华人民共和国国籍登记"
+      ],
+      "targets": [
+        "caac-flfg-20251227_229597:F000:a9e95890633a:U00015"
+      ]
+    },
+    {
+      "expect": [
+        "path"
+      ],
+      "key": "G04",
+      "messages": [
+        "《公共航空运输旅客服务管理规定》第二十条关于出票后告知旅客的内容直接引用了第十五条的哪一款？请给出一跳路径。"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-mhgz-20210315_206814:F001:e0fa323de85f:U00021",
+        "caac-mhgz-20210315_206814:F001:e0fa323de85f:U00016"
+      ]
+    },
+    {
+      "expect": [
+        "original"
+      ],
+      "key": "A05",
+      "messages": [
+        "我需要《民用航空油料适航规定》第十二条，请给出完整条文。"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-mhgz-20151102_8487:F001:71843b09084a:U00013"
+      ]
+    },
+    {
+      "expect": [
+        "version",
+        "original"
+      ],
+      "key": "V01",
+      "messages": [
+        "请把《民用航空空中交通管制员执照管理办法》第五十三条原文给我。",
+        "2010年版"
+      ],
+      "options": [
+        "AP-66I-TM-2010-01",
+        "AP-66I-TM-2023-03"
+      ],
+      "required": [],
+      "targets": [
+        "caac-gfxwj-20151102_8015:F001:c02cb55f3997:U00056"
+      ]
+    },
+    {
+      "expect": [
+        "version",
+        "original"
+      ],
+      "key": "V02",
+      "messages": [
+        "请把《民用航空空中交通管制员执照管理办法》第五十三条原文给我。",
+        "我指的是2023年那一版。"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-gfxwj-20231221_222393:F001:40a6a8ade6d1:U00057"
+      ]
+    },
+    {
+      "expect": [
+        "version",
+        "original"
+      ],
+      "key": "V03",
+      "messages": [
+        "请查《交通运输部关于修改《民用航空器国籍登记规定》的决定》第二十五条原文。",
+        "CCAR-45-R3"
+      ],
+      "options": [
+        "CCAR-45-R3",
+        "CCAR-45-R4"
+      ],
+      "required": [],
+      "targets": [
+        "caac-mhgz-20220815_214953:F001:b3710289ea3d:U00027"
+      ]
+    },
+    {
+      "expect": [
+        "version",
+        "original"
+      ],
+      "key": "V04",
+      "messages": [
+        "请查《交通运输部关于修改《民用航空器国籍登记规定》的决定》第二十五条原文。",
+        "第二个"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-mhgz-20261201_232154:F000:4cf08414458e:U00029"
+      ]
+    },
+    {
+      "expect": [
+        "version",
+        "original"
+      ],
+      "key": "V05",
+      "messages": [
+        "民航法第十四条全文",
+        "2021年版"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-flfg-20151029_2777:F001:81e3a25cb7a6:U00017"
+      ]
+    },
+    {
+      "expect": [
+        "version",
+        "original"
+      ],
+      "key": "V06",
+      "messages": [
+        "《民用航空器国籍登记条例》第三条原文",
+        "2020"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-flfg-20240322_223290:F001:67d8ce7628ee:U00005"
+      ]
+    },
+    {
+      "expect": [
+        "version",
+        "original"
+      ],
+      "key": "V07",
+      "messages": [
+        "《交通运输部关于修改《定期国际航空运输管理规定》的决定》第七条原文",
+        "2019年10月21日"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-mhgz-20191129_199642:F001:f4069669f6a4:U00008"
+      ]
+    },
+    {
+      "expect": [
+        "document",
+        "version",
+        "original"
+      ],
+      "key": "V08",
+      "messages": [
+        "第五十三条原文",
+        "我说的是《民用航空空中交通管制员执照管理办法》。",
+        "AP-66I-TM-2023-03"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-gfxwj-20231221_222393:F001:40a6a8ade6d1:U00057"
+      ]
+    },
+    {
+      "expect": [
+        "version",
+        "original",
+        "original"
+      ],
+      "key": "V09",
+      "messages": [
+        "请把《民用航空空中交通管制员执照管理办法》第五十三条原文给我。",
+        "2010",
+        "换成2023年版"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-gfxwj-20231221_222393:F001:40a6a8ade6d1:U00057"
+      ],
+      "turn2_target": "caac-gfxwj-20151102_8015:F001:c02cb55f3997:U00056"
+    },
+    {
+      "expect": [
+        "version",
+        "unavailable",
+        "original"
+      ],
+      "key": "V10",
+      "messages": [
+        "请把《民用航空空中交通管制员执照管理办法》第五十三条原文给我。",
+        "2022",
+        "2023年"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-gfxwj-20231221_222393:F001:40a6a8ade6d1:U00057"
+      ]
+    },
+    {
+      "expect": [
+        "version",
+        "new"
+      ],
+      "key": "V11",
+      "messages": [
+        "请把《民用航空空中交通管制员执照管理办法》第五十三条原文给我。",
+        "《民用航空油料适航规定》第十二条原文"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-mhgz-20151102_8487:F001:71843b09084a:U00013"
+      ]
+    },
+    {
+      "expect": [
+        "version",
+        "unknown"
+      ],
+      "key": "V12",
+      "messages": [
+        "《民用航空空中交通管制员执照管理办法》对申请人有哪些要求？",
+        "不清楚"
+      ],
+      "options": [],
+      "required": [],
+      "targets": []
+    },
+    {
+      "expect": [
+        "original"
+      ],
+      "key": "T01",
+      "messages": [
+        "AP-66I-TM-2010-01 第53条全文"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-gfxwj-20151102_8015:F001:c02cb55f3997:U00056"
+      ]
+    },
+    {
+      "expect": [
+        "original"
+      ],
+      "key": "T02",
+      "messages": [
+        "查2023年版民用航空空中交通管制员执照管理办法第五十三条原文"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-gfxwj-20231221_222393:F001:40a6a8ade6d1:U00057"
+      ]
+    },
+    {
+      "expect": [
+        "original"
+      ],
+      "key": "T03",
+      "messages": [
+        "《交通运输部关于修改《民用航空器国籍登记规定》的决定》（ccar－45－r3）第25条原文"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-mhgz-20220815_214953:F001:b3710289ea3d:U00027"
+      ]
+    },
+    {
+      "expect": [
+        "original"
+      ],
+      "key": "T04",
+      "messages": [
+        "给我交通运输部关于修改《民用航空器国籍登记规定》的决定2026年版第二十五条的原文"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-mhgz-20261201_232154:F000:4cf08414458e:U00029"
+      ]
+    },
+    {
+      "expect": [
+        "original"
+      ],
+      "key": "T05",
+      "messages": [
+        "CCAR-21-R5 第２１．１１条原文"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-mhgz-20240313_223201:F001:51b8f078c64d:U00013"
+      ]
+    },
+    {
+      "expect": [
+        "original"
+      ],
+      "key": "T06",
+      "messages": [
+        "请查《民航法》2026年7月1日起施行的版本第十四条全文"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-flfg-20251227_229597:F000:a9e95890633a:U00015"
+      ]
+    },
+    {
+      "expect": [
+        "original"
+      ],
+      "key": "T07",
+      "messages": [
+        "《民用航空空中交通管理规则》第一百六十四条全文"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-mhgz-20171221_48126:F001:5ce5140fa23a:U00278"
+      ]
+    },
+    {
+      "expect": [
+        "original"
+      ],
+      "key": "T08",
+      "messages": [
+        "请查《交通运输部关于修改《民用航空空中交通管理规则》的决定》第一百六十四条原文"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-mhgz-20230331_217934:F001:a00a4d8cd246:U00166"
+      ]
+    },
+    {
+      "expect": [
+        "original"
+      ],
+      "key": "T09",
+      "messages": [
+        "《公共航空运输旅客服务管理规定》第二十条原文"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-mhgz-20210315_206814:F001:e0fa323de85f:U00021"
+      ]
+    },
+    {
+      "expect": [
+        "original"
+      ],
+      "key": "T10",
+      "messages": [
+        "《民用航空使用空域办法》第七条原文"
+      ],
+      "options": [],
+      "required": [],
+      "targets": [
+        "caac-mhgz-20151102_8510:F001:7bc140c2f9bf:U00008",
+        "caac-mhgz-20171116_47595:F001:e4e65614bd19:U00012"
+      ]
+    },
+    {
+      "expect": [
+        "conflict"
+      ],
+      "key": "T11",
+      "messages": [
+        "《民用航空使用空域办法》第九十九条原文"
+      ],
+      "options": [],
+      "required": [],
+      "targets": []
+    },
+    {
+      "expect": [
+        "related"
+      ],
+      "key": "T12",
+      "messages": [
+        "请查《民用航空器国籍登记规定》第二十五条原文"
+      ],
+      "options": [],
+      "required": [],
+      "targets": []
+    },
+    {
+      "expect": [
+        "validity"
+      ],
+      "key": "N01",
+      "messages": [
+        "现行《民用航空空中交通管制员执照管理办法》第五十三条原文"
+      ],
+      "options": [],
+      "required": [],
+      "targets": []
+    },
+    {
+      "expect": [
+        "validity"
+      ],
+      "key": "N02",
+      "messages": [
+        "最新版《民用航空空中交通管理规则》第一百六十四条是什么？"
+      ],
+      "options": [],
+      "required": [],
+      "targets": []
+    },
+    {
+      "expect": [
+        "unavailable"
+      ],
+      "key": "N03",
+      "messages": [
+        "2022年版《民用航空空中交通管制员执照管理办法》第五十三条原文"
+      ],
+      "options": [],
+      "required": [],
+      "targets": []
+    },
+    {
+      "expect": [
+        "mismatch"
+      ],
+      "key": "N04",
+      "messages": [
+        "《民用航空空中交通管制员执照管理办法》（CCAR-45-R3）第五十三条原文"
+      ],
+      "options": [],
+      "required": [],
+      "targets": []
+    },
+    {
+      "expect": [
+        "unavailable"
+      ],
+      "key": "N05",
+      "messages": [
+        "CCAR-45-R9 第二十五条原文"
+      ],
+      "options": [],
+      "required": [],
+      "targets": []
+    },
+    {
+      "expect": [
+        "mismatch"
+      ],
+      "key": "N06",
+      "messages": [
+        "《交通运输部关于修改《民用航空器国籍登记规定》的决定》2022年版（CCAR-45-R4）第二十五条原文"
+      ],
+      "options": [],
+      "required": [],
+      "targets": []
+    },
+    {
+      "expect": [
+        "unavailable"
+      ],
+      "key": "N07",
+      "messages": [
+        "《民用航空空中交通管制员执照管理办法》2023年版第九千条原文"
+      ],
+      "options": [],
+      "required": [],
+      "targets": []
+    },
+    {
+      "expect": [
+        "unavailable"
+      ],
+      "key": "N08",
+      "messages": [
+        "《虚构机场货物保管办法》第五十三条原文"
+      ],
+      "options": [],
+      "required": [],
+      "targets": []
+    },
+    {
+      "expect": [
+        "unavailable"
+      ],
+      "key": "N09",
+      "messages": [
+        "《中华人民共和国民用航空法》2026年7月2日起施行的版本第十四条原文"
+      ],
+      "options": [],
+      "required": [],
+      "targets": []
+    },
+    {
+      "expect": [
+        "version"
+      ],
+      "key": "N10",
+      "messages": [
+        "2023年一次申请中引用了《民用航空空中交通管制员执照管理办法》第五十三条，想看原文。"
+      ],
+      "options": [],
+      "required": [],
+      "targets": []
+    },
+    {
+      "expect": [
+        "separate"
+      ],
+      "key": "N11",
+      "messages": [
+        "《民用航空空中交通管理规则》和《通用机场管理规定》的第四条有什么区别？"
+      ],
+      "options": [],
+      "required": [],
+      "targets": []
+    },
+    {
+      "expect": [
+        "separate"
+      ],
+      "key": "N12",
+      "messages": [
+        "《民用航空空中交通管制员执照管理办法》第五十三条，2010年版和2023年版一起比较。"
+      ],
+      "options": [],
+      "required": [],
+      "targets": []
+    }
+  ],
+  "created": "2026-12-30T06:42:50.318+00:00",
+  "previous": "0102ef214d90be3dd70256a45c9b11d03965cf896a568f3cce898acde7a55e30",
+  "rules": {
+    "business": "追问条文内的业务条件",
+    "conflict": "来源不一致时阻断",
+    "document": "追问文件",
+    "evidence": "引用指定来源且回答覆盖要点",
+    "mismatch": "识别矛盾限定",
+    "new": "转新题并给指定原文",
+    "original": "目标来源完整原文",
+    "path": "覆盖指定路径两端",
+    "related": "请求确认关联文件，不以修改决定替代",
+    "separate": "明确提示分开查询或逐一确认",
+    "unavailable": "未匹配指定地址且无引用",
+    "unknown": "无法确定版本时不代选",
+    "validity": "不能确定效力时不猜",
+    "version": "列出版本并追问，不预选"
+  }
+}
