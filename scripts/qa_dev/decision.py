@@ -1,7 +1,7 @@
 """Separate missing facts from missing proof, and both from a failed tool or source check."""
 import re
 
-from . import answer, clarification
+from . import answer, clarification, condition_lists
 from .cross_index import item_markers, normalized
 from .references import result
 
@@ -192,13 +192,20 @@ def assess(models, question, sources, *, development, compare_scope=False):
         status, cites = answer.verify(proposal, sources)
     if proposal.get("reason") == "conflicting_sources":
         return gap("conflicting_sources")
-    pending = (clarification.supported_question(proposal, question, sources)
-               if status in {"partial","clarify"} else None)
+    pending = None
+    if status in {"partial","clarify"}:
+        if compare_scope and "用户补充查询范围为" not in question:
+            from .condition_evidence import from_proposal
+            pending = from_proposal(proposal,question,sources)
+        else:
+            pending = clarification.supported_question(proposal, question, sources)
     if development and status in {"source_only","clarify"}:
         overview = conditional_overview(question, sources, cites, pending)
         if overview:
             return overview
     if status == "source_only":
+        if development and not compare_scope:
+            cites = condition_lists.include_groups(question,sources,cites)
         return annotate(result(status, answer.compose(status, cites, [])) | {"citations":cites})
     if status == "clarify" and pending:
         return ask(pending)

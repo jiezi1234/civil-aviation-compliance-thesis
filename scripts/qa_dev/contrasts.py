@@ -7,7 +7,8 @@ selector in charge. The rules can ask a question, never generate an answer or a 
 from collections import defaultdict
 import re
 
-from . import answer, clarification, scope
+from . import answer, clarification, condition_evidence, condition_rules, scope
+from .scope import shared
 
 DURATION = re.compile(r"(?:非?\d+|[零〇一二两三四五六七八九十百千半]+)个?(?:工作|自然|日历)?(?:小时|学时|分钟|日|天|月|年|周)|(?:长期|持续|永久)有效")
 NUMBERED = re.compile(r"^(?:第[一二三四五六七八九十百千万〇零\d.]+条|[(（][一二三四五六七八九十百千万〇零\da-z]+[）)])+")
@@ -16,14 +17,6 @@ DEADLINE = re.compile(r"(?P<time>[\d零一二三四五六七八九十百]+个?(?
 VERB = re.compile(r"完成|报送|提交|送达|颁发|签发|发放|作出|提出|组织|举行|受理|通知|告知|核发|办理|报告|公布|登记|审核|审批|备案|公示")
 STEPPED = re.compile(r"(?:这|哪|那)一?(?:步|环节|阶段)|办理时间|这一项|轮到")
 RECORD = re.compile(r"留|保存|保管|存档|保留|归档")
-# Ignore form words that don't identify the subject of a particular obligation.
-COMMON = re.compile(r"我们|我的|多少|多长|小时|最低|提前|多少天|最长|业务|要求|申请|工作|规定|相关|按照|可以|问题|有效期|有效时间|有效|需要|一般|条件|办理|航空|民航|这个|这次|时间|不得|期限|实施|应当|至少|最多|提交|材料|手续|单位|部门")
-
-
-def shared(a,b):
-    """Content bigrams. A shared quantity alone isn't a common subject."""
-    return {x[i:i+2] for x in re.findall(r"[\u3400-\u9fffA-Z]+", COMMON.sub(" ",a))
-            for i in range(len(x)-1) if x[i:i+2] in b}
 
 
 def readings(question, hits, limit, selection=None):
@@ -204,7 +197,12 @@ def discover(question, sources):
         return None
     # Only the leading relevant document can justify a local choice; conflicting
     # comparisons across editions or documents need the ordinary evidence selector.
-    choices = [_prompt(q,[scope.compact(r["span"][2]) for r in group]) for group in by_version.values()]
+    def candidate(group):
+        # Old callers rely on complete, verified statements for the pre-existing
+        # duration, validity, exception and applicant rules.
+        return (_prompt(q,[scope.compact(r["span"][2]) for r in group])
+                or condition_rules.discover(q,group))
+    choices = [candidate(group) for group in by_version.values()]
     if choices[0] is None:
         return None
     # Distinguish attachments on one publication page from editions sharing a title.
@@ -215,7 +213,7 @@ def discover(question, sources):
                                               or lead["source_id"]!=other.get("source_id")):
             return None
     def compatible(p):
-        if p["slot"]!=choices[0]["slot"]:
+        if p["slot"]!=choices[0]["slot"] or p.get("measure")!=choices[0].get("measure"):
             return False
         return (len(p["options"])==len(choices[0]["options"]) and
                 all(any(a in b or b in a for b in choices[0]["options"]) for a in p["options"]))
@@ -223,6 +221,8 @@ def discover(question, sources):
         return None
     version = next(iter(by_version))
     prompt = choices[0]
+    if "proofs" in prompt:
+        return prompt
     support = {label:[r["unit_id"] for r in by_version[version]
                       if _has_option(prompt,label,scope.compact(r["span"][2]))]
                for label in prompt["options"]}
@@ -266,6 +266,8 @@ def include_limits(question, sources, cites):
 
 def covers(selection, sources, cites):
     """Reject a citation for only the opposite branch, even if its offsets are valid."""
+    if selection.get("proofs"):
+        return condition_evidence.covers(selection,sources,cites)
     value = scope.compact(selection["value"])
     if value not in selection["options"]:
         return True

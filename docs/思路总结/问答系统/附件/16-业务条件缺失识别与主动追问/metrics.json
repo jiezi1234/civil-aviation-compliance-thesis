@@ -1,0 +1,2004 @@
+{
+  "articles": 84,
+  "baseline": {
+    "both": 1,
+    "first": 2,
+    "n": 14,
+    "second": 5,
+    "standalone": 13
+  },
+  "body_matches": {
+    "inspect": 18,
+    "normalized": 66
+  },
+  "citations": 882,
+  "comparisons": {
+    "after": {
+      "A": {
+        "asked": 0,
+        "both": 1,
+        "citations": 1,
+        "errors": 0,
+        "failures": [],
+        "first": 1,
+        "n": 1
+      },
+      "C": {
+        "asked": 14,
+        "both": 14,
+        "citations": 14,
+        "covered": 14,
+        "errors": 0,
+        "failures": [],
+        "first": 14,
+        "linked": 14,
+        "n": 14,
+        "refined": 14
+      },
+      "D": {
+        "asked": 2,
+        "both": 2,
+        "citations": 0,
+        "errors": 0,
+        "failures": [],
+        "first": 2,
+        "n": 2
+      },
+      "F": {
+        "asked": 0,
+        "both": 13,
+        "citations": 14,
+        "errors": 0,
+        "failures": [
+          "F02"
+        ],
+        "first": 13,
+        "n": 14
+      },
+      "G": {
+        "asked": 0,
+        "both": 1,
+        "citations": 2,
+        "errors": 0,
+        "failures": [],
+        "first": 1,
+        "n": 1
+      },
+      "K": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "L": {
+        "asked": 14,
+        "both": 14,
+        "citations": 0,
+        "errors": 0,
+        "failures": [],
+        "first": 14,
+        "n": 14
+      },
+      "N": {
+        "asked": 0,
+        "both": 2,
+        "citations": 2,
+        "errors": 0,
+        "failures": [],
+        "first": 2,
+        "n": 2
+      },
+      "O": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "P": {
+        "asked": 0,
+        "both": 1,
+        "citations": 1,
+        "errors": 0,
+        "failures": [],
+        "first": 1,
+        "n": 1
+      },
+      "S": {
+        "asked": 0,
+        "both": 13,
+        "citations": 14,
+        "errors": 0,
+        "failures": [
+          "S10"
+        ],
+        "first": 13,
+        "n": 14
+      },
+      "T": {
+        "asked": 4,
+        "both": 4,
+        "citations": 1,
+        "errors": 0,
+        "failures": [
+          "T01",
+          "T03",
+          "T06",
+          "T07"
+        ],
+        "first": 4,
+        "n": 8
+      },
+      "U": {
+        "asked": 0,
+        "both": 2,
+        "citations": 0,
+        "errors": 0,
+        "failures": [],
+        "first": 2,
+        "n": 2
+      }
+    },
+    "before": {
+      "B": {
+        "asked": 2,
+        "both": 1,
+        "citations": 6,
+        "covered": 1,
+        "errors": 0,
+        "failures": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B06",
+          "B07",
+          "B08"
+        ],
+        "first": 1,
+        "linked": 1,
+        "n": 8,
+        "refined": 2
+      },
+      "E": {
+        "asked": 0,
+        "both": 6,
+        "citations": 6,
+        "errors": 0,
+        "failures": [
+          "E04",
+          "E06"
+        ],
+        "first": 6,
+        "n": 8
+      },
+      "F": {
+        "asked": 1,
+        "both": 12,
+        "citations": 13,
+        "errors": 0,
+        "failures": [
+          "F10",
+          "F13"
+        ],
+        "first": 12,
+        "n": 14
+      },
+      "H": {
+        "asked": 4,
+        "both": 2,
+        "citations": 8,
+        "covered": 4,
+        "errors": 0,
+        "failures": [
+          "H01",
+          "H02",
+          "H03",
+          "H04",
+          "H06",
+          "H07"
+        ],
+        "first": 4,
+        "linked": 3,
+        "n": 8,
+        "refined": 4
+      },
+      "I": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "J": {
+        "asked": 0,
+        "both": 7,
+        "citations": 8,
+        "errors": 0,
+        "failures": [
+          "J03"
+        ],
+        "first": 7,
+        "n": 8
+      },
+      "K": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "O": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "T": {
+        "asked": 5,
+        "both": 5,
+        "citations": 2,
+        "errors": 0,
+        "failures": [
+          "T01",
+          "T03",
+          "T08"
+        ],
+        "first": 5,
+        "n": 8
+      },
+      "V": {
+        "asked": 0,
+        "both": 5,
+        "citations": 6,
+        "errors": 0,
+        "failures": [
+          "V01",
+          "V04",
+          "V06"
+        ],
+        "first": 5,
+        "n": 8
+      },
+      "W": {
+        "asked": 4,
+        "both": 3,
+        "citations": 8,
+        "covered": 4,
+        "errors": 0,
+        "failures": [
+          "W01",
+          "W05",
+          "W06",
+          "W07",
+          "W08"
+        ],
+        "first": 4,
+        "linked": 3,
+        "n": 8,
+        "refined": 3
+      },
+      "X": {
+        "asked": 3,
+        "both": 3,
+        "citations": 9,
+        "covered": 6,
+        "errors": 0,
+        "failures": [
+          "X01",
+          "X03",
+          "X04",
+          "X07",
+          "X08"
+        ],
+        "first": 3,
+        "linked": 5,
+        "n": 8,
+        "refined": 5
+      },
+      "Y": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "Z": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      }
+    },
+    "deployed": {
+      "A": {
+        "asked": 0,
+        "both": 1,
+        "citations": 1,
+        "errors": 0,
+        "failures": [],
+        "first": 1,
+        "n": 1
+      },
+      "C": {
+        "asked": 14,
+        "both": 14,
+        "citations": 14,
+        "covered": 14,
+        "errors": 0,
+        "failures": [],
+        "first": 14,
+        "linked": 14,
+        "n": 14,
+        "refined": 14
+      },
+      "D": {
+        "asked": 2,
+        "both": 2,
+        "citations": 0,
+        "errors": 0,
+        "failures": [],
+        "first": 2,
+        "n": 2
+      },
+      "F": {
+        "asked": 0,
+        "both": 14,
+        "citations": 15,
+        "errors": 0,
+        "failures": [],
+        "first": 14,
+        "n": 14
+      },
+      "G": {
+        "asked": 0,
+        "both": 1,
+        "citations": 2,
+        "errors": 0,
+        "failures": [],
+        "first": 1,
+        "n": 1
+      },
+      "H": {
+        "asked": 8,
+        "both": 8,
+        "citations": 8,
+        "covered": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "linked": 8,
+        "n": 8,
+        "refined": 8
+      },
+      "I": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "J": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "K": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "L": {
+        "asked": 14,
+        "both": 14,
+        "citations": 0,
+        "errors": 0,
+        "failures": [],
+        "first": 14,
+        "n": 14
+      },
+      "N": {
+        "asked": 0,
+        "both": 2,
+        "citations": 2,
+        "errors": 0,
+        "failures": [],
+        "first": 2,
+        "n": 2
+      },
+      "O": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "P": {
+        "asked": 0,
+        "both": 1,
+        "citations": 1,
+        "errors": 0,
+        "failures": [],
+        "first": 1,
+        "n": 1
+      },
+      "S": {
+        "asked": 0,
+        "both": 13,
+        "citations": 14,
+        "errors": 0,
+        "failures": [
+          "S10"
+        ],
+        "first": 13,
+        "n": 14
+      },
+      "T": {
+        "asked": 8,
+        "both": 8,
+        "citations": 0,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "U": {
+        "asked": 0,
+        "both": 2,
+        "citations": 0,
+        "errors": 0,
+        "failures": [],
+        "first": 2,
+        "n": 2
+      },
+      "W": {
+        "asked": 6,
+        "both": 6,
+        "citations": 6,
+        "covered": 6,
+        "errors": 0,
+        "failures": [
+          "W06",
+          "W08"
+        ],
+        "first": 6,
+        "linked": 6,
+        "n": 8,
+        "refined": 6
+      },
+      "X": {
+        "asked": 8,
+        "both": 8,
+        "citations": 8,
+        "covered": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "linked": 8,
+        "n": 8,
+        "refined": 8
+      },
+      "Y": {
+        "asked": 0,
+        "both": 7,
+        "citations": 7,
+        "errors": 0,
+        "failures": [
+          "Y08"
+        ],
+        "first": 7,
+        "n": 8
+      },
+      "Z": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      }
+    },
+    "live": {
+      "A": {
+        "asked": 0,
+        "both": 1,
+        "citations": 1,
+        "errors": 0,
+        "failures": [],
+        "first": 1,
+        "n": 1
+      },
+      "B": {
+        "asked": 3,
+        "both": 0,
+        "citations": 6,
+        "covered": 2,
+        "errors": 0,
+        "failures": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B07",
+          "B08"
+        ],
+        "first": 2,
+        "linked": 1,
+        "n": 8,
+        "refined": 1
+      },
+      "C": {
+        "asked": 14,
+        "both": 14,
+        "citations": 14,
+        "covered": 14,
+        "errors": 0,
+        "failures": [],
+        "first": 14,
+        "linked": 14,
+        "n": 14,
+        "refined": 14
+      },
+      "D": {
+        "asked": 2,
+        "both": 2,
+        "citations": 0,
+        "errors": 0,
+        "failures": [],
+        "first": 2,
+        "n": 2
+      },
+      "E": {
+        "asked": 0,
+        "both": 6,
+        "citations": 6,
+        "errors": 0,
+        "failures": [
+          "E04",
+          "E06"
+        ],
+        "first": 6,
+        "n": 8
+      },
+      "F": {
+        "asked": 0,
+        "both": 14,
+        "citations": 15,
+        "errors": 0,
+        "failures": [],
+        "first": 14,
+        "n": 14
+      },
+      "G": {
+        "asked": 0,
+        "both": 1,
+        "citations": 2,
+        "errors": 0,
+        "failures": [],
+        "first": 1,
+        "n": 1
+      },
+      "H": {
+        "asked": 8,
+        "both": 8,
+        "citations": 8,
+        "covered": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "linked": 8,
+        "n": 8,
+        "refined": 8
+      },
+      "I": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "J": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "K": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "L": {
+        "asked": 14,
+        "both": 14,
+        "citations": 0,
+        "errors": 0,
+        "failures": [],
+        "first": 14,
+        "n": 14
+      },
+      "N": {
+        "asked": 0,
+        "both": 2,
+        "citations": 2,
+        "errors": 0,
+        "failures": [],
+        "first": 2,
+        "n": 2
+      },
+      "O": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "P": {
+        "asked": 0,
+        "both": 1,
+        "citations": 1,
+        "errors": 0,
+        "failures": [],
+        "first": 1,
+        "n": 1
+      },
+      "S": {
+        "asked": 0,
+        "both": 13,
+        "citations": 14,
+        "errors": 0,
+        "failures": [
+          "S10"
+        ],
+        "first": 13,
+        "n": 14
+      },
+      "T": {
+        "asked": 8,
+        "both": 8,
+        "citations": 0,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "U": {
+        "asked": 0,
+        "both": 2,
+        "citations": 0,
+        "errors": 0,
+        "failures": [],
+        "first": 2,
+        "n": 2
+      },
+      "V": {
+        "asked": 0,
+        "both": 5,
+        "citations": 6,
+        "errors": 0,
+        "failures": [
+          "V01",
+          "V04",
+          "V06"
+        ],
+        "first": 5,
+        "n": 8
+      },
+      "W": {
+        "asked": 8,
+        "both": 8,
+        "citations": 8,
+        "covered": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "linked": 8,
+        "n": 8,
+        "refined": 8
+      },
+      "X": {
+        "asked": 8,
+        "both": 8,
+        "citations": 8,
+        "covered": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "linked": 8,
+        "n": 8,
+        "refined": 8
+      },
+      "Y": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "Z": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      }
+    },
+    "patch": {
+      "A": {
+        "asked": 0,
+        "both": 1,
+        "citations": 1,
+        "errors": 0,
+        "failures": [],
+        "first": 1,
+        "n": 1
+      },
+      "B": {
+        "asked": 6,
+        "both": 6,
+        "citations": 7,
+        "covered": 6,
+        "errors": 0,
+        "failures": [
+          "B04",
+          "B06"
+        ],
+        "first": 6,
+        "linked": 6,
+        "n": 8,
+        "refined": 6
+      },
+      "C": {
+        "asked": 14,
+        "both": 14,
+        "citations": 14,
+        "covered": 14,
+        "errors": 0,
+        "failures": [],
+        "first": 14,
+        "linked": 14,
+        "n": 14,
+        "refined": 14
+      },
+      "D": {
+        "asked": 2,
+        "both": 2,
+        "citations": 0,
+        "errors": 0,
+        "failures": [],
+        "first": 2,
+        "n": 2
+      },
+      "E": {
+        "asked": 0,
+        "both": 6,
+        "citations": 6,
+        "errors": 0,
+        "failures": [
+          "E04",
+          "E06"
+        ],
+        "first": 6,
+        "n": 8
+      },
+      "F": {
+        "asked": 0,
+        "both": 14,
+        "citations": 15,
+        "errors": 0,
+        "failures": [],
+        "first": 14,
+        "n": 14
+      },
+      "G": {
+        "asked": 0,
+        "both": 1,
+        "citations": 2,
+        "errors": 0,
+        "failures": [],
+        "first": 1,
+        "n": 1
+      },
+      "H": {
+        "asked": 8,
+        "both": 8,
+        "citations": 8,
+        "covered": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "linked": 8,
+        "n": 8,
+        "refined": 8
+      },
+      "I": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "J": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "K": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "L": {
+        "asked": 14,
+        "both": 14,
+        "citations": 0,
+        "errors": 0,
+        "failures": [],
+        "first": 14,
+        "n": 14
+      },
+      "N": {
+        "asked": 0,
+        "both": 2,
+        "citations": 2,
+        "errors": 0,
+        "failures": [],
+        "first": 2,
+        "n": 2
+      },
+      "O": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "P": {
+        "asked": 0,
+        "both": 1,
+        "citations": 1,
+        "errors": 0,
+        "failures": [],
+        "first": 1,
+        "n": 1
+      },
+      "S": {
+        "asked": 0,
+        "both": 13,
+        "citations": 14,
+        "errors": 0,
+        "failures": [
+          "S10"
+        ],
+        "first": 13,
+        "n": 14
+      },
+      "U": {
+        "asked": 0,
+        "both": 2,
+        "citations": 0,
+        "errors": 0,
+        "failures": [],
+        "first": 2,
+        "n": 2
+      },
+      "V": {
+        "asked": 0,
+        "both": 5,
+        "citations": 6,
+        "errors": 0,
+        "failures": [
+          "V01",
+          "V04",
+          "V06"
+        ],
+        "first": 5,
+        "n": 8
+      },
+      "W": {
+        "asked": 8,
+        "both": 8,
+        "citations": 8,
+        "covered": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "linked": 8,
+        "n": 8,
+        "refined": 8
+      },
+      "X": {
+        "asked": 8,
+        "both": 8,
+        "citations": 8,
+        "covered": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "linked": 8,
+        "n": 8,
+        "refined": 8
+      },
+      "Y": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "Z": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      }
+    },
+    "release": {
+      "A": {
+        "asked": 0,
+        "both": 1,
+        "citations": 1,
+        "errors": 0,
+        "failures": [],
+        "first": 1,
+        "n": 1
+      },
+      "C": {
+        "asked": 14,
+        "both": 14,
+        "citations": 14,
+        "covered": 14,
+        "errors": 0,
+        "failures": [],
+        "first": 14,
+        "linked": 14,
+        "n": 14,
+        "refined": 14
+      },
+      "D": {
+        "asked": 2,
+        "both": 2,
+        "citations": 0,
+        "errors": 0,
+        "failures": [],
+        "first": 2,
+        "n": 2
+      },
+      "F": {
+        "asked": 0,
+        "both": 14,
+        "citations": 15,
+        "errors": 0,
+        "failures": [],
+        "first": 14,
+        "n": 14
+      },
+      "G": {
+        "asked": 0,
+        "both": 1,
+        "citations": 2,
+        "errors": 0,
+        "failures": [],
+        "first": 1,
+        "n": 1
+      },
+      "H": {
+        "asked": 4,
+        "both": 3,
+        "citations": 8,
+        "covered": 5,
+        "errors": 0,
+        "failures": [
+          "H01",
+          "H02",
+          "H03",
+          "H06",
+          "H07"
+        ],
+        "first": 4,
+        "linked": 4,
+        "n": 8,
+        "refined": 4
+      },
+      "I": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "J": {
+        "asked": 0,
+        "both": 7,
+        "citations": 8,
+        "errors": 0,
+        "failures": [
+          "J03"
+        ],
+        "first": 7,
+        "n": 8
+      },
+      "K": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "L": {
+        "asked": 14,
+        "both": 14,
+        "citations": 0,
+        "errors": 0,
+        "failures": [],
+        "first": 14,
+        "n": 14
+      },
+      "N": {
+        "asked": 0,
+        "both": 2,
+        "citations": 2,
+        "errors": 0,
+        "failures": [],
+        "first": 2,
+        "n": 2
+      },
+      "O": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "P": {
+        "asked": 0,
+        "both": 1,
+        "citations": 1,
+        "errors": 0,
+        "failures": [],
+        "first": 1,
+        "n": 1
+      },
+      "S": {
+        "asked": 0,
+        "both": 13,
+        "citations": 14,
+        "errors": 0,
+        "failures": [
+          "S10"
+        ],
+        "first": 13,
+        "n": 14
+      },
+      "T": {
+        "asked": 8,
+        "both": 8,
+        "citations": 0,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "U": {
+        "asked": 0,
+        "both": 2,
+        "citations": 0,
+        "errors": 0,
+        "failures": [],
+        "first": 2,
+        "n": 2
+      },
+      "X": {
+        "asked": 8,
+        "both": 8,
+        "citations": 8,
+        "covered": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "linked": 8,
+        "n": 8,
+        "refined": 8
+      }
+    },
+    "shipping": {
+      "A": {
+        "asked": 0,
+        "both": 1,
+        "citations": 1,
+        "errors": 0,
+        "failures": [],
+        "first": 1,
+        "n": 1
+      },
+      "C": {
+        "asked": 14,
+        "both": 14,
+        "citations": 14,
+        "covered": 14,
+        "errors": 0,
+        "failures": [],
+        "first": 14,
+        "linked": 14,
+        "n": 14,
+        "refined": 14
+      },
+      "D": {
+        "asked": 2,
+        "both": 2,
+        "citations": 0,
+        "errors": 0,
+        "failures": [],
+        "first": 2,
+        "n": 2
+      },
+      "F": {
+        "asked": 0,
+        "both": 14,
+        "citations": 15,
+        "errors": 0,
+        "failures": [],
+        "first": 14,
+        "n": 14
+      },
+      "G": {
+        "asked": 0,
+        "both": 1,
+        "citations": 2,
+        "errors": 0,
+        "failures": [],
+        "first": 1,
+        "n": 1
+      },
+      "H": {
+        "asked": 7,
+        "both": 7,
+        "citations": 8,
+        "covered": 8,
+        "errors": 0,
+        "failures": [
+          "H08"
+        ],
+        "first": 7,
+        "linked": 8,
+        "n": 8,
+        "refined": 8
+      },
+      "I": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "J": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "K": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "L": {
+        "asked": 14,
+        "both": 14,
+        "citations": 0,
+        "errors": 0,
+        "failures": [],
+        "first": 14,
+        "n": 14
+      },
+      "N": {
+        "asked": 0,
+        "both": 2,
+        "citations": 2,
+        "errors": 0,
+        "failures": [],
+        "first": 2,
+        "n": 2
+      },
+      "O": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "P": {
+        "asked": 0,
+        "both": 1,
+        "citations": 1,
+        "errors": 0,
+        "failures": [],
+        "first": 1,
+        "n": 1
+      },
+      "S": {
+        "asked": 0,
+        "both": 13,
+        "citations": 14,
+        "errors": 0,
+        "failures": [
+          "S10"
+        ],
+        "first": 13,
+        "n": 14
+      },
+      "T": {
+        "asked": 8,
+        "both": 8,
+        "citations": 0,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "U": {
+        "asked": 0,
+        "both": 2,
+        "citations": 0,
+        "errors": 0,
+        "failures": [],
+        "first": 2,
+        "n": 2
+      },
+      "X": {
+        "asked": 8,
+        "both": 8,
+        "citations": 8,
+        "covered": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "linked": 8,
+        "n": 8,
+        "refined": 8
+      }
+    },
+    "stable": {
+      "A": {
+        "asked": 0,
+        "both": 1,
+        "citations": 1,
+        "errors": 0,
+        "failures": [],
+        "first": 1,
+        "n": 1
+      },
+      "C": {
+        "asked": 14,
+        "both": 14,
+        "citations": 14,
+        "covered": 14,
+        "errors": 0,
+        "failures": [],
+        "first": 14,
+        "linked": 14,
+        "n": 14,
+        "refined": 14
+      },
+      "D": {
+        "asked": 2,
+        "both": 2,
+        "citations": 0,
+        "errors": 0,
+        "failures": [],
+        "first": 2,
+        "n": 2
+      },
+      "F": {
+        "asked": 0,
+        "both": 14,
+        "citations": 15,
+        "errors": 0,
+        "failures": [],
+        "first": 14,
+        "n": 14
+      },
+      "G": {
+        "asked": 0,
+        "both": 1,
+        "citations": 2,
+        "errors": 0,
+        "failures": [],
+        "first": 1,
+        "n": 1
+      },
+      "H": {
+        "asked": 8,
+        "both": 8,
+        "citations": 8,
+        "covered": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "linked": 8,
+        "n": 8,
+        "refined": 8
+      },
+      "I": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "J": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "K": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "L": {
+        "asked": 14,
+        "both": 14,
+        "citations": 0,
+        "errors": 0,
+        "failures": [],
+        "first": 14,
+        "n": 14
+      },
+      "N": {
+        "asked": 0,
+        "both": 2,
+        "citations": 2,
+        "errors": 0,
+        "failures": [],
+        "first": 2,
+        "n": 2
+      },
+      "O": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "P": {
+        "asked": 0,
+        "both": 1,
+        "citations": 1,
+        "errors": 0,
+        "failures": [],
+        "first": 1,
+        "n": 1
+      },
+      "S": {
+        "asked": 0,
+        "both": 13,
+        "citations": 14,
+        "errors": 0,
+        "failures": [
+          "S10"
+        ],
+        "first": 13,
+        "n": 14
+      },
+      "T": {
+        "asked": 8,
+        "both": 8,
+        "citations": 0,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "U": {
+        "asked": 0,
+        "both": 2,
+        "citations": 0,
+        "errors": 0,
+        "failures": [],
+        "first": 2,
+        "n": 2
+      },
+      "W": {
+        "asked": 5,
+        "both": 3,
+        "citations": 7,
+        "covered": 4,
+        "errors": 0,
+        "failures": [
+          "W01",
+          "W05",
+          "W06",
+          "W07",
+          "W08"
+        ],
+        "first": 4,
+        "linked": 3,
+        "n": 8,
+        "refined": 4
+      },
+      "X": {
+        "asked": 8,
+        "both": 8,
+        "citations": 8,
+        "covered": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "linked": 8,
+        "n": 8,
+        "refined": 8
+      },
+      "Y": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      },
+      "Z": {
+        "asked": 0,
+        "both": 8,
+        "citations": 8,
+        "errors": 0,
+        "failures": [],
+        "first": 8,
+        "n": 8
+      }
+    }
+  },
+  "history_count": 1343,
+  "isolation": {
+    "confirmation": {
+      "locked": "2026-12-30T06:11:14.562+00:00",
+      "previous_ids": 9870,
+      "targets": 8
+    },
+    "fresh": {
+      "locked": "2026-12-30T05:38:09.491+00:00",
+      "previous_ids": 7248,
+      "targets": 8
+    },
+    "holdout": {
+      "locked": "2026-12-30T05:50:51.884+00:00",
+      "previous_ids": 7445,
+      "targets": 8
+    },
+    "transfer": {
+      "locked": "2026-12-30T05:12:20.564+00:00",
+      "previous_ids": 6555,
+      "targets": 8
+    }
+  },
+  "quote_matches": {
+    "inspect": 8,
+    "normalized": 73
+  },
+  "runs": [
+    {
+      "arm": "before",
+      "block": "transfer",
+      "ended": "2026-12-30T05:20:49.504+00:00",
+      "sessions": 24,
+      "stages": 72,
+      "started": "2026-12-30T05:20:16.930+00:00",
+      "turns": 24
+    },
+    {
+      "arm": "before",
+      "block": "complete",
+      "ended": "2026-12-30T05:21:06.145+00:00",
+      "sessions": 14,
+      "stages": 35,
+      "started": "2026-12-30T05:20:49.528+00:00",
+      "turns": 14
+    },
+    {
+      "arm": "before",
+      "block": "challenge",
+      "ended": "2026-12-30T05:40:05.253+00:00",
+      "sessions": 32,
+      "stages": 141,
+      "started": "2026-12-30T05:39:02.953+00:00",
+      "turns": 48
+    },
+    {
+      "arm": "before",
+      "block": "holdout",
+      "ended": "2026-12-30T05:52:22.588+00:00",
+      "sessions": 24,
+      "stages": 105,
+      "started": "2026-12-30T05:51:32.718+00:00",
+      "turns": 32
+    },
+    {
+      "arm": "before",
+      "block": "confirmation",
+      "ended": "2026-12-30T06:12:44.338+00:00",
+      "sessions": 24,
+      "stages": 76,
+      "started": "2026-12-30T06:12:08.468+00:00",
+      "turns": 32
+    },
+    {
+      "arm": "after",
+      "block": "regression",
+      "ended": "2026-12-30T05:29:51.492+00:00",
+      "sessions": 14,
+      "stages": 43,
+      "started": "2026-12-30T05:29:32.760+00:00",
+      "turns": 28
+    },
+    {
+      "arm": "after",
+      "block": "complete",
+      "ended": "2026-12-30T05:30:05.489+00:00",
+      "sessions": 14,
+      "stages": 28,
+      "started": "2026-12-30T05:29:51.520+00:00",
+      "turns": 14
+    },
+    {
+      "arm": "after",
+      "block": "controls",
+      "ended": "2026-12-30T05:30:39.382+00:00",
+      "sessions": 23,
+      "stages": 74,
+      "started": "2026-12-30T05:30:05.530+00:00",
+      "turns": 23
+    },
+    {
+      "arm": "after",
+      "block": "legacy",
+      "ended": "2026-12-30T05:30:43.981+00:00",
+      "sessions": 14,
+      "stages": 14,
+      "started": "2026-12-30T05:30:39.415+00:00",
+      "turns": 14
+    },
+    {
+      "arm": "after",
+      "block": "transfer",
+      "ended": "2026-12-30T05:31:13.031+00:00",
+      "sessions": 24,
+      "stages": 62,
+      "started": "2026-12-30T05:30:44.008+00:00",
+      "turns": 24
+    },
+    {
+      "arm": "release",
+      "block": "regression",
+      "ended": "2026-12-30T05:36:41.854+00:00",
+      "sessions": 14,
+      "stages": 43,
+      "started": "2026-12-30T05:36:21.834+00:00",
+      "turns": 28
+    },
+    {
+      "arm": "release",
+      "block": "complete",
+      "ended": "2026-12-30T05:36:55.405+00:00",
+      "sessions": 14,
+      "stages": 28,
+      "started": "2026-12-30T05:36:41.880+00:00",
+      "turns": 14
+    },
+    {
+      "arm": "release",
+      "block": "controls",
+      "ended": "2026-12-30T05:37:31.940+00:00",
+      "sessions": 23,
+      "stages": 74,
+      "started": "2026-12-30T05:36:55.437+00:00",
+      "turns": 23
+    },
+    {
+      "arm": "release",
+      "block": "legacy",
+      "ended": "2026-12-30T05:37:36.856+00:00",
+      "sessions": 14,
+      "stages": 14,
+      "started": "2026-12-30T05:37:31.966+00:00",
+      "turns": 14
+    },
+    {
+      "arm": "release",
+      "block": "transfer",
+      "ended": "2026-12-30T05:38:02.710+00:00",
+      "sessions": 24,
+      "stages": 57,
+      "started": "2026-12-30T05:37:36.887+00:00",
+      "turns": 24
+    },
+    {
+      "arm": "release",
+      "block": "challenge",
+      "ended": "2026-12-30T05:41:08.372+00:00",
+      "sessions": 32,
+      "stages": 115,
+      "started": "2026-12-30T05:40:18.105+00:00",
+      "turns": 48
+    },
+    {
+      "arm": "shipping",
+      "block": "challenge",
+      "ended": "2026-12-30T05:48:13.815+00:00",
+      "sessions": 32,
+      "stages": 100,
+      "started": "2026-12-30T05:47:32.192+00:00",
+      "turns": 48
+    },
+    {
+      "arm": "shipping",
+      "block": "regression",
+      "ended": "2026-12-30T05:48:45.310+00:00",
+      "sessions": 14,
+      "stages": 43,
+      "started": "2026-12-30T05:48:26.690+00:00",
+      "turns": 28
+    },
+    {
+      "arm": "shipping",
+      "block": "complete",
+      "ended": "2026-12-30T05:48:57.687+00:00",
+      "sessions": 14,
+      "stages": 28,
+      "started": "2026-12-30T05:48:45.337+00:00",
+      "turns": 14
+    },
+    {
+      "arm": "shipping",
+      "block": "controls",
+      "ended": "2026-12-30T05:49:31.644+00:00",
+      "sessions": 23,
+      "stages": 74,
+      "started": "2026-12-30T05:48:57.713+00:00",
+      "turns": 23
+    },
+    {
+      "arm": "shipping",
+      "block": "legacy",
+      "ended": "2026-12-30T05:49:36.232+00:00",
+      "sessions": 14,
+      "stages": 14,
+      "started": "2026-12-30T05:49:31.672+00:00",
+      "turns": 14
+    },
+    {
+      "arm": "shipping",
+      "block": "transfer",
+      "ended": "2026-12-30T05:50:02.250+00:00",
+      "sessions": 24,
+      "stages": 57,
+      "started": "2026-12-30T05:49:36.260+00:00",
+      "turns": 24
+    },
+    {
+      "arm": "stable",
+      "block": "challenge",
+      "ended": "2026-12-30T05:50:41.946+00:00",
+      "sessions": 32,
+      "stages": 99,
+      "started": "2026-12-30T05:49:59.466+00:00",
+      "turns": 48
+    },
+    {
+      "arm": "stable",
+      "block": "regression",
+      "ended": "2026-12-30T05:51:18.355+00:00",
+      "sessions": 14,
+      "stages": 43,
+      "started": "2026-12-30T05:50:58.981+00:00",
+      "turns": 28
+    },
+    {
+      "arm": "stable",
+      "block": "complete",
+      "ended": "2026-12-30T05:51:32.048+00:00",
+      "sessions": 14,
+      "stages": 28,
+      "started": "2026-12-30T05:51:18.382+00:00",
+      "turns": 14
+    },
+    {
+      "arm": "stable",
+      "block": "controls",
+      "ended": "2026-12-30T05:52:06.792+00:00",
+      "sessions": 23,
+      "stages": 74,
+      "started": "2026-12-30T05:51:32.083+00:00",
+      "turns": 23
+    },
+    {
+      "arm": "stable",
+      "block": "legacy",
+      "ended": "2026-12-30T05:52:11.927+00:00",
+      "sessions": 14,
+      "stages": 14,
+      "started": "2026-12-30T05:52:06.820+00:00",
+      "turns": 14
+    },
+    {
+      "arm": "stable",
+      "block": "transfer",
+      "ended": "2026-12-30T05:52:36.642+00:00",
+      "sessions": 24,
+      "stages": 57,
+      "started": "2026-12-30T05:52:11.954+00:00",
+      "turns": 24
+    },
+    {
+      "arm": "stable",
+      "block": "holdout",
+      "ended": "2026-12-30T05:53:23.929+00:00",
+      "sessions": 24,
+      "stages": 92,
+      "started": "2026-12-30T05:52:38.582+00:00",
+      "turns": 32
+    },
+    {
+      "arm": "deployed",
+      "block": "holdout",
+      "ended": "2026-12-30T05:57:50.220+00:00",
+      "sessions": 24,
+      "stages": 83,
+      "started": "2026-12-30T05:57:10.894+00:00",
+      "turns": 32
+    },
+    {
+      "arm": "deployed",
+      "block": "challenge",
+      "ended": "2026-12-30T05:58:45.659+00:00",
+      "sessions": 32,
+      "stages": 99,
+      "started": "2026-12-30T05:58:03.032+00:00",
+      "turns": 48
+    },
+    {
+      "arm": "deployed",
+      "block": "regression",
+      "ended": "2026-12-30T05:59:20.367+00:00",
+      "sessions": 14,
+      "stages": 43,
+      "started": "2026-12-30T05:58:59.912+00:00",
+      "turns": 28
+    },
+    {
+      "arm": "deployed",
+      "block": "complete",
+      "ended": "2026-12-30T05:59:33.519+00:00",
+      "sessions": 14,
+      "stages": 28,
+      "started": "2026-12-30T05:59:20.397+00:00",
+      "turns": 14
+    },
+    {
+      "arm": "deployed",
+      "block": "controls",
+      "ended": "2026-12-30T06:00:13.050+00:00",
+      "sessions": 23,
+      "stages": 74,
+      "started": "2026-12-30T05:59:33.555+00:00",
+      "turns": 23
+    },
+    {
+      "arm": "deployed",
+      "block": "legacy",
+      "ended": "2026-12-30T06:00:17.393+00:00",
+      "sessions": 14,
+      "stages": 14,
+      "started": "2026-12-30T06:00:13.076+00:00",
+      "turns": 14
+    },
+    {
+      "arm": "deployed",
+      "block": "transfer",
+      "ended": "2026-12-30T06:00:45.030+00:00",
+      "sessions": 24,
+      "stages": 57,
+      "started": "2026-12-30T06:00:17.426+00:00",
+      "turns": 24
+    },
+    {
+      "arm": "live",
+      "block": "holdout",
+      "ended": "2026-12-30T06:02:03.608+00:00",
+      "sessions": 24,
+      "stages": 76,
+      "started": "2026-12-30T06:01:25.184+00:00",
+      "turns": 32
+    },
+    {
+      "arm": "live",
+      "block": "challenge",
+      "ended": "2026-12-30T06:03:01.392+00:00",
+      "sessions": 32,
+      "stages": 99,
+      "started": "2026-12-30T06:02:16.583+00:00",
+      "turns": 48
+    },
+    {
+      "arm": "live",
+      "block": "regression",
+      "ended": "2026-12-30T06:03:34.380+00:00",
+      "sessions": 14,
+      "stages": 43,
+      "started": "2026-12-30T06:03:14.631+00:00",
+      "turns": 28
+    },
+    {
+      "arm": "live",
+      "block": "complete",
+      "ended": "2026-12-30T06:03:47.720+00:00",
+      "sessions": 14,
+      "stages": 28,
+      "started": "2026-12-30T06:03:34.408+00:00",
+      "turns": 14
+    },
+    {
+      "arm": "live",
+      "block": "controls",
+      "ended": "2026-12-30T06:04:24.861+00:00",
+      "sessions": 23,
+      "stages": 74,
+      "started": "2026-12-30T06:03:47.761+00:00",
+      "turns": 23
+    },
+    {
+      "arm": "live",
+      "block": "legacy",
+      "ended": "2026-12-30T06:04:29.643+00:00",
+      "sessions": 14,
+      "stages": 14,
+      "started": "2026-12-30T06:04:24.888+00:00",
+      "turns": 14
+    },
+    {
+      "arm": "live",
+      "block": "transfer",
+      "ended": "2026-12-30T06:04:56.198+00:00",
+      "sessions": 24,
+      "stages": 57,
+      "started": "2026-12-30T06:04:29.671+00:00",
+      "turns": 24
+    },
+    {
+      "arm": "live",
+      "block": "confirmation",
+      "ended": "2026-12-30T06:13:37.884+00:00",
+      "sessions": 24,
+      "stages": 84,
+      "started": "2026-12-30T06:12:57.064+00:00",
+      "turns": 32
+    },
+    {
+      "arm": "patch",
+      "block": "conversations",
+      "ended": "2026-12-30T06:23:13.591+00:00",
+      "sessions": 46,
+      "stages": 149,
+      "started": "2026-12-30T06:22:08.265+00:00",
+      "turns": 92
+    },
+    {
+      "arm": "patch",
+      "block": "singles",
+      "ended": "2026-12-30T06:25:34.520+00:00",
+      "sessions": 115,
+      "stages": 296,
+      "started": "2026-12-30T06:23:13.611+00:00",
+      "turns": 115
+    }
+  ],
+  "runtimes": {
+    "after": "b6b14da8ba306917d6c3af8aa7cc899cb5d5b0daa1c046145d0e445f49d3f758",
+    "before": "8558cbe47a625464f761e7f2e05314cc186ef9eb7f22029ccddaf398e1888064",
+    "deployed": "cde09dc8f7e91c184ec06d29b9fe4e4cddf4b879064d422e521f81f775c9c505",
+    "live": "9fde6bd069b3886adf541f6ee792747ac4e7d92da12d081c358a45ba4307c845",
+    "patch": "0102ef214d90be3dd70256a45c9b11d03965cf896a568f3cce898acde7a55e30",
+    "release": "9cf76421b0a11786e45535c50bbea2136ed572df054260fa00c7f24f6a6515b3",
+    "shipping": "490d14430cdd238a577c71039bd9a8aa625e9d991bf9ef2681738a4d50e7f709",
+    "stable": "7ddcf6d7ff0b948f737c1ff05490aa5d8d2df6027c826c2aeb2021c236e24e97"
+  },
+  "stages": 3022,
+  "visual": {
+    "breaks": 12,
+    "commas": 52,
+    "reviewed": 18
+  }
+}

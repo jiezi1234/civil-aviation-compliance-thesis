@@ -1,6 +1,6 @@
 """Dialogue policy. Context contains user facts and validated citation handles only."""
 from caac_source_graph import Invalid
-from . import clarification, conversation, decision, facts, references, reports, scope
+from . import clarification, conversation, decision, facts, measurements, references, reports, scope
 from .answer import FACT_NAMES, MESSAGES
 from .flow import Question, run_scoped
 from .routing import NEW, decide
@@ -72,9 +72,11 @@ def _answer(sources, previous, turn, plan, run,agent):
         else:
             pending = plan.resumed or current["clarification"]
             if state == "unclear":
-                return current | {"clarification":pending}, decision.ask(pending)
+                pending = scope.narrower_prompt(pending,turn.message)
+                reminder = measurements.remind(pending,turn.message) if pending.get("measure") else pending
+                return current | {"clarification":pending}, decision.ask(reminder)
             if pending["slot"] in scope.BUSINESS:
-                resolved = pending if pending.get("options") else None
+                resolved = pending if pending.get("options") or pending.get("measure") else None
                 # A corrected value invalidates the prior value and any choices made under it.
                 for i, item in enumerate(refinements):
                     if item["slot"] == pending["slot"]:
@@ -126,9 +128,13 @@ def _answer(sources, previous, turn, plan, run,agent):
                 "原问题和补充内容合计过长。请把查询范围和问题合成一句较短的新问题。"),reason="query_length")
         request = Question(question=query, facts=values)
         if refinements and refinements[-1]["slot"] in scope.BUSINESS:
-            request._scope = dict(refinements[-1], options=resolved["options"] if resolved else [],
-                                  version=(resolved or {}).get("version"),predicate=(resolved or {}).get("predicate"),
-                                  support=(resolved or {}).get("support",{}).get(refinements[-1]["value"],[]))
+            condition = resolved or {}
+            key = "" if condition.get("measure") else refinements[-1]["value"]
+            request._scope = dict(refinements[-1], options=condition.get("options",[]),
+                                  version=condition.get("version"),predicate=condition.get("predicate"),
+                                  support=condition.get("support",{}).get(key,[]))
+            if condition.get("proofs"):
+                request._scope.update(proofs=condition["proofs"],measure=condition.get("measure"))
         out = run(request)
         if (out.get("model_mode") == "replay" and out["status"] == "unavailable"
                 and any(t.get("error") == "cache_miss" for t in out.get("trace",[]))):

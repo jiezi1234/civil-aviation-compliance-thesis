@@ -108,11 +108,42 @@ def editions(title, base):
     return sorted(name for name in base.titles if EDITION.search(name) and EDITION.sub("",name) in stems)
 
 
+DATED_EDITION = re.compile(
+    r"^(?:的)?[(]?((?:19|20)\d{2}年\d{1,2}月\d{1,2}日)(?:起)?(?:施行|实施|生效)(?:的)?(?:版本?|那一版)?[)]?")
+CATALOG_DATE = re.compile(r"\(((?:19|20)\d{2}年\d{1,2}月\d{1,2}日)(?:起)?(?:施行|实施|生效)\)")
+
+
+def _edition_name(text, base):
+    """A date adjacent to a named version is a catalog address, never a legal validity claim."""
+    titles = list(NAMES.finditer(text))
+    if len(titles)!=1 or CURRENT.search(text):
+        return text
+    token = titles[0]
+    versions = editions(token[1],base)
+    if not versions:
+        return text
+    suffix = text[token.end():]
+    date = DATED_EDITION.match(suffix)
+    if not date:
+        return text
+    if re.search(r"(?:19|20)\d{2}年",suffix[date.end():]):
+        return text
+    def key(value):
+        return tuple(int(part) for part in re.findall(r"\d+",value))
+    matches = [n for n in versions if (m:=CATALOG_DATE.search(n)) and key(m[1])==key(date[1])]
+    if len(matches)>1:
+        return text
+    # An absent date must not fall through to a fuzzy title match.
+    name = matches[0] if matches else token[1]+"("+date[1]+"起施行)"
+    return text[:token.start()]+"《"+name+"》"+suffix[date.end():]
+
+
 def marked_address(question, base):
     """Recognize a catalog title next to a single label, without guessing from subject words."""
     text = normalized(question)
     if not hasattr(base,"titles"):
         return text
+    text = _edition_name(text,base)
     labels = list(re.finditer(LABEL,text))
     if len(labels)!=1:
         return text
@@ -231,6 +262,13 @@ def resolve(pending, message, *, explicit=False):
     if UNSURE.fullmatch(text) or (pending["slot"]=="event" and
             re.search(r"不确定|不清楚|不知道|尚未确认|无法确认|未核实|只知道.{0,10}异常", text)):
         return "unknown", ""
+    if pending.get("proofs") and text in {"都不是","都不符合","其他类别","都不属于","以上都不是","两种都不是"}:
+        return "unknown",""
+    if pending.get("measure"):
+        # A missing amount or height has no option numbers. A bare digit lacks a unit.
+        return scope.bound_reply(pending,message) or (("unclear","") if text in GENERIC else None)
+    if pending.get("binary") and text in GENERIC:
+        return scope.bound_reply(pending,text) or ("unclear","")
     if pending.get("predicate") and text in GENERIC:
         return scope.business_reply(pending,text) or ("unclear","")
     if text in GENERIC:

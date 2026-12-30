@@ -666,7 +666,8 @@ function renderPanel(c) {
     $("quick").prepend(button("重试本题",()=>send("重试本题",{action:"auto"})));
   $("question").placeholder = c.clarification ?
     (c.clarification.slot==="document" ? "直接回复文件名，或选择新话题…" :
-     c.clarification.slot==="version" ? "选择一个版本，或直接输入年份…" : "点选上方选项，或直接补充查询范围…") :
+     c.clarification.slot==="version" ? "选择一个版本，或直接输入年份…" :
+     c.clarification.measure ? "输入实际数值和单位，也可以说不确定…" : "点选上方选项，或直接补充查询范围…") :
     "输入民航问题、文件名或需要核对的条号…";
   $("conditions").replaceChildren();
   $("references").replaceChildren();
