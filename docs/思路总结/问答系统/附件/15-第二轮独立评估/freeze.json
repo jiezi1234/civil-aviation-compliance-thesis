@@ -1,0 +1,105 @@
+{
+  "articles": "0ecf9b559eff0bf4f7c440a0506ead6506274be2b876f2e2de04750cc984bc10",
+  "budget": 845,
+  "cases": "8cf5dc0c3f026dc7d5b2ebab1b99609dc4a55268a9901b8428bdd8cf90ed5bce",
+  "commits": {
+    "after": "a6cc9e159e71cfd921dfd9f5d99582745d6a89dc",
+    "before": "9600e999651a5e27d469f40e8b327f60278ba9d6"
+  },
+  "extra": "0b19ea166a4ad6a7a8067ab2a70cc762a243a9540ec43c0c7a48379a79b15574",
+  "frozen": "2026-12-30T03:12:35.829+00:00",
+  "index": "069baddfc9f76611c752dfb5ebb7402fb6a347199b388e61fa11ce6c9a9ef6e4",
+  "isolation": "78d836b091d5a08ed8a329d979d77357e3adc61fdd7178dfdf067932def649d4",
+  "order": [
+    [
+      "before",
+      "main1"
+    ],
+    [
+      "after",
+      "main1"
+    ],
+    [
+      "after",
+      "main2"
+    ],
+    [
+      "before",
+      "main2"
+    ],
+    [
+      "before",
+      "main3"
+    ],
+    [
+      "after",
+      "main3"
+    ],
+    [
+      "after",
+      "main4"
+    ],
+    [
+      "before",
+      "main4"
+    ],
+    [
+      "before",
+      "main5"
+    ],
+    [
+      "after",
+      "main5"
+    ],
+    [
+      "after",
+      "main6"
+    ],
+    [
+      "before",
+      "main6"
+    ],
+    [
+      "before",
+      "control"
+    ],
+    [
+      "after",
+      "control"
+    ],
+    [
+      "after",
+      "repeat"
+    ],
+    [
+      "before",
+      "repeat"
+    ],
+    [
+      "before",
+      "stress"
+    ],
+    [
+      "after",
+      "stress"
+    ]
+  ],
+  "parts": "1945c4f451be1f6807e43961357b60be346c7a73fbc3f5632f409180b382d5bb",
+  "rubric": "a2044b88a3e22588932b663fe345e85662e2f06512f09f2a9d7db5f657920b84",
+  "runtime": {
+    "after": "8558cbe47a625464f761e7f2e05314cc186ef9eb7f22029ccddaf398e1888064",
+    "before": "c679879952f817e13539ae881e7033116503f4c0a04f51016a17a741582bcbb3"
+  },
+  "scripts": {
+    "freeze.py": "9f487e9adec84a72e3d7791b0ff45f4398f5fdc9e88136acfd4197003255d0df",
+    "judge.py": "3364ee6143b60f90a4634739a2379c49b5bba9665240db23cad86920acfeb39a",
+    "link_regression.py": "9b0de486e0d68c500f2330aef7169d59342f7d20958e724226aac3b5f2b9c64a",
+    "metrics.py": "646cecd1314250e8c6f96d939ee407a50782921c418d288cdcce902e574ecd5e",
+    "paired_lock.py": "6162e6934e53107016804bd27967666e80849e0d10037ff150d1177bc12d6c5b",
+    "paired_protocol.py": "00f33f01f74398daac5c3a63f0551e73d1cb5a4230667bfdffbc476b90516cf5",
+    "paired_run.py": "24b13cc89bd620bca48dffd38523391bf0d426d7706ee4ecf71b4a471847bee0",
+    "protocol.py": "93043e2183de1cb23d660531230ac3e146e6092dd03364a367774e4e110962cd",
+    "run.py": "8c306e4c21d467c5cc66d5750cea22f7af81dc467283be5f14133186ad18aa72",
+    "scope_regression.py": "17769e0131a5d1b7c5c343d064052928b1224690bde3e33957b607ce45446b05"
+  }
+}

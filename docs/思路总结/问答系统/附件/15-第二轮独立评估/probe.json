@@ -1,0 +1,262 @@
+{
+  "level": "routing_only",
+  "runtime": "8558cbe47a625464f761e7f2e05314cc186ef9eb7f22029ccddaf398e1888064",
+  "trials": {
+    "C02": {
+      "observed": {
+        "interpretation": [
+          "refine",
+          "辖区内"
+        ],
+        "message": "我问的是某个辖区内的。",
+        "refinement": [
+          "refine",
+          "辖区内"
+        ],
+        "route": "refine"
+      },
+      "replacement": {
+        "interpretation": [
+          "refine",
+          "辖区内"
+        ],
+        "message": "辖区内",
+        "refinement": [
+          "refine",
+          "辖区内"
+        ],
+        "route": "refine"
+      },
+      "second": "3e6d22aadb639d218b22f3c6fb804f7f0295e6e4226c30e0c0c9d50a26563e63",
+      "slot": "location"
+    },
+    "C06": {
+      "observed": {
+        "interpretation": [
+          "unclear",
+          ""
+        ],
+        "message": "没有对机场运行安全造成影响，也没有事故。",
+        "refinement": [
+          "unclear",
+          ""
+        ],
+        "route": "refine"
+      },
+      "replacement": {
+        "interpretation": [
+          "refine",
+          "未对机场运行安全造成影响"
+        ],
+        "message": "未对机场运行安全造成影响",
+        "refinement": [
+          "refine",
+          "未对机场运行安全造成影响"
+        ],
+        "route": "refine"
+      },
+      "second": "79c34682d1193b2434588dfc9d1aa3b55543071623f4d7a20345ce59baefeb38",
+      "slot": "event"
+    },
+    "D01": {
+      "observed": {
+        "interpretation": [],
+        "message": "我说的是《民用机场飞行程序设计报告编制要求》。",
+        "refinement": [],
+        "route": "new"
+      },
+      "replacement": {
+        "interpretation": [
+          "refine",
+          "《民用机场飞行程序设计报告编制要求》"
+        ],
+        "message": "《民用机场飞行程序设计报告编制要求》",
+        "refinement": [
+          "refine",
+          "《民用机场飞行程序设计报告编制要求》"
+        ],
+        "route": "refine"
+      },
+      "second": "b163553e0897816f3979d10df3eca50d5f545cf3230a718c83be26ed0cd01d15",
+      "slot": "document"
+    },
+    "D02": {
+      "observed": {
+        "interpretation": [
+          "refine",
+          "《民用航空空中交通管理监察员培训管理规定》"
+        ],
+        "message": "《民用航空空中交通管理监察员培训管理规定》",
+        "refinement": [
+          "refine",
+          "《民用航空空中交通管理监察员培训管理规定》"
+        ],
+        "route": "refine"
+      },
+      "replacement": {
+        "interpretation": [
+          "refine",
+          "《民用航空空中交通管理监察员培训管理规定》"
+        ],
+        "message": "《民用航空空中交通管理监察员培训管理规定》",
+        "refinement": [
+          "refine",
+          "《民用航空空中交通管理监察员培训管理规定》"
+        ],
+        "route": "refine"
+      },
+      "second": "630f81223c5ce7beaadca6a99a3843e25379aa29fad572d7226adad2033bf962",
+      "slot": "document"
+    },
+    "D03": {
+      "observed": {
+        "interpretation": [
+          "refine",
+          "《通用航空机场空管运行保障管理办法》"
+        ],
+        "message": "文件是《通用航空机场空管运行保障管理办法》。",
+        "refinement": [
+          "refine",
+          "《通用航空机场空管运行保障管理办法》"
+        ],
+        "route": "refine"
+      },
+      "replacement": {
+        "interpretation": [
+          "refine",
+          "《通用航空机场空管运行保障管理办法》"
+        ],
+        "message": "《通用航空机场空管运行保障管理办法》",
+        "refinement": [
+          "refine",
+          "《通用航空机场空管运行保障管理办法》"
+        ],
+        "route": "refine"
+      },
+      "second": "3b320524d6f1a1ed4f114be95f0001ad4bc485aa4d8be6d877119ebf81bad649",
+      "slot": "document"
+    },
+    "D04": {
+      "observed": {
+        "interpretation": [],
+        "message": "是《民用航空情报员执照技能考核管理办法》里的。",
+        "refinement": [],
+        "route": "new"
+      },
+      "replacement": {
+        "interpretation": [
+          "refine",
+          "《民用航空情报员执照技能考核管理办法》"
+        ],
+        "message": "《民用航空情报员执照技能考核管理办法》",
+        "refinement": [
+          "refine",
+          "《民用航空情报员执照技能考核管理办法》"
+        ],
+        "route": "refine"
+      },
+      "second": "5fd2da5d4b26ce4760f7a055e5a76b44e14e1787b1316b74ac36d9070d184766",
+      "slot": "document"
+    },
+    "D05": {
+      "observed": {
+        "interpretation": [],
+        "message": "就查《民航统计数据质量责任管理办法》。",
+        "refinement": [],
+        "route": "new"
+      },
+      "replacement": {
+        "interpretation": [
+          "refine",
+          "《民航统计数据质量责任管理办法》"
+        ],
+        "message": "《民航统计数据质量责任管理办法》",
+        "refinement": [
+          "refine",
+          "《民航统计数据质量责任管理办法》"
+        ],
+        "route": "refine"
+      },
+      "second": "2d23ee4dd811480229623986f9c1ece40905c46b0b2003b1d076a712b5426823",
+      "slot": "document"
+    },
+    "D06": {
+      "observed": {
+        "interpretation": [
+          "refine",
+          "《空中交通服务协调工作补充规范》"
+        ],
+        "message": "空中交通服务协调工作补充规范。",
+        "refinement": [
+          "refine",
+          "《空中交通服务协调工作补充规范》"
+        ],
+        "route": "refine"
+      },
+      "replacement": {
+        "interpretation": [
+          "refine",
+          "《空中交通服务协调工作补充规范》"
+        ],
+        "message": "《空中交通服务协调工作补充规范》",
+        "refinement": [
+          "refine",
+          "《空中交通服务协调工作补充规范》"
+        ],
+        "route": "refine"
+      },
+      "second": "ed0077d332bda76a66b7c94d98fd59e4627d2be5448332b9313fb67d73c8c1b4",
+      "slot": "document"
+    },
+    "D07": {
+      "observed": {
+        "interpretation": [
+          "refine",
+          "《民用航空通信导航监视工作规则》"
+        ],
+        "message": "我查的是《民用航空通信导航监视工作规则》。",
+        "refinement": [
+          "refine",
+          "《民用航空通信导航监视工作规则》"
+        ],
+        "route": "refine"
+      },
+      "replacement": {
+        "interpretation": [
+          "refine",
+          "《民用航空通信导航监视工作规则》"
+        ],
+        "message": "《民用航空通信导航监视工作规则》",
+        "refinement": [
+          "refine",
+          "《民用航空通信导航监视工作规则》"
+        ],
+        "route": "refine"
+      },
+      "second": "53fd3bff65c4b25be48d658732bf650eca98c43032ec72685805cc082d406cf8",
+      "slot": "document"
+    },
+    "D08": {
+      "observed": {
+        "interpretation": [],
+        "message": "查《通用航空安全保卫规则》这份。",
+        "refinement": [],
+        "route": "new"
+      },
+      "replacement": {
+        "interpretation": [
+          "refine",
+          "《通用航空安全保卫规则》"
+        ],
+        "message": "《通用航空安全保卫规则》",
+        "refinement": [
+          "refine",
+          "《通用航空安全保卫规则》"
+        ],
+        "route": "refine"
+      },
+      "second": "b3b051066f1ea009f38f3a428ae7b1b625e30919e6772730b2319d4d396ee640",
+      "slot": "document"
+    }
+  }
+}

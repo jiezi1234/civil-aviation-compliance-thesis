@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>问答 Agent 第二轮评估 · 逐题核对</title>
+<style>__BASE_STYLE__
+.topnote h1{font-size:1.3rem}
+#overview h2{font-size:1.07rem}
+#overview p{font-size:.9rem;max-width:92ch}
+#overview .table{max-width:100%;padding:1.15rem}
+#overview .summary{display:grid;grid-template-columns:1fr 1fr;gap:1.65rem}
+#overview .summary>section{min-width:0;overflow:auto}
+#overview .summary th:not(:first-child),#overview .summary td:not(:first-child){text-align:right;white-space:nowrap}
+#overview .summary table{min-width:0}
+#overview .summary td:first-child,#overview .summary th:first-child{white-space:normal}
+#overview td:last-child{font-weight:600}
+#summaryline{font-size:.91rem}
+#heading{font-size:1.2rem;margin:.85rem 0}
+#detail>.line{flex-wrap:wrap;gap:.48rem}
+#detail{min-width:0;scroll-margin-top:1rem}
+#detail:focus:not(:focus-visible){outline:none}
+#detail h4{font-weight:650}
+#pickers{display:flex;flex-wrap:wrap;gap:.5rem}
+#pickers button[aria-pressed=true]{color:var(--blue);background:var(--tint);border-color:var(--blue);font-weight:650}
+#choices button:active{color:var(--blue)}
+.info{display:flex;flex-wrap:wrap;gap:.45rem .75rem;align-items:baseline;margin:.72rem 0}
+.info small{margin:0}
+#detail .reason{margin-top:.45rem;line-height:1.7;overflow-wrap:anywhere}
+#detail .reason b{margin-right:.6rem}
+.compare{grid-template-columns:1fr .83fr 1.14fr;margin-top:1rem}
+.pane .text{max-height:45vh;overflow-wrap:anywhere;white-space:pre-wrap}
+.pane .text:focus-visible{outline-offset:0}
+.pane .answer{line-height:1.78}
+.pane h3{color:var(--blue);margin-bottom:.7rem}
+.pane .small{margin:.35rem 0}
+.pane+.pane{padding-right:1rem}
+.pane:last-child{padding-right:0}
+.source h4{font-size:.94rem}
+.source small{line-height:1.65}
+.source a{white-space:nowrap}
+.targets{padding-left:1.2rem;font-size:.91rem}
+.targets li+li{margin-top:.45rem}
+#statustext{font-size:.85rem;color:var(--muted)}
+.supplied{white-space:pre-wrap}
+.scene{color:var(--muted);font-size:.85rem}
+.pager{margin-left:auto;align-items:center}
+#choices .rowhead{gap:.3rem}
+#choices small{font-size:.82rem}
+#choices .caseid{white-space:nowrap}
+#choices .issue{font-size:.82rem}
+.foot{margin:.85rem .25rem 0}
+.info a{font-size:.85rem}
+.rank{margin:.35rem auto .6rem}
+.rank th,.rank td{text-align:left}
+.rank tr:last-child td{border-bottom:0}
+#meta{display:flex;gap:.25rem .8rem;flex-wrap:wrap}
+#meta .jump{font-size:.9rem;min-height:36px}
+#detail .reason{margin-top:.65rem}
+#overview .summary table td:last-child{text-align:right;white-space:nowrap}
+#overview .summary table :is(td,th):first-child{white-space:normal}
+#overview .summary table tbody td{font-variant-numeric:tabular-nums}
+#overview .summary+p{margin-top:.7rem}
+#overview .summary h2{margin-bottom:.5rem}
+#detail .reason+.compare{margin-top:.35rem}
+#detail .pane h4.ref-title{margin-top:.35rem}
+#choices .issue{white-space:normal;text-align:right}
+#search{min-width:0}
+#statsbtn{flex-shrink:0}
+@media(max-width:1010px){#meta .jump{min-height:44px}}
+#reset{flex-shrink:0}
+#overview .ratio{font-variant-numeric:tabular-nums}
+.line>a{font-size:.85rem}
+@media(max-width:1130px){
+  .compare{grid-template-columns:1fr .84fr 1.03fr}
+  .pane+.pane{padding-left:.8rem;padding-right:.65rem}
+  .pane:last-child{padding-right:0}
+  #overview .summary{grid-template-columns:1fr;gap:.9rem}
+}
+@media(max-width:850px){
+ .compare{display:block}.pane,.pane+.pane{border:0;padding:1rem 0}
+ .pane+.pane{border-top:1px solid var(--line)}
+ .pane .text{max-height:none}
+ .filters select,.filters input,#pickers button,.pager button,#reopen,#statsbtn{min-height:44px}
+ .pane p,.pane .text{font-size:1rem}
+ .top{align-items:center}.topnote h1{font-size:1.07rem}
+ #summaryline{font-size:.81rem}.topnote{display:block}.topnote small{margin-top:.25rem}
+}
+@media(max-width:610px){
+ .pager{margin-left:0;width:100%;justify-content:space-between}
+ #heading{font-size:1.08rem}.rank{font-size:.79rem}.rank th,.rank td{padding:.4rem .22rem}
+ #overview .table{padding:.8rem}
+ #overview td,#overview th{padding:.42rem .32rem;font-size:.83rem}
+ #overview .summary h2{font-size:.98rem}
+ #pickers button{padding:.5rem;font-size:.86rem}
+}
+@media print{.pane .text{max-height:none}#overview{padding:0}}
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <div class="topnote"><h1>问答 Agent 第二轮评估</h1><small id="summaryline"></small></div>
+    <button id="statsbtn" aria-controls="overview" aria-expanded="false">对比成绩</button>
+  </div>
+</header>
+<section id="overview" aria-label="同题对照结果" hidden></section>
+<main class="layout">
+  <aside id="picker" aria-label="筛选题目">
+    <div class="setup">
+      <div class="line"><h2 id="listtitle">题目与原因</h2><button class="clean" id="reset">重置</button><button id="reopen" aria-controls="choices" aria-expanded="false">筛选题目</button></div>
+      <div class="filters">
+        <select id="set" aria-label="选择比较范围">
+          <option value="failed">新版错题</option>
+          <option value="all">主测全部</option>
+          <option value="gain">新版改善</option>
+          <option value="loss">新版退步</option>
+          <option value="neither">两版都错</option>
+          <option value="family">新文件族</option>
+          <option value="other">同族新条</option>
+          <option value="S">完整单问</option>
+          <option value="R">重复测试</option>
+          <option value="K">路径专项</option>
+        </select>
+        <select id="group" aria-label="按题型筛选"><option value="">全部题型</option></select>
+        <select id="reason" aria-label="按两版任一轮的原因筛选"><option value="">任一轮原因</option></select>
+        <input type="search" id="search" placeholder="搜题号、问法或文件名" aria-label="搜题号、问法或文件名">
+      </div>
+      <div id="counter" role="status" aria-live="polite"></div>
+    </div>
+    <div id="choices" aria-label="结果列表"></div>
+  </aside>
+  <div style="min-width:0">
+    <article id="detail" tabindex="-1" aria-label="当前题目"></article>
+    <p class="foot">同一助手编题和复核，尚未独立人工复标。仅核对开发库固定文本。此页可离线阅读，打开来源原件需联网。</p>
+  </div>
+</main>
+<script type="application/json" id="records">__RECORDS__</script>
+<script>
+"use strict";
+const get=id=>document.getElementById(id);
+const {items,articles,summary,arms}=JSON.parse(get('records').textContent);
+const esc=(s='')=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const type={C:'缺业务条件',D:'缺文件名',N:'自然业务',M:'多要点',A:'指定原文',G:'跨条关系',P:'部分有据',U:'依据不足',S:'完整单问',R:'重复测试',K:'路径专项'};
+const tiers={family:'新文件族',article:'同族新条文',address:'未收录条号'};
+const label={after:'新版',before:'旧版'};
+const detail=get('detail');
+let visible=[],key='',arm='after',back=null;
+const values=Object.values(items);
+const main=x=>!'RSK'.includes(x.group);
+const match=(x,mode)=>{
+ if(mode==='K'||mode==='S'||mode==='R')return x.group===mode;
+ if(!main(x))return false;
+ const old=x.before.correct,cur=x.after.correct;
+ return {failed:!cur,all:true,gain:!old&&cur,loss:old&&!cur,neither:!old&&!cur,
+         family:x.stratum==='family',other:x.stratum==='article'}[mode];
+};
+const ratio=r=>r.total ? r.n+' / '+r.total : '无样本';
+const signed=n=>n>0?'+'+n:String(n);
+function summaryTable(title,head,rows){
+ return '<section><h2>'+title+'</h2><table><thead><tr>'+head.map(v=>'<th scope="col">'+v+'</th>').join('')+
+   '</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table></section>';
+}
+const total=summary.main;
+get('summaryline').textContent='主测 '+total.n+' 组 · 旧版通过 '+total.baseline+' 组 · 新版通过 '+total.current+' 组';
+const byTask=Object.entries(summary.by_group).map(([g,v])=>[type[g],v.baseline+' / '+v.n,v.current+' / '+v.n,signed(v.current-v.baseline)]);
+const metricRows=[
+ ['业务题首位命中',a=>ratio(a.retrieval.hits.first)],
+ ['前五条找齐依据',a=>ratio(a.retrieval.hits.full5)],
+ ['业务题严格正确',a=>ratio(a.retrieval.correct)],
+ ['有效追问',a=>ratio(a.clarify.effective_recall)],
+ ['答复引文直接相关',a=>ratio(a.main_turns.answer_citation_relevant)],
+ ['答复证据充分',a=>ratio(a.main_turns.sufficient)],
+ ['整轮技术失败',a=>ratio(a.main_turns.technical)],
+ ['单轮耗时中位数',a=>(a.main_turns.p50_ms/1000).toFixed(2)+' 秒'],
+ ['单轮耗时 P95',a=>(a.main_turns.p95_ms/1000).toFixed(2)+' 秒']
+].map(([title,fn])=>[title,fn(arms.before),fn(arms.after)]);
+get('overview').innerHTML='<div class="table"><div class="summary">'+
+ summaryTable('主测各题型通过组数',['题型','旧版','新版','净变化'],byTask)+
+ summaryTable('查证和回答表现',['指标','旧版','新版'],metricRows)+'</div>'+
+ '<p>同一批题有 '+total.cells.gain.length+' 组由错转对，'+total.cells.loss.length+' 组由对转错，'+total.cells.neither.length+' 组两版均未通过。每轮都符合要求的一组才算通过。完整单问、重复测试和路径专项另列。</p></div>';
+get('statsbtn').onclick=()=>{
+ const open=get('overview').hidden;
+ get('overview').hidden=!open;
+ get('statsbtn').setAttribute('aria-expanded',String(open));
+ get('statsbtn').textContent=open?'收起成绩':'对比成绩';
+};
+const filters=['set','group','reason','search'];
+function options(){
+ const groups=get('group');
+ const set=get('set').value;
+ const selected=groups.value;
+ groups.replaceChildren(new Option('全部题型',''));
+ const allowed=values.filter(x=>match(x,set)).map(x=>x.group);
+ for(const [id,name] of Object.entries(type))if(allowed.includes(id))groups.add(new Option(name,id));
+ if(allowed.includes(selected))groups.value=selected;
+ groups.disabled=groups.options.length<3;
+ const reasons=get('reason');
+ const last=reasons.value;
+ reasons.replaceChildren(new Option('任一轮原因',''));
+ for(const v of new Set(values.filter(x=>match(x,set)).flatMap(x=>x.after.issues.concat(x.before.issues))))reasons.add(new Option(v,v));
+ reasons.value=[...reasons.options].some(o=>o.value===last)?last:'';
+}
+function list(open){
+ get('picker').classList.toggle('opened',open);
+ get('reopen').setAttribute('aria-expanded',String(open));
+ get('reopen').textContent=open?'收起列表':'筛选题目';
+}
+get('reopen').onclick=()=>list(!get('picker').classList.contains('opened'));
+function reset(set='failed'){
+ for(const id of filters)get(id).value=id==='set'?set:'';
+ options();
+}
+function refresh(prefer){
+ back=null;
+ const [,g,why,q]=filters.map(k=>get(k).value.trim().toLowerCase());
+ visible=values.filter(x=>match(x,get('set').value)&&(!g||g===x.group.toLowerCase())&&
+  (!why||x.after.issues.includes(why)||x.before.issues.includes(why))&&
+  (!q||[x.key,...x.messages,x.reference,...x.sources.map(s=>articles[s].title)].join(' ').toLowerCase().includes(q)));
+ visible.sort((a,b)=>Number(a.after.correct)-Number(b.after.correct)||Number(b.before.correct)-Number(a.before.correct)||a.key.localeCompare(b.key));
+ get('counter').textContent='共 '+visible.length+' 组';
+ get('choices').innerHTML=visible.length?visible.map(x=>'<button data-key="'+x.key+'"><span class="rowhead"><b class="caseid">'+
+  x.key+' · '+type[x.group]+'</b><small class="issue '+(x.after.correct?'ok':'bad')+'">'+esc(x.after.issues[0]||'新版通过')+'</small></span>'+
+  '<span class="question">'+esc(x.messages[0])+'</span></button>').join(''):'<p class="empty">没有符合条件的题目。请更换筛选条件或重置。</p>';
+ choose(visible.some(x=>x.key===prefer)?prefer:visible[0]?.key,false);
+}
+get('set').onchange=()=>{get('group').value='';get('reason').value='';options();refresh()};
+get('group').onchange=get('reason').onchange=()=>refresh();
+get('search').oninput=()=>refresh(key);
+get('reset').onclick=()=>{reset();refresh()};
+get('choices').onclick=e=>{
+ const b=e.target.closest('[data-key]');
+ if(b){back=null;choose(b.dataset.key,true)}
+};
+function jump(id){
+ if(!Object.hasOwn(items,id))return;
+ if(back?.key===id){restore();return}
+ const step={key,arm,values:filters.map(k=>get(k).value),top:get('choices').scrollTop};
+ reset(main(items[id])?'all':items[id].group);
+ refresh(id);back=step;choose(id,true);
+}
+function restore(){
+ const step=back;
+ reset(step.values[0]);
+ filters.forEach((id,i)=>get(id).value=step.values[i]);
+ refresh(step.key);
+ choose(step.key,true);
+ arm=step.arm;show();
+ get('choices').scrollTop=step.top;
+}
+function choose(id,focus){
+ key=id;
+ arm='after';
+ if(!key){
+   detail.innerHTML='<p class="empty">没有匹配的记录。<button class="jump" id="allCases">显示主测全部题目</button></p>';
+   get('allCases').onclick=()=>{reset('all');refresh()};
+   return;
+ }
+ const row=get('choices').querySelector('[data-key="'+key+'"]');
+ for(const b of get('choices').children)b.setAttribute('aria-current',String(b===row));
+ if(row){
+  const box=get('choices'),b=box.getBoundingClientRect(),r=row.getBoundingClientRect();
+  if(r.top<b.top||r.bottom>b.bottom)box.scrollTop+=r.top-b.top;
+ }
+ if(location.hash.slice(1)!==key)history.replaceState(null,'','#'+key);
+ show();
+ if(focus){
+  list(false);
+  detail.focus({preventScroll:true});
+  if(detail.getBoundingClientRect().top<0||matchMedia('(max-width:1010px)').matches)
+    detail.scrollIntoView({block:'start'});
+ }
+}
+function textbody(x,y){
+ return y.turns.map((t,i)=>'<section class="turn">'+
+   (i?'<p class="supplied">补充　'+esc(x.messages[i])+'</p>':'')+
+   '<div class="info"><b class="'+(t.correct?'ok':'bad')+'">'+(x.messages.length>1?'第 '+(i+1)+' 轮 · ':'')+
+   esc(t.correct?t.tag:t.symptom)+'</b><small>'+(t.ms/1000).toFixed(2)+' 秒</small></div>'+
+   (t.candidate?'<small class="bad">候选资料，未作为正式依据</small>':'')+
+   '<div class="text answer">'+esc(t.answer)+'</div></section>').join('');
+}
+function target(x,y){
+ const need=x.detail?'<h4 class="ref-title">先确认</h4><p>'+esc(x.detail)+'</p><h4>补充后应答</h4>':
+   x.key[0]==='D'?'<h4 class="ref-title">先问清文件名</h4>':
+   x.key==='K03'?'<p class="bad">预设答案存在跨款争议，成绩按原方案保留。</p>':'';
+ const missing=[...new Set(y.turns.flatMap(t=>t.need==='clarify'?[]:t.missing))];
+ let gaps=missing.length?'<h4>指定引文未覆盖</h4><ul class="targets">'+missing.map(s=>'<li>'+esc(s)+'</li>').join('')+'</ul>':'';
+ if(y.links){
+  gaps+='<h4>目标路径在图中</h4><ol class="targets">'+y.links.map((v,i)=>'<li>'+
+    esc(articles[x.sources[i]].label)+' → '+esc(articles[x.sources[i+1]].label)+
+    '<br><span class="'+(v?'ok':'bad')+'">'+(v?'有直接关系':'缺直接关系')+'</span></li>').join('')+'</ol>';
+ }
+ const first=y.turns.find(t=>!t.correct);
+ const other=y.turns.length===1?'':y.turns.map((t,i)=>t===first?'':'<h4>第 '+(i+1)+' 轮判定</h4><p>'+esc(t.note)+'</p>').join('');
+ return need+'<p>'+esc(x.reference)+'</p>'+gaps+other;
+}
+function clip(r,spans){
+ const raw=Array.from(r.body_text);
+ let out='',at=0;
+ for(const s of spans.slice().sort((a,b)=>a.start-b.start)){
+   if(s.end<=at)continue;
+   const from=Math.max(at,s.start);
+   out+=esc(raw.slice(at,from).join(''))+'<mark>'+esc(raw.slice(from,s.end).join(''))+'</mark>';
+   at=s.end;
+ }
+ return out+esc(raw.slice(at).join(''));
+}
+function sources(x,y){
+ const seen=new Map();
+ const add=(id,role)=>{
+   if(!id)return;
+   if(!seen.has(id))seen.set(id,{roles:[],spans:[]});
+   const obj=seen.get(id);
+   if(role&&!obj.roles.includes(role))obj.roles.push(role);
+   return obj;
+ };
+ x.sources.forEach(id=>add(id,'参考'));
+ if(x.other&&x.other!==x.sources[0])add(x.other,'另一分支');
+ y.turns.forEach((t,i)=>t.cites.forEach(c=>{
+  const tag=(y.turns.length>1?'第 '+(i+1)+' 轮 ':'')+(t.candidate?'候选 ':'')+c.ref;
+  add(c.uid,tag).spans.push(c);
+ }));
+ if(!seen.size)return '<p>该文件没有收录所问条号，无法给出对应条文。</p>';
+ return [...seen].map(([id,obj])=>{
+   const r=articles[id], pages=r.page_start?('第 '+r.page_start+(r.page_end===r.page_start?'':' 至 '+r.page_end)+' 页'):'网页原件';
+   return '<section class="source"><small>'+esc(obj.roles.join(' · '))+'</small><h4>'+esc('《'+r.title+'》'+r.label)+'</h4>'+
+      '<div class="text original">'+clip(r,obj.spans)+'</div><small>'+esc(pages)+' · <a href="'+esc(r.url)+
+      '" target="_blank" rel="noopener noreferrer">查看来源</a></small></section>';
+ }).join('');
+}
+const methods={hits:'融合',keyword:'关键词',vector:'向量'};
+function diagnostics(x,y){
+ return y.turns.map((t,i)=>{
+ const rows=Object.entries(t.ranks);
+ const rank=rows.some(([,r])=>r.some(n=>n!==null))?'<table class="rank"><thead><tr><th>检索方式</th><th>必要依据的名次</th></tr></thead><tbody>'+
+   rows.map(([k,ns])=>'<tr><td>'+methods[k]+'</td><td>'+ns.map(q=>q??'未命中').join('、')+'</td></tr>').join('')+
+   '</tbody></table>':'';
+ const trace=t.tools.map(a=>'<li>'+esc(a.name)+' · '+esc(a.status)+(a.ms!=null?' · '+a.ms+' ms':'')+'</li>').join('');
+ const links=t.steps.map((p,j)=>'<p>路径 '+(j+1)+'</p><ol class="tools">'+p.map(e=>'<li>'+
+    esc(articles[e.src].label+' → '+articles[e.dst].label+e.scope)+'　'+esc(e.quote)+'</li>').join('')+'</ol>').join('');
+ const cites=t.cites.map(c=>'<li>'+esc(c.ref+'　'+articles[c.uid].label)+' · '+(c.exact?'区间核验通过':'区间核验失败')+
+    ' · '+(c.related?'与所问直接相关':'未直接支持所问')+'</li>').join('');
+ return '<details><summary>'+(x.messages.length>1?'第 '+(i+1)+' 轮 · ':'')+'检索名次、工具与引文核验</summary>'+
+   '<p class="small">'+esc(t.action)+' · '+esc(t.reason)+' · 成功对话阶段 '+t.calls+' 次 · 失败调用 '+t.failures+' 次</p>'+
+   rank+(trace?'<ul class="tools">'+trace+'</ul>':'')+links+(cites?'<ul class="tools">'+cites+'</ul>':'')+'</details>';
+ }).join('');
+}
+function show(){
+ const x=items[key], y=x[arm],i=visible.indexOf(x);
+ const buttons=['after','before'].map(a=>'<button data-arm="'+a+'" aria-pressed="'+(arm===a)+'">'+label[a]+
+    ' · '+(x[a].correct?'通过':'未通过')+'</button>').join('');
+ const first=y.turns.find(t=>!t.correct);
+ const note=first?'<div class="reason"><b>'+esc(first.symptom)+'</b>'+esc(first.note)+'</div>':
+   '<div class="reason good"><b>本组通过</b>'+esc(y.turns.length===2?'两轮都满足预登记要求。':y.turns[0].note)+'</div>';
+ const related=(back?'<button class="jump" id="back">返回 '+back.key+'</button>':'')+x.related.filter(k=>k!==back?.key).map(k=>'<button class="jump" data-related="'+k+'">'+
+    (k[0]==='R'?'同题复测':k[0]==='S'?'完整单问':'对应主测')+' '+k+'</button>').join('');
+ detail.innerHTML='<div class="line"><div class="scene">'+x.key+'　'+type[x.group]+' · '+tiers[x.stratum]+'</div>'+
+   '<nav class="pager" aria-label="切换题目"><small>'+(i+1)+' / '+visible.length+'</small><button id="prev" '+(i?'':'disabled')+
+   '>上一题</button><button id="next" '+(i===visible.length-1?'disabled':'')+'>下一题</button></nav></div>'+
+   '<h2 id="heading">'+esc(x.messages[0])+'</h2>'+
+   '<div class="line"><div id="pickers" role="group" aria-label="切换版本">'+buttons+'</div><span id="meta">'+related+'</span></div>'+
+   note+'<div class="compare"><div class="pane"><h3>实际回答</h3>'+textbody(x,y)+'</div>'+
+   '<div class="pane"><h3>参考要点</h3>'+target(x,y)+'</div>'+
+   '<div class="pane"><h3>条文原文</h3><small>黄色标出该版实际展示的引文</small>'+sources(x,y)+'</div></div>'+diagnostics(x,y);
+ get('prev').onclick=()=>{back=null;choose(visible[i-1].key,true)};
+ get('next').onclick=()=>{back=null;choose(visible[i+1].key,true)};
+ if(back)get('back').onclick=restore;
+ for(const b of detail.querySelectorAll('[data-arm]'))b.onclick=()=>{
+  arm=b.dataset.arm;show();detail.querySelector('[data-arm="'+arm+'"]').focus({preventScroll:true});
+ };
+ for(const b of detail.querySelectorAll('[data-related]'))b.onclick=()=>jump(b.dataset.related);
+ for(const t of detail.querySelectorAll('.text')){
+  if(t.scrollHeight>t.clientHeight+3){
+   t.tabIndex=0;
+   const mark=t.querySelector('mark');
+   if(mark)t.scrollTop=Math.max(0,mark.getBoundingClientRect().top-t.getBoundingClientRect().top-42);
+  }
+ }
+}
+function loadLink(){
+ const id=location.hash.slice(1);
+ if(Object.hasOwn(items,id)){
+  reset(main(items[id])?'all':items[id].group);
+  refresh(id);
+ }else{reset();refresh()}
+}
+window.addEventListener('hashchange',loadLink);
+loadLink();
+</script>
+</body>
+</html>

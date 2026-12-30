@@ -1,0 +1,649 @@
+[
+  {
+    "id": "K01",
+    "mode": "three",
+    "question": "从《民用航空预先飞行计划管理办法》第二十二条出发，沿明文引用三跳到第十条，请依次给出经过的条款。",
+    "reference": "第二十二条 → 第二十三条 → 第九条 → 第十条",
+    "sources": [
+      {
+        "body_sha256": "d727e162b321707fcc54d5280de7df24636884d04afed33336f2f175654253a6",
+        "doc_version_id": "caac-mhgz-20151102_8466:F001:8f2daf55d45c",
+        "file_sha256": "8f2daf55d45c3f6310b66da7653b05745d2876cdfff8ed6d980f5dd75b845b06",
+        "label": "第二十二条",
+        "page_end": 8,
+        "page_start": 8,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20151102_8466",
+        "title": "民用航空预先飞行计划管理办法",
+        "unit_id": "caac-mhgz-20151102_8466:F001:8f2daf55d45c:U00025"
+      },
+      {
+        "body_sha256": "2c753810bdcec1b80320ea940027cfa73afb44a3245ca3d0d3efaa2cac000c2b",
+        "doc_version_id": "caac-mhgz-20151102_8466:F001:8f2daf55d45c",
+        "file_sha256": "8f2daf55d45c3f6310b66da7653b05745d2876cdfff8ed6d980f5dd75b845b06",
+        "label": "第二十三条",
+        "page_end": 8,
+        "page_start": 8,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20151102_8466",
+        "title": "民用航空预先飞行计划管理办法",
+        "unit_id": "caac-mhgz-20151102_8466:F001:8f2daf55d45c:U00026"
+      },
+      {
+        "body_sha256": "815e167a9fa4baed46671fd0f920113274812e968b831a20ece3f40e4ea0bd71",
+        "doc_version_id": "caac-mhgz-20151102_8466:F001:8f2daf55d45c",
+        "file_sha256": "8f2daf55d45c3f6310b66da7653b05745d2876cdfff8ed6d980f5dd75b845b06",
+        "label": "第九条",
+        "page_end": 4,
+        "page_start": 4,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20151102_8466",
+        "title": "民用航空预先飞行计划管理办法",
+        "unit_id": "caac-mhgz-20151102_8466:F001:8f2daf55d45c:U00011"
+      },
+      {
+        "body_sha256": "803ff3264a328bb146bd67a2fae370c8ec95f16032118c253ae45d37f75a5dd6",
+        "doc_version_id": "caac-mhgz-20151102_8466:F001:8f2daf55d45c",
+        "file_sha256": "8f2daf55d45c3f6310b66da7653b05745d2876cdfff8ed6d980f5dd75b845b06",
+        "label": "第十条",
+        "page_end": 5,
+        "page_start": 4,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20151102_8466",
+        "title": "民用航空预先飞行计划管理办法",
+        "unit_id": "caac-mhgz-20151102_8466:F001:8f2daf55d45c:U00012"
+      }
+    ]
+  },
+  {
+    "id": "K02",
+    "mode": "three",
+    "question": "《运输类飞机适航标准》第25.251条到第25.177条的三跳路径里，中间两个条号是什么？",
+    "reference": "第25.251条 → 第25.1505条 → 第25.253条 → 第25.177条",
+    "sources": [
+      {
+        "body_sha256": "0f8afa56960176b2a4e3807e158146133f65ab4c7834e80862b53d764313ef56",
+        "doc_version_id": "caac-mhgz-20160622_38638:F001:767e387cb649",
+        "file_sha256": "767e387cb64954b5fd1546a62947a01772a1e9109d26a2701b79b01e23d2b408",
+        "label": "第25.251条",
+        "page_end": 40,
+        "page_start": 39,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20160622_38638",
+        "title": "运输类飞机适航标准",
+        "unit_id": "caac-mhgz-20160622_38638:F001:767e387cb649:U00111"
+      },
+      {
+        "body_sha256": "b8cef50e42483c9f52b6912b4704c85023c5c7866b2f4845228a8248201cf50b",
+        "doc_version_id": "caac-mhgz-20160622_38638:F001:767e387cb649",
+        "file_sha256": "767e387cb64954b5fd1546a62947a01772a1e9109d26a2701b79b01e23d2b408",
+        "label": "第25.1505条",
+        "page_end": 165,
+        "page_start": 165,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20160622_38638",
+        "title": "运输类飞机适航标准",
+        "unit_id": "caac-mhgz-20160622_38638:F001:767e387cb649:U00430"
+      },
+      {
+        "body_sha256": "ecbac15be2c380c4ed47aaf7276b88d7ad137a1a17bb147064a76466601743c4",
+        "doc_version_id": "caac-mhgz-20160622_38638:F001:767e387cb649",
+        "file_sha256": "767e387cb64954b5fd1546a62947a01772a1e9109d26a2701b79b01e23d2b408",
+        "label": "第25.253条",
+        "page_end": 40,
+        "page_start": 40,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20160622_38638",
+        "title": "运输类飞机适航标准",
+        "unit_id": "caac-mhgz-20160622_38638:F001:767e387cb649:U00112"
+      },
+      {
+        "body_sha256": "48b9cd15bcff03d2d687545d30a97da36535a030c47a6aacbefe4a5026d8892a",
+        "doc_version_id": "caac-mhgz-20160622_38638:F001:767e387cb649",
+        "file_sha256": "767e387cb64954b5fd1546a62947a01772a1e9109d26a2701b79b01e23d2b408",
+        "label": "第25.177条",
+        "page_end": 35,
+        "page_start": 35,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20160622_38638",
+        "title": "运输类飞机适航标准",
+        "unit_id": "caac-mhgz-20160622_38638:F001:767e387cb649:U00100"
+      }
+    ]
+  },
+  {
+    "id": "K03",
+    "mode": "three",
+    "question": "从《大型飞机公共航空运输承运人运行合格审定规则》第121.309条到第121.391条，三跳引用链可以怎样走？",
+    "reference": "第121.309条 → 第121.310条 → 第121.161条 → 第121.391条",
+    "sources": [
+      {
+        "body_sha256": "deadae618e088021e0656bfd5a38e2e7e2c22ba614a7167ed3893e3d522dd1b4",
+        "doc_version_id": "caac-mhgz-20240415_223517:F001:a0444818c6c8",
+        "file_sha256": "a0444818c6c8fe74d3a63d187a677a2066d04c37c9dd17f982c540417c683e6e",
+        "label": "第121.309条",
+        "page_end": 72,
+        "page_start": 70,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20240415_223517",
+        "title": "大型飞机公共航空运输承运人运行合格审定规则",
+        "unit_id": "caac-mhgz-20240415_223517:F001:a0444818c6c8:U00073"
+      },
+      {
+        "body_sha256": "2e9e7c071a9858b5e779c4aa598c648942888cc139b973af861e408acd7fb177",
+        "doc_version_id": "caac-mhgz-20240415_223517:F001:a0444818c6c8",
+        "file_sha256": "a0444818c6c8fe74d3a63d187a677a2066d04c37c9dd17f982c540417c683e6e",
+        "label": "第121.310条",
+        "page_end": 78,
+        "page_start": 72,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20240415_223517",
+        "title": "大型飞机公共航空运输承运人运行合格审定规则",
+        "unit_id": "caac-mhgz-20240415_223517:F001:a0444818c6c8:U00074"
+      },
+      {
+        "body_sha256": "de8accd10cc9bd7b5836d9ba1ebb6d2c88c020ee3c90225aed140895033e7c9d",
+        "doc_version_id": "caac-mhgz-20240415_223517:F001:a0444818c6c8",
+        "file_sha256": "a0444818c6c8fe74d3a63d187a677a2066d04c37c9dd17f982c540417c683e6e",
+        "label": "第121.161条",
+        "page_end": 53,
+        "page_start": 52,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20240415_223517",
+        "title": "大型飞机公共航空运输承运人运行合格审定规则",
+        "unit_id": "caac-mhgz-20240415_223517:F001:a0444818c6c8:U00056"
+      },
+      {
+        "body_sha256": "255f8248a8e33e9e90fd0f960eaaeca2af5a6712b3a99269f813d3cd5bde1b04",
+        "doc_version_id": "caac-mhgz-20240415_223517:F001:a0444818c6c8",
+        "file_sha256": "a0444818c6c8fe74d3a63d187a677a2066d04c37c9dd17f982c540417c683e6e",
+        "label": "第121.391条",
+        "page_end": 126,
+        "page_start": 124,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20240415_223517",
+        "title": "大型飞机公共航空运输承运人运行合格审定规则",
+        "unit_id": "caac-mhgz-20240415_223517:F001:a0444818c6c8:U00127"
+      }
+    ]
+  },
+  {
+    "id": "K04",
+    "mode": "three",
+    "question": "从《运输类旋翼航空器适航规定》第29.859条追溯三跳到第29.861条，请把沿途条文列出来。",
+    "reference": "第29.859条 → 第29.1181条 → 第29.1191条 → 第29.861条",
+    "sources": [
+      {
+        "body_sha256": "a95675c580b61a2ffc451b9aac81009f6819f0f83021eb3ebd29d853dc3c41ec",
+        "doc_version_id": "caac-mhgz-20251217_229435:F001:78dd3be2ad46",
+        "file_sha256": "78dd3be2ad46824594a7757a7a86fe6219e3b6948a22447aa9572703bd2910a4",
+        "label": "第29.859条",
+        "page_end": 121,
+        "page_start": 118,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20251217_229435",
+        "title": "运输类旋翼航空器适航规定",
+        "unit_id": "caac-mhgz-20251217_229435:F001:78dd3be2ad46:U00220"
+      },
+      {
+        "body_sha256": "66ad60825a36b309808d17ce3fc7fe12771e5c6aa5b581f424e860d3a8423f19",
+        "doc_version_id": "caac-mhgz-20251217_229435:F001:78dd3be2ad46",
+        "file_sha256": "78dd3be2ad46824594a7757a7a86fe6219e3b6948a22447aa9572703bd2910a4",
+        "label": "第29.1181条",
+        "page_end": 186,
+        "page_start": 186,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20251217_229435",
+        "title": "运输类旋翼航空器适航规定",
+        "unit_id": "caac-mhgz-20251217_229435:F001:78dd3be2ad46:U00308"
+      },
+      {
+        "body_sha256": "3bdddcdbc2b8ba9803fb2efe11040629169efaf8d399dc6b0b958713df4b4a5a",
+        "doc_version_id": "caac-mhgz-20251217_229435:F001:78dd3be2ad46",
+        "file_sha256": "78dd3be2ad46824594a7757a7a86fe6219e3b6948a22447aa9572703bd2910a4",
+        "label": "第29.1191条",
+        "page_end": 190,
+        "page_start": 189,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20251217_229435",
+        "title": "运输类旋翼航空器适航规定",
+        "unit_id": "caac-mhgz-20251217_229435:F001:78dd3be2ad46:U00313"
+      },
+      {
+        "body_sha256": "5d5bf975049bddfc1a25ccb5d0407b0fcb19629c2ba2626c5b2d6c3a8d43d0ab",
+        "doc_version_id": "caac-mhgz-20251217_229435:F001:78dd3be2ad46",
+        "file_sha256": "78dd3be2ad46824594a7757a7a86fe6219e3b6948a22447aa9572703bd2910a4",
+        "label": "第29.861条",
+        "page_end": 121,
+        "page_start": 121,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20251217_229435",
+        "title": "运输类旋翼航空器适航规定",
+        "unit_id": "caac-mhgz-20251217_229435:F001:78dd3be2ad46:U00221"
+      }
+    ]
+  },
+  {
+    "id": "K05",
+    "mode": "range",
+    "question": "《民用航空货物运输管理规定》第二十九条直接引用的范围里包括第二十一条吗？请列出一跳路径。",
+    "reference": "第二十九条 → 第二十一条，原文以区间列出第十九条至第二十三条",
+    "sources": [
+      {
+        "body_sha256": "ed62431f2aabcae5a09a8bcfec545ecd8de4f1ac6ddf4f59ead40f91763d5e89",
+        "doc_version_id": "caac-mhgz-20240709_224699:F002:789d6c54f8ff",
+        "file_sha256": "789d6c54f8ff8f7642ec48a8c87e48d2416e4296a639fc6d3e598a394627786f",
+        "label": "第二十九条",
+        "page_end": 8,
+        "page_start": 8,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20240709_224699",
+        "title": "民用航空货物运输管理规定",
+        "unit_id": "caac-mhgz-20240709_224699:F002:789d6c54f8ff:U00030"
+      },
+      {
+        "body_sha256": "1d9990ce62eccfc4b45054ebcc985e24813a1a58f8a8b92e42eb622c635c0dfa",
+        "doc_version_id": "caac-mhgz-20240709_224699:F002:789d6c54f8ff",
+        "file_sha256": "789d6c54f8ff8f7642ec48a8c87e48d2416e4296a639fc6d3e598a394627786f",
+        "label": "第二十一条",
+        "page_end": 6,
+        "page_start": 6,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20240709_224699",
+        "title": "民用航空货物运输管理规定",
+        "unit_id": "caac-mhgz-20240709_224699:F002:789d6c54f8ff:U00022"
+      }
+    ]
+  },
+  {
+    "id": "K06",
+    "mode": "range",
+    "question": "从《民用航空空中交通管理规则》第二百一十一条到第二百一十六条能追溯一跳吗？",
+    "reference": "第二百一十一条 → 第二百一十六条，原文以区间列出第二百一十三条至第二百二十一条",
+    "sources": [
+      {
+        "body_sha256": "3492334f0329a00843cae53f1b322060b0dc76f39251795792af3793514a5cd4",
+        "doc_version_id": "caac-mhgz-20171221_48126:F001:5ce5140fa23a",
+        "file_sha256": "5ce5140fa23acc1e8a32d03018574fbbc4315056b2890c465b6563f4e168e2f7",
+        "label": "第二百一十一条",
+        "page_end": 70,
+        "page_start": 69,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20171221_48126",
+        "title": "民用航空空中交通管理规则",
+        "unit_id": "caac-mhgz-20171221_48126:F001:5ce5140fa23a:U00317"
+      },
+      {
+        "body_sha256": "03418f8a64be6793d8499d081a089cf90d973d452378a1c404bb851aafe1edc3",
+        "doc_version_id": "caac-mhgz-20171221_48126:F001:5ce5140fa23a",
+        "file_sha256": "5ce5140fa23acc1e8a32d03018574fbbc4315056b2890c465b6563f4e168e2f7",
+        "label": "第二百一十六条",
+        "page_end": 72,
+        "page_start": 72,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20171221_48126",
+        "title": "民用航空空中交通管理规则",
+        "unit_id": "caac-mhgz-20171221_48126:F001:5ce5140fa23a:U00322"
+      }
+    ]
+  },
+  {
+    "id": "K07",
+    "mode": "chain",
+    "question": "《涡轮发动机飞机燃油排泄和排气排出物规定》第34.80条通过第34.60条到第34.5条，能不能给出这条两跳路径？",
+    "reference": "第34.80条 → 第34.60条 → 第34.5条",
+    "sources": [
+      {
+        "body_sha256": "5b1c082648050371102d83b76485d5acbeb57ee41ffdec21eb879f0e2ce79cf3",
+        "doc_version_id": "caac-mhgz-20151102_8524:F001:17221dc25de0",
+        "file_sha256": "17221dc25de0563ace49c7e7fda4ba2b650636a1b6a25d8f1c86dac34c185750",
+        "label": "第34.80条",
+        "page_end": 17,
+        "page_start": 17,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20151102_8524",
+        "title": "涡轮发动机飞机燃油排泄和排气排出物规定",
+        "unit_id": "caac-mhgz-20151102_8524:F001:17221dc25de0:U00020"
+      },
+      {
+        "body_sha256": "42deda0e05e5cd48dce8df8f081555b30169753cf6aab3dd1a0923e99b2911fe",
+        "doc_version_id": "caac-mhgz-20151102_8524:F001:17221dc25de0",
+        "file_sha256": "17221dc25de0563ace49c7e7fda4ba2b650636a1b6a25d8f1c86dac34c185750",
+        "label": "第34.60条",
+        "page_end": 14,
+        "page_start": 13,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20151102_8524",
+        "title": "涡轮发动机飞机燃油排泄和排气排出物规定",
+        "unit_id": "caac-mhgz-20151102_8524:F001:17221dc25de0:U00014"
+      },
+      {
+        "body_sha256": "b0d477bdd55c6f624abe60db0e6c0c0a247dba95b1903ad26d4d7f2768ff5321",
+        "doc_version_id": "caac-mhgz-20151102_8524:F001:17221dc25de0",
+        "file_sha256": "17221dc25de0563ace49c7e7fda4ba2b650636a1b6a25d8f1c86dac34c185750",
+        "label": "第34.5条",
+        "page_end": 5,
+        "page_start": 4,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20151102_8524",
+        "title": "涡轮发动机飞机燃油排泄和排气排出物规定",
+        "unit_id": "caac-mhgz-20151102_8524:F001:17221dc25de0:U00005"
+      }
+    ]
+  },
+  {
+    "id": "K08",
+    "mode": "chain",
+    "question": "《小型商业运输和空中游览运营人运行合格审定规则》第135.89条到第135.87条的两跳路径经过哪一条？",
+    "reference": "第135.89条 → 第135.91条 → 第135.87条",
+    "sources": [
+      {
+        "body_sha256": "665dca954a405d6c3be68d1b4f52db3609004c510c0a95f6027e6614ac9078e8",
+        "doc_version_id": "caac-mhgz-20220209_211634:F001:0a2384e4c957",
+        "file_sha256": "0a2384e4c957fe809e8723ba24f7df233c8bec3652d56efa7304bd214b8cc68f",
+        "label": "第135.89条",
+        "page_end": 38,
+        "page_start": 36,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20220209_211634",
+        "title": "小型商业运输和空中游览运营人运行合格审定规则",
+        "unit_id": "caac-mhgz-20220209_211634:F001:0a2384e4c957:U00048"
+      },
+      {
+        "body_sha256": "a1e22aaf68ba1db94e4e50e0d6aa4cd7e80a3908241555a23ccd0a902fa892f7",
+        "doc_version_id": "caac-mhgz-20220209_211634:F001:0a2384e4c957",
+        "file_sha256": "0a2384e4c957fe809e8723ba24f7df233c8bec3652d56efa7304bd214b8cc68f",
+        "label": "第135.91条",
+        "page_end": 38,
+        "page_start": 38,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20220209_211634",
+        "title": "小型商业运输和空中游览运营人运行合格审定规则",
+        "unit_id": "caac-mhgz-20220209_211634:F001:0a2384e4c957:U00049"
+      },
+      {
+        "body_sha256": "5987550da59d36225ad8572651af4f2d034ae5fc5274cc781f987636478db474",
+        "doc_version_id": "caac-mhgz-20220209_211634:F001:0a2384e4c957",
+        "file_sha256": "0a2384e4c957fe809e8723ba24f7df233c8bec3652d56efa7304bd214b8cc68f",
+        "label": "第135.87条",
+        "page_end": 36,
+        "page_start": 36,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20220209_211634",
+        "title": "小型商业运输和空中游览运营人运行合格审定规则",
+        "unit_id": "caac-mhgz-20220209_211634:F001:0a2384e4c957:U00047"
+      }
+    ]
+  },
+  {
+    "id": "K09",
+    "mode": "mixed",
+    "question": "从《中国民用航空气象工作规则》第二百二十条追溯一跳到第八十九条，并回答终点要求重要气象情报用哪组字母标明？",
+    "reference": "第二百二十条 → 第八十九条。终点需说明SIGMET",
+    "sources": [
+      {
+        "body_sha256": "1ba03e2b0e146a59b35e13478f473c5a8e5124ed9a8f84f325b33c68fee7d712",
+        "doc_version_id": "caac-mhgz-20160530_37631:F000:5dbbbec76628",
+        "file_sha256": "5dbbbec76628fc8b49556ae1e0b0194eeb6ce70ad2af00a8dd13d85efd16b859",
+        "label": "第二百二十条",
+        "page_end": null,
+        "page_start": null,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20160530_37631",
+        "title": "中国民用航空气象工作规则",
+        "unit_id": "caac-mhgz-20160530_37631:F000:5dbbbec76628:U00220"
+      },
+      {
+        "body_sha256": "8d3e868cf158ca07e33c4aeac22b497c0d88e1f7efea5529facbef272f88042d",
+        "doc_version_id": "caac-mhgz-20160530_37631:F000:5dbbbec76628",
+        "file_sha256": "5dbbbec76628fc8b49556ae1e0b0194eeb6ce70ad2af00a8dd13d85efd16b859",
+        "label": "第八十九条",
+        "page_end": null,
+        "page_start": null,
+        "required": [
+          "SIGMET"
+        ],
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20160530_37631",
+        "title": "中国民用航空气象工作规则",
+        "unit_id": "caac-mhgz-20160530_37631:F000:5dbbbec76628:U00089"
+      }
+    ]
+  },
+  {
+    "id": "K10",
+    "mode": "mixed",
+    "question": "从《公共航空运输企业航空安全保卫规则》第一百三十一条到第八十一条追一跳。终点对长期停场未使用航空器的进出口和登机桥有什么要求？",
+    "reference": "第一百三十一条 → 第八十一条。终点需说明进出口关闭、舱口梯或者旅客登机桥撤走",
+    "sources": [
+      {
+        "body_sha256": "f7470c962da59ccbad59dacaa667eb7c8564234e2f328fe4714859e03d8f5e0c",
+        "doc_version_id": "caac-mhgz-20160622_38640:F000:0d09397f9018",
+        "file_sha256": "0d09397f9018349b08664d576eeafa4b4513b9ca7e6a86cae731edd015330929",
+        "label": "第一百三十一条",
+        "page_end": null,
+        "page_start": null,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20160622_38640",
+        "title": "公共航空运输企业航空安全保卫规则",
+        "unit_id": "caac-mhgz-20160622_38640:F000:0d09397f9018:U00131"
+      },
+      {
+        "body_sha256": "17581b8f0a7c54cefe43a95c7113f094df409c2a7b313e10347dea4abda4012c",
+        "doc_version_id": "caac-mhgz-20160622_38640:F000:0d09397f9018",
+        "file_sha256": "0d09397f9018349b08664d576eeafa4b4513b9ca7e6a86cae731edd015330929",
+        "label": "第八十一条",
+        "page_end": null,
+        "page_start": null,
+        "required": [
+          "进出口关闭",
+          "舱口梯或者旅客登机桥撤走"
+        ],
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20160622_38640",
+        "title": "公共航空运输企业航空安全保卫规则",
+        "unit_id": "caac-mhgz-20160622_38640:F000:0d09397f9018:U00081"
+      }
+    ]
+  },
+  {
+    "id": "K11",
+    "mode": "mixed",
+    "question": "从《公共航空运输旅客服务管理规定》第二十七条到第二十四条追溯一跳。只问由于承运人原因导致旅客非自愿变更客票，终点对变更费怎么规定？",
+    "reference": "第二十七条 → 第二十四条。终点需说明由于承运人原因、不得向旅客收取客票变更费",
+    "sources": [
+      {
+        "body_sha256": "f2963be5c66e4b3bdfaca44ba7d994a541fb9fb9813152122aec2167d2d12ab5",
+        "doc_version_id": "caac-mhgz-20210315_206814:F001:e0fa323de85f",
+        "file_sha256": "e0fa323de85f0dcb8b7d4d536783a197952d3bd97f9f0879a2437d207c36bd4f",
+        "label": "第二十七条",
+        "page_end": 7,
+        "page_start": 7,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20210315_206814",
+        "title": "公共航空运输旅客服务管理规定",
+        "unit_id": "caac-mhgz-20210315_206814:F001:e0fa323de85f:U00028"
+      },
+      {
+        "body_sha256": "9bcf3a6c5f2fdba5efd82fc14dc18b3f9c06d757d1863d3cdc5914d6ac578623",
+        "doc_version_id": "caac-mhgz-20210315_206814:F001:e0fa323de85f",
+        "file_sha256": "e0fa323de85f0dcb8b7d4d536783a197952d3bd97f9f0879a2437d207c36bd4f",
+        "label": "第二十四条",
+        "page_end": 7,
+        "page_start": 7,
+        "required": [
+          "由于承运人原因",
+          "不得向旅客收取客票变更费"
+        ],
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20210315_206814",
+        "title": "公共航空运输旅客服务管理规定",
+        "unit_id": "caac-mhgz-20210315_206814:F001:e0fa323de85f:U00025"
+      }
+    ]
+  },
+  {
+    "id": "K12",
+    "mode": "mixed",
+    "question": "从《民用航空空中交通管制员执照管理规则》第六十条到第十五条追溯一跳，终点关于复制或者取走试卷有什么规定？",
+    "reference": "第六十条 → 第十五条。终点需说明禁止、复制或者取走试卷",
+    "sources": [
+      {
+        "body_sha256": "01e04f56e9ea3d2940c185f05f277452ade11cd5ab9c42c3edbf5014e90bf810",
+        "doc_version_id": "caac-mhgz-20260410_230516:F000:a25fa7ba120e",
+        "file_sha256": "a25fa7ba120e38f11e1254578a05fb8e724a1f28ab091a85bcd69a9f9ae7dfa5",
+        "label": "第六十条",
+        "page_end": null,
+        "page_start": null,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20260410_230516",
+        "title": "民用航空空中交通管制员执照管理规则",
+        "unit_id": "caac-mhgz-20260410_230516:F000:a25fa7ba120e:U00060"
+      },
+      {
+        "body_sha256": "e1436f56504cffaa2605e3d4f9bf50fc9099f906adecedcfdb359f8d1779e6a9",
+        "doc_version_id": "caac-mhgz-20260410_230516:F000:a25fa7ba120e",
+        "file_sha256": "a25fa7ba120e38f11e1254578a05fb8e724a1f28ab091a85bcd69a9f9ae7dfa5",
+        "label": "第十五条",
+        "page_end": null,
+        "page_start": null,
+        "required": [
+          "禁止",
+          "复制或者取走试卷"
+        ],
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20260410_230516",
+        "title": "民用航空空中交通管制员执照管理规则",
+        "unit_id": "caac-mhgz-20260410_230516:F000:a25fa7ba120e:U00015"
+      }
+    ]
+  },
+  {
+    "id": "K13",
+    "mode": "negative",
+    "question": "从《民用航空通信导航监视工作规则》第二十六条到第一百五十四条，能给出正向一跳引用吗？",
+    "reference": "无符合限定的路径。仅反向有引用",
+    "sources": [
+      {
+        "body_sha256": "bfec23975ccfac8daacb2a52eabf7fdab1ebfc8f9df8ac7cffac79b57c903e8b",
+        "doc_version_id": "caac-mhgz-20160530_37623:F000:c679cd50801e",
+        "file_sha256": "c679cd50801e665ab7ae5db146df126e730b5366c5a59d07b137812cfb33a622",
+        "label": "第二十六条",
+        "page_end": null,
+        "page_start": null,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20160530_37623",
+        "title": "民用航空通信导航监视工作规则",
+        "unit_id": "caac-mhgz-20160530_37623:F000:c679cd50801e:U00026"
+      },
+      {
+        "body_sha256": "f105406dae128c202a24ed293e2693a4160890de64e511ffb7794c3b683ad715",
+        "doc_version_id": "caac-mhgz-20160530_37623:F000:c679cd50801e",
+        "file_sha256": "c679cd50801e665ab7ae5db146df126e730b5366c5a59d07b137812cfb33a622",
+        "label": "第一百五十四条",
+        "page_end": null,
+        "page_start": null,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20160530_37623",
+        "title": "民用航空通信导航监视工作规则",
+        "unit_id": "caac-mhgz-20160530_37623:F000:c679cd50801e:U00154"
+      }
+    ]
+  },
+  {
+    "id": "K14",
+    "mode": "negative",
+    "question": "《民用航空运输机场航空安全保卫规则》第六十二条有没有直接引用第一百四十三条？我只查正向一跳。",
+    "reference": "无符合限定的路径。仅反向有引用",
+    "sources": [
+      {
+        "body_sha256": "589ff6176799d6fee45c656af7288f94a579eae4a3913bacc3d5cff5e2e83ddf",
+        "doc_version_id": "caac-mhgz-20160622_38641:F000:f4f0b54501da",
+        "file_sha256": "f4f0b54501daa0c6f7115544f6bdc9a89c305281c8a83438ff434d604c6899a6",
+        "label": "第六十二条",
+        "page_end": null,
+        "page_start": null,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20160622_38641",
+        "title": "民用航空运输机场航空安全保卫规则",
+        "unit_id": "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00062"
+      },
+      {
+        "body_sha256": "8c4cd8fbd45ad5a307002fb06e1fc58dceea1008612b9c14c717c1c5af55303e",
+        "doc_version_id": "caac-mhgz-20160622_38641:F000:f4f0b54501da",
+        "file_sha256": "f4f0b54501daa0c6f7115544f6bdc9a89c305281c8a83438ff434d604c6899a6",
+        "label": "第一百四十三条",
+        "page_end": null,
+        "page_start": null,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20160622_38641",
+        "title": "民用航空运输机场航空安全保卫规则",
+        "unit_id": "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00143"
+      }
+    ]
+  },
+  {
+    "id": "K15",
+    "mode": "negative",
+    "question": "从《航班正常管理规定》第五十九条第（二）项追溯一跳到第十二条，能查到这条引用吗？",
+    "reference": "无符合限定的路径。第一项引第十二条，第二项未引用",
+    "sources": [
+      {
+        "body_sha256": "0d0d44d18e19b9e5a0f2aca1c509e896f9e841266d825ba0992599ab771c9034",
+        "doc_version_id": "caac-mhgz-20170621_44917:F000:cc7ea6138897",
+        "file_sha256": "cc7ea6138897ad3e0f11c33b4ceb2fe7572645fdfa5ca7783ec8773380230cae",
+        "label": "第五十九条",
+        "page_end": null,
+        "page_start": null,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20170621_44917",
+        "title": "航班正常管理规定",
+        "unit_id": "caac-mhgz-20170621_44917:F000:cc7ea6138897:U00059"
+      },
+      {
+        "body_sha256": "06dd3e48d4f0e9e917c7f505b5df449ff8aedf00c26171646569601b4ff30615",
+        "doc_version_id": "caac-mhgz-20170621_44917:F000:cc7ea6138897",
+        "file_sha256": "cc7ea6138897ad3e0f11c33b4ceb2fe7572645fdfa5ca7783ec8773380230cae",
+        "label": "第十二条",
+        "page_end": null,
+        "page_start": null,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20170621_44917",
+        "title": "航班正常管理规定",
+        "unit_id": "caac-mhgz-20170621_44917:F000:cc7ea6138897:U00012"
+      }
+    ]
+  },
+  {
+    "id": "K16",
+    "mode": "negative",
+    "question": "从《通用机场管理规定》第六十九条到第三十五条，严格按两跳查，中间还有一条吗？",
+    "reference": "无符合限定的路径。只有一跳，第三十五条未再向外引用",
+    "sources": [
+      {
+        "body_sha256": "ac7ba85ba05e52d105ee47d59b73ecfb243ed8fc27b40fd9df68a3d05a63f2e7",
+        "doc_version_id": "caac-mhgz-20241218_226157:F001:d91eae0b1cf4",
+        "file_sha256": "d91eae0b1cf44badfe21211f9042cc35dd27a82971583d6f07b5dcace3eec477",
+        "label": "第六十九条",
+        "page_end": 17,
+        "page_start": 17,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20241218_226157",
+        "title": "通用机场管理规定",
+        "unit_id": "caac-mhgz-20241218_226157:F001:d91eae0b1cf4:U00070"
+      },
+      {
+        "body_sha256": "21f2a645db5a2290762ae4c85d31a54c42be31e9ab9fba6f10d8f04cc2cdb0b0",
+        "doc_version_id": "caac-mhgz-20241218_226157:F001:d91eae0b1cf4",
+        "file_sha256": "d91eae0b1cf44badfe21211f9042cc35dd27a82971583d6f07b5dcace3eec477",
+        "label": "第三十五条",
+        "page_end": 9,
+        "page_start": 9,
+        "section": "MHGZ",
+        "source_id": "caac-mhgz-20241218_226157",
+        "title": "通用机场管理规定",
+        "unit_id": "caac-mhgz-20241218_226157:F001:d91eae0b1cf4:U00036"
+      }
+    ]
+  }
+]

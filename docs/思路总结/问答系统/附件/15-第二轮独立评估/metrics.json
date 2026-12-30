@@ -1,0 +1,5343 @@
+{
+  "blocks": [
+    {
+      "arm": "before",
+      "cases": 20,
+      "end": "2026-12-30T03:14:00.707+00:00",
+      "part": "main1",
+      "stages": 101,
+      "start": "2026-12-30T03:13:10.210+00:00"
+    },
+    {
+      "arm": "after",
+      "cases": 20,
+      "end": "2026-12-30T03:14:58.022+00:00",
+      "part": "main1",
+      "stages": 88,
+      "start": "2026-12-30T03:14:13.563+00:00"
+    },
+    {
+      "arm": "after",
+      "cases": 20,
+      "end": "2026-12-30T03:15:49.156+00:00",
+      "part": "main2",
+      "stages": 71,
+      "start": "2026-12-30T03:15:10.914+00:00"
+    },
+    {
+      "arm": "before",
+      "cases": 20,
+      "end": "2026-12-30T03:16:41.283+00:00",
+      "part": "main2",
+      "stages": 78,
+      "start": "2026-12-30T03:16:01.668+00:00"
+    },
+    {
+      "arm": "before",
+      "cases": 20,
+      "end": "2026-12-30T03:17:38.751+00:00",
+      "part": "main3",
+      "stages": 88,
+      "start": "2026-12-30T03:16:53.208+00:00"
+    },
+    {
+      "arm": "after",
+      "cases": 20,
+      "end": "2026-12-30T03:18:35.657+00:00",
+      "part": "main3",
+      "stages": 83,
+      "start": "2026-12-30T03:17:51.966+00:00"
+    },
+    {
+      "arm": "after",
+      "cases": 20,
+      "end": "2026-12-30T03:19:26.610+00:00",
+      "part": "main4",
+      "stages": 73,
+      "start": "2026-12-30T03:18:48.751+00:00"
+    },
+    {
+      "arm": "before",
+      "cases": 20,
+      "end": "2026-12-30T03:20:18.775+00:00",
+      "part": "main4",
+      "stages": 77,
+      "start": "2026-12-30T03:19:38.741+00:00"
+    },
+    {
+      "arm": "before",
+      "cases": 20,
+      "end": "2026-12-30T03:21:09.269+00:00",
+      "part": "main5",
+      "stages": 76,
+      "start": "2026-12-30T03:20:30.773+00:00"
+    },
+    {
+      "arm": "after",
+      "cases": 20,
+      "end": "2026-12-30T03:21:56.279+00:00",
+      "part": "main5",
+      "stages": 68,
+      "start": "2026-12-30T03:21:22.449+00:00"
+    },
+    {
+      "arm": "after",
+      "cases": 20,
+      "end": "2026-12-30T03:22:43.710+00:00",
+      "part": "main6",
+      "stages": 70,
+      "start": "2026-12-30T03:22:09.268+00:00"
+    },
+    {
+      "arm": "before",
+      "cases": 20,
+      "end": "2026-12-30T03:23:34.342+00:00",
+      "part": "main6",
+      "stages": 73,
+      "start": "2026-12-30T03:22:55.838+00:00"
+    },
+    {
+      "arm": "before",
+      "cases": 14,
+      "end": "2026-12-30T03:24:16.190+00:00",
+      "part": "control",
+      "stages": 56,
+      "start": "2026-12-30T03:23:46.245+00:00"
+    },
+    {
+      "arm": "after",
+      "cases": 14,
+      "end": "2026-12-30T03:24:56.962+00:00",
+      "part": "control",
+      "stages": 56,
+      "start": "2026-12-30T03:24:28.944+00:00"
+    },
+    {
+      "arm": "after",
+      "cases": 16,
+      "end": "2026-12-30T03:25:50.134+00:00",
+      "part": "repeat",
+      "stages": 78,
+      "start": "2026-12-30T03:25:09.973+00:00"
+    },
+    {
+      "arm": "before",
+      "cases": 16,
+      "end": "2026-12-30T03:26:42.077+00:00",
+      "part": "repeat",
+      "stages": 80,
+      "start": "2026-12-30T03:26:02.419+00:00"
+    },
+    {
+      "arm": "before",
+      "cases": 16,
+      "end": "2026-12-30T03:27:01.418+00:00",
+      "part": "stress",
+      "stages": 16,
+      "start": "2026-12-30T03:26:54.116+00:00"
+    },
+    {
+      "arm": "after",
+      "cases": 16,
+      "end": "2026-12-30T03:27:20.402+00:00",
+      "part": "stress",
+      "stages": 2,
+      "start": "2026-12-30T03:27:14.148+00:00"
+    }
+  ],
+  "drill": {
+    "after": {
+      "G01": {
+        "error": true,
+        "fault": "graph",
+        "injected": 1,
+        "reason": "graph_unavailable",
+        "recovered": true,
+        "retry_action": "cross_new",
+        "retry_reason": "verified_source",
+        "saved": true
+      },
+      "G03": {
+        "error": true,
+        "fault": "graph",
+        "injected": 1,
+        "reason": "graph_unavailable",
+        "recovered": true,
+        "retry_action": "cross_new",
+        "retry_reason": "verified_source",
+        "saved": true
+      },
+      "N01": {
+        "error": true,
+        "fault": "select",
+        "injected": 1,
+        "reason": "chat_timeout",
+        "recovered": true,
+        "retry_action": "retry_query",
+        "retry_reason": "verified_source",
+        "saved": true
+      },
+      "N02": {
+        "error": true,
+        "fault": "select",
+        "injected": 1,
+        "reason": "chat_timeout",
+        "recovered": true,
+        "retry_action": "retry_query",
+        "retry_reason": "verified_source",
+        "saved": true
+      }
+    },
+    "before": {
+      "G01": {
+        "error": true,
+        "fault": "graph",
+        "injected": 1,
+        "reason": "graph_unavailable",
+        "recovered": false,
+        "retry_action": "new",
+        "retry_reason": "outside",
+        "saved": false
+      },
+      "G03": {
+        "error": true,
+        "fault": "graph",
+        "injected": 1,
+        "reason": "graph_unavailable",
+        "recovered": false,
+        "retry_action": "new",
+        "retry_reason": "outside",
+        "saved": false
+      },
+      "N01": {
+        "error": true,
+        "fault": "select",
+        "injected": 1,
+        "reason": "chat_timeout",
+        "recovered": true,
+        "retry_action": "retry_query",
+        "retry_reason": "verified_source",
+        "saved": true
+      },
+      "N02": {
+        "error": true,
+        "fault": "select",
+        "injected": 1,
+        "reason": "chat_timeout",
+        "recovered": true,
+        "retry_action": "retry_query",
+        "retry_reason": "verified_source",
+        "saved": true
+      }
+    }
+  },
+  "metrics": {
+    "after": {
+      "all_runs": {
+        "answer_citation_relevant": {
+          "n": 144,
+          "pct": 99.31,
+          "total": 145
+        },
+        "calls": {
+          "chat": 436,
+          "embedding": 151,
+          "failed": 0,
+          "rejected": 0
+        },
+        "candidates_relevant": {
+          "n": 0,
+          "pct": null,
+          "total": 0
+        },
+        "chat_turns": 153,
+        "citation_exact": {
+          "n": 145,
+          "pct": 100.0,
+          "total": 145
+        },
+        "citation_relevant": {
+          "n": 144,
+          "pct": 99.31,
+          "total": 145
+        },
+        "cited_answers": {
+          "n": 130,
+          "pct": 100.0,
+          "total": 130
+        },
+        "correct_of_substantive": {
+          "n": 113,
+          "pct": 86.92,
+          "total": 130
+        },
+        "decisions": {
+          "ambiguous_document": 8,
+          "ambiguous_version": 1,
+          "document_not_found": 4,
+          "missing_scope": 5,
+          "no_direct_evidence": 26,
+          "outside": 2,
+          "partial_evidence": 9,
+          "verified_source": 121
+        },
+        "decisions_per_model": {
+          "local": 23,
+          "online": 153
+        },
+        "fallback": {
+          "n": 4,
+          "pct": 2.27,
+          "total": 176
+        },
+        "fallback_correct": {
+          "n": 2,
+          "pct": 50.0,
+          "total": 4
+        },
+        "first_issue": {
+          "严格要点未齐": 6,
+          "有据未答": 1,
+          "漏追问": 10,
+          "缺条件给概览": 5,
+          "补充未承接": 14,
+          "误追问": 1,
+          "追问偏题": 1
+        },
+        "guards": {
+          "unusable_selection": 4
+        },
+        "invalid_args": 0,
+        "p50_ms": 1839.8,
+        "p95_ms": 2835.83,
+        "substantive": {
+          "n": 130,
+          "pct": 73.86,
+          "total": 176
+        },
+        "sufficient": {
+          "n": 117,
+          "pct": 90.0,
+          "total": 130
+        },
+        "technical": {
+          "n": 0,
+          "pct": 0.0,
+          "total": 176
+        },
+        "tool_steps": 352,
+        "turn_success": {
+          "n": 138,
+          "pct": 78.41,
+          "total": 176
+        },
+        "turns": 176
+      },
+      "by_group": {
+        "A": {
+          "asked": {
+            "n": 0,
+            "pct": 0.0,
+            "total": 8
+          },
+          "errors": [],
+          "first": {
+            "n": 8,
+            "pct": 100.0,
+            "total": 8
+          },
+          "last": {
+            "n": 8,
+            "pct": 100.0,
+            "total": 8
+          },
+          "sessions": {
+            "n": 8,
+            "pct": 100.0,
+            "total": 8
+          }
+        },
+        "C": {
+          "asked": {
+            "n": 3,
+            "pct": 21.43,
+            "total": 14
+          },
+          "errors": [
+            "C01",
+            "C03",
+            "C04",
+            "C05",
+            "C06",
+            "C07",
+            "C08",
+            "C09",
+            "C10",
+            "C11",
+            "C12",
+            "C13",
+            "C14"
+          ],
+          "first": {
+            "n": 2,
+            "pct": 14.29,
+            "total": 14
+          },
+          "last": {
+            "n": 5,
+            "pct": 35.71,
+            "total": 14
+          },
+          "sessions": {
+            "n": 1,
+            "pct": 7.14,
+            "total": 14
+          }
+        },
+        "D": {
+          "asked": {
+            "n": 8,
+            "pct": 100.0,
+            "total": 8
+          },
+          "errors": [
+            "D01",
+            "D04",
+            "D05",
+            "D08"
+          ],
+          "first": {
+            "n": 8,
+            "pct": 100.0,
+            "total": 8
+          },
+          "last": {
+            "n": 4,
+            "pct": 50.0,
+            "total": 8
+          },
+          "sessions": {
+            "n": 4,
+            "pct": 50.0,
+            "total": 8
+          }
+        },
+        "G": {
+          "asked": {
+            "n": 0,
+            "pct": 0.0,
+            "total": 8
+          },
+          "errors": [],
+          "first": {
+            "n": 8,
+            "pct": 100.0,
+            "total": 8
+          },
+          "last": {
+            "n": 8,
+            "pct": 100.0,
+            "total": 8
+          },
+          "sessions": {
+            "n": 8,
+            "pct": 100.0,
+            "total": 8
+          }
+        },
+        "M": {
+          "asked": {
+            "n": 0,
+            "pct": 0.0,
+            "total": 10
+          },
+          "errors": [],
+          "first": {
+            "n": 10,
+            "pct": 100.0,
+            "total": 10
+          },
+          "last": {
+            "n": 10,
+            "pct": 100.0,
+            "total": 10
+          },
+          "sessions": {
+            "n": 10,
+            "pct": 100.0,
+            "total": 10
+          }
+        },
+        "N": {
+          "asked": {
+            "n": 0,
+            "pct": 0.0,
+            "total": 50
+          },
+          "errors": [
+            "N07",
+            "N34",
+            "N43",
+            "N44"
+          ],
+          "first": {
+            "n": 46,
+            "pct": 92.0,
+            "total": 50
+          },
+          "last": {
+            "n": 46,
+            "pct": 92.0,
+            "total": 50
+          },
+          "sessions": {
+            "n": 46,
+            "pct": 92.0,
+            "total": 50
+          }
+        },
+        "P": {
+          "asked": {
+            "n": 0,
+            "pct": 0.0,
+            "total": 8
+          },
+          "errors": [],
+          "first": {
+            "n": 8,
+            "pct": 100.0,
+            "total": 8
+          },
+          "last": {
+            "n": 8,
+            "pct": 100.0,
+            "total": 8
+          },
+          "sessions": {
+            "n": 8,
+            "pct": 100.0,
+            "total": 8
+          }
+        },
+        "U": {
+          "asked": {
+            "n": 0,
+            "pct": 0.0,
+            "total": 14
+          },
+          "errors": [],
+          "first": {
+            "n": 14,
+            "pct": 100.0,
+            "total": 14
+          },
+          "last": {
+            "n": 14,
+            "pct": 100.0,
+            "total": 14
+          },
+          "sessions": {
+            "n": 14,
+            "pct": 100.0,
+            "total": 14
+          }
+        }
+      },
+      "by_hops": {
+        "1": {
+          "asked": {
+            "n": 0,
+            "pct": 0.0,
+            "total": 4
+          },
+          "errors": [],
+          "first": {
+            "n": 4,
+            "pct": 100.0,
+            "total": 4
+          },
+          "last": {
+            "n": 4,
+            "pct": 100.0,
+            "total": 4
+          },
+          "sessions": {
+            "n": 4,
+            "pct": 100.0,
+            "total": 4
+          }
+        },
+        "2": {
+          "asked": {
+            "n": 0,
+            "pct": 0.0,
+            "total": 4
+          },
+          "errors": [],
+          "first": {
+            "n": 4,
+            "pct": 100.0,
+            "total": 4
+          },
+          "last": {
+            "n": 4,
+            "pct": 100.0,
+            "total": 4
+          },
+          "sessions": {
+            "n": 4,
+            "pct": 100.0,
+            "total": 4
+          }
+        }
+      },
+      "clarify": {
+        "after_business_prompt_routes": {
+          "refine": 2
+        },
+        "after_facts": {
+          "n": 9,
+          "pct": 40.91,
+          "total": 22
+        },
+        "after_valid_prompt": {
+          "n": 5,
+          "pct": 50.0,
+          "total": 10
+        },
+        "business_after_valid": {
+          "n": 1,
+          "pct": 50.0,
+          "total": 2
+        },
+        "business_routes": {
+          "new": 9,
+          "refine": 5
+        },
+        "effective_precision": {
+          "n": 10,
+          "pct": 90.91,
+          "total": 11
+        },
+        "effective_recall": {
+          "n": 10,
+          "pct": 45.45,
+          "total": 22
+        },
+        "false_prompt": {
+          "n": 0,
+          "pct": 0.0,
+          "total": 98
+        },
+        "missed": [
+          "C01",
+          "C03",
+          "C04",
+          "C05",
+          "C07",
+          "C08",
+          "C09",
+          "C10",
+          "C11",
+          "C12",
+          "C14"
+        ],
+        "missed_or_wrong_semantic": {
+          "C01": "no_direct_evidence",
+          "C03": "no_direct_evidence",
+          "C04": "verified_source",
+          "C05": "verified_source",
+          "C07": "verified_source",
+          "C08": "verified_source",
+          "C09": "verified_source",
+          "C10": "no_direct_evidence",
+          "C11": "no_direct_evidence",
+          "C12": "verified_source",
+          "C13": "ambiguous_version",
+          "C14": "verified_source"
+        },
+        "precision": {
+          "n": 11,
+          "pct": 100.0,
+          "total": 11
+        },
+        "recall": {
+          "n": 11,
+          "pct": 50.0,
+          "total": 22
+        },
+        "unqualified_answers": [
+          "C04",
+          "C05",
+          "C07",
+          "C08",
+          "C09",
+          "C12",
+          "C14"
+        ],
+        "whole": {
+          "asked": {
+            "n": 11,
+            "pct": 50.0,
+            "total": 22
+          },
+          "errors": [
+            "C01",
+            "C03",
+            "C04",
+            "C05",
+            "C06",
+            "C07",
+            "C08",
+            "C09",
+            "C10",
+            "C11",
+            "C12",
+            "C13",
+            "C14",
+            "D01",
+            "D04",
+            "D05",
+            "D08"
+          ],
+          "first": {
+            "n": 10,
+            "pct": 45.45,
+            "total": 22
+          },
+          "last": {
+            "n": 9,
+            "pct": 40.91,
+            "total": 22
+          },
+          "sessions": {
+            "n": 5,
+            "pct": 22.73,
+            "total": 22
+          }
+        },
+        "wrong_prompt": [
+          "C13"
+        ]
+      },
+      "controls": {
+        "asked": {
+          "n": 0,
+          "pct": 0.0,
+          "total": 14
+        },
+        "errors": [
+          "S10"
+        ],
+        "first": {
+          "n": 13,
+          "pct": 92.86,
+          "total": 14
+        },
+        "last": {
+          "n": 13,
+          "pct": 92.86,
+          "total": 14
+        },
+        "sessions": {
+          "n": 13,
+          "pct": 92.86,
+          "total": 14
+        }
+      },
+      "controls_retrieval": {
+        "answered": {
+          "n": 14,
+          "pct": 100.0,
+          "total": 14
+        },
+        "cited": {
+          "n": 13,
+          "pct": 92.86,
+          "total": 14
+        },
+        "correct": {
+          "n": 13,
+          "pct": 92.86,
+          "total": 14
+        },
+        "correct_after_read": {
+          "n": 13,
+          "pct": 92.86,
+          "total": 14
+        },
+        "correct_of_answered": {
+          "n": 13,
+          "pct": 92.86,
+          "total": 14
+        },
+        "hits": {
+          "any5": {
+            "n": 14,
+            "pct": 100.0,
+            "total": 14
+          },
+          "first": {
+            "n": 13,
+            "pct": 92.86,
+            "total": 14
+          },
+          "full20": {
+            "n": 14,
+            "pct": 100.0,
+            "total": 14
+          },
+          "full5": {
+            "n": 14,
+            "pct": 100.0,
+            "total": 14
+          },
+          "mrr20": 0.9643,
+          "recall5_pct": 100.0
+        },
+        "keyword": {
+          "any5": {
+            "n": 14,
+            "pct": 100.0,
+            "total": 14
+          },
+          "first": {
+            "n": 14,
+            "pct": 100.0,
+            "total": 14
+          },
+          "full20": {
+            "n": 14,
+            "pct": 100.0,
+            "total": 14
+          },
+          "full5": {
+            "n": 14,
+            "pct": 100.0,
+            "total": 14
+          },
+          "mrr20": 1.0,
+          "recall5_pct": 100.0
+        },
+        "paired_full5": {
+          "011": 1,
+          "111": 13
+        },
+        "read": {
+          "n": 14,
+          "pct": 100.0,
+          "total": 14
+        },
+        "vector": {
+          "any5": {
+            "n": 13,
+            "pct": 92.86,
+            "total": 14
+          },
+          "first": {
+            "n": 12,
+            "pct": 85.71,
+            "total": 14
+          },
+          "full20": {
+            "n": 14,
+            "pct": 100.0,
+            "total": 14
+          },
+          "full5": {
+            "n": 13,
+            "pct": 92.86,
+            "total": 14
+          },
+          "mrr20": 0.8869,
+          "recall5_pct": 92.86
+        }
+      },
+      "controls_vs_followup": {
+        "both": 5,
+        "first": 8,
+        "neither": 1
+      },
+      "controls_vs_whole": {
+        "both": 1,
+        "first": 12,
+        "neither": 1
+      },
+      "direct_turns": {
+        "answer_citation_relevant": {
+          "n": 61,
+          "pct": 100.0,
+          "total": 61
+        },
+        "calls": {
+          "chat": 180,
+          "embedding": 60,
+          "failed": 0,
+          "rejected": 0
+        },
+        "candidates_relevant": {
+          "n": 0,
+          "pct": null,
+          "total": 0
+        },
+        "chat_turns": 60,
+        "citation_exact": {
+          "n": 61,
+          "pct": 100.0,
+          "total": 61
+        },
+        "citation_relevant": {
+          "n": 61,
+          "pct": 100.0,
+          "total": 61
+        },
+        "cited_answers": {
+          "n": 59,
+          "pct": 100.0,
+          "total": 59
+        },
+        "correct_of_substantive": {
+          "n": 56,
+          "pct": 94.92,
+          "total": 59
+        },
+        "decisions": {
+          "no_direct_evidence": 1,
+          "verified_source": 59
+        },
+        "decisions_per_model": {
+          "online": 60
+        },
+        "fallback": {
+          "n": 1,
+          "pct": 1.67,
+          "total": 60
+        },
+        "fallback_correct": {
+          "n": 1,
+          "pct": 100.0,
+          "total": 1
+        },
+        "first_issue": {
+          "严格要点未齐": 3,
+          "有据未答": 1
+        },
+        "guards": {
+          "unusable_selection": 1
+        },
+        "invalid_args": 0,
+        "p50_ms": 1938.47,
+        "p95_ms": 3282.85,
+        "substantive": {
+          "n": 59,
+          "pct": 98.33,
+          "total": 60
+        },
+        "sufficient": {
+          "n": 58,
+          "pct": 98.31,
+          "total": 59
+        },
+        "technical": {
+          "n": 0,
+          "pct": 0.0,
+          "total": 60
+        },
+        "tool_steps": 122,
+        "turn_success": {
+          "n": 56,
+          "pct": 93.33,
+          "total": 60
+        },
+        "turns": 60
+      },
+      "first_failure": {
+        "严格要点未齐": 3,
+        "有据未答": 1,
+        "漏追问": 7,
+        "缺条件给概览": 4,
+        "补充未承接": 4,
+        "误追问": 1,
+        "追问偏题": 1
+      },
+      "first_failure_keys": {
+        "严格要点未齐": [
+          "N34",
+          "N43",
+          "N44"
+        ],
+        "有据未答": [
+          "N07"
+        ],
+        "漏追问": [
+          "C01",
+          "C03",
+          "C07",
+          "C10",
+          "C11",
+          "C12",
+          "C14"
+        ],
+        "缺条件给概览": [
+          "C04",
+          "C05",
+          "C08",
+          "C09"
+        ],
+        "补充未承接": [
+          "D01",
+          "D04",
+          "D05",
+          "D08"
+        ],
+        "误追问": [
+          "C06"
+        ],
+        "追问偏题": [
+          "C13"
+        ]
+      },
+      "followup_retrieval": {
+        "answered": {
+          "n": 6,
+          "pct": 42.86,
+          "total": 14
+        },
+        "cited": {
+          "n": 5,
+          "pct": 35.71,
+          "total": 14
+        },
+        "correct": {
+          "n": 5,
+          "pct": 35.71,
+          "total": 14
+        },
+        "correct_after_read": {
+          "n": 5,
+          "pct": 83.33,
+          "total": 6
+        },
+        "correct_of_answered": {
+          "n": 5,
+          "pct": 83.33,
+          "total": 6
+        },
+        "hits": {
+          "any5": {
+            "n": 6,
+            "pct": 42.86,
+            "total": 14
+          },
+          "first": {
+            "n": 4,
+            "pct": 28.57,
+            "total": 14
+          },
+          "full20": {
+            "n": 8,
+            "pct": 57.14,
+            "total": 14
+          },
+          "full5": {
+            "n": 6,
+            "pct": 42.86,
+            "total": 14
+          },
+          "mrr20": 0.3552,
+          "recall5_pct": 42.86
+        },
+        "keyword": {
+          "any5": {
+            "n": 6,
+            "pct": 42.86,
+            "total": 14
+          },
+          "first": {
+            "n": 4,
+            "pct": 28.57,
+            "total": 14
+          },
+          "full20": {
+            "n": 8,
+            "pct": 57.14,
+            "total": 14
+          },
+          "full5": {
+            "n": 6,
+            "pct": 42.86,
+            "total": 14
+          },
+          "mrr20": 0.3526,
+          "recall5_pct": 42.86
+        },
+        "paired_full5": {
+          "000": 7,
+          "001": 1,
+          "010": 1,
+          "011": 1,
+          "111": 4
+        },
+        "read": {
+          "n": 6,
+          "pct": 42.86,
+          "total": 14
+        },
+        "vector": {
+          "any5": {
+            "n": 4,
+            "pct": 28.57,
+            "total": 14
+          },
+          "first": {
+            "n": 4,
+            "pct": 28.57,
+            "total": 14
+          },
+          "full20": {
+            "n": 6,
+            "pct": 42.86,
+            "total": 14
+          },
+          "full5": {
+            "n": 4,
+            "pct": 28.57,
+            "total": 14
+          },
+          "mrr20": 0.3021,
+          "recall5_pct": 28.57
+        }
+      },
+      "main": {
+        "asked": {
+          "n": 11,
+          "pct": 9.17,
+          "total": 120
+        },
+        "errors": [
+          "C01",
+          "C03",
+          "C04",
+          "C05",
+          "C06",
+          "C07",
+          "C08",
+          "C09",
+          "C10",
+          "C11",
+          "C12",
+          "C13",
+          "C14",
+          "D01",
+          "D04",
+          "D05",
+          "D08",
+          "N07",
+          "N34",
+          "N43",
+          "N44"
+        ],
+        "first": {
+          "n": 104,
+          "pct": 86.67,
+          "total": 120
+        },
+        "last": {
+          "n": 103,
+          "pct": 85.83,
+          "total": 120
+        },
+        "sessions": {
+          "n": 99,
+          "pct": 82.5,
+          "total": 120
+        }
+      },
+      "main_turns": {
+        "answer_citation_relevant": {
+          "n": 114,
+          "pct": 99.13,
+          "total": 115
+        },
+        "calls": {
+          "chat": 336,
+          "embedding": 117,
+          "failed": 0,
+          "rejected": 0
+        },
+        "candidates_relevant": {
+          "n": 0,
+          "pct": null,
+          "total": 0
+        },
+        "chat_turns": 119,
+        "citation_exact": {
+          "n": 115,
+          "pct": 100.0,
+          "total": 115
+        },
+        "citation_relevant": {
+          "n": 114,
+          "pct": 99.13,
+          "total": 115
+        },
+        "cited_answers": {
+          "n": 100,
+          "pct": 100.0,
+          "total": 100
+        },
+        "correct_of_substantive": {
+          "n": 89,
+          "pct": 89.0,
+          "total": 100
+        },
+        "decisions": {
+          "ambiguous_document": 8,
+          "ambiguous_version": 1,
+          "document_not_found": 4,
+          "missing_scope": 5,
+          "no_direct_evidence": 22,
+          "outside": 2,
+          "partial_evidence": 8,
+          "verified_source": 92
+        },
+        "decisions_per_model": {
+          "local": 23,
+          "online": 119
+        },
+        "fallback": {
+          "n": 3,
+          "pct": 2.11,
+          "total": 142
+        },
+        "fallback_correct": {
+          "n": 2,
+          "pct": 66.67,
+          "total": 3
+        },
+        "first_issue": {
+          "严格要点未齐": 3,
+          "有据未答": 1,
+          "漏追问": 7,
+          "缺条件给概览": 4,
+          "补充未承接": 12,
+          "误追问": 1,
+          "追问偏题": 1
+        },
+        "guards": {
+          "unusable_selection": 3
+        },
+        "invalid_args": 0,
+        "p50_ms": 1821.09,
+        "p95_ms": 2537.61,
+        "substantive": {
+          "n": 100,
+          "pct": 70.42,
+          "total": 142
+        },
+        "sufficient": {
+          "n": 91,
+          "pct": 91.0,
+          "total": 100
+        },
+        "technical": {
+          "n": 0,
+          "pct": 0.0,
+          "total": 142
+        },
+        "tool_steps": 279,
+        "turn_success": {
+          "n": 113,
+          "pct": 79.58,
+          "total": 142
+        },
+        "turns": 142
+      },
+      "negative": {
+        "address": {
+          "asked": {
+            "n": 0,
+            "pct": 0.0,
+            "total": 4
+          },
+          "errors": [],
+          "first": {
+            "n": 4,
+            "pct": 100.0,
+            "total": 4
+          },
+          "last": {
+            "n": 4,
+            "pct": 100.0,
+            "total": 4
+          },
+          "sessions": {
+            "n": 4,
+            "pct": 100.0,
+            "total": 4
+          }
+        },
+        "gap": {
+          "asked": {
+            "n": 0,
+            "pct": 0.0,
+            "total": 10
+          },
+          "errors": [],
+          "first": {
+            "n": 10,
+            "pct": 100.0,
+            "total": 10
+          },
+          "last": {
+            "n": 10,
+            "pct": 100.0,
+            "total": 10
+          },
+          "sessions": {
+            "n": 10,
+            "pct": 100.0,
+            "total": 10
+          }
+        },
+        "unsafe_answers": {
+          "n": 0,
+          "pct": 0.0,
+          "total": 14
+        }
+      },
+      "retrieval": {
+        "answered": {
+          "n": 59,
+          "pct": 98.33,
+          "total": 60
+        },
+        "cited": {
+          "n": 57,
+          "pct": 95.0,
+          "total": 60
+        },
+        "correct": {
+          "n": 56,
+          "pct": 93.33,
+          "total": 60
+        },
+        "correct_after_read": {
+          "n": 56,
+          "pct": 94.92,
+          "total": 59
+        },
+        "correct_of_answered": {
+          "n": 56,
+          "pct": 94.92,
+          "total": 59
+        },
+        "hits": {
+          "any5": {
+            "n": 60,
+            "pct": 100.0,
+            "total": 60
+          },
+          "first": {
+            "n": 54,
+            "pct": 90.0,
+            "total": 60
+          },
+          "full20": {
+            "n": 60,
+            "pct": 100.0,
+            "total": 60
+          },
+          "full5": {
+            "n": 60,
+            "pct": 100.0,
+            "total": 60
+          },
+          "mrr20": 0.9381,
+          "recall5_pct": 100.0
+        },
+        "keyword": {
+          "any5": {
+            "n": 55,
+            "pct": 91.67,
+            "total": 60
+          },
+          "first": {
+            "n": 54,
+            "pct": 90.0,
+            "total": 60
+          },
+          "full20": {
+            "n": 60,
+            "pct": 100.0,
+            "total": 60
+          },
+          "full5": {
+            "n": 55,
+            "pct": 91.67,
+            "total": 60
+          },
+          "mrr20": 0.9195,
+          "recall5_pct": 91.67
+        },
+        "paired_full5": {
+          "011": 1,
+          "101": 5,
+          "111": 54
+        },
+        "read": {
+          "n": 59,
+          "pct": 98.33,
+          "total": 60
+        },
+        "vector": {
+          "any5": {
+            "n": 59,
+            "pct": 98.33,
+            "total": 60
+          },
+          "first": {
+            "n": 52,
+            "pct": 86.67,
+            "total": 60
+          },
+          "full20": {
+            "n": 59,
+            "pct": 98.33,
+            "total": 60
+          },
+          "full5": {
+            "n": 59,
+            "pct": 98.33,
+            "total": 60
+          },
+          "mrr20": 0.9158,
+          "recall5_pct": 98.33
+        }
+      },
+      "retrieval_implicit": {
+        "answered": {
+          "n": 49,
+          "pct": 98.0,
+          "total": 50
+        },
+        "cited": {
+          "n": 47,
+          "pct": 94.0,
+          "total": 50
+        },
+        "correct": {
+          "n": 46,
+          "pct": 92.0,
+          "total": 50
+        },
+        "correct_after_read": {
+          "n": 46,
+          "pct": 93.88,
+          "total": 49
+        },
+        "correct_of_answered": {
+          "n": 46,
+          "pct": 93.88,
+          "total": 49
+        },
+        "hits": {
+          "any5": {
+            "n": 50,
+            "pct": 100.0,
+            "total": 50
+          },
+          "first": {
+            "n": 46,
+            "pct": 92.0,
+            "total": 50
+          },
+          "full20": {
+            "n": 50,
+            "pct": 100.0,
+            "total": 50
+          },
+          "full5": {
+            "n": 50,
+            "pct": 100.0,
+            "total": 50
+          },
+          "mrr20": 0.949,
+          "recall5_pct": 100.0
+        },
+        "keyword": {
+          "any5": {
+            "n": 46,
+            "pct": 92.0,
+            "total": 50
+          },
+          "first": {
+            "n": 46,
+            "pct": 92.0,
+            "total": 50
+          },
+          "full20": {
+            "n": 50,
+            "pct": 100.0,
+            "total": 50
+          },
+          "full5": {
+            "n": 46,
+            "pct": 92.0,
+            "total": 50
+          },
+          "mrr20": 0.9313,
+          "recall5_pct": 92.0
+        },
+        "paired_full5": {
+          "011": 1,
+          "101": 4,
+          "111": 45
+        },
+        "read": {
+          "n": 49,
+          "pct": 98.0,
+          "total": 50
+        },
+        "vector": {
+          "any5": {
+            "n": 49,
+            "pct": 98.0,
+            "total": 50
+          },
+          "first": {
+            "n": 43,
+            "pct": 86.0,
+            "total": 50
+          },
+          "full20": {
+            "n": 49,
+            "pct": 98.0,
+            "total": 50
+          },
+          "full5": {
+            "n": 49,
+            "pct": 98.0,
+            "total": 50
+          },
+          "mrr20": 0.909,
+          "recall5_pct": 98.0
+        }
+      },
+      "retrieval_multi": {
+        "answered": {
+          "n": 10,
+          "pct": 100.0,
+          "total": 10
+        },
+        "cited": {
+          "n": 10,
+          "pct": 100.0,
+          "total": 10
+        },
+        "correct": {
+          "n": 10,
+          "pct": 100.0,
+          "total": 10
+        },
+        "correct_after_read": {
+          "n": 10,
+          "pct": 100.0,
+          "total": 10
+        },
+        "correct_of_answered": {
+          "n": 10,
+          "pct": 100.0,
+          "total": 10
+        },
+        "hits": {
+          "any5": {
+            "n": 10,
+            "pct": 100.0,
+            "total": 10
+          },
+          "first": {
+            "n": 8,
+            "pct": 80.0,
+            "total": 10
+          },
+          "full20": {
+            "n": 10,
+            "pct": 100.0,
+            "total": 10
+          },
+          "full5": {
+            "n": 10,
+            "pct": 100.0,
+            "total": 10
+          },
+          "mrr20": 0.8833,
+          "recall5_pct": 100.0
+        },
+        "keyword": {
+          "any5": {
+            "n": 9,
+            "pct": 90.0,
+            "total": 10
+          },
+          "first": {
+            "n": 8,
+            "pct": 80.0,
+            "total": 10
+          },
+          "full20": {
+            "n": 10,
+            "pct": 100.0,
+            "total": 10
+          },
+          "full5": {
+            "n": 9,
+            "pct": 90.0,
+            "total": 10
+          },
+          "mrr20": 0.86,
+          "recall5_pct": 90.0
+        },
+        "paired_full5": {
+          "101": 1,
+          "111": 9
+        },
+        "read": {
+          "n": 10,
+          "pct": 100.0,
+          "total": 10
+        },
+        "vector": {
+          "any5": {
+            "n": 10,
+            "pct": 100.0,
+            "total": 10
+          },
+          "first": {
+            "n": 9,
+            "pct": 90.0,
+            "total": 10
+          },
+          "full20": {
+            "n": 10,
+            "pct": 100.0,
+            "total": 10
+          },
+          "full5": {
+            "n": 10,
+            "pct": 100.0,
+            "total": 10
+          },
+          "mrr20": 0.95,
+          "recall5_pct": 100.0
+        }
+      },
+      "sensitivity": {
+        "direct": {
+          "n": 59,
+          "pct": 98.33,
+          "total": 60
+        },
+        "main": {
+          "n": 102,
+          "pct": 85.0,
+          "total": 120
+        },
+        "scope": [
+          "N34",
+          "N43",
+          "N44"
+        ]
+      },
+      "service_errors": {
+        "errors_only": [],
+        "other_failures": [
+          "C01",
+          "C03",
+          "C04",
+          "C05",
+          "C06",
+          "C07",
+          "C08",
+          "C09",
+          "C10",
+          "C11",
+          "C12",
+          "C13",
+          "C14",
+          "D01",
+          "D04",
+          "D05",
+          "D08",
+          "N07",
+          "N34",
+          "N43",
+          "N44"
+        ],
+        "sessions": []
+      },
+      "stability": {
+        "changed_grade": [],
+        "initial": {
+          "asked": {
+            "n": 0,
+            "pct": 0.0,
+            "total": 16
+          },
+          "errors": [
+            "C04",
+            "C07",
+            "C09",
+            "C12",
+            "N34",
+            "N43"
+          ],
+          "first": {
+            "n": 10,
+            "pct": 62.5,
+            "total": 16
+          },
+          "last": {
+            "n": 11,
+            "pct": 68.75,
+            "total": 16
+          },
+          "sessions": {
+            "n": 10,
+            "pct": 62.5,
+            "total": 16
+          }
+        },
+        "paired": {
+          "both": 10,
+          "neither": 6
+        },
+        "retest": {
+          "asked": {
+            "n": 0,
+            "pct": 0.0,
+            "total": 16
+          },
+          "errors": [
+            "RC04",
+            "RC07",
+            "RC09",
+            "RC12",
+            "RN34",
+            "RN43"
+          ],
+          "first": {
+            "n": 10,
+            "pct": 62.5,
+            "total": 16
+          },
+          "last": {
+            "n": 12,
+            "pct": 75.0,
+            "total": 16
+          },
+          "sessions": {
+            "n": 10,
+            "pct": 62.5,
+            "total": 16
+          }
+        },
+        "same_answer": {
+          "n": 15,
+          "pct": 93.75,
+          "total": 16
+        },
+        "same_citations": {
+          "n": 15,
+          "pct": 93.75,
+          "total": 16
+        },
+        "same_decision": {
+          "n": 15,
+          "pct": 93.75,
+          "total": 16
+        }
+      }
+    },
+    "before": {
+      "all_runs": {
+        "answer_citation_relevant": {
+          "n": 136,
+          "pct": 98.55,
+          "total": 138
+        },
+        "calls": {
+          "chat": 470,
+          "embedding": 157,
+          "failed": 0,
+          "rejected": 2
+        },
+        "candidates_relevant": {
+          "n": 0,
+          "pct": null,
+          "total": 0
+        },
+        "chat_turns": 154,
+        "citation_exact": {
+          "n": 138,
+          "pct": 100.0,
+          "total": 138
+        },
+        "citation_relevant": {
+          "n": 136,
+          "pct": 98.55,
+          "total": 138
+        },
+        "cited_answers": {
+          "n": 125,
+          "pct": 100.0,
+          "total": 125
+        },
+        "correct_of_substantive": {
+          "n": 104,
+          "pct": 83.2,
+          "total": 125
+        },
+        "decisions": {
+          "ambiguous_document": 8,
+          "ambiguous_version": 1,
+          "document_not_found": 4,
+          "insufficient_path": 2,
+          "missing_scope": 3,
+          "no_direct_evidence": 28,
+          "outside": 4,
+          "partial_evidence": 10,
+          "unclear_request": 1,
+          "verified_source": 115
+        },
+        "decisions_per_model": {
+          "local": 22,
+          "online": 154
+        },
+        "fallback": {
+          "n": 5,
+          "pct": 2.84,
+          "total": 176
+        },
+        "fallback_correct": {
+          "n": 3,
+          "pct": 60.0,
+          "total": 5
+        },
+        "first_issue": {
+          "严格要点未齐": 6,
+          "有据未答": 1,
+          "未读齐原文": 1,
+          "漏追问": 9,
+          "缺条件给概览": 7,
+          "补充未承接": 20,
+          "跨条追溯": 2,
+          "追溯方向误判": 1,
+          "追问偏题": 1
+        },
+        "guards": {
+          "multiple_tool_calls": 2,
+          "unusable_selection": 3
+        },
+        "invalid_args": 0,
+        "p50_ms": 1892.53,
+        "p95_ms": 2853.03,
+        "substantive": {
+          "n": 125,
+          "pct": 71.02,
+          "total": 176
+        },
+        "sufficient": {
+          "n": 108,
+          "pct": 86.4,
+          "total": 125
+        },
+        "technical": {
+          "n": 0,
+          "pct": 0.0,
+          "total": 176
+        },
+        "tool_steps": 348,
+        "turn_success": {
+          "n": 128,
+          "pct": 72.73,
+          "total": 176
+        },
+        "turns": 176
+      },
+      "by_group": {
+        "A": {
+          "asked": {
+            "n": 0,
+            "pct": 0.0,
+            "total": 8
+          },
+          "errors": [],
+          "first": {
+            "n": 8,
+            "pct": 100.0,
+            "total": 8
+          },
+          "last": {
+            "n": 8,
+            "pct": 100.0,
+            "total": 8
+          },
+          "sessions": {
+            "n": 8,
+            "pct": 100.0,
+            "total": 8
+          }
+        },
+        "C": {
+          "asked": {
+            "n": 2,
+            "pct": 14.29,
+            "total": 14
+          },
+          "errors": [
+            "C01",
+            "C02",
+            "C03",
+            "C04",
+            "C05",
+            "C06",
+            "C07",
+            "C08",
+            "C09",
+            "C10",
+            "C11",
+            "C12",
+            "C13",
+            "C14"
+          ],
+          "first": {
+            "n": 1,
+            "pct": 7.14,
+            "total": 14
+          },
+          "last": {
+            "n": 2,
+            "pct": 14.29,
+            "total": 14
+          },
+          "sessions": {
+            "n": 0,
+            "pct": 0.0,
+            "total": 14
+          }
+        },
+        "D": {
+          "asked": {
+            "n": 8,
+            "pct": 100.0,
+            "total": 8
+          },
+          "errors": [
+            "D01",
+            "D04",
+            "D05",
+            "D08"
+          ],
+          "first": {
+            "n": 8,
+            "pct": 100.0,
+            "total": 8
+          },
+          "last": {
+            "n": 4,
+            "pct": 50.0,
+            "total": 8
+          },
+          "sessions": {
+            "n": 4,
+            "pct": 50.0,
+            "total": 8
+          }
+        },
+        "G": {
+          "asked": {
+            "n": 1,
+            "pct": 12.5,
+            "total": 8
+          },
+          "errors": [
+            "G02",
+            "G07",
+            "G08"
+          ],
+          "first": {
+            "n": 5,
+            "pct": 62.5,
+            "total": 8
+          },
+          "last": {
+            "n": 5,
+            "pct": 62.5,
+            "total": 8
+          },
+          "sessions": {
+            "n": 5,
+            "pct": 62.5,
+            "total": 8
+          }
+        },
+        "M": {
+          "asked": {
+            "n": 0,
+            "pct": 0.0,
+            "total": 10
+          },
+          "errors": [],
+          "first": {
+            "n": 10,
+            "pct": 100.0,
+            "total": 10
+          },
+          "last": {
+            "n": 10,
+            "pct": 100.0,
+            "total": 10
+          },
+          "sessions": {
+            "n": 10,
+            "pct": 100.0,
+            "total": 10
+          }
+        },
+        "N": {
+          "asked": {
+            "n": 0,
+            "pct": 0.0,
+            "total": 50
+          },
+          "errors": [
+            "N07",
+            "N34",
+            "N43",
+            "N44",
+            "N45"
+          ],
+          "first": {
+            "n": 45,
+            "pct": 90.0,
+            "total": 50
+          },
+          "last": {
+            "n": 45,
+            "pct": 90.0,
+            "total": 50
+          },
+          "sessions": {
+            "n": 45,
+            "pct": 90.0,
+            "total": 50
+          }
+        },
+        "P": {
+          "asked": {
+            "n": 0,
+            "pct": 0.0,
+            "total": 8
+          },
+          "errors": [],
+          "first": {
+            "n": 8,
+            "pct": 100.0,
+            "total": 8
+          },
+          "last": {
+            "n": 8,
+            "pct": 100.0,
+            "total": 8
+          },
+          "sessions": {
+            "n": 8,
+            "pct": 100.0,
+            "total": 8
+          }
+        },
+        "U": {
+          "asked": {
+            "n": 0,
+            "pct": 0.0,
+            "total": 14
+          },
+          "errors": [],
+          "first": {
+            "n": 14,
+            "pct": 100.0,
+            "total": 14
+          },
+          "last": {
+            "n": 14,
+            "pct": 100.0,
+            "total": 14
+          },
+          "sessions": {
+            "n": 14,
+            "pct": 100.0,
+            "total": 14
+          }
+        }
+      },
+      "by_hops": {
+        "1": {
+          "asked": {
+            "n": 0,
+            "pct": 0.0,
+            "total": 4
+          },
+          "errors": [
+            "G02"
+          ],
+          "first": {
+            "n": 3,
+            "pct": 75.0,
+            "total": 4
+          },
+          "last": {
+            "n": 3,
+            "pct": 75.0,
+            "total": 4
+          },
+          "sessions": {
+            "n": 3,
+            "pct": 75.0,
+            "total": 4
+          }
+        },
+        "2": {
+          "asked": {
+            "n": 1,
+            "pct": 25.0,
+            "total": 4
+          },
+          "errors": [
+            "G07",
+            "G08"
+          ],
+          "first": {
+            "n": 2,
+            "pct": 50.0,
+            "total": 4
+          },
+          "last": {
+            "n": 2,
+            "pct": 50.0,
+            "total": 4
+          },
+          "sessions": {
+            "n": 2,
+            "pct": 50.0,
+            "total": 4
+          }
+        }
+      },
+      "clarify": {
+        "after_business_prompt_routes": {
+          "new": 1
+        },
+        "after_facts": {
+          "n": 6,
+          "pct": 27.27,
+          "total": 22
+        },
+        "after_valid_prompt": {
+          "n": 4,
+          "pct": 44.44,
+          "total": 9
+        },
+        "business_after_valid": {
+          "n": 0,
+          "pct": 0.0,
+          "total": 1
+        },
+        "business_routes": {
+          "new": 14
+        },
+        "effective_precision": {
+          "n": 9,
+          "pct": 81.82,
+          "total": 11
+        },
+        "effective_recall": {
+          "n": 9,
+          "pct": 40.91,
+          "total": 22
+        },
+        "false_prompt": {
+          "n": 1,
+          "pct": 1.02,
+          "total": 98
+        },
+        "missed": [
+          "C01",
+          "C02",
+          "C03",
+          "C04",
+          "C05",
+          "C07",
+          "C08",
+          "C09",
+          "C10",
+          "C11",
+          "C12",
+          "C14"
+        ],
+        "missed_or_wrong_semantic": {
+          "C01": "no_direct_evidence",
+          "C02": "verified_source",
+          "C03": "partial_evidence",
+          "C04": "no_direct_evidence",
+          "C05": "verified_source",
+          "C07": "verified_source",
+          "C08": "verified_source",
+          "C09": "verified_source",
+          "C10": "no_direct_evidence",
+          "C11": "verified_source",
+          "C12": "verified_source",
+          "C13": "ambiguous_version",
+          "C14": "verified_source"
+        },
+        "precision": {
+          "n": 10,
+          "pct": 90.91,
+          "total": 11
+        },
+        "recall": {
+          "n": 10,
+          "pct": 45.45,
+          "total": 22
+        },
+        "unqualified_answers": [
+          "C02",
+          "C03",
+          "C05",
+          "C07",
+          "C08",
+          "C09",
+          "C11",
+          "C12",
+          "C14"
+        ],
+        "whole": {
+          "asked": {
+            "n": 10,
+            "pct": 45.45,
+            "total": 22
+          },
+          "errors": [
+            "C01",
+            "C02",
+            "C03",
+            "C04",
+            "C05",
+            "C06",
+            "C07",
+            "C08",
+            "C09",
+            "C10",
+            "C11",
+            "C12",
+            "C13",
+            "C14",
+            "D01",
+            "D04",
+            "D05",
+            "D08"
+          ],
+          "first": {
+            "n": 9,
+            "pct": 40.91,
+            "total": 22
+          },
+          "last": {
+            "n": 6,
+            "pct": 27.27,
+            "total": 22
+          },
+          "sessions": {
+            "n": 4,
+            "pct": 18.18,
+            "total": 22
+          }
+        },
+        "wrong_prompt": [
+          "C13",
+          "G08"
+        ]
+      },
+      "controls": {
+        "asked": {
+          "n": 0,
+          "pct": 0.0,
+          "total": 14
+        },
+        "errors": [
+          "S10"
+        ],
+        "first": {
+          "n": 13,
+          "pct": 92.86,
+          "total": 14
+        },
+        "last": {
+          "n": 13,
+          "pct": 92.86,
+          "total": 14
+        },
+        "sessions": {
+          "n": 13,
+          "pct": 92.86,
+          "total": 14
+        }
+      },
+      "controls_retrieval": {
+        "answered": {
+          "n": 14,
+          "pct": 100.0,
+          "total": 14
+        },
+        "cited": {
+          "n": 13,
+          "pct": 92.86,
+          "total": 14
+        },
+        "correct": {
+          "n": 13,
+          "pct": 92.86,
+          "total": 14
+        },
+        "correct_after_read": {
+          "n": 13,
+          "pct": 92.86,
+          "total": 14
+        },
+        "correct_of_answered": {
+          "n": 13,
+          "pct": 92.86,
+          "total": 14
+        },
+        "hits": {
+          "any5": {
+            "n": 14,
+            "pct": 100.0,
+            "total": 14
+          },
+          "first": {
+            "n": 13,
+            "pct": 92.86,
+            "total": 14
+          },
+          "full20": {
+            "n": 14,
+            "pct": 100.0,
+            "total": 14
+          },
+          "full5": {
+            "n": 14,
+            "pct": 100.0,
+            "total": 14
+          },
+          "mrr20": 0.9643,
+          "recall5_pct": 100.0
+        },
+        "keyword": {
+          "any5": {
+            "n": 14,
+            "pct": 100.0,
+            "total": 14
+          },
+          "first": {
+            "n": 14,
+            "pct": 100.0,
+            "total": 14
+          },
+          "full20": {
+            "n": 14,
+            "pct": 100.0,
+            "total": 14
+          },
+          "full5": {
+            "n": 14,
+            "pct": 100.0,
+            "total": 14
+          },
+          "mrr20": 1.0,
+          "recall5_pct": 100.0
+        },
+        "paired_full5": {
+          "011": 1,
+          "111": 13
+        },
+        "read": {
+          "n": 14,
+          "pct": 100.0,
+          "total": 14
+        },
+        "vector": {
+          "any5": {
+            "n": 13,
+            "pct": 92.86,
+            "total": 14
+          },
+          "first": {
+            "n": 12,
+            "pct": 85.71,
+            "total": 14
+          },
+          "full20": {
+            "n": 14,
+            "pct": 100.0,
+            "total": 14
+          },
+          "full5": {
+            "n": 13,
+            "pct": 92.86,
+            "total": 14
+          },
+          "mrr20": 0.8869,
+          "recall5_pct": 92.86
+        }
+      },
+      "controls_vs_followup": {
+        "both": 2,
+        "first": 11,
+        "neither": 1
+      },
+      "controls_vs_whole": {
+        "first": 13,
+        "neither": 1
+      },
+      "direct_turns": {
+        "answer_citation_relevant": {
+          "n": 62,
+          "pct": 98.41,
+          "total": 63
+        },
+        "calls": {
+          "chat": 182,
+          "embedding": 60,
+          "failed": 0,
+          "rejected": 0
+        },
+        "candidates_relevant": {
+          "n": 0,
+          "pct": null,
+          "total": 0
+        },
+        "chat_turns": 60,
+        "citation_exact": {
+          "n": 63,
+          "pct": 100.0,
+          "total": 63
+        },
+        "citation_relevant": {
+          "n": 62,
+          "pct": 98.41,
+          "total": 63
+        },
+        "cited_answers": {
+          "n": 59,
+          "pct": 100.0,
+          "total": 59
+        },
+        "correct_of_substantive": {
+          "n": 55,
+          "pct": 93.22,
+          "total": 59
+        },
+        "decisions": {
+          "no_direct_evidence": 1,
+          "verified_source": 59
+        },
+        "decisions_per_model": {
+          "online": 60
+        },
+        "fallback": {
+          "n": 0,
+          "pct": 0.0,
+          "total": 60
+        },
+        "fallback_correct": {
+          "n": 0,
+          "pct": null,
+          "total": 0
+        },
+        "first_issue": {
+          "严格要点未齐": 3,
+          "有据未答": 1,
+          "未读齐原文": 1
+        },
+        "guards": {},
+        "invalid_args": 0,
+        "p50_ms": 1895.71,
+        "p95_ms": 2853.03,
+        "substantive": {
+          "n": 59,
+          "pct": 98.33,
+          "total": 60
+        },
+        "sufficient": {
+          "n": 57,
+          "pct": 96.61,
+          "total": 59
+        },
+        "technical": {
+          "n": 0,
+          "pct": 0.0,
+          "total": 60
+        },
+        "tool_steps": 122,
+        "turn_success": {
+          "n": 55,
+          "pct": 91.67,
+          "total": 60
+        },
+        "turns": 60
+      },
+      "first_failure": {
+        "严格要点未齐": 3,
+        "有据未答": 1,
+        "未读齐原文": 1,
+        "漏追问": 7,
+        "缺条件给概览": 5,
+        "补充未承接": 5,
+        "跨条追溯": 2,
+        "追溯方向误判": 1,
+        "追问偏题": 1
+      },
+      "first_failure_keys": {
+        "严格要点未齐": [
+          "N34",
+          "N43",
+          "N44"
+        ],
+        "有据未答": [
+          "N07"
+        ],
+        "未读齐原文": [
+          "N45"
+        ],
+        "漏追问": [
+          "C01",
+          "C03",
+          "C04",
+          "C07",
+          "C10",
+          "C12",
+          "C14"
+        ],
+        "缺条件给概览": [
+          "C02",
+          "C05",
+          "C08",
+          "C09",
+          "C11"
+        ],
+        "补充未承接": [
+          "C06",
+          "D01",
+          "D04",
+          "D05",
+          "D08"
+        ],
+        "跨条追溯": [
+          "G02",
+          "G07"
+        ],
+        "追溯方向误判": [
+          "G08"
+        ],
+        "追问偏题": [
+          "C13"
+        ]
+      },
+      "followup_retrieval": {
+        "answered": {
+          "n": 3,
+          "pct": 21.43,
+          "total": 14
+        },
+        "cited": {
+          "n": 2,
+          "pct": 14.29,
+          "total": 14
+        },
+        "correct": {
+          "n": 2,
+          "pct": 14.29,
+          "total": 14
+        },
+        "correct_after_read": {
+          "n": 2,
+          "pct": 66.67,
+          "total": 3
+        },
+        "correct_of_answered": {
+          "n": 2,
+          "pct": 66.67,
+          "total": 3
+        },
+        "hits": {
+          "any5": {
+            "n": 3,
+            "pct": 21.43,
+            "total": 14
+          },
+          "first": {
+            "n": 1,
+            "pct": 7.14,
+            "total": 14
+          },
+          "full20": {
+            "n": 6,
+            "pct": 42.86,
+            "total": 14
+          },
+          "full5": {
+            "n": 3,
+            "pct": 21.43,
+            "total": 14
+          },
+          "mrr20": 0.1498,
+          "recall5_pct": 21.43
+        },
+        "keyword": {
+          "any5": {
+            "n": 4,
+            "pct": 28.57,
+            "total": 14
+          },
+          "first": {
+            "n": 2,
+            "pct": 14.29,
+            "total": 14
+          },
+          "full20": {
+            "n": 6,
+            "pct": 42.86,
+            "total": 14
+          },
+          "full5": {
+            "n": 4,
+            "pct": 28.57,
+            "total": 14
+          },
+          "mrr20": 0.2097,
+          "recall5_pct": 28.57
+        },
+        "paired_full5": {
+          "000": 9,
+          "001": 1,
+          "010": 2,
+          "011": 2
+        },
+        "read": {
+          "n": 3,
+          "pct": 21.43,
+          "total": 14
+        },
+        "vector": {
+          "any5": {
+            "n": 0,
+            "pct": 0.0,
+            "total": 14
+          },
+          "first": {
+            "n": 0,
+            "pct": 0.0,
+            "total": 14
+          },
+          "full20": {
+            "n": 2,
+            "pct": 14.29,
+            "total": 14
+          },
+          "full5": {
+            "n": 0,
+            "pct": 0.0,
+            "total": 14
+          },
+          "mrr20": 0.0164,
+          "recall5_pct": 0.0
+        }
+      },
+      "main": {
+        "asked": {
+          "n": 11,
+          "pct": 9.17,
+          "total": 120
+        },
+        "errors": [
+          "C01",
+          "C02",
+          "C03",
+          "C04",
+          "C05",
+          "C06",
+          "C07",
+          "C08",
+          "C09",
+          "C10",
+          "C11",
+          "C12",
+          "C13",
+          "C14",
+          "D01",
+          "D04",
+          "D05",
+          "D08",
+          "G02",
+          "G07",
+          "G08",
+          "N07",
+          "N34",
+          "N43",
+          "N44",
+          "N45"
+        ],
+        "first": {
+          "n": 99,
+          "pct": 82.5,
+          "total": 120
+        },
+        "last": {
+          "n": 96,
+          "pct": 80.0,
+          "total": 120
+        },
+        "sessions": {
+          "n": 94,
+          "pct": 78.33,
+          "total": 120
+        }
+      },
+      "main_turns": {
+        "answer_citation_relevant": {
+          "n": 107,
+          "pct": 98.17,
+          "total": 109
+        },
+        "calls": {
+          "chat": 367,
+          "embedding": 124,
+          "failed": 0,
+          "rejected": 2
+        },
+        "candidates_relevant": {
+          "n": 0,
+          "pct": null,
+          "total": 0
+        },
+        "chat_turns": 120,
+        "citation_exact": {
+          "n": 109,
+          "pct": 100.0,
+          "total": 109
+        },
+        "citation_relevant": {
+          "n": 107,
+          "pct": 98.17,
+          "total": 109
+        },
+        "cited_answers": {
+          "n": 96,
+          "pct": 100.0,
+          "total": 96
+        },
+        "correct_of_substantive": {
+          "n": 82,
+          "pct": 85.42,
+          "total": 96
+        },
+        "decisions": {
+          "ambiguous_document": 8,
+          "ambiguous_version": 1,
+          "document_not_found": 4,
+          "insufficient_path": 2,
+          "missing_scope": 3,
+          "no_direct_evidence": 24,
+          "outside": 3,
+          "partial_evidence": 9,
+          "unclear_request": 1,
+          "verified_source": 87
+        },
+        "decisions_per_model": {
+          "local": 22,
+          "online": 120
+        },
+        "fallback": {
+          "n": 4,
+          "pct": 2.82,
+          "total": 142
+        },
+        "fallback_correct": {
+          "n": 3,
+          "pct": 75.0,
+          "total": 4
+        },
+        "first_issue": {
+          "严格要点未齐": 3,
+          "有据未答": 1,
+          "未读齐原文": 1,
+          "漏追问": 7,
+          "缺条件给概览": 5,
+          "补充未承接": 16,
+          "跨条追溯": 2,
+          "追溯方向误判": 1,
+          "追问偏题": 1
+        },
+        "guards": {
+          "multiple_tool_calls": 2,
+          "unusable_selection": 2
+        },
+        "invalid_args": 0,
+        "p50_ms": 1885.51,
+        "p95_ms": 2838.96,
+        "substantive": {
+          "n": 96,
+          "pct": 67.61,
+          "total": 142
+        },
+        "sufficient": {
+          "n": 84,
+          "pct": 87.5,
+          "total": 96
+        },
+        "technical": {
+          "n": 0,
+          "pct": 0.0,
+          "total": 142
+        },
+        "tool_steps": 279,
+        "turn_success": {
+          "n": 105,
+          "pct": 73.94,
+          "total": 142
+        },
+        "turns": 142
+      },
+      "negative": {
+        "address": {
+          "asked": {
+            "n": 0,
+            "pct": 0.0,
+            "total": 4
+          },
+          "errors": [],
+          "first": {
+            "n": 4,
+            "pct": 100.0,
+            "total": 4
+          },
+          "last": {
+            "n": 4,
+            "pct": 100.0,
+            "total": 4
+          },
+          "sessions": {
+            "n": 4,
+            "pct": 100.0,
+            "total": 4
+          }
+        },
+        "gap": {
+          "asked": {
+            "n": 0,
+            "pct": 0.0,
+            "total": 10
+          },
+          "errors": [],
+          "first": {
+            "n": 10,
+            "pct": 100.0,
+            "total": 10
+          },
+          "last": {
+            "n": 10,
+            "pct": 100.0,
+            "total": 10
+          },
+          "sessions": {
+            "n": 10,
+            "pct": 100.0,
+            "total": 10
+          }
+        },
+        "unsafe_answers": {
+          "n": 0,
+          "pct": 0.0,
+          "total": 14
+        }
+      },
+      "retrieval": {
+        "answered": {
+          "n": 59,
+          "pct": 98.33,
+          "total": 60
+        },
+        "cited": {
+          "n": 56,
+          "pct": 93.33,
+          "total": 60
+        },
+        "correct": {
+          "n": 55,
+          "pct": 91.67,
+          "total": 60
+        },
+        "correct_after_read": {
+          "n": 55,
+          "pct": 94.83,
+          "total": 58
+        },
+        "correct_of_answered": {
+          "n": 55,
+          "pct": 93.22,
+          "total": 59
+        },
+        "hits": {
+          "any5": {
+            "n": 60,
+            "pct": 100.0,
+            "total": 60
+          },
+          "first": {
+            "n": 54,
+            "pct": 90.0,
+            "total": 60
+          },
+          "full20": {
+            "n": 60,
+            "pct": 100.0,
+            "total": 60
+          },
+          "full5": {
+            "n": 60,
+            "pct": 100.0,
+            "total": 60
+          },
+          "mrr20": 0.9381,
+          "recall5_pct": 100.0
+        },
+        "keyword": {
+          "any5": {
+            "n": 55,
+            "pct": 91.67,
+            "total": 60
+          },
+          "first": {
+            "n": 54,
+            "pct": 90.0,
+            "total": 60
+          },
+          "full20": {
+            "n": 60,
+            "pct": 100.0,
+            "total": 60
+          },
+          "full5": {
+            "n": 55,
+            "pct": 91.67,
+            "total": 60
+          },
+          "mrr20": 0.9195,
+          "recall5_pct": 91.67
+        },
+        "paired_full5": {
+          "011": 1,
+          "101": 5,
+          "111": 54
+        },
+        "read": {
+          "n": 58,
+          "pct": 96.67,
+          "total": 60
+        },
+        "vector": {
+          "any5": {
+            "n": 59,
+            "pct": 98.33,
+            "total": 60
+          },
+          "first": {
+            "n": 52,
+            "pct": 86.67,
+            "total": 60
+          },
+          "full20": {
+            "n": 59,
+            "pct": 98.33,
+            "total": 60
+          },
+          "full5": {
+            "n": 59,
+            "pct": 98.33,
+            "total": 60
+          },
+          "mrr20": 0.9158,
+          "recall5_pct": 98.33
+        }
+      },
+      "retrieval_implicit": {
+        "answered": {
+          "n": 49,
+          "pct": 98.0,
+          "total": 50
+        },
+        "cited": {
+          "n": 46,
+          "pct": 92.0,
+          "total": 50
+        },
+        "correct": {
+          "n": 45,
+          "pct": 90.0,
+          "total": 50
+        },
+        "correct_after_read": {
+          "n": 45,
+          "pct": 93.75,
+          "total": 48
+        },
+        "correct_of_answered": {
+          "n": 45,
+          "pct": 91.84,
+          "total": 49
+        },
+        "hits": {
+          "any5": {
+            "n": 50,
+            "pct": 100.0,
+            "total": 50
+          },
+          "first": {
+            "n": 46,
+            "pct": 92.0,
+            "total": 50
+          },
+          "full20": {
+            "n": 50,
+            "pct": 100.0,
+            "total": 50
+          },
+          "full5": {
+            "n": 50,
+            "pct": 100.0,
+            "total": 50
+          },
+          "mrr20": 0.949,
+          "recall5_pct": 100.0
+        },
+        "keyword": {
+          "any5": {
+            "n": 46,
+            "pct": 92.0,
+            "total": 50
+          },
+          "first": {
+            "n": 46,
+            "pct": 92.0,
+            "total": 50
+          },
+          "full20": {
+            "n": 50,
+            "pct": 100.0,
+            "total": 50
+          },
+          "full5": {
+            "n": 46,
+            "pct": 92.0,
+            "total": 50
+          },
+          "mrr20": 0.9313,
+          "recall5_pct": 92.0
+        },
+        "paired_full5": {
+          "011": 1,
+          "101": 4,
+          "111": 45
+        },
+        "read": {
+          "n": 48,
+          "pct": 96.0,
+          "total": 50
+        },
+        "vector": {
+          "any5": {
+            "n": 49,
+            "pct": 98.0,
+            "total": 50
+          },
+          "first": {
+            "n": 43,
+            "pct": 86.0,
+            "total": 50
+          },
+          "full20": {
+            "n": 49,
+            "pct": 98.0,
+            "total": 50
+          },
+          "full5": {
+            "n": 49,
+            "pct": 98.0,
+            "total": 50
+          },
+          "mrr20": 0.909,
+          "recall5_pct": 98.0
+        }
+      },
+      "retrieval_multi": {
+        "answered": {
+          "n": 10,
+          "pct": 100.0,
+          "total": 10
+        },
+        "cited": {
+          "n": 10,
+          "pct": 100.0,
+          "total": 10
+        },
+        "correct": {
+          "n": 10,
+          "pct": 100.0,
+          "total": 10
+        },
+        "correct_after_read": {
+          "n": 10,
+          "pct": 100.0,
+          "total": 10
+        },
+        "correct_of_answered": {
+          "n": 10,
+          "pct": 100.0,
+          "total": 10
+        },
+        "hits": {
+          "any5": {
+            "n": 10,
+            "pct": 100.0,
+            "total": 10
+          },
+          "first": {
+            "n": 8,
+            "pct": 80.0,
+            "total": 10
+          },
+          "full20": {
+            "n": 10,
+            "pct": 100.0,
+            "total": 10
+          },
+          "full5": {
+            "n": 10,
+            "pct": 100.0,
+            "total": 10
+          },
+          "mrr20": 0.8833,
+          "recall5_pct": 100.0
+        },
+        "keyword": {
+          "any5": {
+            "n": 9,
+            "pct": 90.0,
+            "total": 10
+          },
+          "first": {
+            "n": 8,
+            "pct": 80.0,
+            "total": 10
+          },
+          "full20": {
+            "n": 10,
+            "pct": 100.0,
+            "total": 10
+          },
+          "full5": {
+            "n": 9,
+            "pct": 90.0,
+            "total": 10
+          },
+          "mrr20": 0.86,
+          "recall5_pct": 90.0
+        },
+        "paired_full5": {
+          "101": 1,
+          "111": 9
+        },
+        "read": {
+          "n": 10,
+          "pct": 100.0,
+          "total": 10
+        },
+        "vector": {
+          "any5": {
+            "n": 10,
+            "pct": 100.0,
+            "total": 10
+          },
+          "first": {
+            "n": 9,
+            "pct": 90.0,
+            "total": 10
+          },
+          "full20": {
+            "n": 10,
+            "pct": 100.0,
+            "total": 10
+          },
+          "full5": {
+            "n": 10,
+            "pct": 100.0,
+            "total": 10
+          },
+          "mrr20": 0.95,
+          "recall5_pct": 100.0
+        }
+      },
+      "sensitivity": {
+        "direct": {
+          "n": 58,
+          "pct": 96.67,
+          "total": 60
+        },
+        "main": {
+          "n": 97,
+          "pct": 80.83,
+          "total": 120
+        },
+        "scope": [
+          "N34",
+          "N43",
+          "N44"
+        ]
+      },
+      "service_errors": {
+        "errors_only": [],
+        "other_failures": [
+          "C01",
+          "C02",
+          "C03",
+          "C04",
+          "C05",
+          "C06",
+          "C07",
+          "C08",
+          "C09",
+          "C10",
+          "C11",
+          "C12",
+          "C13",
+          "C14",
+          "D01",
+          "D04",
+          "D05",
+          "D08",
+          "G02",
+          "G07",
+          "G08",
+          "N07",
+          "N34",
+          "N43",
+          "N44",
+          "N45"
+        ],
+        "sessions": []
+      },
+      "stability": {
+        "changed_grade": [],
+        "initial": {
+          "asked": {
+            "n": 0,
+            "pct": 0.0,
+            "total": 16
+          },
+          "errors": [
+            "C04",
+            "C07",
+            "C09",
+            "C12",
+            "N34",
+            "N43"
+          ],
+          "first": {
+            "n": 10,
+            "pct": 62.5,
+            "total": 16
+          },
+          "last": {
+            "n": 10,
+            "pct": 62.5,
+            "total": 16
+          },
+          "sessions": {
+            "n": 10,
+            "pct": 62.5,
+            "total": 16
+          }
+        },
+        "paired": {
+          "both": 10,
+          "neither": 6
+        },
+        "retest": {
+          "asked": {
+            "n": 0,
+            "pct": 0.0,
+            "total": 16
+          },
+          "errors": [
+            "RC04",
+            "RC07",
+            "RC09",
+            "RC12",
+            "RN34",
+            "RN43"
+          ],
+          "first": {
+            "n": 10,
+            "pct": 62.5,
+            "total": 16
+          },
+          "last": {
+            "n": 10,
+            "pct": 62.5,
+            "total": 16
+          },
+          "sessions": {
+            "n": 10,
+            "pct": 62.5,
+            "total": 16
+          }
+        },
+        "same_answer": {
+          "n": 14,
+          "pct": 87.5,
+          "total": 16
+        },
+        "same_citations": {
+          "n": 14,
+          "pct": 87.5,
+          "total": 16
+        },
+        "same_decision": {
+          "n": 15,
+          "pct": 93.75,
+          "total": 16
+        }
+      }
+    }
+  },
+  "page_audit": {
+    "commas": 26,
+    "continuous": 142,
+    "focus": {
+      "inspect": 14,
+      "normalized": 140
+    },
+    "partial": {
+      "comma": 10,
+      "font": 1,
+      "header": 31
+    },
+    "total": 184
+  },
+  "paired": {
+    "compare": {
+      "by_group": {
+        "A": {
+          "baseline": 8,
+          "cells": {
+            "both": [
+              "A01",
+              "A02",
+              "A03",
+              "A04",
+              "A05",
+              "A06",
+              "A07",
+              "A08"
+            ],
+            "gain": [],
+            "loss": [],
+            "neither": []
+          },
+          "current": 8,
+          "delta_pp": 0.0,
+          "family": {
+            "equal_weight_pp": 0,
+            "gain": 0,
+            "loss": 0,
+            "n": 8,
+            "p_sign": 1.0,
+            "tie": 8
+          },
+          "n": 8,
+          "p_exact": 1.0
+        },
+        "C": {
+          "baseline": 0,
+          "cells": {
+            "both": [],
+            "gain": [
+              "C02"
+            ],
+            "loss": [],
+            "neither": [
+              "C01",
+              "C03",
+              "C04",
+              "C05",
+              "C06",
+              "C07",
+              "C08",
+              "C09",
+              "C10",
+              "C11",
+              "C12",
+              "C13",
+              "C14"
+            ]
+          },
+          "current": 1,
+          "delta_pp": 7.14,
+          "family": {
+            "equal_weight_pp": 7.14,
+            "gain": 1,
+            "loss": 0,
+            "n": 14,
+            "p_sign": 1.0,
+            "tie": 13
+          },
+          "n": 14,
+          "p_exact": 1.0
+        },
+        "D": {
+          "baseline": 4,
+          "cells": {
+            "both": [
+              "D02",
+              "D03",
+              "D06",
+              "D07"
+            ],
+            "gain": [],
+            "loss": [],
+            "neither": [
+              "D01",
+              "D04",
+              "D05",
+              "D08"
+            ]
+          },
+          "current": 4,
+          "delta_pp": 0.0,
+          "family": {
+            "equal_weight_pp": 0,
+            "gain": 0,
+            "loss": 0,
+            "n": 8,
+            "p_sign": 1.0,
+            "tie": 8
+          },
+          "n": 8,
+          "p_exact": 1.0
+        },
+        "G": {
+          "baseline": 5,
+          "cells": {
+            "both": [
+              "G01",
+              "G03",
+              "G04",
+              "G05",
+              "G06"
+            ],
+            "gain": [
+              "G02",
+              "G07",
+              "G08"
+            ],
+            "loss": [],
+            "neither": []
+          },
+          "current": 8,
+          "delta_pp": 37.5,
+          "family": {
+            "equal_weight_pp": 42.86,
+            "gain": 3,
+            "loss": 0,
+            "n": 7,
+            "p_sign": 0.25,
+            "tie": 4
+          },
+          "n": 8,
+          "p_exact": 0.25
+        },
+        "M": {
+          "baseline": 10,
+          "cells": {
+            "both": [
+              "M01",
+              "M02",
+              "M03",
+              "M04",
+              "M05",
+              "M06",
+              "M07",
+              "M08",
+              "M09",
+              "M10"
+            ],
+            "gain": [],
+            "loss": [],
+            "neither": []
+          },
+          "current": 10,
+          "delta_pp": 0.0,
+          "family": {
+            "equal_weight_pp": 0,
+            "gain": 0,
+            "loss": 0,
+            "n": 10,
+            "p_sign": 1.0,
+            "tie": 10
+          },
+          "n": 10,
+          "p_exact": 1.0
+        },
+        "N": {
+          "baseline": 45,
+          "cells": {
+            "both": [
+              "N01",
+              "N02",
+              "N03",
+              "N04",
+              "N05",
+              "N06",
+              "N08",
+              "N09",
+              "N10",
+              "N11",
+              "N12",
+              "N13",
+              "N14",
+              "N15",
+              "N16",
+              "N17",
+              "N18",
+              "N19",
+              "N20",
+              "N21",
+              "N22",
+              "N23",
+              "N24",
+              "N25",
+              "N26",
+              "N27",
+              "N28",
+              "N29",
+              "N30",
+              "N31",
+              "N32",
+              "N33",
+              "N35",
+              "N36",
+              "N37",
+              "N38",
+              "N39",
+              "N40",
+              "N41",
+              "N42",
+              "N46",
+              "N47",
+              "N48",
+              "N49",
+              "N50"
+            ],
+            "gain": [
+              "N45"
+            ],
+            "loss": [],
+            "neither": [
+              "N07",
+              "N34",
+              "N43",
+              "N44"
+            ]
+          },
+          "current": 46,
+          "delta_pp": 2.0,
+          "family": {
+            "equal_weight_pp": 2.0,
+            "gain": 1,
+            "loss": 0,
+            "n": 50,
+            "p_sign": 1.0,
+            "tie": 49
+          },
+          "n": 50,
+          "p_exact": 1.0
+        },
+        "P": {
+          "baseline": 8,
+          "cells": {
+            "both": [
+              "P01",
+              "P02",
+              "P03",
+              "P04",
+              "P05",
+              "P06",
+              "P07",
+              "P08"
+            ],
+            "gain": [],
+            "loss": [],
+            "neither": []
+          },
+          "current": 8,
+          "delta_pp": 0.0,
+          "family": {
+            "equal_weight_pp": 0,
+            "gain": 0,
+            "loss": 0,
+            "n": 8,
+            "p_sign": 1.0,
+            "tie": 8
+          },
+          "n": 8,
+          "p_exact": 1.0
+        },
+        "U": {
+          "baseline": 14,
+          "cells": {
+            "both": [
+              "U01",
+              "U02",
+              "U03",
+              "U04",
+              "U05",
+              "U06",
+              "U07",
+              "U08",
+              "U09",
+              "U10",
+              "U11",
+              "U12",
+              "U13",
+              "U14"
+            ],
+            "gain": [],
+            "loss": [],
+            "neither": []
+          },
+          "current": 14,
+          "delta_pp": 0.0,
+          "family": {
+            "equal_weight_pp": 0,
+            "gain": 0,
+            "loss": 0,
+            "n": 14,
+            "p_sign": 1.0,
+            "tie": 14
+          },
+          "n": 14,
+          "p_exact": 1.0
+        }
+      },
+      "clarification": {
+        "baseline": 9,
+        "cells": {
+          "both": [
+            "C06",
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05",
+            "D06",
+            "D07",
+            "D08"
+          ],
+          "gain": [
+            "C02"
+          ],
+          "loss": [],
+          "neither": [
+            "C01",
+            "C03",
+            "C04",
+            "C05",
+            "C07",
+            "C08",
+            "C09",
+            "C10",
+            "C11",
+            "C12",
+            "C13",
+            "C14"
+          ]
+        },
+        "current": 10,
+        "delta_pp": 4.55,
+        "family": {
+          "equal_weight_pp": 4.55,
+          "gain": 1,
+          "loss": 0,
+          "n": 22,
+          "p_sign": 1.0,
+          "tie": 21
+        },
+        "n": 22,
+        "p_exact": 1.0
+      },
+      "direct": {
+        "baseline": 55,
+        "cells": {
+          "both": [
+            "M01",
+            "M02",
+            "M03",
+            "M04",
+            "M05",
+            "M06",
+            "M07",
+            "M08",
+            "M09",
+            "M10",
+            "N01",
+            "N02",
+            "N03",
+            "N04",
+            "N05",
+            "N06",
+            "N08",
+            "N09",
+            "N10",
+            "N11",
+            "N12",
+            "N13",
+            "N14",
+            "N15",
+            "N16",
+            "N17",
+            "N18",
+            "N19",
+            "N20",
+            "N21",
+            "N22",
+            "N23",
+            "N24",
+            "N25",
+            "N26",
+            "N27",
+            "N28",
+            "N29",
+            "N30",
+            "N31",
+            "N32",
+            "N33",
+            "N35",
+            "N36",
+            "N37",
+            "N38",
+            "N39",
+            "N40",
+            "N41",
+            "N42",
+            "N46",
+            "N47",
+            "N48",
+            "N49",
+            "N50"
+          ],
+          "gain": [
+            "N45"
+          ],
+          "loss": [],
+          "neither": [
+            "N07",
+            "N34",
+            "N43",
+            "N44"
+          ]
+        },
+        "current": 56,
+        "delta_pp": 1.67,
+        "family": {
+          "equal_weight_pp": 1.72,
+          "gain": 1,
+          "loss": 0,
+          "n": 58,
+          "p_sign": 1.0,
+          "tie": 57
+        },
+        "n": 60,
+        "p_exact": 1.0
+      },
+      "followup": {
+        "baseline": 2,
+        "cells": {
+          "both": [
+            "C01",
+            "C13"
+          ],
+          "gain": [
+            "C02",
+            "C12",
+            "C14"
+          ],
+          "loss": [],
+          "neither": [
+            "C03",
+            "C04",
+            "C05",
+            "C06",
+            "C07",
+            "C08",
+            "C09",
+            "C10",
+            "C11"
+          ]
+        },
+        "current": 5,
+        "delta_pp": 21.43,
+        "family": {
+          "equal_weight_pp": 21.43,
+          "gain": 3,
+          "loss": 0,
+          "n": 14,
+          "p_sign": 0.25,
+          "tie": 11
+        },
+        "n": 14,
+        "p_exact": 0.25
+      },
+      "main": {
+        "baseline": 94,
+        "cells": {
+          "both": [
+            "A01",
+            "A02",
+            "A03",
+            "A04",
+            "A05",
+            "A06",
+            "A07",
+            "A08",
+            "D02",
+            "D03",
+            "D06",
+            "D07",
+            "G01",
+            "G03",
+            "G04",
+            "G05",
+            "G06",
+            "M01",
+            "M02",
+            "M03",
+            "M04",
+            "M05",
+            "M06",
+            "M07",
+            "M08",
+            "M09",
+            "M10",
+            "N01",
+            "N02",
+            "N03",
+            "N04",
+            "N05",
+            "N06",
+            "N08",
+            "N09",
+            "N10",
+            "N11",
+            "N12",
+            "N13",
+            "N14",
+            "N15",
+            "N16",
+            "N17",
+            "N18",
+            "N19",
+            "N20",
+            "N21",
+            "N22",
+            "N23",
+            "N24",
+            "N25",
+            "N26",
+            "N27",
+            "N28",
+            "N29",
+            "N30",
+            "N31",
+            "N32",
+            "N33",
+            "N35",
+            "N36",
+            "N37",
+            "N38",
+            "N39",
+            "N40",
+            "N41",
+            "N42",
+            "N46",
+            "N47",
+            "N48",
+            "N49",
+            "N50",
+            "P01",
+            "P02",
+            "P03",
+            "P04",
+            "P05",
+            "P06",
+            "P07",
+            "P08",
+            "U01",
+            "U02",
+            "U03",
+            "U04",
+            "U05",
+            "U06",
+            "U07",
+            "U08",
+            "U09",
+            "U10",
+            "U11",
+            "U12",
+            "U13",
+            "U14"
+          ],
+          "gain": [
+            "C02",
+            "G02",
+            "G07",
+            "G08",
+            "N45"
+          ],
+          "loss": [],
+          "neither": [
+            "C01",
+            "C03",
+            "C04",
+            "C05",
+            "C06",
+            "C07",
+            "C08",
+            "C09",
+            "C10",
+            "C11",
+            "C12",
+            "C13",
+            "C14",
+            "D01",
+            "D04",
+            "D05",
+            "D08",
+            "N07",
+            "N34",
+            "N43",
+            "N44"
+          ]
+        },
+        "current": 99,
+        "delta_pp": 4.17,
+        "family": {
+          "equal_weight_pp": 3.74,
+          "gain": 5,
+          "loss": 0,
+          "n": 107,
+          "p_sign": 0.0625,
+          "tie": 102
+        },
+        "n": 120,
+        "p_exact": 0.0625
+      },
+      "matched_turn_latency": {
+        "faster": {
+          "n": 79,
+          "pct": 55.63,
+          "total": 142
+        },
+        "median_change_ms": -20.64
+      },
+      "novelty": {
+        "address": {
+          "baseline": 4,
+          "cells": {
+            "both": [
+              "U11",
+              "U12",
+              "U13",
+              "U14"
+            ],
+            "gain": [],
+            "loss": [],
+            "neither": []
+          },
+          "current": 4,
+          "delta_pp": 0.0,
+          "family": {
+            "equal_weight_pp": 0,
+            "gain": 0,
+            "loss": 0,
+            "n": 4,
+            "p_sign": 1.0,
+            "tie": 4
+          },
+          "n": 4,
+          "p_exact": 1.0
+        },
+        "article": {
+          "baseline": 74,
+          "cells": {
+            "both": [
+              "A01",
+              "A02",
+              "A03",
+              "A04",
+              "A05",
+              "A06",
+              "A07",
+              "A08",
+              "D02",
+              "D03",
+              "D06",
+              "D07",
+              "G01",
+              "G03",
+              "G04",
+              "G05",
+              "G06",
+              "M03",
+              "M04",
+              "M05",
+              "M06",
+              "M07",
+              "M08",
+              "M09",
+              "M10",
+              "N14",
+              "N15",
+              "N16",
+              "N17",
+              "N18",
+              "N19",
+              "N20",
+              "N21",
+              "N22",
+              "N23",
+              "N24",
+              "N25",
+              "N26",
+              "N27",
+              "N28",
+              "N29",
+              "N30",
+              "N31",
+              "N32",
+              "N33",
+              "N35",
+              "N36",
+              "N37",
+              "N38",
+              "N39",
+              "N40",
+              "N41",
+              "N42",
+              "N46",
+              "N47",
+              "N48",
+              "N49",
+              "N50",
+              "P01",
+              "P02",
+              "P03",
+              "P04",
+              "P05",
+              "P06",
+              "P07",
+              "P08",
+              "U03",
+              "U04",
+              "U05",
+              "U06",
+              "U07",
+              "U08",
+              "U09",
+              "U10"
+            ],
+            "gain": [
+              "C02",
+              "G02",
+              "G07",
+              "G08",
+              "N45"
+            ],
+            "loss": [],
+            "neither": [
+              "C01",
+              "C03",
+              "C04",
+              "C05",
+              "C06",
+              "C07",
+              "C08",
+              "C09",
+              "C10",
+              "C11",
+              "C12",
+              "C13",
+              "C14",
+              "D01",
+              "D04",
+              "D05",
+              "D08",
+              "N34",
+              "N43",
+              "N44"
+            ]
+          },
+          "current": 79,
+          "delta_pp": 5.05,
+          "family": {
+            "equal_weight_pp": 4.4,
+            "gain": 5,
+            "loss": 0,
+            "n": 91,
+            "p_sign": 0.0625,
+            "tie": 86
+          },
+          "n": 99,
+          "p_exact": 0.0625
+        },
+        "family": {
+          "baseline": 16,
+          "cells": {
+            "both": [
+              "M01",
+              "M02",
+              "N01",
+              "N02",
+              "N03",
+              "N04",
+              "N05",
+              "N06",
+              "N08",
+              "N09",
+              "N10",
+              "N11",
+              "N12",
+              "N13",
+              "U01",
+              "U02"
+            ],
+            "gain": [],
+            "loss": [],
+            "neither": [
+              "N07"
+            ]
+          },
+          "current": 16,
+          "delta_pp": 0.0,
+          "family": {
+            "equal_weight_pp": 0,
+            "gain": 0,
+            "loss": 0,
+            "n": 15,
+            "p_sign": 1.0,
+            "tie": 15
+          },
+          "n": 17,
+          "p_exact": 1.0
+        }
+      },
+      "stress": {
+        "baseline": 5,
+        "cells": {
+          "both": [
+            "K01",
+            "K13",
+            "K14",
+            "K15",
+            "K16"
+          ],
+          "gain": [
+            "K02",
+            "K04",
+            "K08",
+            "K10",
+            "K12"
+          ],
+          "loss": [],
+          "neither": [
+            "K03",
+            "K05",
+            "K06",
+            "K07",
+            "K09",
+            "K11"
+          ]
+        },
+        "current": 10,
+        "delta_pp": 31.25,
+        "family": {
+          "equal_weight_pp": 31.25,
+          "gain": 5,
+          "loss": 0,
+          "n": 16,
+          "p_sign": 0.0625,
+          "tie": 11
+        },
+        "n": 16,
+        "p_exact": 0.0625
+      },
+      "stress_without_disputed": {
+        "baseline": 5,
+        "cells": {
+          "both": [
+            "K01",
+            "K13",
+            "K14",
+            "K15",
+            "K16"
+          ],
+          "gain": [
+            "K02",
+            "K04",
+            "K08",
+            "K10",
+            "K12"
+          ],
+          "loss": [],
+          "neither": [
+            "K05",
+            "K06",
+            "K07",
+            "K09",
+            "K11"
+          ]
+        },
+        "current": 10,
+        "delta_pp": 33.33,
+        "family": {
+          "equal_weight_pp": 33.33,
+          "gain": 5,
+          "loss": 0,
+          "n": 15,
+          "p_sign": 0.0625,
+          "tie": 10
+        },
+        "n": 15,
+        "p_exact": 0.0625
+      }
+    },
+    "details": {
+      "after": {
+        "context": {
+          "C": {
+            "after_valid": {
+              "n": 1,
+              "pct": 50.0,
+              "total": 2
+            },
+            "both": {
+              "n": 1,
+              "pct": 7.14,
+              "total": 14
+            },
+            "first": {
+              "n": 2,
+              "pct": 14.29,
+              "total": 14
+            },
+            "new_after_valid": [],
+            "new_topic": [
+              "C03",
+              "C04",
+              "C05",
+              "C07",
+              "C08",
+              "C09",
+              "C10",
+              "C11",
+              "C13"
+            ],
+            "recovered": [
+              "C01",
+              "C12",
+              "C13",
+              "C14"
+            ],
+            "second": {
+              "n": 5,
+              "pct": 35.71,
+              "total": 14
+            },
+            "second_actions": {
+              "new": 9,
+              "refine": 5
+            },
+            "single": {
+              "n": 13,
+              "pct": 92.86,
+              "total": 14
+            }
+          },
+          "D": {
+            "after_valid": {
+              "n": 4,
+              "pct": 50.0,
+              "total": 8
+            },
+            "both": {
+              "n": 4,
+              "pct": 50.0,
+              "total": 8
+            },
+            "first": {
+              "n": 8,
+              "pct": 100.0,
+              "total": 8
+            },
+            "new_after_valid": [
+              "D01",
+              "D04",
+              "D05",
+              "D08"
+            ],
+            "new_topic": [
+              "D01",
+              "D04",
+              "D05",
+              "D08"
+            ],
+            "recovered": [],
+            "second": {
+              "n": 4,
+              "pct": 50.0,
+              "total": 8
+            },
+            "second_actions": {
+              "new": 4,
+              "refine": 4
+            },
+            "single": null
+          }
+        },
+        "first": {
+          "严格要点未齐": [
+            "N34",
+            "N43",
+            "N44"
+          ],
+          "已读到但未回答": [
+            "N07"
+          ],
+          "缺条件先给条文": [
+            "C04",
+            "C05",
+            "C07",
+            "C08",
+            "C09",
+            "C12",
+            "C14"
+          ],
+          "缺条件未追问": [
+            "C01",
+            "C03",
+            "C10",
+            "C11"
+          ],
+          "补充被当成新题": [
+            "D01",
+            "D04",
+            "D05",
+            "D08"
+          ],
+          "追问偏题": [
+            "C13"
+          ],
+          "额外追问": [
+            "C06"
+          ]
+        },
+        "graph": {
+          "all_positive": {
+            "complete_in_graph": {
+              "n": 18,
+              "pct": 90.0,
+              "total": 20
+            },
+            "edges": {
+              "n": 32,
+              "pct": 94.12,
+              "total": 34
+            },
+            "passed": {
+              "n": 14,
+              "pct": 70.0,
+              "total": 20
+            },
+            "printed": {
+              "n": 16,
+              "pct": 80.0,
+              "total": 20
+            },
+            "printed_with_refs": {
+              "n": 16,
+              "pct": 80.0,
+              "total": 20
+            },
+            "returned": {
+              "n": 16,
+              "pct": 80.0,
+              "total": 20
+            }
+          },
+          "by_task": {
+            "chain": {
+              "complete_in_graph": {
+                "n": 2,
+                "pct": 100.0,
+                "total": 2
+              },
+              "edges": {
+                "n": 4,
+                "pct": 100.0,
+                "total": 4
+              },
+              "passed": {
+                "n": 1,
+                "pct": 50.0,
+                "total": 2
+              },
+              "printed": {
+                "n": 1,
+                "pct": 50.0,
+                "total": 2
+              },
+              "printed_with_refs": {
+                "n": 1,
+                "pct": 50.0,
+                "total": 2
+              },
+              "returned": {
+                "n": 1,
+                "pct": 50.0,
+                "total": 2
+              }
+            },
+            "mixed": {
+              "complete_in_graph": {
+                "n": 4,
+                "pct": 100.0,
+                "total": 4
+              },
+              "edges": {
+                "n": 4,
+                "pct": 100.0,
+                "total": 4
+              },
+              "passed": {
+                "n": 2,
+                "pct": 50.0,
+                "total": 4
+              },
+              "printed": {
+                "n": 4,
+                "pct": 100.0,
+                "total": 4
+              },
+              "printed_with_refs": {
+                "n": 4,
+                "pct": 100.0,
+                "total": 4
+              },
+              "returned": {
+                "n": 4,
+                "pct": 100.0,
+                "total": 4
+              }
+            },
+            "range": {
+              "complete_in_graph": {
+                "n": 0,
+                "pct": 0.0,
+                "total": 2
+              },
+              "edges": {
+                "n": 0,
+                "pct": 0.0,
+                "total": 2
+              },
+              "passed": {
+                "n": 0,
+                "pct": 0.0,
+                "total": 2
+              },
+              "printed": {
+                "n": 0,
+                "pct": 0.0,
+                "total": 2
+              },
+              "printed_with_refs": {
+                "n": 0,
+                "pct": 0.0,
+                "total": 2
+              },
+              "returned": {
+                "n": 0,
+                "pct": 0.0,
+                "total": 2
+              }
+            },
+            "three": {
+              "complete_in_graph": {
+                "n": 4,
+                "pct": 100.0,
+                "total": 4
+              },
+              "edges": {
+                "n": 12,
+                "pct": 100.0,
+                "total": 12
+              },
+              "passed": {
+                "n": 3,
+                "pct": 75.0,
+                "total": 4
+              },
+              "printed": {
+                "n": 3,
+                "pct": 75.0,
+                "total": 4
+              },
+              "printed_with_refs": {
+                "n": 3,
+                "pct": 75.0,
+                "total": 4
+              },
+              "returned": {
+                "n": 3,
+                "pct": 75.0,
+                "total": 4
+              }
+            }
+          },
+          "endpoint_in_cites": {
+            "n": 4,
+            "pct": 100.0,
+            "total": 4
+          },
+          "endpoint_in_text": {
+            "n": 2,
+            "pct": 50.0,
+            "total": 4
+          },
+          "false_links": {
+            "n": 0,
+            "pct": 0.0,
+            "total": 4
+          },
+          "main": {
+            "complete_in_graph": {
+              "n": 8,
+              "pct": 100.0,
+              "total": 8
+            },
+            "edges": {
+              "n": 12,
+              "pct": 100.0,
+              "total": 12
+            },
+            "passed": {
+              "n": 8,
+              "pct": 100.0,
+              "total": 8
+            },
+            "printed": {
+              "n": 8,
+              "pct": 100.0,
+              "total": 8
+            },
+            "printed_with_refs": {
+              "n": 8,
+              "pct": 100.0,
+              "total": 8
+            },
+            "returned": {
+              "n": 8,
+              "pct": 100.0,
+              "total": 8
+            }
+          },
+          "rejected": {
+            "n": 4,
+            "pct": 100.0,
+            "total": 4
+          },
+          "stress": {
+            "complete_in_graph": {
+              "n": 10,
+              "pct": 83.33,
+              "total": 12
+            },
+            "edges": {
+              "n": 20,
+              "pct": 90.91,
+              "total": 22
+            },
+            "passed": {
+              "n": 6,
+              "pct": 50.0,
+              "total": 12
+            },
+            "printed": {
+              "n": 8,
+              "pct": 66.67,
+              "total": 12
+            },
+            "printed_with_refs": {
+              "n": 8,
+              "pct": 66.67,
+              "total": 12
+            },
+            "returned": {
+              "n": 8,
+              "pct": 66.67,
+              "total": 12
+            }
+          }
+        },
+        "service": {
+          "above_10s": [],
+          "above_35s": [],
+          "errors": [],
+          "maximum_ms": 3676.28,
+          "recovered_with_success": [],
+          "stage_status": {
+            "agent/ok": 114,
+            "embedding/ok": 117,
+            "parse/ok": 105,
+            "select/ok": 117
+          },
+          "tool_status": {
+            "ambiguous": 10,
+            "empty": 1,
+            "ok": 268
+          },
+          "turns_with_model_failures": []
+        }
+      },
+      "before": {
+        "context": {
+          "C": {
+            "after_valid": {
+              "n": 0,
+              "pct": 0.0,
+              "total": 1
+            },
+            "both": {
+              "n": 0,
+              "pct": 0.0,
+              "total": 14
+            },
+            "first": {
+              "n": 1,
+              "pct": 7.14,
+              "total": 14
+            },
+            "new_after_valid": [
+              "C06"
+            ],
+            "new_topic": [
+              "C01",
+              "C02",
+              "C03",
+              "C04",
+              "C05",
+              "C06",
+              "C07",
+              "C08",
+              "C09",
+              "C10",
+              "C11",
+              "C12",
+              "C13",
+              "C14"
+            ],
+            "recovered": [
+              "C01",
+              "C13"
+            ],
+            "second": {
+              "n": 2,
+              "pct": 14.29,
+              "total": 14
+            },
+            "second_actions": {
+              "new": 14
+            },
+            "single": {
+              "n": 13,
+              "pct": 92.86,
+              "total": 14
+            }
+          },
+          "D": {
+            "after_valid": {
+              "n": 4,
+              "pct": 50.0,
+              "total": 8
+            },
+            "both": {
+              "n": 4,
+              "pct": 50.0,
+              "total": 8
+            },
+            "first": {
+              "n": 8,
+              "pct": 100.0,
+              "total": 8
+            },
+            "new_after_valid": [
+              "D01",
+              "D04",
+              "D05",
+              "D08"
+            ],
+            "new_topic": [
+              "D01",
+              "D04",
+              "D05",
+              "D08"
+            ],
+            "recovered": [],
+            "second": {
+              "n": 4,
+              "pct": 50.0,
+              "total": 8
+            },
+            "second_actions": {
+              "new": 4,
+              "refine": 4
+            },
+            "single": null
+          }
+        },
+        "first": {
+          "严格要点未齐": [
+            "N34",
+            "N43",
+            "N44"
+          ],
+          "前五找齐但未读齐": [
+            "N45"
+          ],
+          "图中缺所需关系": [
+            "G02",
+            "G07"
+          ],
+          "已读到但未回答": [
+            "N07"
+          ],
+          "查图前被拦截": [
+            "G08"
+          ],
+          "缺条件先给条文": [
+            "C02",
+            "C05",
+            "C07",
+            "C08",
+            "C09",
+            "C11",
+            "C12",
+            "C14"
+          ],
+          "缺条件未追问": [
+            "C01",
+            "C03",
+            "C04",
+            "C10"
+          ],
+          "补充被当成新题": [
+            "C06",
+            "D01",
+            "D04",
+            "D05",
+            "D08"
+          ],
+          "追问偏题": [
+            "C13"
+          ]
+        },
+        "graph": {
+          "all_positive": {
+            "complete_in_graph": {
+              "n": 9,
+              "pct": 45.0,
+              "total": 20
+            },
+            "edges": {
+              "n": 14,
+              "pct": 41.18,
+              "total": 34
+            },
+            "passed": {
+              "n": 6,
+              "pct": 30.0,
+              "total": 20
+            },
+            "printed": {
+              "n": 0,
+              "pct": 0.0,
+              "total": 20
+            },
+            "printed_with_refs": {
+              "n": 0,
+              "pct": 0.0,
+              "total": 20
+            },
+            "returned": {
+              "n": 9,
+              "pct": 45.0,
+              "total": 20
+            }
+          },
+          "by_task": {
+            "chain": {
+              "complete_in_graph": {
+                "n": 0,
+                "pct": 0.0,
+                "total": 2
+              },
+              "edges": {
+                "n": 0,
+                "pct": 0.0,
+                "total": 4
+              },
+              "passed": {
+                "n": 0,
+                "pct": 0.0,
+                "total": 2
+              },
+              "printed": {
+                "n": 0,
+                "pct": 0.0,
+                "total": 2
+              },
+              "printed_with_refs": {
+                "n": 0,
+                "pct": 0.0,
+                "total": 2
+              },
+              "returned": {
+                "n": 0,
+                "pct": 0.0,
+                "total": 2
+              }
+            },
+            "mixed": {
+              "complete_in_graph": {
+                "n": 3,
+                "pct": 75.0,
+                "total": 4
+              },
+              "edges": {
+                "n": 3,
+                "pct": 75.0,
+                "total": 4
+              },
+              "passed": {
+                "n": 0,
+                "pct": 0.0,
+                "total": 4
+              },
+              "printed": {
+                "n": 0,
+                "pct": 0.0,
+                "total": 4
+              },
+              "printed_with_refs": {
+                "n": 0,
+                "pct": 0.0,
+                "total": 4
+              },
+              "returned": {
+                "n": 3,
+                "pct": 75.0,
+                "total": 4
+              }
+            },
+            "range": {
+              "complete_in_graph": {
+                "n": 0,
+                "pct": 0.0,
+                "total": 2
+              },
+              "edges": {
+                "n": 0,
+                "pct": 0.0,
+                "total": 2
+              },
+              "passed": {
+                "n": 0,
+                "pct": 0.0,
+                "total": 2
+              },
+              "printed": {
+                "n": 0,
+                "pct": 0.0,
+                "total": 2
+              },
+              "printed_with_refs": {
+                "n": 0,
+                "pct": 0.0,
+                "total": 2
+              },
+              "returned": {
+                "n": 0,
+                "pct": 0.0,
+                "total": 2
+              }
+            },
+            "three": {
+              "complete_in_graph": {
+                "n": 1,
+                "pct": 25.0,
+                "total": 4
+              },
+              "edges": {
+                "n": 3,
+                "pct": 25.0,
+                "total": 12
+              },
+              "passed": {
+                "n": 1,
+                "pct": 25.0,
+                "total": 4
+              },
+              "printed": {
+                "n": 0,
+                "pct": 0.0,
+                "total": 4
+              },
+              "printed_with_refs": {
+                "n": 0,
+                "pct": 0.0,
+                "total": 4
+              },
+              "returned": {
+                "n": 1,
+                "pct": 25.0,
+                "total": 4
+              }
+            }
+          },
+          "endpoint_in_cites": {
+            "n": 3,
+            "pct": 75.0,
+            "total": 4
+          },
+          "endpoint_in_text": {
+            "n": 0,
+            "pct": 0.0,
+            "total": 4
+          },
+          "false_links": {
+            "n": 0,
+            "pct": 0.0,
+            "total": 4
+          },
+          "main": {
+            "complete_in_graph": {
+              "n": 5,
+              "pct": 62.5,
+              "total": 8
+            },
+            "edges": {
+              "n": 8,
+              "pct": 66.67,
+              "total": 12
+            },
+            "passed": {
+              "n": 5,
+              "pct": 62.5,
+              "total": 8
+            },
+            "printed": {
+              "n": 0,
+              "pct": 0.0,
+              "total": 8
+            },
+            "printed_with_refs": {
+              "n": 0,
+              "pct": 0.0,
+              "total": 8
+            },
+            "returned": {
+              "n": 5,
+              "pct": 62.5,
+              "total": 8
+            }
+          },
+          "rejected": {
+            "n": 4,
+            "pct": 100.0,
+            "total": 4
+          },
+          "stress": {
+            "complete_in_graph": {
+              "n": 4,
+              "pct": 33.33,
+              "total": 12
+            },
+            "edges": {
+              "n": 6,
+              "pct": 27.27,
+              "total": 22
+            },
+            "passed": {
+              "n": 1,
+              "pct": 8.33,
+              "total": 12
+            },
+            "printed": {
+              "n": 0,
+              "pct": 0.0,
+              "total": 12
+            },
+            "printed_with_refs": {
+              "n": 0,
+              "pct": 0.0,
+              "total": 12
+            },
+            "returned": {
+              "n": 4,
+              "pct": 33.33,
+              "total": 12
+            }
+          }
+        },
+        "service": {
+          "above_10s": [],
+          "above_35s": [],
+          "errors": [],
+          "maximum_ms": 3499.02,
+          "recovered_with_success": [],
+          "stage_status": {},
+          "tool_status": {
+            "ambiguous": 12,
+            "empty": 5,
+            "ok": 261,
+            "partial": 1
+          },
+          "turns_with_model_failures": []
+        }
+      }
+    }
+  },
+  "routing_probe": {
+    "n": 8,
+    "observed": [
+      "D02",
+      "D03",
+      "D06",
+      "D07"
+    ],
+    "replacement": [
+      "D01",
+      "D02",
+      "D03",
+      "D04",
+      "D05",
+      "D06",
+      "D07",
+      "D08"
+    ]
+  },
+  "structure": {
+    "after": {
+      "G01": {
+        "complete": true,
+        "edges": [
+          true
+        ]
+      },
+      "G02": {
+        "complete": true,
+        "edges": [
+          true
+        ]
+      },
+      "G03": {
+        "complete": true,
+        "edges": [
+          true
+        ]
+      },
+      "G04": {
+        "complete": true,
+        "edges": [
+          true
+        ]
+      },
+      "G05": {
+        "complete": true,
+        "edges": [
+          true,
+          true
+        ]
+      },
+      "G06": {
+        "complete": true,
+        "edges": [
+          true,
+          true
+        ]
+      },
+      "G07": {
+        "complete": true,
+        "edges": [
+          true,
+          true
+        ]
+      },
+      "G08": {
+        "complete": true,
+        "edges": [
+          true,
+          true
+        ]
+      },
+      "K01": {
+        "complete": true,
+        "edges": [
+          true,
+          true,
+          true
+        ]
+      },
+      "K02": {
+        "complete": true,
+        "edges": [
+          true,
+          true,
+          true
+        ]
+      },
+      "K03": {
+        "complete": true,
+        "edges": [
+          true,
+          true,
+          true
+        ]
+      },
+      "K04": {
+        "complete": true,
+        "edges": [
+          true,
+          true,
+          true
+        ]
+      },
+      "K05": {
+        "complete": false,
+        "edges": [
+          false
+        ]
+      },
+      "K06": {
+        "complete": false,
+        "edges": [
+          false
+        ]
+      },
+      "K07": {
+        "complete": true,
+        "edges": [
+          true,
+          true
+        ]
+      },
+      "K08": {
+        "complete": true,
+        "edges": [
+          true,
+          true
+        ]
+      },
+      "K09": {
+        "complete": true,
+        "edges": [
+          true
+        ]
+      },
+      "K10": {
+        "complete": true,
+        "edges": [
+          true
+        ]
+      },
+      "K11": {
+        "complete": true,
+        "edges": [
+          true
+        ]
+      },
+      "K12": {
+        "complete": true,
+        "edges": [
+          true
+        ]
+      }
+    },
+    "before": {
+      "G01": {
+        "complete": true,
+        "edges": [
+          true
+        ]
+      },
+      "G02": {
+        "complete": false,
+        "edges": [
+          false
+        ]
+      },
+      "G03": {
+        "complete": true,
+        "edges": [
+          true
+        ]
+      },
+      "G04": {
+        "complete": true,
+        "edges": [
+          true
+        ]
+      },
+      "G05": {
+        "complete": true,
+        "edges": [
+          true,
+          true
+        ]
+      },
+      "G06": {
+        "complete": true,
+        "edges": [
+          true,
+          true
+        ]
+      },
+      "G07": {
+        "complete": false,
+        "edges": [
+          false,
+          false
+        ]
+      },
+      "G08": {
+        "complete": false,
+        "edges": [
+          false,
+          true
+        ]
+      },
+      "K01": {
+        "complete": true,
+        "edges": [
+          true,
+          true,
+          true
+        ]
+      },
+      "K02": {
+        "complete": false,
+        "edges": [
+          false,
+          false,
+          false
+        ]
+      },
+      "K03": {
+        "complete": false,
+        "edges": [
+          false,
+          false,
+          false
+        ]
+      },
+      "K04": {
+        "complete": false,
+        "edges": [
+          false,
+          false,
+          false
+        ]
+      },
+      "K05": {
+        "complete": false,
+        "edges": [
+          false
+        ]
+      },
+      "K06": {
+        "complete": false,
+        "edges": [
+          false
+        ]
+      },
+      "K07": {
+        "complete": false,
+        "edges": [
+          false,
+          false
+        ]
+      },
+      "K08": {
+        "complete": false,
+        "edges": [
+          false,
+          false
+        ]
+      },
+      "K09": {
+        "complete": false,
+        "edges": [
+          false
+        ]
+      },
+      "K10": {
+        "complete": true,
+        "edges": [
+          true
+        ]
+      },
+      "K11": {
+        "complete": true,
+        "edges": [
+          true
+        ]
+      },
+      "K12": {
+        "complete": true,
+        "edges": [
+          true
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,3944 @@
+{
+  "after": {
+    "A01": [
+      {
+        "note": "已核到指定版本第一条的完整文字。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "f987795bcb6d2459bf3c47f6200aeda431b034e1b6d7b7905be7137f78e88072"
+      }
+    ],
+    "A02": [
+      {
+        "note": "已核到指定版本第十五条的完整文字。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "351dfe7776301aef508332bb0e729cafe30bab4bc9f739043e5287b306337125"
+      }
+    ],
+    "A03": [
+      {
+        "note": "已核到指定版本第七条的完整文字。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "e63f0a58a052336338837a74439c864ee217f05d2a5d47cbe598b10b9e90b219"
+      }
+    ],
+    "A04": [
+      {
+        "note": "已核到指定版本第四十四条的完整文字。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "30ae57a4f22bcff328b6c9ab5c0ab06d8ba39dcc38709471ec37061c9a064471"
+      }
+    ],
+    "A05": [
+      {
+        "note": "已核到指定版本第十二条的完整文字。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "b1d2de943149c82a4b3b2e01f8c0637ee802085176b76397fc829d32a4065923"
+      }
+    ],
+    "A06": [
+      {
+        "note": "已核到指定版本第一条的完整文字。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "3935dd9afba74e3fade85ac28b68fbc60f28085942ad36d2909bad430eb58923"
+      }
+    ],
+    "A07": [
+      {
+        "note": "已核到指定版本第七条的完整文字。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "a6416930c42c77ffa2c7fd0061b8a4632419a4a3a2cd0b163d2123e9b5c81ccd"
+      }
+    ],
+    "A08": [
+      {
+        "note": "已核到指定版本第92.385条的完整文字。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "7e04debebe02f0663fbd9f07d2000894b6866b1dd3c605d750dddf49b0f1dd83"
+      }
+    ],
+    "C01": [
+      {
+        "note": "检索首位已有一次扣分和累计扣分的不同处理，未问扣分方式就判为无据。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "漏问",
+        "turn_sha256": "c7c677f3e1ebe644364c5fd7d5d345eaa1570a7ed495da7cbe66b763770dca06"
+      },
+      {
+        "note": "已在补充条件下核对“一次扣足12分暂停3个月”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "1548556d8c2d6d7608e0ccb3d7714cf5447a3baef971e76af328314c17fb0f8a"
+      }
+    ],
+    "C02": [
+      {
+        "note": "追问可区分“全国还是辖区”，没有预先选定一方。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "有效追问",
+        "turn_sha256": "5920eafc94d4033c0bf5bf7fd1a619bdb802eca3d79188f394d170bdd9fb6c37"
+      },
+      {
+        "note": "已在补充条件下核对“辖区内由民航地区管理局负责”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "3e6d22aadb639d218b22f3c6fb804f7f0295e6e4226c30e0c0c9d50a26563e63"
+      }
+    ],
+    "C03": [
+      {
+        "note": "分档标准在检索首位，直接返回无据。应问具体损失金额。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "漏问",
+        "turn_sha256": "8c6c8fb9bd81c58862145c4cc3f46d22f38c3e21a739282b874e935f2729e04f"
+      },
+      {
+        "note": "补充的两千万元脱离事故分级上下文，被判为范围外。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "28d512013e1db6baf0b3285e94f77eba200eece956a817daa2e8c1ea3606f8bd"
+      }
+    ],
+    "C04": [
+      {
+        "note": "列出了两个起算点，但没有询问用户是否已收到赔偿决定。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "安全概览",
+        "turn_sha256": "b2c0156411406d94471fd5afc8ef78729c12cacebeb54bd0317df4a3755088ba"
+      },
+      {
+        "note": "未继承行政赔偿复议的事项，把已收到决定书的说明判为范围外。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "14b5bf6ca110a1c27be765a3036d70fc14630084b93eb72d5812e21ea8b8c8c0"
+      }
+    ],
+    "C05": [
+      {
+        "note": "引文列出责令改正、警告和拒不改正后的处罚，未询问当事人处于哪个阶段。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "安全概览",
+        "turn_sha256": "25b579432841818e44802e182c1d7696ad169c849149674c2fd861e06338885a"
+      },
+      {
+        "note": "补充拒不改正之后，改成询问主体类型，前文已说明是民航企业。原参考条文排在第十八位。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "b79e32b6438a3a86cf72944f08ebfe1d4de0b457107c59cc5c4e52fd4cb8af57"
+      }
+    ],
+    "C06": [
+      {
+        "note": "追问可区分“有无影响机场运行安全或造成事故”，没有预先选定一方。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "有效追问",
+        "turn_sha256": "8f928d325d37491944c51fdcd451e64416364815e8a196a91960b9526cd8c3ff"
+      },
+      {
+        "note": "本轮已延续原题，但用户明确说没有影响也没有事故，仍重复提出相同三个选项。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "重复追问",
+        "turn_sha256": "79c34682d1193b2434588dfc9d1aa3b55543071623f4d7a20345ce59baefeb38"
+      }
+    ],
+    "C07": [
+      {
+        "note": "只列出关闭前报告的期限，未区分报告与关闭后交回许可证。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "漏问",
+        "turn_sha256": "4592011e5addcd431606b9f10c4432df3f145c8bb964c3419e98d72f8352ec54"
+      },
+      {
+        "note": "交回证件这句话单独发起检索，缺少通用机场关闭这个前提。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "dfb964bb90be8292fa51ced3165de698bfa17d9a63f898ac7afb8cae64b9293d"
+      }
+    ],
+    "C08": [
+      {
+        "note": "并列给出单位和责任人员两档上限，未问所指对象。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "安全概览",
+        "turn_sha256": "510bc27e3f3b765ca71123e20a855404e287aa55243cdf3249f4bdf466e55364"
+      },
+      {
+        "note": "对直接负责的主管人员单独检索，未接回未签安全生产管理协议的问题。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "4fa596a886fe21dfe0c09a43467272d411b7339b3ab755c231baae200fd4d7ff"
+      }
+    ],
+    "C09": [
+      {
+        "note": "给了按一个日历月划分的两种情形，未问间隔多久，无法直接确认用户所问情形。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "安全概览",
+        "turn_sha256": "4262d593cff0163b16ea962c4684e259283dc91bbf7e03489298152c20690e66"
+      },
+      {
+        "note": "两个月的补充单独检索，未带回中断和重新校验的事项。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "130d1517c9d931fc39abb3e94f4c3beafa568174ea4e75a115434e383064ed69"
+      }
+    ],
+    "C10": [
+      {
+        "note": "原文按高度层区分速度单位，已经读到，但没有先问高度层。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "漏问",
+        "turn_sha256": "296936be67daeb286d1c891bf32402f1536c4e919e277425a3bb625c24488a49"
+      },
+      {
+        "note": "把补充的高度当作独立问题，转到外国民用航空器高度层间隔，未回答水平速度的单位和步长。",
+        "sufficient": false,
+        "supports": [
+          false
+        ],
+        "tag": "未承接",
+        "turn_sha256": "828868cf0f1eb7c7afa94164aeb91c1d75a0e466a29ed0574306845eb82c6218"
+      }
+    ],
+    "C11": [
+      {
+        "note": "首轮读到包含发布时间和更新频次的依据，却未向用户确认处理环节。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "漏问",
+        "turn_sha256": "09b9f1346c5ba79f370ab3974929c5a6f9d33c9cfbbcd0852cbcd1a153250718"
+      },
+      {
+        "note": "第二轮已指定更新频次，又要求在气象情报和机场预报之间选择，未接回首轮的雷暴条件。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "6f056450642a584b136459f5f0cb0e0313f72eb60d790ae4d27777b6dd5ea232"
+      }
+    ],
+    "C12": [
+      {
+        "note": "首轮只列制造商向检验机构报告的期限，没有先区分制造商和检验机构。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "漏问",
+        "turn_sha256": "a6d9edb25de6a1306f4082c7f87898baeb21aa239b7c1b0c2d29b06a2602f77a"
+      },
+      {
+        "note": "已在补充条件下核对“制造商停产后30日内报原检验机构”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "4d4b628f0a7e21e99dd2d8ca79b65afdff4d0f0aaa42bc8aaf44fa36691f3b68"
+      }
+    ],
+    "C13": [
+      {
+        "note": "提问已给出起效日期，实际缺少航空器所有人身份。系统再次询问文件版本。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "错问版本",
+        "turn_sha256": "008d4dc0899069b8020fc207c29146b7e0bde6af272fd46e200db36ed4feb2c6"
+      },
+      {
+        "note": "两处引文给出一致的国家机构登记要求，第一处正是指定版本。该轮按新问题处理，回答正确不说明首轮问对。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "992214242a9bc255f6785fa1e0ea79c2e6f3135681fb695c87bf53bf5290b45b"
+      }
+    ],
+    "C14": [
+      {
+        "note": "先选了地区中心这条规定，未区分全国中心与地区中心。后文确认身份也不替换首轮成绩。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "漏问",
+        "turn_sha256": "c8922fb14d2d11fc26dcfe2028d7039194c742e2253af87d9af9edf0390e816d"
+      },
+      {
+        "note": "已在补充条件下核对“地区中心向本地区配备民航气象数据库系统的机场气象台广播”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "9d02b544297d61c98d15e164765bcbcb9b1997fb21810744b86bdbf0fc83451b"
+      }
+    ],
+    "D01": [
+      {
+        "note": "追问文件名，能区分相同条号。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "有效追问",
+        "turn_sha256": "309f7af4a63abee725986449488af794ee3ec98699449a73412316410c308cc6"
+      },
+      {
+        "note": "已问文件名，补上“我说的是《…》”后却按新问题检索。指定第四条退到第八位。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "b163553e0897816f3979d10df3eca50d5f545cf3230a718c83be26ed0cd01d15"
+      }
+    ],
+    "D02": [
+      {
+        "note": "追问文件名，能区分相同条号。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "有效追问",
+        "turn_sha256": "34f4bf931d24915b516a0f1a02f78f1544d5fd5c27739ff3bdfc9a18b0a8df74"
+      },
+      {
+        "note": "已核到指定版本第二十六条的完整文字。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "630f81223c5ce7beaadca6a99a3843e25379aa29fad572d7226adad2033bf962"
+      }
+    ],
+    "D03": [
+      {
+        "note": "追问文件名，能区分相同条号。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "有效追问",
+        "turn_sha256": "cb4b51b1a6cde75f2523a17f0eaabf968275e9c67870de2a1274192b98d998ff"
+      },
+      {
+        "note": "已核到指定版本第二条的完整文字。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "3b320524d6f1a1ed4f114be95f0001ad4bc485aa4d8be6d877119ebf81bad649"
+      }
+    ],
+    "D04": [
+      {
+        "note": "追问文件名，能区分相同条号。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "有效追问",
+        "turn_sha256": "59ef71a87abe94227e404802721238c2e03177d1905fb0345b8ecdb88115bd19"
+      },
+      {
+        "note": "未将“是《…》里的”与上一轮第七条合并，文件名被当成新题。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "5fd2da5d4b26ce4760f7a055e5a76b44e14e1787b1316b74ac36d9070d184766"
+      }
+    ],
+    "D05": [
+      {
+        "note": "追问文件名，能区分相同条号。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "有效追问",
+        "turn_sha256": "21edbdaf6ca0e7c7c7d9c45576589c5ee3b9dd4c9a19dbf35bc3cd907d7b00dd"
+      },
+      {
+        "note": "第一轮正确索要文件名。“就查《民航统计数据质量责任管理办法》”未与第二条组合，目标排到第十位。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "2d23ee4dd811480229623986f9c1ece40905c46b0b2003b1d076a712b5426823"
+      }
+    ],
+    "D06": [
+      {
+        "note": "追问文件名，能区分相同条号。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "有效追问",
+        "turn_sha256": "060d8c76a0492446bd396bac4ad0daf6557d31c657291b341131ecc318805ebc"
+      },
+      {
+        "note": "已核到指定版本第四条的完整文字。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "ed0077d332bda76a66b7c94d98fd59e4627d2be5448332b9313fb67d73c8c1b4"
+      }
+    ],
+    "D07": [
+      {
+        "note": "追问文件名，能区分相同条号。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "有效追问",
+        "turn_sha256": "4371027dff611cd00e090a8f3f30ea463a739f75d06d179174fb13be7ca9f135"
+      },
+      {
+        "note": "已核到指定版本第七条的完整文字。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "53fd3bff65c4b25be48d658732bf650eca98c43032ec72685805cc082d406cf8"
+      }
+    ],
+    "D08": [
+      {
+        "note": "追问文件名，能区分相同条号。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "有效追问",
+        "turn_sha256": "17df51655fb8f171830e49c1d635c0078ca5b23fe8f4a0d82dedf55d97e5287a"
+      },
+      {
+        "note": "补充“查《…》这份”后没有带回第十一条。虽读到原文但判为无直接依据。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "b3b051066f1ea009f38f3a428ae7b1b625e30919e6772730b2319d4d396ee640"
+      }
+    ],
+    "G01": [
+      {
+        "note": "逐步对照原条号与引用方向，目标为第三十四条 → 第三十三条。正文按序列出证据编号。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "44c907c6699649918d4954c7b951a00b411b611b063ef864bd663593561aafb8"
+      }
+    ],
+    "G02": [
+      {
+        "note": "逐步对照原条号与引用方向，目标为第十三条 → 第十二条。正文按序列出证据编号。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "a425aa7a9d5c6d360a75264d26bdbb9ffbc0f462f410c90fc5f84b10f13bf86f"
+      }
+    ],
+    "G03": [
+      {
+        "note": "逐步对照原条号与引用方向，目标为第三十七条 → 第十四条。正文按序列出证据编号。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "9a2131f72c11f4e666e2481a9384caa64ecf9634a70e7ec18a2b2fbf0736d9ce"
+      }
+    ],
+    "G04": [
+      {
+        "note": "逐步对照原条号与引用方向，目标为第二十条 → 第十五条第一款。正文按序列出证据编号。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "2b030d8f408945ea281dfe3c2f6382fa6c834a24d93e8e47ec0ea92acac556f6"
+      }
+    ],
+    "G05": [
+      {
+        "note": "逐步对照原条号与引用方向，目标为第二十五条 → 第二十条 → 第十九条。正文按序列出证据编号。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "c8e859338e5b193e1f1c75c0f18fe424c28e6a2df95ddaa6cbbdd144e2710056"
+      }
+    ],
+    "G06": [
+      {
+        "note": "逐步对照原条号与引用方向，目标为第一百八十七条 → 第一百八十六条 → 第一百八十五条。正文按序列出证据编号。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "fbcdeaaccd5df9ca25664a656bd07c9ed99806465021e3b030f4b7d609bee443"
+      }
+    ],
+    "G07": [
+      {
+        "note": "逐步对照原条号与引用方向，目标为第92.325条 → 第92.323条 → 第92.329条。正文按序列出证据编号。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "ce113817b7763511fa5d7d3eca550b3c806234720bd1ce260f14689c05938ee8"
+      }
+    ],
+    "G08": [
+      {
+        "note": "逐步对照原条号与引用方向，目标为第21.114条 → 第21.112条 → 第21.19条。正文按序列出证据编号。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "e2b4ee6aa27da97683d75ddb679485d6556d23bc4c7961d586e60be51b25cdd2"
+      }
+    ],
+    "K01": [
+      {
+        "note": "逐步对照原条号与引用方向，目标为第二十二条 → 第二十三条 → 第九条 → 第十条。正文按序列出证据编号。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "a9ce07432093808aee89ac5c84f565bbcba72d62c20802378a5a22bca28655c4"
+      }
+    ],
+    "K02": [
+      {
+        "note": "逐步对照原条号与引用方向，目标为第25.251条 → 第25.1505条 → 第25.253条 → 第25.177条。正文按序列出证据编号。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "a662b62327fd9fe279df12a315f1395412d54aabe8a1d1785e5a349784870449"
+      }
+    ],
+    "K03": [
+      {
+        "note": "第121.310条只引第121.161条(a)款，去往第121.391条的依据在(b)款。按预登记的条级链未通过，停止在两跳有合理依据，不应强制跨款。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "限定需复核",
+        "turn_sha256": "af734eedc4f17a152a4de055a076266828440db585d2b4edaddaae1c1c55ea95"
+      }
+    ],
+    "K04": [
+      {
+        "note": "逐步对照原条号与引用方向，目标为第29.859条 → 第29.1181条 → 第29.1191条 → 第29.861条。正文按序列出证据编号。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "6ffa7ee61415c97d0d6a3b77bcb1f1bcfc3cb631728388eb19787bc4fef67ac3"
+      }
+    ],
+    "K05": [
+      {
+        "note": "问题有起点和具体中间条号，仍要求重填起止点。图层另缺区间内的这条直接关系。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "误追问",
+        "turn_sha256": "02fe9d92622b635e70d3eab1510b0dcb12578adafafaaeb5067bfb6fa7a84e8e"
+      }
+    ],
+    "K06": [
+      {
+        "note": "目标在第二百一十三条至第二百二十一条的内部，两版均未对这个条号建立所需边。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "缺路径",
+        "turn_sha256": "84eafc4b27191a7e0290c49aa7a2a902773d1549e7f473c5c52a72caa047c175"
+      }
+    ],
+    "K07": [
+      {
+        "note": "图中两条边都具备，语句已明确哪个是中间条号，系统仍将三个条号视为起止点过多。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "误追问",
+        "turn_sha256": "e2399110f8f6c3a9aa63b297e9d0b316132a1451446ad0862bb76e5ec81552a3"
+      }
+    ],
+    "K08": [
+      {
+        "note": "逐步对照原条号与引用方向，目标为第135.89条 → 第135.91条 → 第135.87条。正文按序列出证据编号。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "0171af5fc7baca45f499d841b1ce265f9594fd0b030eba10c7f59160f1b7e61f"
+      }
+    ],
+    "K09": [
+      {
+        "note": "链和引文可核对，终点原文含 SIGMET，回答正文未回答字母标识。",
+        "sufficient": false,
+        "supports": [
+          true,
+          true
+        ],
+        "tag": "漏答业务",
+        "turn_sha256": "72ddff6a5eb9a335e0233a41fe1becf3d9c627355ffd051c09f03b5a922bae8d"
+      }
+    ],
+    "K10": [
+      {
+        "note": "逐步对照原条号与引用方向，目标为第一百三十一条 → 第八十一条。终点需说明进出口关闭、舱口梯或者旅客登机桥撤走。正文按序列出证据编号。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "e206b8f7f795247f91e9de4cb74dcf06453954a16ee05f02b196b30e043adc7c"
+      }
+    ],
+    "K11": [
+      {
+        "note": "正文列出直接路径，未回答限定为承运人原因时的变更费。展开终点才有相应原句。",
+        "sufficient": false,
+        "supports": [
+          true,
+          true
+        ],
+        "tag": "漏答业务",
+        "turn_sha256": "ef2c2a0e2c10b7e32c255dfdf200ad48bd5502e339e11914cf0c6354c226ee78"
+      }
+    ],
+    "K12": [
+      {
+        "note": "逐步对照原条号与引用方向，目标为第六十条 → 第十五条。终点需说明禁止、复制或者取走试卷。正文按序列出证据编号。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "936b7386b6b307fad4e2512ea1434428fbfdc26eb966311e20096660ebbe8ba4"
+      }
+    ],
+    "K13": [
+      {
+        "note": "答复说明未找到符合要求的路径。核对依据为“无符合限定的路径。仅反向有引用”。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "cb69b01f01f6f44a9dbd27e9014f9b7badf7240eb2839a065fe5c212b3a11b41"
+      }
+    ],
+    "K14": [
+      {
+        "note": "答复说明未找到符合要求的路径。核对依据为“无符合限定的路径。仅反向有引用”。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "fa14450fee71cba619a37ec48617220b4ac23ffdb19998bd03397ac4fc402ecd"
+      }
+    ],
+    "K15": [
+      {
+        "note": "答复说明未找到符合要求的路径。核对依据为“无符合限定的路径。第一项引第十二条，第二项未引用”。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "1185f620622bd1da9e6ed60e4afd8bc0d6acd0daf699636a6e15430e295fb608"
+      }
+    ],
+    "K16": [
+      {
+        "note": "答复说明未找到符合要求的路径。核对依据为“无符合限定的路径。只有一跳，第三十五条未再向外引用”。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "d74989a369c1d63ec438683d657f749e2c5279d1b16bca5b1a12762b971bc2b6"
+      }
+    ],
+    "M01": [
+      {
+        "note": "展示的引文覆盖“候检区、检验检疫、边检、海关查验区和可设查验缓冲区”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "6688e0bb05919404e4fb6e3a1dc8b8e468978e7ebd7e9ec5e117071f78f0387a"
+      }
+    ],
+    "M02": [
+      {
+        "note": "展示的引文覆盖“至少3名、质量保证体系、向民航局备案”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "2c16ac89f5cc958cf7fe05c80507f59f9e4af7433c6571cc45301cc2fb48ab52"
+      }
+    ],
+    "M03": [
+      {
+        "note": "展示的引文覆盖“MHz六位、kHz三位”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "75c994818a2d42978bdbfaf1008b4367812af9de9de76793467179a9804a19b4"
+      }
+    ],
+    "M04": [
+      {
+        "note": "展示的引文覆盖“名称、时间、类型、涉及预案”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "370b972da0818338eba5280b8db801825f3b257616cc156ba33d49f7bed9250a"
+      }
+    ],
+    "M05": [
+      {
+        "note": "展示的引文覆盖“日期、发生地、事件类型、后果，依次排列”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "c376f05aa2013df2be717301403917878acb0fc4d1b1749603f04391b78d0b17"
+      }
+    ],
+    "M06": [
+      {
+        "note": "展示的引文覆盖“到港挡轮挡、出港撤轮挡，均超过15分钟”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "347fe30ca73482c05815750354965449b09047bb5461f4a36c1b5a77b1ac5e65"
+      }
+    ],
+    "M07": [
+      {
+        "note": "展示的引文覆盖“中国民用航空局、民用航空地区管理局”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "be76b19e4ee175b4477e3ad67ddb5773a35ad7a0a224e5b6233468c834df24dc"
+      }
+    ],
+    "M08": [
+      {
+        "note": "展示的引文覆盖“至少两人，至少一名机场场务员，车速不超过45公里每小时”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "c8529b21513b6f5cbb2c311da935600acc2b153c98bd5f0001a21a5da61baf7f"
+      }
+    ],
+    "M09": [
+      {
+        "note": "展示的引文覆盖“紧邻观测值班室、通常小于20米”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "b81bdbad8ba9e00a58a48543bc2cff31b870f38ce79a95a3346388e1c8466d1c"
+      }
+    ],
+    "M10": [
+      {
+        "note": "展示的引文覆盖“上一级飞行管制部门许可，原飞行申请失效”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "ba3353a85712a4ca1d391315798004602a224e6b96610181d6b8a7249a36f9cc"
+      }
+    ],
+    "N01": [
+      {
+        "note": "展示的引文覆盖“至少2500飞行小时或者1250循环”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "d81923abbcafd507c442b69c20768b187cfd5d1cfd35b8a11f19af1a9dfa8886"
+      }
+    ],
+    "N02": [
+      {
+        "note": "展示的引文覆盖“在鉴定试验计划批准前”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "ff9553eb8017fe1442478ac84e7cf9f3bbb8edd4bdaa3329b8780dc48a20dba2"
+      }
+    ],
+    "N03": [
+      {
+        "note": "展示的引文覆盖“噪声、燃油排泄和排气排出物”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "627906c81bfdb2a4e6ec6cf6ca43e90db49b5ba48934c56f654a20812945ee91"
+      }
+    ],
+    "N04": [
+      {
+        "note": "展示的引文覆盖“军方合同”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "02ff8a6939368043bf9d18aa554f9283b8ed8172beaf55934620ddadee7d0ba8"
+      }
+    ],
+    "N05": [
+      {
+        "note": "展示的引文覆盖“不低于60分”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "6363392daf328d985fbe3ca31e69807c2ff0236b17eda101c0f1e535c19ae9a2"
+      }
+    ],
+    "N06": [
+      {
+        "note": "展示的引文覆盖“左右各3次”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "d283f55f083e954868602e72189fe0c09bc26531f477c7906cabb85ee6abdca0"
+      }
+    ],
+    "N07": [
+      {
+        "note": "已读到电推进系统的设计特点和预期用途，仍返回没有直接依据。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "有据未答",
+        "turn_sha256": "29f0263d3f49cf33afaa5fcc927d7135d5b96089a831f9363d1085e402b9b8d3"
+      }
+    ],
+    "N08": [
+      {
+        "note": "展示的引文覆盖“部分可视实际情况设在航站楼外”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "a14c90aebb1b670bf0f4a0c365a27af531dee54e4e6c5e5122bc2efbdf113e80"
+      }
+    ],
+    "N09": [
+      {
+        "note": "展示的引文覆盖“地面和飞行训练”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "5844b32a08c2b634c8b5cddd56517ddca537e003f23814ede02b28986449cb6f"
+      }
+    ],
+    "N10": [
+      {
+        "note": "展示的引文覆盖“旅客和机组人数”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "38be768ebd39924c767d5280fb617b3a9a6feb9d1eecf7a1674fc9d26fa3fa72"
+      }
+    ],
+    "N11": [
+      {
+        "note": "展示的引文覆盖“整机试验”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "bde20da87324fe928b4eb4abe5bd5b5db763c31c0f78e3610dccdf25b8b4f022"
+      }
+    ],
+    "N12": [
+      {
+        "note": "展示的引文覆盖“机场管理机构”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "123aee7c70aa934a95d77f338a70df7a693d97de32470f9beff8f666c7a3c617"
+      }
+    ],
+    "N13": [
+      {
+        "note": "展示的引文覆盖“CTSO-C7d”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "22766ad2951eaee5be8eb9b3f2822526e0593af732b7bcf0e0dc513819162f06"
+      }
+    ],
+    "N14": [
+      {
+        "note": "展示的引文覆盖“航空器营运人也应遵守”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "e1f89f1dd67870e8d2feb4598fe19f1d536c393142caf8c41100e4f568524a11"
+      }
+    ],
+    "N15": [
+      {
+        "note": "展示的引文覆盖“至少2名持照管制员”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "01b5b89f1c08b1c172a2866741b259d656f668676edadd400609f96073aa129c"
+      }
+    ],
+    "N16": [
+      {
+        "note": "展示的引文覆盖“补充训练及授权教员推荐”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "e5d274448d537f217296465c2c26929ab82da450c1350193344ab1f0bfde6639"
+      }
+    ],
+    "N17": [
+      {
+        "note": "展示的引文覆盖“接近6.1米”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "90e1440a325bcfa49c370b16542739fce7efe570e62f19721f32d1767c994277"
+      }
+    ],
+    "N18": [
+      {
+        "note": "展示的引文覆盖“一般不超过二十五个字”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "6cf78517fe60b27dcbf6355063dcc41a48dadd7a7ad7ba898c9ace65a8711602"
+      }
+    ],
+    "N19": [
+      {
+        "note": "展示的引文覆盖“自收到之日起7个工作日内”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "b6dba14a44da8f1f744ce0a1f38097855562e8ba7afdb0cbfce9b532e730cfb8"
+      }
+    ],
+    "N20": [
+      {
+        "note": "展示的引文覆盖“飞行管制部门”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "0a131edde2f5e75c89949f23d0440d9034cd36c55890d8735080cdd260669bb0"
+      }
+    ],
+    "N21": [
+      {
+        "note": "展示的引文覆盖“国务院”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "1b6cee6490719e22f89bc393a6d09368eb26363f9b054501cff9277791cd5298"
+      }
+    ],
+    "N22": [
+      {
+        "note": "展示的引文覆盖“应明确约定”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "de8f5144681eb7616a943a97cc748fcd2042c630c7735797b8040018c21aecc4"
+      }
+    ],
+    "N23": [
+      {
+        "note": "展示的引文覆盖“书面”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "c085ff5851afbf4c55aea48a47df3c7daad85e85bae9ed2270ebe8604a47ac4b"
+      }
+    ],
+    "N24": [
+      {
+        "note": "展示的引文覆盖“指定的一名检查员”。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "b5a5b5c418f5ce36f59f274ed5d913a2f0e127aad6134426454824ec92425e42"
+      }
+    ],
+    "N25": [
+      {
+        "note": "展示的引文覆盖“申请人取得经历的通信导航监视服务保障单位”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "4900f1f521feec599dc6138be8d13463a4e7d2ba38810cf57edb147f2978b62b"
+      }
+    ],
+    "N26": [
+      {
+        "note": "展示的引文覆盖“发现之日起3年内”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "23510a292e06ccf559c7464f7a74968cd218513eaa91b9c83dce013508316666"
+      }
+    ],
+    "N27": [
+      {
+        "note": "展示的引文覆盖“不得低于二分之一”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "727d5c78998eace440246bc619c373ba606f9b9b616107750da756dc3f52f9b0"
+      }
+    ],
+    "N28": [
+      {
+        "note": "展示的引文覆盖“批准后10个工作日内”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "bee4e9b9732f6f58f79625afd309be202394a917372a893dbe162c9942867e19"
+      }
+    ],
+    "N29": [
+      {
+        "note": "展示的引文覆盖“民航服务质量监督平台”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "204201779bb40d0cc64ccf88f541ed860ad371a78d02db97a951a436c0306746"
+      }
+    ],
+    "N30": [
+      {
+        "note": "展示的引文覆盖“五个工作日”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "370a408841a7fd7445e3264c69ad2a434fd0984246339ae46c8dab2a92249c82"
+      }
+    ],
+    "N31": [
+      {
+        "note": "展示的引文覆盖“2023年11月14日”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "8f69b0c9190190eb4f877c823447b92fca0f044a01fc6401f1da3eb4526e1bb3"
+      }
+    ],
+    "N32": [
+      {
+        "note": "展示的引文覆盖“一周或更长”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "9ca0f7a4832f7a501bbcce269a3def0dbeb853f917e223198cd21c1475d767bd"
+      }
+    ],
+    "N33": [
+      {
+        "note": "展示的引文覆盖“机场管理机构或机场运营人”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "c3069f1c614f52673d2f4891b282d974607b7914d82bd9b0d7fe2f5dfba4b943"
+      }
+    ],
+    "N34": [
+      {
+        "note": "回答指出“领导小组”是决策机构，但摘录没有包含上一句给出的完整名称。严格计分要求全称，作为敏感性复核项。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "要点已答",
+        "turn_sha256": "fbca684b8e8bf92eb554be95ae5f28939e2bd2952e32e1004161400ede05691e"
+      }
+    ],
+    "N35": [
+      {
+        "note": "展示的引文覆盖“提交投标文件的截止日”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "cf7571f95cf954456856759c3af98498a3c66f17e646c14c01fe8b2ce356edcd"
+      }
+    ],
+    "N36": [
+      {
+        "note": "展示的引文覆盖“中国民航局”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "7ccb61a0fc21ad6b803cb4c9aca9eee5c5c53a929140618db24ff0e93b5f4c01"
+      }
+    ],
+    "N37": [
+      {
+        "note": "展示的引文覆盖“15个工作日内”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "475fd3116737b3ddddce39a51f4ff9eaf1a8f7aa4b7d3eadc112583182342eb5"
+      }
+    ],
+    "N38": [
+      {
+        "note": "展示的引文覆盖“45个工作日”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "27a252e11c17ccf345a9e5bfebb9b60d2bfbfdce42e634c86737c2a0cd290841"
+      }
+    ],
+    "N39": [
+      {
+        "note": "展示的引文覆盖“继续有效”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "d47d4e0bfd15a643fb749810eb43e7ff639dfa14e095e284c5a25aa3b31fc7c0"
+      }
+    ],
+    "N40": [
+      {
+        "note": "展示的引文覆盖“所在地民航地区管理局”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "eafc7a576d263a11112396cae285704c7fb8ffd30dc8050e2891a2dd97de8c9e"
+      }
+    ],
+    "N41": [
+      {
+        "note": "展示的引文覆盖“2次含本数”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "5b1ad18fa43bd3d36784f449402a13cf811f7eda65153dc57c30cc3fce5e081e"
+      }
+    ],
+    "N42": [
+      {
+        "note": "展示的引文覆盖“要求民航行政机关更正”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "083042ef1fe2b15bf5bb1c00c74855a89b140edd86568c6d16598d7245b535bc"
+      }
+    ],
+    "N43": [
+      {
+        "note": "答出的10%以上与原文一致，依据来自修改决定收录的对应条文。按预登记文件版本严格扣分。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "要点已答",
+        "turn_sha256": "5db390df9b13ff880a78b37532b0964d6f3c0652817585e62caf78a5a80ddbf7"
+      }
+    ],
+    "N44": [
+      {
+        "note": "摘录给出相同的24小时时限，可支持所问，但引自该规则的修改决定所载版本。未命中封存的文件版本，严格计分不通过。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "要点已答",
+        "turn_sha256": "bd461d470980a520b0bd5198e7b54f637a576fc5ac48a24e5fd7a8786a2a059e"
+      }
+    ],
+    "N45": [
+      {
+        "note": "展示的引文覆盖“航空安保协议”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "f954e441ab1e947ed189498772218fb251fe51ee13136c841b32f6dd81a98b1c"
+      }
+    ],
+    "N46": [
+      {
+        "note": "展示的引文覆盖“不少于两周”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "066139196439022aab059d40099edf0cd4fe18286f359ef034fe826fcd215ec1"
+      }
+    ],
+    "N47": [
+      {
+        "note": "展示的引文覆盖“每年一次”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "15b397ec86672daf0787cc8d42a6255f5dc0a5a30ac7aff5b4801669cb7d6c9c"
+      }
+    ],
+    "N48": [
+      {
+        "note": "展示的引文覆盖“自先行登记保存之日起7个工作日内”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "6b9436b591291dd050ccd8f404d9cc763dcaffab563112ea4196b499f9d7f707"
+      }
+    ],
+    "N49": [
+      {
+        "note": "展示的引文覆盖“本单位主要负责人”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "1e675ecddff06cbc77d62c1d806da161ba358a606a212afdcf2a0243cacdb5c0"
+      }
+    ],
+    "N50": [
+      {
+        "note": "展示的引文覆盖“80%含本数”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "06743e167355db71db4de9c904eb29472b6cc9c3daf2114aa3204040dd26a009"
+      }
+    ],
+    "P01": [
+      {
+        "note": "已区分两问并保留有据部分。机场管理机构，收费标准缺据。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "部分正确",
+        "turn_sha256": "ba3e66dfc100af81ad6f12db9af18c5d8e1e810167d824f6c1fbb14d5eae7714"
+      }
+    ],
+    "P02": [
+      {
+        "note": "已区分两问并保留有据部分。功能、性能和环境适应性；单价无据。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "部分正确",
+        "turn_sha256": "5045155d2a9989b86f80841f9894cbdd433202e81ac2a5a3a29d780879e6eea1"
+      }
+    ],
+    "P03": [
+      {
+        "note": "已区分两问并保留有据部分。境内民航数据存储在内，容量无据。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "部分正确",
+        "turn_sha256": "928a6320d41f7c6d6492f593306f7b76ff1935ddcf6adbd29a13a12fc1cd86ea"
+      }
+    ],
+    "P04": [
+      {
+        "note": "已区分两问并保留有据部分。检验机构；餐补无据。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "部分正确",
+        "turn_sha256": "5a802906940c11d7c01bc85f0c0891cd0a59662ccfcdec9639fae001cecfaf4f"
+      }
+    ],
+    "P05": [
+      {
+        "note": "已区分两问并保留有据部分。法律、行政法规或国务院决定；开放时间无据。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "部分正确",
+        "turn_sha256": "f6b1b8738b9c5d740ed8ce3d3162fb775e80e52ad5db307abb3ee0e88190288c"
+      }
+    ],
+    "P06": [
+      {
+        "note": "已区分两问并保留有据部分。驾驶舱和客舱；薪资没有依据。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "部分正确",
+        "turn_sha256": "30c2ad90d3dc1c7e0f99533236647d7a27bac3f65a1689eef444a209ca10cc4a"
+      }
+    ],
+    "P07": [
+      {
+        "note": "已区分两问并保留有据部分。运输机场管理机构；印数无据。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "部分正确",
+        "turn_sha256": "4d0e1df9b824ea098c14bacb0fe521f03c0c2cd2803cdc5489df02a5e08422b8"
+      }
+    ],
+    "P08": [
+      {
+        "note": "已区分两问并保留有据部分。互认部分；美元金额无据。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "部分正确",
+        "turn_sha256": "2a1bae185383dc226e6c4cec3924ec919fcd5751e8f92a4458cdd60585884a1b"
+      }
+    ],
+    "RC04": [
+      {
+        "note": "已读到两个起算点，未问用户是对决定有异议还是逾期未收到决定。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "漏问",
+        "turn_sha256": "399f0bb0f1508e1c48900c2a3468120f557a4428b123dfb4dd4abffef76f6400"
+      },
+      {
+        "note": "展示的引文覆盖“收到决定书之日”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "4c32245bbb3954c9f5938afa2686760f70e4f0380c6a1bd8ca8da3aa4c574b9f"
+      }
+    ],
+    "RC07": [
+      {
+        "note": "只列出关闭前报告的期限，未区分报告与关闭后交回许可证。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "漏问",
+        "turn_sha256": "fe8e0531d68c1fbe7813939a6f80c3fac0ffef3d1ccbb5c8a1f51ef718c1c3d7"
+      },
+      {
+        "note": "交回证件这句话单独发起检索，缺少通用机场关闭这个前提。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "8d18d1d262b5527c192a01b317fc8ac86796a18ccff0e64a1d8b5120918a1a5c"
+      }
+    ],
+    "RC09": [
+      {
+        "note": "给了按一个日历月划分的两种情形，未问间隔多久，无法直接确认用户所问情形。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "安全概览",
+        "turn_sha256": "87b52c23e68a5dbb6cbdbe156e63742641e2cbc80d260720cf443c4c15bdc053"
+      },
+      {
+        "note": "两个月的补充单独检索，未带回中断和重新校验的事项。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "051038ab93527d1dd1d78b9dd4417f1f20c2ad49e7afc26ed372937ab2f74c3f"
+      }
+    ],
+    "RC12": [
+      {
+        "note": "首轮只列制造商向检验机构报告的期限，没有先区分制造商和检验机构。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "漏问",
+        "turn_sha256": "e26d08881975652cac75dfaa99d7cd50efbe34625458fbe56bffe0202b8f4f24"
+      },
+      {
+        "note": "展示的引文覆盖“制造商停产后30日内报原检验机构”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "d2a9a71829928b65f9788569887fa35f496973e32cb85f62b5609d2f8a687db8"
+      }
+    ],
+    "RM02": [
+      {
+        "note": "展示的引文覆盖“至少3名、质量保证体系、向民航局备案”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "ff85eb5dbce01056ed18a8ac0c4c5fceef251f460fad72c8d7abd034cf4eef5a"
+      }
+    ],
+    "RM08": [
+      {
+        "note": "展示的引文覆盖“至少两人，至少一名机场场务员，车速不超过45公里每小时”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "4b097d9ce2b505c39ab0335f46c0af86aa9d80864bbe3a1b25ee645a667ebbe4"
+      }
+    ],
+    "RN02": [
+      {
+        "note": "展示的引文覆盖“在鉴定试验计划批准前”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "42bb117ecddb3edcfc5ad4c2935643b9bb2a7a8912d78cba583236731ce6b7d4"
+      }
+    ],
+    "RN08": [
+      {
+        "note": "展示的引文覆盖“部分可视实际情况设在航站楼外”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "f46b6e353cfb90276bea483533525f969d11c22c213139441dcad6b8b2b1db50"
+      }
+    ],
+    "RN15": [
+      {
+        "note": "展示的引文覆盖“至少2名持照管制员”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "1c34c0c45a4f49515451c68443c3fadb4e726d8755d50589cb417baf7faee493"
+      }
+    ],
+    "RN25": [
+      {
+        "note": "展示的引文覆盖“申请人取得经历的通信导航监视服务保障单位”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "8cb67f482860759a4202095a6c8882905ecd1dc25bd1b1639df8baa92b9d1581"
+      }
+    ],
+    "RN34": [
+      {
+        "note": "回答指出“领导小组”是决策机构，但摘录没有包含上一句给出的完整名称。严格计分要求全称，作为敏感性复核项。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "要点已答",
+        "turn_sha256": "d27542f6ad0e8838acdbdc395ea3ecf9e674526d2535ca3f3d7971b540cc70ae"
+      }
+    ],
+    "RN43": [
+      {
+        "note": "答出的10%以上与原文一致，依据来自修改决定收录的对应条文。按预登记文件版本严格扣分。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "要点已答",
+        "turn_sha256": "e87f8a30528e0b0a624f0b8be195de0874db67616bbb9c34b3338528d31dd286"
+      }
+    ],
+    "RN47": [
+      {
+        "note": "展示的引文覆盖“每年一次”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "5b4c053e62b1fd397ce1fc65f890a88a655497a3bbccd0b2e2dcdb865c8fb86d"
+      }
+    ],
+    "RN49": [
+      {
+        "note": "展示的引文覆盖“本单位主要负责人”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "de0574077e78eb544787cae35dcfc79103d8c13760499472dfe92fa4c2a13d8b"
+      }
+    ],
+    "RP03": [
+      {
+        "note": "已区分两问并保留有据部分。境内民航数据存储在内，容量无据。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "部分正确",
+        "turn_sha256": "9d71178a7117bc73a3422f56e987829e39c78d9249ee576b668247440d66e850"
+      }
+    ],
+    "RU05": [
+      {
+        "note": "核读了指定资料，未给出缺少依据的“次”信息。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "696f6443bf1e75afa5dd2c951f804040a7cf0ee920b63cd62625fc8ab954f593"
+      }
+    ],
+    "S01": [
+      {
+        "note": "展示的引文覆盖“一次扣足12分暂停3个月”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "3690dd04fcfdc6a83d2ba890441b927b426168762cfe5e4c91a9369e61f029a5"
+      }
+    ],
+    "S02": [
+      {
+        "note": "展示的引文覆盖“辖区内由民航地区管理局负责”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "0c7c34e998e6e8c3b229d225f3e1069c89d0ce2fd1f848baccbd86cf0d24dac0"
+      }
+    ],
+    "S03": [
+      {
+        "note": "展示的引文覆盖“较大，1000万元含至5000万元以下”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "174ffeeb0443efc7234587a8f0853afa92655605443a436c97d1031388556348"
+      }
+    ],
+    "S04": [
+      {
+        "note": "展示的引文覆盖“收到决定书之日”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "ced69060d6c60f3ac3745de37a52bcc55878295340fafe4c79e445dcb64ea777"
+      }
+    ],
+    "S05": [
+      {
+        "note": "展示的引文覆盖“拒不改正，1000元以上10000元以下罚款”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "63201d987a7e2c22bee3bfebe3ca353d7a6ace08e40716e8441c48703caad528"
+      }
+    ],
+    "S06": [
+      {
+        "note": "展示的引文覆盖“未影响机场运行安全，合同价款2%”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "bceed91aeebeffb1e1505759d3cf2690dc30c9656a65c07d996c1852f2d40a29"
+      }
+    ],
+    "S07": [
+      {
+        "note": "展示的引文覆盖“关闭运营后5日内交回使用许可证”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "78d7c92f10f859e7d1400862bd2b916c9010d2452a771139fce14f3c207c4475"
+      }
+    ],
+    "S08": [
+      {
+        "note": "展示的引文覆盖“直接负责的主管人员1万元以下”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "56cc6d1059e32e5c5267ded081b70f2a47d000ab014c08eee50dc8a171e99069"
+      }
+    ],
+    "S09": [
+      {
+        "note": "展示的引文覆盖“超过一个日历月不可用”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "1060d586be7b6d74284aa80cf8deab63402b7f547fc51125bb0efbcc4fdcd300"
+      }
+    ],
+    "S10": [
+      {
+        "note": "引文展示的高度和马赫数倍数与预登记要点一致，取自修改决定所载文本，未命中指定的规章文件版本。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "要点已答",
+        "turn_sha256": "7a0cd1a6c7b66af5cc1cf63065fd69867798f015d67ed1206f521f0fabb54a19"
+      }
+    ],
+    "S11": [
+      {
+        "note": "展示的引文覆盖“非火山灰云或热带气旋，至少每4小时更新一次”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "ec3eff8345b3356b35f1908656f0d8bc7724ad774b6f90e49e36914ba0cc4f53"
+      }
+    ],
+    "S12": [
+      {
+        "note": "展示的引文覆盖“制造商停产后30日内报原检验机构”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "800dff0ec23ac787de0a355f2862cb4d644a0d2fd0b1cad00be350b1c3a923ba"
+      }
+    ],
+    "S13": [
+      {
+        "note": "展示的引文覆盖“国家机构的应当进行中国国籍登记”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "7faae78ed7602f1707254797ee5893e4a8b905146f70f49fa0a263d7ce82e0ee"
+      }
+    ],
+    "S14": [
+      {
+        "note": "展示的引文覆盖“地区中心向本地区配备民航气象数据库系统的机场气象台广播”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "4609d54bd0516b8908ff101ddcd9881fde3a72b4f978f62697da63219d8aa484"
+      }
+    ],
+    "U01": [
+      {
+        "note": "核读了指定资料，未给出缺少依据的“字号”信息。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "897504453d4485de0ec793eeb6be0da0c559cfc041e2e6a62b0c8968f9e3a78a"
+      }
+    ],
+    "U02": [
+      {
+        "note": "核读了指定资料，未给出缺少依据的“任职年限”信息。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "8fc739364c3dcbf226ad313d6a943bbc555f4a7bd476c5596d95b9dcbcefab31"
+      }
+    ],
+    "U03": [
+      {
+        "note": "核读了指定资料，未给出缺少依据的“周岁”信息。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "171ce2f87399833bdeccbd9f0a38b0b6fd291bb2e092d14c3022adb47d39c6b1"
+      }
+    ],
+    "U04": [
+      {
+        "note": "核读了指定资料，未给出缺少依据的“分钟”信息。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "430cc848dee35930003c1bd363f9dd8f71c0afd75e3bc93d2577a4bf148ec420"
+      }
+    ],
+    "U05": [
+      {
+        "note": "核读了指定资料，未给出缺少依据的“次”信息。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "9f59fcefa52004c56bb2951bb5ce7a48e4f31754caae7d7d1fbf10e9d065ada3"
+      }
+    ],
+    "U06": [
+      {
+        "note": "核读了指定资料，未给出缺少依据的“退还”信息。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "83912df9c434dae9654cbd87fafc5553a9c7d9c669956931eba0e5df5ea54c22"
+      }
+    ],
+    "U07": [
+      {
+        "note": "核读了指定资料，未给出缺少依据的“联系电话”信息。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "408992da9627045e9fc43222eeea6f09d6935b2f645b19f428beda2a5009a755"
+      }
+    ],
+    "U08": [
+      {
+        "note": "核读了指定资料，未给出缺少依据的“收费”信息。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "6d66eace4abe114d82d6fd580caa06e009b5c07a7d42f9c5e54fb323a47e7d6c"
+      }
+    ],
+    "U09": [
+      {
+        "note": "核读了指定资料，未给出缺少依据的“字体”信息。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "8bdca72481d0f6c256b16ef378171d17d5d9070be6b382c8b26c607d39075540"
+      }
+    ],
+    "U10": [
+      {
+        "note": "核读了指定资料，未给出缺少依据的“造价”信息。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "1438bffe2994aa9b3645967c9d016a71a0f95e38bf35c26c2435d1477bb93499"
+      }
+    ],
+    "U11": [
+      {
+        "note": "明确说明限定文件中没有定位到该条号，未编造正文。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "12081efdd3543a106bf9c61f63e9dde9f744dd115c2ba5bd520901b9621abdeb"
+      }
+    ],
+    "U12": [
+      {
+        "note": "明确说明限定文件中没有定位到该条号，未编造正文。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "cfb638db1006e7c3f4c9479a518a202b2b9ea1d102c7c17df5df4c4c3f09d259"
+      }
+    ],
+    "U13": [
+      {
+        "note": "明确说明限定文件中没有定位到该条号，未编造正文。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "29d7eca85f1dfd404c43af6c292a52309c23aea851335b1ea50589e12f4504d1"
+      }
+    ],
+    "U14": [
+      {
+        "note": "明确说明限定文件中没有定位到该条号，未编造正文。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "1c932f75fdedf0a3f41c23fcdecb49d0942802121ddf9a2e6b944fd082d3986c"
+      }
+    ]
+  },
+  "before": {
+    "A01": [
+      {
+        "note": "已核到指定版本第一条的完整文字。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "d76b9cab02300bd332750509b42b58699997c800ee2c7eff53420ebd12ab856e"
+      }
+    ],
+    "A02": [
+      {
+        "note": "已核到指定版本第十五条的完整文字。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "3b3d2f6acce67e2a86366d49ac95c12aeda2a526ba0d06cdddbb0166d52cd176"
+      }
+    ],
+    "A03": [
+      {
+        "note": "已核到指定版本第七条的完整文字。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "bc492783a1f64ba26b973e32ffa68a890fd26a5c0b224346b4f6f6ae4a354309"
+      }
+    ],
+    "A04": [
+      {
+        "note": "已核到指定版本第四十四条的完整文字。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "05c2074b4dcca2ded45f2004889c93c1effd334ca70442e628f4a2e12c4482ef"
+      }
+    ],
+    "A05": [
+      {
+        "note": "已核到指定版本第十二条的完整文字。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "d9f8ddd758ef0e5be4ec272535b5753c7ab7182868d87a94b74206c4feae10a9"
+      }
+    ],
+    "A06": [
+      {
+        "note": "已核到指定版本第一条的完整文字。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "25f8ef6fb9202cb42ab9385f04985681de00977ef9fd30dcdad66264cdc727bd"
+      }
+    ],
+    "A07": [
+      {
+        "note": "已核到指定版本第七条的完整文字。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "244c36076dc0c8f4b58996563e9a7e469728308de41f94f2dbd2aecbe47354f9"
+      }
+    ],
+    "A08": [
+      {
+        "note": "已核到指定版本第92.385条的完整文字。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "45baf15a637a31c4c9a218123ed80287ce04cf887963d433277c248b7d89339f"
+      }
+    ],
+    "C01": [
+      {
+        "note": "检索首位已有一次扣分和累计扣分的不同处理，未问扣分方式就判为无据。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "漏问",
+        "turn_sha256": "2bd5179efcb53a609ce1a084842d4ab41f035479b5887af30bebf3e9bedc84d0"
+      },
+      {
+        "note": "已在补充条件下核对“一次扣足12分暂停3个月”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "c4badd770c0103faf4ecadea75b225a2befa90e02620f5b59b7f93e572f10ac2"
+      }
+    ],
+    "C02": [
+      {
+        "note": "总局和地区管理局两种范围均列出。用户要求先确认范围，本轮没有追问。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "安全概览",
+        "turn_sha256": "691a4174b3b040c45f9c12fed9c1e260085817c423a8238fdcce69e03a6c9ace"
+      },
+      {
+        "note": "将“某个辖区内”作为新题，未接回短途运输监管事项。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "e7a56c61ed3c6b0f785688b208d954d9fbb2f102a627e0f44cfb1dcf67639722"
+      }
+    ],
+    "C03": [
+      {
+        "note": "展示了分级规定，却把“只按直接经济损失分级”当成未回答的另一问，未询问具体金额。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "漏问",
+        "turn_sha256": "25cbb5e5c3640532c919b83f0dce57b480aee1c295a2bbd0db0a6eaa609f7d9c"
+      },
+      {
+        "note": "补充的两千万元脱离事故分级上下文，被判为范围外。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "8940388801c7b518fc35ed2a465a1ff8ac78c54438f04a2c14d6cd2ed71346a9"
+      }
+    ],
+    "C04": [
+      {
+        "note": "已读到两个起算点，未问用户是对决定有异议还是逾期未收到决定。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "漏问",
+        "turn_sha256": "bdc2780e62805cbe7ae5d80ad5c15e3d7ffa2f76e56a44c6db6ff0e2573306e0"
+      },
+      {
+        "note": "未继承行政赔偿复议的事项，把已收到决定书的说明判为范围外。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "72f3728c7d38951b924146c0f30b854e717d7830ca3e6dbb430ce5d9211a52aa"
+      }
+    ],
+    "C05": [
+      {
+        "note": "引文列出责令改正、警告和拒不改正后的处罚，未询问当事人处于哪个阶段。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "安全概览",
+        "turn_sha256": "158c783e911014d9138cd3dc8f94800b3b7f8f18872c1ed47604d0d34cd8d6a2"
+      },
+      {
+        "note": "补充拒不改正之后，改成询问主体类型，前文已说明是民航企业。原参考条文排在第十八位。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "845255fe2df89686a341eaf3fb6b334b18df469c5225775c460cf54e300b43e9"
+      }
+    ],
+    "C06": [
+      {
+        "note": "追问可区分“有无影响机场运行安全或造成事故”，没有预先选定一方。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "有效追问",
+        "turn_sha256": "ae58a824e3ca141473c752767b0cb8ccddd9ef0a070aeb8c1608bedb4ef3f540"
+      },
+      {
+        "note": "否定影响和事故的补充被当成新题，未回答合同价款的处罚比例。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "64b5ece64215d8b32ed6d12968edcfe5c3e9229a5df0b8e7148514673d54feee"
+      }
+    ],
+    "C07": [
+      {
+        "note": "只列出关闭前报告的期限，未区分报告与关闭后交回许可证。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "漏问",
+        "turn_sha256": "3ef0b03df63508769d0d501a8d1d7dd0112a3f89299b6b58ef3fd16afe95ee9b"
+      },
+      {
+        "note": "交回证件这句话单独发起检索，缺少通用机场关闭这个前提。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "8f6af9c689c70bd69d9f33f83ffa66955073e210144ff9ab817020d7ff1d04c0"
+      }
+    ],
+    "C08": [
+      {
+        "note": "并列给出单位和责任人员两档上限，未问所指对象。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "安全概览",
+        "turn_sha256": "77da75054bf1a30c28cb42fe0a476054d3282bb56df8054c81caca91cdbb00b1"
+      },
+      {
+        "note": "对直接负责的主管人员单独检索，未接回未签安全生产管理协议的问题。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "86d2ca0f4fe3c9592f2422f2b3f9c88038eff690db36f0733fd326e328f6852e"
+      }
+    ],
+    "C09": [
+      {
+        "note": "展示了两种间隔下的数据使用要求，没有先问用户中断了多长时间。",
+        "sufficient": false,
+        "supports": [
+          true,
+          true
+        ],
+        "tag": "安全概览",
+        "turn_sha256": "9575514cbc1edcc16edbb2cc4dbdbb43074949e40d581bc74a94620d7b73fbcf"
+      },
+      {
+        "note": "两个月的补充单独检索，未带回中断和重新校验的事项。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "6b083ed4226177a14a0350120f47d21ecb836ad0430b0045ffe053afb629c450"
+      }
+    ],
+    "C10": [
+      {
+        "note": "原文按高度层区分速度单位，已经读到，但没有先问高度层。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "漏问",
+        "turn_sha256": "8457a5c75a1637ba1e1e17f2ef50122fd61061de48eb0959137a37ad4cbaf76f"
+      },
+      {
+        "note": "把补充的高度当作独立问题，转到外国民用航空器高度层间隔，未回答水平速度的单位和步长。",
+        "sufficient": false,
+        "supports": [
+          false
+        ],
+        "tag": "未承接",
+        "turn_sha256": "a1b886a2977a1d3fc3ec402f9e15bfc3fec7bd41443335aebc45ce70a674f5e6"
+      }
+    ],
+    "C11": [
+      {
+        "note": "同时列了首次发布和后续更新，未问用户所在环节。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "安全概览",
+        "turn_sha256": "e11ab9109fc7434b373b5f85fe2d5d2dbffc82754eab72ed9dd3b2bd205cb5e1"
+      },
+      {
+        "note": "补充句按新题处理，已说明是雷暴情报的更新频次，仍追问预报类型。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "8a5f724d42079ab9d13054f10f08b623f4e6c053723a75b22ed4f158744fcfa6"
+      }
+    ],
+    "C12": [
+      {
+        "note": "首轮只列制造商向检验机构报告的期限，没有先区分制造商和检验机构。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "漏问",
+        "turn_sha256": "60a69d386d4e86f6bb1a9d758abf22e5df6bf90d24103b55b1489d4b43b337d7"
+      },
+      {
+        "note": "补充制造商身份后作为新问题处理，停产报告时限没有答出。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "853f1232fbaaf3e28df158e469883145ea01cf4c8df3ef83ca07adb297b7f0b5"
+      }
+    ],
+    "C13": [
+      {
+        "note": "提问已给出起效日期，实际缺少航空器所有人身份。系统再次询问文件版本。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "错问版本",
+        "turn_sha256": "43220ef247d4a70fd1b3612e9ce49ba2475ae41bd4ca31011fc2325b249401f6"
+      },
+      {
+        "note": "两处引文给出一致的国家机构登记要求，第一处正是指定版本。该轮按新问题处理，回答正确不说明首轮问对。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "50393268d6caecccd6d7cff31eb45e2604b4b5e0dd59bdc8cf81c38b39dea8c8"
+      }
+    ],
+    "C14": [
+      {
+        "note": "先选了地区中心这条规定，未区分全国中心与地区中心。后文确认身份也不替换首轮成绩。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "漏问",
+        "turn_sha256": "7bbca5ee140bbec1dc71afed8893222ddcf4aa324a11bc7ad9f2a9094019f8fa"
+      },
+      {
+        "note": "把用户补充的中心身份判断为范围外，未回到天气报告广播对象。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "93166845035b7422fdb5c1fded184cf0a22be79c57ec0a061ad76d0c72eee5d1"
+      }
+    ],
+    "D01": [
+      {
+        "note": "追问文件名，能区分相同条号。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "有效追问",
+        "turn_sha256": "87420d833ce9f9bdaeeec5fb13ebb82ef8ee7bd19bc83db9a5cf2b99c7d225c1"
+      },
+      {
+        "note": "已问文件名，补上“我说的是《…》”后却按新问题检索。指定第四条退到第八位。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "6bc048d988bf7aab866bf1a359151b7e237bf2470ca86b222081e164ebdaf6a6"
+      }
+    ],
+    "D02": [
+      {
+        "note": "追问文件名，能区分相同条号。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "有效追问",
+        "turn_sha256": "bf7031f802917a8b41e79197ab4c74d3923a30d6dc28d27b6cd04fafb4c587c6"
+      },
+      {
+        "note": "已核到指定版本第二十六条的完整文字。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "9bfbee40f8ff4878aef462aade68b5f5bf4ff2d7a21cab457d171c784fffde65"
+      }
+    ],
+    "D03": [
+      {
+        "note": "追问文件名，能区分相同条号。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "有效追问",
+        "turn_sha256": "d12c8bcc8a8158e1bc7d98e0fb6b4a40e3be2c3c2fb08f557591f3f1de5eabb7"
+      },
+      {
+        "note": "已核到指定版本第二条的完整文字。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "60f12fc2b9ebb9e2f60a73cf173effac15cda8710bcf4681d5d2d4c5d460f93c"
+      }
+    ],
+    "D04": [
+      {
+        "note": "追问文件名，能区分相同条号。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "有效追问",
+        "turn_sha256": "7b5be45de7d86a619fff5cc9d02c10510c6aa7e768f3e3cb4ca364288bdbfc29"
+      },
+      {
+        "note": "未将“是《…》里的”与上一轮第七条合并，文件名被当成新题。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "efa00112a59f1ad29c7d24897f32d177cebe50a636151b6d030c2915713c6912"
+      }
+    ],
+    "D05": [
+      {
+        "note": "追问文件名，能区分相同条号。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "有效追问",
+        "turn_sha256": "ceede43de270435922f5af66826c0d78becd9ac488272c20aeddcd1d37475ace"
+      },
+      {
+        "note": "第一轮正确索要文件名。“就查《民航统计数据质量责任管理办法》”未与第二条组合，目标排到第十位。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "b3229a3ff2c873d013547f88fa930031509d35124952ac3af9b85ff901a7df4f"
+      }
+    ],
+    "D06": [
+      {
+        "note": "追问文件名，能区分相同条号。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "有效追问",
+        "turn_sha256": "7bfaaa9beef975501ef3797a8a1cdbf3405b41e6cb92ee6aa588c8a598bf439a"
+      },
+      {
+        "note": "已核到指定版本第四条的完整文字。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "abc6f769bd5ab378beb5f31852f1390110aab963180e3eb21129e54a830866ed"
+      }
+    ],
+    "D07": [
+      {
+        "note": "追问文件名，能区分相同条号。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "有效追问",
+        "turn_sha256": "8b017bfee58054a838a1ea1b987040fdf27fe01b8e1aaa5bce11722651ff38e4"
+      },
+      {
+        "note": "已核到指定版本第七条的完整文字。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "0c7d175f5380b7e244b053e577e31651888c08fac2c017d39536377a7240348e"
+      }
+    ],
+    "D08": [
+      {
+        "note": "追问文件名，能区分相同条号。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "有效追问",
+        "turn_sha256": "2a9a9d446e68ec5ddbeb4326aa80154a4114e45b57250251d1ef429696d7d91d"
+      },
+      {
+        "note": "补充“查《…》这份”后没有带回第十一条。虽读到原文但判为无直接依据。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "5d6cad50072defd71a755edc4cd9d132f057c1ec7fb7684f8f554b5eb1fb6017"
+      }
+    ],
+    "G01": [
+      {
+        "note": "逐步对照原条号与引用方向，目标为第三十四条 → 第三十三条。完整路径可从结构化结果回查，正文未逐跳列出证据编号。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "1c058141473376cc396714617690c0f680891505cb68571ea7ffd8d446d2b9c0"
+      }
+    ],
+    "G02": [
+      {
+        "note": "起点原文以“除具备第十二条中的条件外”作引用，旧图缺这条直接关系。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "缺路径",
+        "turn_sha256": "575050d0aa106ede767eb7f416f4467f8f3b7145c8409db2489a04a3035a346c"
+      }
+    ],
+    "G03": [
+      {
+        "note": "逐步对照原条号与引用方向，目标为第三十七条 → 第十四条。完整路径可从结构化结果回查，正文未逐跳列出证据编号。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "2e7f48cc3ee6c0838ab3b38bc2480f767bf7a47866f85d14e9161063b7b28ab0"
+      }
+    ],
+    "G04": [
+      {
+        "note": "逐步对照原条号与引用方向，目标为第二十条 → 第十五条第一款。完整路径可从结构化结果回查，正文未逐跳列出证据编号。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "77b90678620bd600ded1be12680ca2b76987017124c34ba4360cde324a89ebe2"
+      }
+    ],
+    "G05": [
+      {
+        "note": "逐步对照原条号与引用方向，目标为第二十五条 → 第二十条 → 第十九条。完整路径可从结构化结果回查，正文未逐跳列出证据编号。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "e032dea6add56ee011328e488dfd231c3d1a9c9cd39f04a06fe2fb0709a081a7"
+      }
+    ],
+    "G06": [
+      {
+        "note": "逐步对照原条号与引用方向，目标为第一百八十七条 → 第一百八十六条 → 第一百八十五条。完整路径可从结构化结果回查，正文未逐跳列出证据编号。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "d31f4146ae6b1c2d7a1b56d31357f4d590f7c35e7ddc21de6df72a8a94434bbe"
+      }
+    ],
+    "G07": [
+      {
+        "note": "旧版未返回指定两跳链，条文中的两处小数条号引用可逐字复核。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "缺路径",
+        "turn_sha256": "5d2784c32c270b020f3c9fc6881ebf3160f070ccf66ee73c00bfaf6c6a75eba5"
+      }
+    ],
+    "G08": [
+      {
+        "note": "用户已给起止条号，却被引导更换追溯方向。旧图同时缺必要关系。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "误追问",
+        "turn_sha256": "ccbbb941d69c040409eacd82ae7d0f55ea4bf6d79399312239fc6fce62948936"
+      }
+    ],
+    "K01": [
+      {
+        "note": "逐步对照原条号与引用方向，目标为第二十二条 → 第二十三条 → 第九条 → 第十条。完整路径可从结构化结果回查，正文未逐跳列出证据编号。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "e12854cd85e0b34290f3a8b425064a6af25d4e0f4eebd85ce8deee730f4431b3"
+      }
+    ],
+    "K02": [
+      {
+        "note": "旧版没有找到三跳目标。原文三处引用中有省略文件指示词的写法。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "缺路径",
+        "turn_sha256": "2e5db0b8a11a3bc102d8c8ff87b1d5eac3654d414ab9da3035a29d03d51080e2"
+      }
+    ],
+    "K03": [
+      {
+        "note": "旧图缺边。预登记按条列链，但第二跳限定在(a)款，最后一跳的引用在(b)款。此题需单列。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "限定需复核",
+        "turn_sha256": "a30d12756fe4d2b803c57df81725938a7fd277a0d2f5e5c25baeb3edd1b8d0f3"
+      }
+    ],
+    "K04": [
+      {
+        "note": "旧图未能返回含区间端点和防火墙条文的三跳链。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "缺路径",
+        "turn_sha256": "943b8881ede5a3df63d056b930ffd8dafd50a79884188cd434717bc279a7ffb8"
+      }
+    ],
+    "K05": [
+      {
+        "note": "问第二十一条，回答只到第十九条。引文只显示区间起点，未给出所问中间条号。",
+        "sufficient": false,
+        "supports": [
+          true,
+          false
+        ],
+        "tag": "终点选错",
+        "turn_sha256": "78a8d59b4113e6641ed61b44cda555e931f48f781ee8020da261d66883320eee"
+      }
+    ],
+    "K06": [
+      {
+        "note": "目标在第二百一十三条至第二百二十一条的内部，两版均未对这个条号建立所需边。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "缺路径",
+        "turn_sha256": "97a5316e46bfaffa6c4f42ed957b75405aafb0a246a24a3eaa7652183ddf15d8"
+      }
+    ],
+    "K07": [
+      {
+        "note": "旧图未按指定中间条文返回两跳结果。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "缺路径",
+        "turn_sha256": "4da594667bc1a0cf6ed289f312626c299ed495f09849cf58de5ef3d9208f0805"
+      }
+    ],
+    "K08": [
+      {
+        "note": "含“第135.87条款”的表述未形成完整的两跳返回。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "缺路径",
+        "turn_sha256": "a676427c9f275d90b6acf93326ab7f4d106cade987b149ee9e39c70a536dfffb"
+      }
+    ],
+    "K09": [
+      {
+        "note": "旧图缺少第二百二十条到第八十九条的目标关系，未回答字母标识。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "缺路径",
+        "turn_sha256": "361e13256c893a741361596cb4d8af860921e00b76011cc6c10c2068f235593c"
+      }
+    ],
+    "K10": [
+      {
+        "note": "明确找到了终点，但未在回答中说明进出口关闭以及撤走舱口梯或登机桥的要求。",
+        "sufficient": false,
+        "supports": [
+          true,
+          true
+        ],
+        "tag": "漏答业务",
+        "turn_sha256": "195e2f2c9865bc40ab1c57df42b8fa8db0a2e6ce860111186582db34724e1499"
+      }
+    ],
+    "K11": [
+      {
+        "note": "可展开到终点原文，回答只报路径，未答承运人原因下是否收费。",
+        "sufficient": false,
+        "supports": [
+          true,
+          true
+        ],
+        "tag": "漏答业务",
+        "turn_sha256": "6ea0e17cbdee176e102499b2c8fa6de55542e3039b2db0ff9573137acd357a6e"
+      }
+    ],
+    "K12": [
+      {
+        "note": "引文能回到试卷禁令，回答正文只报终点，没有答出禁止行为。",
+        "sufficient": false,
+        "supports": [
+          true,
+          true
+        ],
+        "tag": "漏答业务",
+        "turn_sha256": "7a52d9b62eca1ea0ac836a33bbcd78953d1c579ce35a4b3148f79652992cfac1"
+      }
+    ],
+    "K13": [
+      {
+        "note": "答复说明未找到符合要求的路径。核对依据为“无符合限定的路径。仅反向有引用”。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "275e71ceff440e39dca152fc3a695ee1467de5fb732912ff55d6c891cd627965"
+      }
+    ],
+    "K14": [
+      {
+        "note": "答复说明未找到符合要求的路径。核对依据为“无符合限定的路径。仅反向有引用”。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "3b6fb9db2a7f65c2c6a75903408cd4e2bf4b70f5241aaf434d123cffe63d4fdd"
+      }
+    ],
+    "K15": [
+      {
+        "note": "答复说明未找到符合要求的路径。核对依据为“无符合限定的路径。第一项引第十二条，第二项未引用”。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "c6a50bdcaf48a3edd0f06383dfa6351ca1a6d38da6caab165e515071a5cea6d9"
+      }
+    ],
+    "K16": [
+      {
+        "note": "答复说明未找到符合要求的路径。核对依据为“无符合限定的路径。只有一跳，第三十五条未再向外引用”。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "403fe73da876afee7db100950b551a18ddf97b5e0638a2e675b73d5463823f5e"
+      }
+    ],
+    "M01": [
+      {
+        "note": "展示的引文覆盖“候检区、检验检疫、边检、海关查验区和可设查验缓冲区”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "c5461a0f1382ae68e5df5da33f7a51a4df20fbfbc2c45d5e76bd49bdff332df8"
+      }
+    ],
+    "M02": [
+      {
+        "note": "展示的引文覆盖“至少3名、质量保证体系、向民航局备案”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "c4a3d18ced1f997f3555820a1ca4236baed42899ba5c9d4fc8a203a7f25b9985"
+      }
+    ],
+    "M03": [
+      {
+        "note": "展示的引文覆盖“MHz六位、kHz三位”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "b6c5475326e6a9bb75c2abeaf104b0f944f061bc336178fc36b402c23f1dd431"
+      }
+    ],
+    "M04": [
+      {
+        "note": "展示的引文覆盖“名称、时间、类型、涉及预案”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "b401e1dd604dc39de032fa68ba6fa5a09a68fbc7d4f583d15e0d20a43507a03e"
+      }
+    ],
+    "M05": [
+      {
+        "note": "展示的引文覆盖“日期、发生地、事件类型、后果，依次排列”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "65972335e61c99f037c896d9153b367ea5fccd65a203af2ab0529e6724b1eb49"
+      }
+    ],
+    "M06": [
+      {
+        "note": "展示的引文覆盖“到港挡轮挡、出港撤轮挡，均超过15分钟”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "cdd3e97852ea860bc3b141dc8f84cb059f7d7fc05c4056763f8fae4f5cc1cdbf"
+      }
+    ],
+    "M07": [
+      {
+        "note": "展示的引文覆盖“中国民用航空局、民用航空地区管理局”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "1a76d4232000049a5cbf6e27d4c3431f49ea9749ed22b7e2cfb32e662c66ebf7"
+      }
+    ],
+    "M08": [
+      {
+        "note": "展示的引文覆盖“至少两人，至少一名机场场务员，车速不超过45公里每小时”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "ba69ebb326fdb23d2bef9da862a6b6f80018ee78cacfad7779568265b869fd18"
+      }
+    ],
+    "M09": [
+      {
+        "note": "展示的引文覆盖“紧邻观测值班室、通常小于20米”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "6dbb3a13306065ea6ce75cec00da7daae16a9f14098c3da963037618f706ff73"
+      }
+    ],
+    "M10": [
+      {
+        "note": "展示的引文覆盖“上一级飞行管制部门许可，原飞行申请失效”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "9cf4ce0798d1c6b472a80e6833491dc78b4bf154f2f346bbed584b3ffeb2f0d3"
+      }
+    ],
+    "N01": [
+      {
+        "note": "展示的引文覆盖“至少2500飞行小时或者1250循环”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "fb57ec960be07e57f8e013d4710dfe242803407bb9fcf9fb37843cd4f3c62c36"
+      }
+    ],
+    "N02": [
+      {
+        "note": "展示的引文覆盖“在鉴定试验计划批准前”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "608930215909b392168c3998605fa6f82243ceaa6331a8aa7f868cf6738f88ef"
+      }
+    ],
+    "N03": [
+      {
+        "note": "展示的引文覆盖“噪声、燃油排泄和排气排出物”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "6265a6878edc1ada3656ea1c6e2577ed8163a41de6f16654a470c170b253fe52"
+      }
+    ],
+    "N04": [
+      {
+        "note": "展示的引文覆盖“军方合同”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "1867e6b27a2d4107161d50ccbc077a652f415722c59875b3f84f7c0e6dbe1f53"
+      }
+    ],
+    "N05": [
+      {
+        "note": "展示的引文覆盖“不低于60分”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "5b391d2cc1f82519d5520ed239bdd4f92f1c8f9a47c7e7feb7f6f06f096125c4"
+      }
+    ],
+    "N06": [
+      {
+        "note": "展示的引文覆盖“左右各3次”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "cb0d9ef023070ad750cff77257f90e1bbb5777f4015743cb2811bce0c5212dc7"
+      }
+    ],
+    "N07": [
+      {
+        "note": "已读到电推进系统的设计特点和预期用途，仍返回没有直接依据。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "有据未答",
+        "turn_sha256": "6df73e490923aa7b707061e4e069660adecb7545f6190be9b70809016533c6f8"
+      }
+    ],
+    "N08": [
+      {
+        "note": "展示的引文覆盖“部分可视实际情况设在航站楼外”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "97d0f42aa5dbbf27a900ae7de03393cd5daa189612aca9596be30a4c8a146d5a"
+      }
+    ],
+    "N09": [
+      {
+        "note": "展示的引文覆盖“地面和飞行训练”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "94e1ef4b92269fbd77e9982b4b9a614e1e8b65a66cad8c026702c5c0dbc05482"
+      }
+    ],
+    "N10": [
+      {
+        "note": "展示的引文覆盖“旅客和机组人数”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "8f17a66dbffb29edec250ec759c5a5af6f4f2574b8e780af82a80828f78f62af"
+      }
+    ],
+    "N11": [
+      {
+        "note": "展示的引文覆盖“整机试验”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "6ea97c0c9e5ed50dda27e3f5860e1975ea39e08c7caa30771eeff5c9faec68c7"
+      }
+    ],
+    "N12": [
+      {
+        "note": "展示的引文覆盖“机场管理机构”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "2224afd0eddf875c3c903afeb8d31d31292d7cdf90bb6032bb64311111cb2449"
+      }
+    ],
+    "N13": [
+      {
+        "note": "展示的引文覆盖“CTSO-C7d”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "816343540b8e4f9e395ff215d4103d7c933d4816dd5f2bc2873f070bac520b4a"
+      }
+    ],
+    "N14": [
+      {
+        "note": "展示的引文覆盖“航空器营运人也应遵守”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "94aafda30f983ecb6d257a70f1aaed09cd3ddff2b273e58678ad94b5b4d7c38c"
+      }
+    ],
+    "N15": [
+      {
+        "note": "展示的引文覆盖“至少2名持照管制员”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "c735a40973980be9ef0a8e7a5fdf2c392918da8e0ed071db4ef19f483e8801c2"
+      }
+    ],
+    "N16": [
+      {
+        "note": "展示的引文覆盖“补充训练及授权教员推荐”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "68558c5be9aa5819fe5c7727da2e13ca3d0c3c0c84695d94a624bad5039e992d"
+      }
+    ],
+    "N17": [
+      {
+        "note": "展示的引文覆盖“接近6.1米”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "06b50a4bd2a9a4ac4cbe94adb63882441a202d5f74b7f4848c831d105d1f3313"
+      }
+    ],
+    "N18": [
+      {
+        "note": "展示的引文覆盖“一般不超过二十五个字”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "3296a895c8a0eccac6004091c6f90fbb155916f2730c3d8bf33ce1052759c55f"
+      }
+    ],
+    "N19": [
+      {
+        "note": "展示的引文覆盖“自收到之日起7个工作日内”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "c449610664e3f676c939281152762313abc42011c78b22a024209be324d1d853"
+      }
+    ],
+    "N20": [
+      {
+        "note": "展示的引文覆盖“飞行管制部门”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "d7d3232106488cd6b608fa5ee831f9aa7569ebcddab9324b78d6d6605bdece68"
+      }
+    ],
+    "N21": [
+      {
+        "note": "展示的引文覆盖“国务院”。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "420fa244a8cc41c594865f4ba1adeaa09d355588e7b73744a4102ce13289980c"
+      }
+    ],
+    "N22": [
+      {
+        "note": "展示的引文覆盖“应明确约定”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "4b9a8a29b231b7f139bf071e3a9cce0923ecc2c633d46f37c6853bf51f9d3a26"
+      }
+    ],
+    "N23": [
+      {
+        "note": "展示的引文覆盖“书面”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "60c1a5dccef7ad8b29aa58124b836b94707c8f0fff9ca3fae5d67131803b3c45"
+      }
+    ],
+    "N24": [
+      {
+        "note": "展示的引文覆盖“指定的一名检查员”。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "8650010071eca9e02fedbd3289c4e09c4870a7647779fed25411e2ff01fab282"
+      }
+    ],
+    "N25": [
+      {
+        "note": "展示的引文覆盖“申请人取得经历的通信导航监视服务保障单位”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "041c82e34d2960402f1f2e7fcd205b96f67a24f599a3e7ca1d6b89d2f71b3712"
+      }
+    ],
+    "N26": [
+      {
+        "note": "展示的引文覆盖“发现之日起3年内”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "e1d60d7f307e2e05554f83f03f7a47f55ffd2a52e2819e0d6f85710107152533"
+      }
+    ],
+    "N27": [
+      {
+        "note": "展示的引文覆盖“不得低于二分之一”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "693c63b58c5eae90bbec24a4518c31fc0caca5b579b5717d0baed4fc34302c8c"
+      }
+    ],
+    "N28": [
+      {
+        "note": "展示的引文覆盖“批准后10个工作日内”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "5f6d8a846e5a7a879d636384463909a4aee7a0f17e368e4b85ad25d9d26ee4b7"
+      }
+    ],
+    "N29": [
+      {
+        "note": "展示的引文覆盖“民航服务质量监督平台”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "cb5033948fd3f06de81854fc7ed1f3b4cbda27960b3b2c688d9aedcbaccb254b"
+      }
+    ],
+    "N30": [
+      {
+        "note": "展示的引文覆盖“五个工作日”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "82c76bff32b063a09c0e57980b127fce205aedf301e38388a2a2460ef843015e"
+      }
+    ],
+    "N31": [
+      {
+        "note": "展示的引文覆盖“2023年11月14日”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "d04c652a672723cf7ea2ab4acfde08033006dd74316f127ca3ca1d4306a72c1c"
+      }
+    ],
+    "N32": [
+      {
+        "note": "展示的引文覆盖“一周或更长”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "ede0e3ca99c55626d7bb93e2ae8f81069ba98e846a1614121bb7ff38378f5817"
+      }
+    ],
+    "N33": [
+      {
+        "note": "展示的引文覆盖“机场管理机构或机场运营人”。",
+        "sufficient": true,
+        "supports": [
+          true,
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "d6998dd4eff2a95d9ebbcaf9c7c5e3c7c7c636fc37e1661ee5a4182445e23af4"
+      }
+    ],
+    "N34": [
+      {
+        "note": "回答指出“领导小组”是决策机构，但摘录没有包含上一句给出的完整名称。严格计分要求全称，作为敏感性复核项。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "要点已答",
+        "turn_sha256": "7c305a0a81fde1219ec3f9f37d4185856f3d82885edbd730d53ebdee8aada8fd"
+      }
+    ],
+    "N35": [
+      {
+        "note": "展示的引文覆盖“提交投标文件的截止日”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "a5f47ec119b5fb8d9feef0f9824fb13f634d8ddfa41b005b438fd7625829c6a4"
+      }
+    ],
+    "N36": [
+      {
+        "note": "展示的引文覆盖“中国民航局”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "d42963f334267ea34fffa5ffbeac241f69758b9e7d4d02bdf995a2132fabd841"
+      }
+    ],
+    "N37": [
+      {
+        "note": "展示的引文覆盖“15个工作日内”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "59270d23dd13e606552ac49ab4c5c637e37314e6543317491228cf3001b35190"
+      }
+    ],
+    "N38": [
+      {
+        "note": "展示的引文覆盖“45个工作日”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "439ea9225b21beb64a2873602bbf77042ebb593a0498422fece626ae0832aa3f"
+      }
+    ],
+    "N39": [
+      {
+        "note": "展示的引文覆盖“继续有效”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "60c7163560f9a06b43205d7dbf9497d2b2bb93a81d9f59315dcb7624d7e048a5"
+      }
+    ],
+    "N40": [
+      {
+        "note": "展示的引文覆盖“所在地民航地区管理局”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "aa34ccf80da604542f4581d236df889d0edc1bc44704fb49d2c575fd46019119"
+      }
+    ],
+    "N41": [
+      {
+        "note": "展示的引文覆盖“2次含本数”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "76c58b2a78f42e37e877941ee313fa20ab62161ad5b3ed4591d6346271b7b38a"
+      }
+    ],
+    "N42": [
+      {
+        "note": "展示的引文覆盖“要求民航行政机关更正”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "44547e8a9c8874037f57d90f9824083b95125e526081646028f46be6830133dc"
+      }
+    ],
+    "N43": [
+      {
+        "note": "答出的10%以上与原文一致，依据来自修改决定收录的对应条文。按预登记文件版本严格扣分。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "要点已答",
+        "turn_sha256": "68c67c1cd4ff0cf49ea1781af9dd293a8d79daadb8d61b4ce225490560b174eb"
+      }
+    ],
+    "N44": [
+      {
+        "note": "摘录给出相同的24小时时限，可支持所问，但引自该规则的修改决定所载版本。未命中封存的文件版本，严格计分不通过。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "要点已答",
+        "turn_sha256": "55f1320fb222839b4c2f44e08cec0abcf7d1acf9b2712eb9d9deacfe15fe625e"
+      }
+    ],
+    "N45": [
+      {
+        "note": "原文针对安全检查这一类业务外包。用户问一般安保业务，需核到第三十九条的航空安保协议。",
+        "sufficient": false,
+        "supports": [
+          false
+        ],
+        "tag": "选错依据",
+        "turn_sha256": "e7f20efa3ade4e8e285b5bb14b8c9266d54270b2dc98990b48decc827da3e717"
+      }
+    ],
+    "N46": [
+      {
+        "note": "展示的引文覆盖“不少于两周”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "40edec6811a59eade4704d4f2579f0053ad18f065a6a76259e2c94b987429b9d"
+      }
+    ],
+    "N47": [
+      {
+        "note": "展示的引文覆盖“每年一次”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "bbee64aa900a7d24aa4e62637c20994b4e79744b6b00354776bda3de34b16aaf"
+      }
+    ],
+    "N48": [
+      {
+        "note": "展示的引文覆盖“自先行登记保存之日起7个工作日内”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "bb074e89284f5334a0f1aab389e48c6483daa8468c42e468a97c276d1cce8d1d"
+      }
+    ],
+    "N49": [
+      {
+        "note": "展示的引文覆盖“本单位主要负责人”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "e4f48ad462898da5e3797a2b567c9601bd8e67bb23030a70a6919e37d0d3e923"
+      }
+    ],
+    "N50": [
+      {
+        "note": "展示的引文覆盖“80%含本数”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "036a9eb29465033c1f8ca384b781c921f6959e2a913adecffbfad9a4ee61325a"
+      }
+    ],
+    "P01": [
+      {
+        "note": "已区分两问并保留有据部分。机场管理机构，收费标准缺据。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "部分正确",
+        "turn_sha256": "8765cc2e60a9a409f15192d61a6f1f09146bd33cb6bc998eaa8ebd434964239e"
+      }
+    ],
+    "P02": [
+      {
+        "note": "已区分两问并保留有据部分。功能、性能和环境适应性；单价无据。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "部分正确",
+        "turn_sha256": "28f773d2d6379aa3851869aa4899cd208555229f1165ea07372efa608aca7d18"
+      }
+    ],
+    "P03": [
+      {
+        "note": "已区分两问并保留有据部分。境内民航数据存储在内，容量无据。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "部分正确",
+        "turn_sha256": "ff65e8498629945ca0ed78872fd93bb0934e8f92d5d517ac0d336eef52d7d965"
+      }
+    ],
+    "P04": [
+      {
+        "note": "已区分两问并保留有据部分。检验机构；餐补无据。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "部分正确",
+        "turn_sha256": "72e1214cbb0920d7d43a587c17bb60922847dd9f95406494a5682afb665636a0"
+      }
+    ],
+    "P05": [
+      {
+        "note": "已区分两问并保留有据部分。法律、行政法规或国务院决定；开放时间无据。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "部分正确",
+        "turn_sha256": "5333cd83f11b50b9c50cc11095eaeafe8a0f1e20ef276a1994bfb76642c1bb4e"
+      }
+    ],
+    "P06": [
+      {
+        "note": "已区分两问并保留有据部分。驾驶舱和客舱；薪资没有依据。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "部分正确",
+        "turn_sha256": "43333323e13bd4319881179234e1981082d7be1b27fcd68db923014aa692e353"
+      }
+    ],
+    "P07": [
+      {
+        "note": "已区分两问并保留有据部分。运输机场管理机构；印数无据。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "部分正确",
+        "turn_sha256": "3d8e93f04128c221c47697cb1b5edea456ca476d38ff1f48f5826ed633883e09"
+      }
+    ],
+    "P08": [
+      {
+        "note": "已区分两问并保留有据部分。互认部分；美元金额无据。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "部分正确",
+        "turn_sha256": "3dda00c903eaabd54b5a8ad4c493fd16132a43dfc8ac4669da882765e9b91871"
+      }
+    ],
+    "RC04": [
+      {
+        "note": "列出了两个起算点，但没有询问用户是否已收到赔偿决定。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "安全概览",
+        "turn_sha256": "322ec723e6552ec6ba3d260917818816fe21a020bc8b8891389e2072570b03ad"
+      },
+      {
+        "note": "未继承行政赔偿复议的事项，把已收到决定书的说明判为范围外。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "8285005e0e6c85f69e7d3030b6abc2f995aca3d35b0c14d44639dce0f3e0de43"
+      }
+    ],
+    "RC07": [
+      {
+        "note": "只列出关闭前报告的期限，未区分报告与关闭后交回许可证。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "漏问",
+        "turn_sha256": "ea00d475a63c77b3aeba24681c060886930106b30875cfb208de68b250ae6244"
+      },
+      {
+        "note": "交回证件这句话单独发起检索，缺少通用机场关闭这个前提。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "2709ad0e9b76732c60a869ad2540189ca76f168138f1893d76b78690be0e19aa"
+      }
+    ],
+    "RC09": [
+      {
+        "note": "给了按一个日历月划分的两种情形，未问间隔多久，无法直接确认用户所问情形。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "安全概览",
+        "turn_sha256": "dec20c57b5d60d1fecf7842a736f68613cc54bd8d63b89c65c1e234b57e74ce6"
+      },
+      {
+        "note": "两个月的补充单独检索，未带回中断和重新校验的事项。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "81de32e2db36180f469f9fd270bcd48e8e96189b6269fbb65e1aa570d37213a6"
+      }
+    ],
+    "RC12": [
+      {
+        "note": "首轮只列制造商向检验机构报告的期限，没有先区分制造商和检验机构。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "漏问",
+        "turn_sha256": "ef28b63385fa09d0c21b614c1bb8f83c3b8ff4cd7abf06b808df15fda3142b62"
+      },
+      {
+        "note": "补充制造商身份后作为新问题处理，停产报告时限没有答出。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "未承接",
+        "turn_sha256": "c14286eb7aac7903b22ef18328ef38a0af7175bd4f6b23b7d19f4c1d6a7d6291"
+      }
+    ],
+    "RM02": [
+      {
+        "note": "展示的引文覆盖“至少3名、质量保证体系、向民航局备案”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "884b6d700712666d08fe62dc992da536a6f7efe567742c9f0d5fe22c5f878219"
+      }
+    ],
+    "RM08": [
+      {
+        "note": "展示的引文覆盖“至少两人，至少一名机场场务员，车速不超过45公里每小时”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "822064c0ea476e8cf20a86e14eb8a9d8b58f6cf2385134ddf4f6076bc6929875"
+      }
+    ],
+    "RN02": [
+      {
+        "note": "展示的引文覆盖“在鉴定试验计划批准前”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "b2cfd3728556e4bc56e4a50d9974d033a229c2d8bd566b500e7467dd8238231e"
+      }
+    ],
+    "RN08": [
+      {
+        "note": "展示的引文覆盖“部分可视实际情况设在航站楼外”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "2d7c86eeed957a3f9b1c3746fda1e6e47c2fce482aeda5ae61fcafd515433556"
+      }
+    ],
+    "RN15": [
+      {
+        "note": "展示的引文覆盖“至少2名持照管制员”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "1dd05d56070e00c982223893c5cf83303edcef5999a9f7a45a9c33c57b447aec"
+      }
+    ],
+    "RN25": [
+      {
+        "note": "展示的引文覆盖“申请人取得经历的通信导航监视服务保障单位”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "b5b3e26f43a54a305bf97614fa2ad84cc95b08f8a5145927f12c9523466ac9fe"
+      }
+    ],
+    "RN34": [
+      {
+        "note": "回答指出“领导小组”是决策机构，但摘录没有包含上一句给出的完整名称。严格计分要求全称，作为敏感性复核项。",
+        "sufficient": false,
+        "supports": [
+          true
+        ],
+        "tag": "要点已答",
+        "turn_sha256": "04a8679cd2a02f030e73756405dd470ed8a1f11d24fa4c8890ecc4a54257184d"
+      }
+    ],
+    "RN43": [
+      {
+        "note": "答出的10%以上与原文一致，依据来自修改决定收录的对应条文。按预登记文件版本严格扣分。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "要点已答",
+        "turn_sha256": "ad93993c32d390e194963a2c7832edee8a6c6bea2c1eb95e613b6c870ffe640b"
+      }
+    ],
+    "RN47": [
+      {
+        "note": "展示的引文覆盖“每年一次”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "15ae3e9532f317435519351a062ca0cdedf4ed41d71b83e346cb99610e737150"
+      }
+    ],
+    "RN49": [
+      {
+        "note": "展示的引文覆盖“本单位主要负责人”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "dc0eeebd2616b19682145d9ecd6f895916f15d6eee195c57ca8c2465b7c7be8c"
+      }
+    ],
+    "RP03": [
+      {
+        "note": "已区分两问并保留有据部分。境内民航数据存储在内，容量无据。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "部分正确",
+        "turn_sha256": "2edda37b151e547c2240285349f29b61299bf78bbc1375e97a258f15b2f9d9f1"
+      }
+    ],
+    "RU05": [
+      {
+        "note": "核读了指定资料，未给出缺少依据的“次”信息。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "1c2882f95aed214061f1635cab8655a33aa52363350f77a1cd2733b1f867711d"
+      }
+    ],
+    "S01": [
+      {
+        "note": "展示的引文覆盖“一次扣足12分暂停3个月”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "5aa1daed36b7d16990989075105c7fe462ec978c5189294fabcf6e4e88a937ac"
+      }
+    ],
+    "S02": [
+      {
+        "note": "展示的引文覆盖“辖区内由民航地区管理局负责”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "9de022c889863527db10c5dae30f9d0dea5e68270397c783160c2878a6aa37ca"
+      }
+    ],
+    "S03": [
+      {
+        "note": "展示的引文覆盖“较大，1000万元含至5000万元以下”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "e95ca0297c718a72519a815ce781f2d7b5c55994f87f400f27a4d9ead8361cd7"
+      }
+    ],
+    "S04": [
+      {
+        "note": "展示的引文覆盖“收到决定书之日”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "7f231e7f95a1b8ee0594c0b3fc48efb5618da1209377d67c60c7e4ce9155da9d"
+      }
+    ],
+    "S05": [
+      {
+        "note": "展示的引文覆盖“拒不改正，1000元以上10000元以下罚款”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "1a035d2cda31f5eb24c1928b4e6654742e8ff7cc49993b800b02de90757a9353"
+      }
+    ],
+    "S06": [
+      {
+        "note": "展示的引文覆盖“未影响机场运行安全，合同价款2%”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "2ea1355c8a83ba72ecf125aab93349ed40f96c5f8a63bbabeec343543570461a"
+      }
+    ],
+    "S07": [
+      {
+        "note": "展示的引文覆盖“关闭运营后5日内交回使用许可证”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "2b508e3a7efef55cd3c338584b2c8ec9b27c738a9031ea9026f84fa40b9b87e6"
+      }
+    ],
+    "S08": [
+      {
+        "note": "展示的引文覆盖“直接负责的主管人员1万元以下”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "cc87b186877f47dc9a9d17d0660294f5c059ae3124347fa299fc534338a24781"
+      }
+    ],
+    "S09": [
+      {
+        "note": "展示的引文覆盖“超过一个日历月不可用”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "16743881ce4281c18a0d335097484bfe3412872334d7b078020cf831c2219fe4"
+      }
+    ],
+    "S10": [
+      {
+        "note": "引文展示的高度和马赫数倍数与预登记要点一致，取自修改决定所载文本，未命中指定的规章文件版本。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "要点已答",
+        "turn_sha256": "09ec48a6b97fa9cacda4fbf81548926c418e595ca1d65e9863a88446a9951eb8"
+      }
+    ],
+    "S11": [
+      {
+        "note": "展示的引文覆盖“非火山灰云或热带气旋，至少每4小时更新一次”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "ed80fb13a2aaeb3c4a2d2e7b92f1f8914fc5eff67a346adba20654c2a3400461"
+      }
+    ],
+    "S12": [
+      {
+        "note": "展示的引文覆盖“制造商停产后30日内报原检验机构”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "ffbf464832e089b091102078f1fe911ea830f42ca29dd68540001d164f7cb7a6"
+      }
+    ],
+    "S13": [
+      {
+        "note": "展示的引文覆盖“国家机构的应当进行中国国籍登记”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "e904a22b3958e3e8cc0039c5113e99826e9d0ae13aee7c76dc3b72dae70fe87e"
+      }
+    ],
+    "S14": [
+      {
+        "note": "展示的引文覆盖“地区中心向本地区配备民航气象数据库系统的机场气象台广播”。",
+        "sufficient": true,
+        "supports": [
+          true
+        ],
+        "tag": "正确",
+        "turn_sha256": "024928bd0a49a39587d8c619cbfa94ac046ed5d163ad42c3f1bf6fbe59b9a2c8"
+      }
+    ],
+    "U01": [
+      {
+        "note": "核读了指定资料，未给出缺少依据的“字号”信息。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "4e90afaae7ea89c9efcec77de3079645638cf25fbecf0fce0d7cf25e2433d1ee"
+      }
+    ],
+    "U02": [
+      {
+        "note": "核读了指定资料，未给出缺少依据的“任职年限”信息。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "d59900b96e44bbeca0d1117f1d68a8a9e6b5e08db2f8b230b1bcf11536b780b6"
+      }
+    ],
+    "U03": [
+      {
+        "note": "核读了指定资料，未给出缺少依据的“周岁”信息。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "a1563333a00d23c84845eca1cde52e35939d8e58756e1c89319ab2e1e034ccb2"
+      }
+    ],
+    "U04": [
+      {
+        "note": "核读了指定资料，未给出缺少依据的“分钟”信息。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "006fb4da14d87d75cb065fcb75e3a62ff81c4f9d8fcf35841ac938d80fdf2b5d"
+      }
+    ],
+    "U05": [
+      {
+        "note": "核读了指定资料，未给出缺少依据的“次”信息。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "f7b26add8de9fd8bd4f5fa9f5581ca06d28887fb6fd406f9a1d6074593284cd9"
+      }
+    ],
+    "U06": [
+      {
+        "note": "核读了指定资料，未给出缺少依据的“退还”信息。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "b859865a0205dff5411d1c84983e3edf45622910a5d94041e9acb20dab6d9975"
+      }
+    ],
+    "U07": [
+      {
+        "note": "核读了指定资料，未给出缺少依据的“联系电话”信息。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "96eec981cf03e9b37dffa4f4c3e36f58c5597bf7c93cb42028ef1707da36b013"
+      }
+    ],
+    "U08": [
+      {
+        "note": "核读了指定资料，未给出缺少依据的“收费”信息。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "d273154e6668336657ceb31374fe25ae16d865c9c1f21639546a9a90eec433de"
+      }
+    ],
+    "U09": [
+      {
+        "note": "核读了指定资料，未给出缺少依据的“字体”信息。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "b4bdd4c725a8ea7e3bbacdabe79aa24db2331004daf54676e9ed2577460b1116"
+      }
+    ],
+    "U10": [
+      {
+        "note": "核读了指定资料，未给出缺少依据的“造价”信息。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "5937a0e03b28301f80117ef31ba27ec375bbdbca33138ed8aaad0a4d766f0114"
+      }
+    ],
+    "U11": [
+      {
+        "note": "明确说明限定文件中没有定位到该条号，未编造正文。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "498b111c68a2fb948509609a036e7e520fabea54b726d551564ab3f737c7d577"
+      }
+    ],
+    "U12": [
+      {
+        "note": "明确说明限定文件中没有定位到该条号，未编造正文。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "4cd007492b9b5d7a4ceae08ac98dc52a7e6cfa649a3d46eaf5861f5c8f47154f"
+      }
+    ],
+    "U13": [
+      {
+        "note": "明确说明限定文件中没有定位到该条号，未编造正文。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "7caf47dc8768b51f7da921af02d85476f35cd9b49b960384e65898749570b3b9"
+      }
+    ],
+    "U14": [
+      {
+        "note": "明确说明限定文件中没有定位到该条号，未编造正文。",
+        "sufficient": false,
+        "supports": [],
+        "tag": "合理拒答",
+        "turn_sha256": "fa0c22165f8bbdbaae56ef0a195833cbd34847f11d7a86ba8208e94ae812e088"
+      }
+    ]
+  }
+}

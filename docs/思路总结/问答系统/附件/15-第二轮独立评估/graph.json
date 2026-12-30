@@ -1,0 +1,1060 @@
+{
+  "after": {
+    "all_edges": "bf452e99a668e346d76f6000ebba2cf749afed3a4127bbee99d4035574546a0e",
+    "records": {
+      "G01": [
+        {
+          "bound": false,
+          "key": "cl-5860bc114b3068355b33a49587bedd7de2021b580723c1f8265e7c38fe9614aa",
+          "pair": [
+            "caac-flfg-20151029_2794:F000:1512bb6890dc:U00034",
+            "caac-flfg-20151029_2794:F000:1512bb6890dc:U00033",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            27,
+            35,
+            "本条例第三十三条"
+          ]
+        }
+      ],
+      "G02": [
+        {
+          "bound": false,
+          "key": "cl-24893c8b3d317fc6e7c90d331603ec24e5606c19dac2f6fc93aec963ad353440",
+          "pair": [
+            "caac-gfxwj-20151102_8073:F001:9ebe5dbd36e3:U00014",
+            "caac-gfxwj-20151102_8073:F001:9ebe5dbd36e3:U00013",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            41,
+            45,
+            "第十二条"
+          ]
+        }
+      ],
+      "G03": [
+        {
+          "bound": false,
+          "key": "cl-8a35f5416a263f44f401aa939fc710d4e7993b71104be402054367ab6666c6bf",
+          "pair": [
+            "caac-mhgz-20220429_213093:F000:aeca75c08816:U00037",
+            "caac-mhgz-20220429_213093:F000:aeca75c08816:U00014",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            91,
+            98,
+            "本规则第十四条"
+          ]
+        }
+      ],
+      "G04": [
+        {
+          "bound": false,
+          "key": "cl-34eff239bfcbbf2ceb84753c3475e14e5d3973d264135f6a861cd860b074b49f",
+          "pair": [
+            "caac-mhgz-20210315_206814:F001:e0fa323de85f:U00021",
+            "caac-mhgz-20210315_206814:F001:e0fa323de85f:U00016",
+            "REFERS_TO"
+          ],
+          "scoped": true,
+          "src": [
+            61,
+            71,
+            "本规定第十五条第一款"
+          ]
+        }
+      ],
+      "G05": [
+        {
+          "bound": false,
+          "key": "cl-651ac9d1387cd22b16744fe2c928b6ebe0e8af94dd83e1c39d366ff3fd312fbc",
+          "pair": [
+            "caac-flfg-20151029_2777:F001:81e3a25cb7a6:U00028",
+            "caac-flfg-20151029_2777:F001:81e3a25cb7a6:U00023",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            52,
+            58,
+            "本法第二十条"
+          ]
+        },
+        {
+          "bound": false,
+          "key": "cl-8d54df8701fc355c5d3c9fb7df7d08b71e67ce239a19adc54771d8dcb49ccb16",
+          "pair": [
+            "caac-flfg-20151029_2777:F001:81e3a25cb7a6:U00023",
+            "caac-flfg-20151029_2777:F001:81e3a25cb7a6:U00022",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            5,
+            11,
+            "本法第十九条"
+          ]
+        }
+      ],
+      "G06": [
+        {
+          "bound": false,
+          "key": "cl-48e07a91f77f4032e09a1d1e58bb6d50e9f18879079ccde152be5ddafbe72ac5",
+          "pair": [
+            "caac-flfg-20251227_229597:F000:a9e95890633a:U00188",
+            "caac-flfg-20251227_229597:F000:a9e95890633a:U00187",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            59,
+            68,
+            "本法第一百八十六条"
+          ]
+        },
+        {
+          "bound": false,
+          "key": "cl-ceca10bfa5d7a6d2bd0e7e6a6f8e1df00b0afac7f9cc3c423ca7e23f58cc77b1",
+          "pair": [
+            "caac-flfg-20251227_229597:F000:a9e95890633a:U00187",
+            "caac-flfg-20251227_229597:F000:a9e95890633a:U00186",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            8,
+            17,
+            "本法第一百八十五条"
+          ]
+        }
+      ],
+      "G07": [
+        {
+          "bound": false,
+          "key": "cl-b62ed1463836ddb32c152eb2d72c6371d917002a6ca7c08fe469bf44e7a0051d",
+          "pair": [
+            "caac-mhgz-20240103_222566:F001:474019ff1ee8:U00060",
+            "caac-mhgz-20240103_222566:F001:474019ff1ee8:U00059",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            68,
+            80,
+            "本规则第92.323 条"
+          ]
+        },
+        {
+          "bound": false,
+          "key": "cl-d5e15eb4c40bfb248623382d2b0b6b963afa88617c5f62eda09ba0d5c8e80145",
+          "pair": [
+            "caac-mhgz-20240103_222566:F001:474019ff1ee8:U00059",
+            "caac-mhgz-20240103_222566:F001:474019ff1ee8:U00062",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            144,
+            156,
+            "本规则第92.329 条"
+          ]
+        }
+      ],
+      "G08": [
+        {
+          "bound": false,
+          "key": "cl-2b27149fa6a5a2219812d84c1737b33e222ef1cc77d3a2d3ca56f3ded15c9abe",
+          "pair": [
+            "caac-mhgz-20170717_45368:F000:8336fd39f5b4:U00044",
+            "caac-mhgz-20170717_45368:F000:8336fd39f5b4:U00042",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            40,
+            48,
+            "第21.112条"
+          ]
+        },
+        {
+          "bound": false,
+          "key": "cl-51e1c919f5407088046167cd9fb7caee531dac32cc445d179e9c1f8a6ec127ee",
+          "pair": [
+            "caac-mhgz-20170717_45368:F000:8336fd39f5b4:U00042",
+            "caac-mhgz-20170717_45368:F000:8336fd39f5b4:U00015",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            59,
+            69,
+            "本规定第21.19条"
+          ]
+        },
+        {
+          "bound": false,
+          "key": "cl-cfb69821d6e7cc056647b5a87f47932a37c8988ba58c464ca9141cb9eab661fd",
+          "pair": [
+            "caac-mhgz-20170717_45368:F000:8336fd39f5b4:U00042",
+            "caac-mhgz-20170717_45368:F000:8336fd39f5b4:U00015",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            168,
+            178,
+            "本规定第21.19条"
+          ]
+        }
+      ],
+      "K01": [
+        {
+          "bound": false,
+          "key": "cl-1e663daafd894e4d56cd8f2b75cd950e4283720472829f8436f7766a44734db5",
+          "pair": [
+            "caac-mhgz-20151102_8466:F001:8f2daf55d45c:U00026",
+            "caac-mhgz-20151102_8466:F001:8f2daf55d45c:U00011",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            95,
+            101,
+            "本办法第九条"
+          ]
+        },
+        {
+          "bound": false,
+          "key": "cl-8593712f0dc504748a696534cce124e303aef577526c0b9427c8086e96c87ec9",
+          "pair": [
+            "caac-mhgz-20151102_8466:F001:8f2daf55d45c:U00025",
+            "caac-mhgz-20151102_8466:F001:8f2daf55d45c:U00026",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            7,
+            15,
+            "本办法第二十三条"
+          ]
+        },
+        {
+          "bound": false,
+          "key": "cl-c2ea7753ea0c85cab6079dbf8b9a354f2ce66081e9c567f6e7b6f5003d1fd29d",
+          "pair": [
+            "caac-mhgz-20151102_8466:F001:8f2daf55d45c:U00011",
+            "caac-mhgz-20151102_8466:F001:8f2daf55d45c:U00012",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            165,
+            171,
+            "本办法第十条"
+          ]
+        },
+        {
+          "bound": false,
+          "key": "cl-f6e92133bca1974dea6fce2a1e530def160a46beb0336ff1ce22739d151732a4",
+          "pair": [
+            "caac-mhgz-20151102_8466:F001:8f2daf55d45c:U00026",
+            "caac-mhgz-20151102_8466:F001:8f2daf55d45c:U00011",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            15,
+            21,
+            "本办法第九条"
+          ]
+        }
+      ],
+      "K02": [
+        {
+          "bound": false,
+          "key": "cl-578c6ad030ba6ef94074f32659889090ecc9c7f10f023e0b37dde50d6e98e499",
+          "pair": [
+            "caac-mhgz-20160622_38638:F001:767e387cb649:U00111",
+            "caac-mhgz-20160622_38638:F001:767e387cb649:U00430",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            133,
+            142,
+            "第25.1505条"
+          ]
+        },
+        {
+          "bound": false,
+          "key": "cl-6213f5bd545a492eb31b857935c68056d6506a0e3c22032f8dddc7e386004180",
+          "pair": [
+            "caac-mhgz-20160622_38638:F001:767e387cb649:U00430",
+            "caac-mhgz-20160622_38638:F001:767e387cb649:U00112",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            228,
+            237,
+            "第25.253 条"
+          ]
+        },
+        {
+          "bound": false,
+          "key": "cl-ec4230c1a2cc54dfde6a42626752c637f6845cddd49cf60a0a647e1d9bb2ec76",
+          "pair": [
+            "caac-mhgz-20160622_38638:F001:767e387cb649:U00112",
+            "caac-mhgz-20160622_38638:F001:767e387cb649:U00100",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            615,
+            664,
+            "第\n25.143(g)条、第25.147(e)条、第25.175(b)(1)条、第25.177 条"
+          ]
+        }
+      ],
+      "K03": [
+        {
+          "bound": false,
+          "key": "cl-2b7eb738d7d43d939e131e99f4bf00e15509cd611f3405eef1dd1d29bb65a92d",
+          "pair": [
+            "caac-mhgz-20240415_223517:F001:a0444818c6c8:U00073",
+            "caac-mhgz-20240415_223517:F001:a0444818c6c8:U00074",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            24,
+            37,
+            "本规则第121.310 条"
+          ]
+        },
+        {
+          "bound": false,
+          "key": "cl-77b8f9dcf1f2929d65852df24ebb0dbe779969a27cf033bb6ffd48db280bd0fe",
+          "pair": [
+            "caac-mhgz-20240415_223517:F001:a0444818c6c8:U00073",
+            "caac-mhgz-20240415_223517:F001:a0444818c6c8:U00074",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            68,
+            81,
+            "本规则第121.310 条"
+          ]
+        },
+        {
+          "bound": false,
+          "key": "cl-a1669f7d018f6d266b8fe74f157cf2c1c1284802048375fa3fb69f7907f81c76",
+          "pair": [
+            "caac-mhgz-20240415_223517:F001:a0444818c6c8:U00127",
+            "caac-mhgz-20240415_223517:F001:a0444818c6c8:U00056",
+            "REFERS_TO"
+          ],
+          "scoped": true,
+          "src": [
+            230,
+            252,
+            "本规则第121.161条(a)款或者(b)款"
+          ]
+        },
+        {
+          "bound": true,
+          "key": "cl-f3d251da1dcab4731543cb90b5a66b9020a52bd88c0a98a1c6c9ef72e5cf6f51",
+          "pair": [
+            "caac-mhgz-20240415_223517:F001:a0444818c6c8:U00074",
+            "caac-mhgz-20240415_223517:F001:a0444818c6c8:U00056",
+            "REFERS_TO"
+          ],
+          "scoped": true,
+          "src": [
+            266,
+            283,
+            "本规则第121.161 条(a)款"
+          ]
+        },
+        {
+          "bound": false,
+          "key": "cl-fe8b2e46e2f71a82f55473fe1c14cb290d57977c7a3bf5326f4603b6d68c9379",
+          "pair": [
+            "caac-mhgz-20240415_223517:F001:a0444818c6c8:U00056",
+            "caac-mhgz-20240415_223517:F001:a0444818c6c8:U00127",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            326,
+            339,
+            "本规则第121.391 条"
+          ]
+        }
+      ],
+      "K04": [
+        {
+          "bound": false,
+          "key": "cl-09bd249721d948793b97c54fb99c89dff8aeea40d208f5cc19a56e2dd094ed12",
+          "pair": [
+            "caac-mhgz-20251217_229435:F001:78dd3be2ad46:U00220",
+            "caac-mhgz-20251217_229435:F001:78dd3be2ad46:U00308",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            40,
+            53,
+            "本规定第29.1181 条"
+          ]
+        },
+        {
+          "bound": false,
+          "key": "cl-a8ba417bef2400ebad9416e8d842f857cd22c9bc79e25d314a252b8b01d4cbef",
+          "pair": [
+            "caac-mhgz-20251217_229435:F001:78dd3be2ad46:U00221",
+            "caac-mhgz-20251217_229435:F001:78dd3be2ad46:U00313",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            86,
+            99,
+            "本规定第29.1191 条"
+          ]
+        },
+        {
+          "bound": false,
+          "key": "cl-a9c803fd959c8e0e28423d46f84268a435bde5857301a7422db59de0d6f69cf6",
+          "pair": [
+            "caac-mhgz-20251217_229435:F001:78dd3be2ad46:U00308",
+            "caac-mhgz-20251217_229435:F001:78dd3be2ad46:U00313",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            214,
+            228,
+            "本规定第\n29.1191 条"
+          ]
+        },
+        {
+          "bound": false,
+          "key": "cl-ae6b85696042a71795932a120250ab8978e67c254994af825376abb45aef3a92",
+          "pair": [
+            "caac-mhgz-20251217_229435:F001:78dd3be2ad46:U00308",
+            "caac-mhgz-20251217_229435:F001:78dd3be2ad46:U00220",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            110,
+            122,
+            "本规定第29.859 条"
+          ]
+        },
+        {
+          "bound": false,
+          "key": "cl-b775db9435220c7b063a0d1671759db8349f8330b279640ec3937cdf1164bfff",
+          "pair": [
+            "caac-mhgz-20251217_229435:F001:78dd3be2ad46:U00313",
+            "caac-mhgz-20251217_229435:F001:78dd3be2ad46:U00221",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            121,
+            133,
+            "本规定第29.861 条"
+          ]
+        },
+        {
+          "bound": false,
+          "key": "cl-c070c223999ce5c4072f0c1cd32781327e7642a250e05a311f3036f7e445f409",
+          "pair": [
+            "caac-mhgz-20251217_229435:F001:78dd3be2ad46:U00220",
+            "caac-mhgz-20251217_229435:F001:78dd3be2ad46:U00313",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            40,
+            65,
+            "本规定第29.1181 条至第\n29.1191 条"
+          ]
+        }
+      ],
+      "K05": [],
+      "K06": [],
+      "K07": [
+        {
+          "bound": false,
+          "key": "cl-104ce336128876b5bbe1b4779481da479c3ee585b2e19bdae308b212de6c41a6",
+          "pair": [
+            "caac-mhgz-20151102_8524:F001:17221dc25de0:U00014",
+            "caac-mhgz-20151102_8524:F001:17221dc25de0:U00005",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            14,
+            21,
+            "第34.5 条"
+          ]
+        },
+        {
+          "bound": false,
+          "key": "cl-11334fa7bc798a6ee6931576053d4d108aec2bca60015c6f8ee5aca7ace5deeb",
+          "pair": [
+            "caac-mhgz-20151102_8524:F001:17221dc25de0:U00020",
+            "caac-mhgz-20151102_8524:F001:17221dc25de0:U00014",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            79,
+            87,
+            "第34.60 条"
+          ]
+        },
+        {
+          "bound": false,
+          "key": "cl-390412a03eebcdcd2b1e922e923893137df58550c33dd42af8d3b7d1f8a7d78e",
+          "pair": [
+            "caac-mhgz-20151102_8524:F001:17221dc25de0:U00020",
+            "caac-mhgz-20151102_8524:F001:17221dc25de0:U00005",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            11,
+            18,
+            "第34.5 条"
+          ]
+        }
+      ],
+      "K08": [
+        {
+          "bound": false,
+          "key": "cl-798d7a0d27f6113407fdb728f78c2d764c3539a0b04919732f7c6d396d4525fd",
+          "pair": [
+            "caac-mhgz-20220209_211634:F001:0a2384e4c957:U00048",
+            "caac-mhgz-20220209_211634:F001:0a2384e4c957:U00049",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            380,
+            392,
+            "本规则第135.91 条"
+          ]
+        },
+        {
+          "bound": false,
+          "key": "cl-cf9f1d014bc0626d77df223ac729d4ffcfb9845cb6e71143f208b6c5c8f6a531",
+          "pair": [
+            "caac-mhgz-20220209_211634:F001:0a2384e4c957:U00049",
+            "caac-mhgz-20220209_211634:F001:0a2384e4c957:U00047",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            21,
+            33,
+            "本规则第135.87 条"
+          ]
+        }
+      ],
+      "K09": [
+        {
+          "bound": false,
+          "key": "cl-7ec3653ef2234b0961e34f81c8a77719539ca07635f334696c166709d8a5018a",
+          "pair": [
+            "caac-mhgz-20160530_37631:F000:5dbbbec76628:U00220",
+            "caac-mhgz-20160530_37631:F000:5dbbbec76628:U00089",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            14,
+            19,
+            "第八十九条"
+          ]
+        }
+      ],
+      "K10": [
+        {
+          "bound": false,
+          "key": "cl-f0600e3cd3cbf84d3e912b22d22f443549fe0a19654e351d236f8c62f350de1d",
+          "pair": [
+            "caac-mhgz-20160622_38640:F000:0d09397f9018:U00131",
+            "caac-mhgz-20160622_38640:F000:0d09397f9018:U00081",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            10,
+            18,
+            "本规则第八十一条"
+          ]
+        }
+      ],
+      "K11": [
+        {
+          "bound": false,
+          "key": "cl-060bcda558004d807a227ad4cf07392e9a70338a994192a3f6589dec718cddf8",
+          "pair": [
+            "caac-mhgz-20210315_206814:F001:e0fa323de85f:U00028",
+            "caac-mhgz-20210315_206814:F001:e0fa323de85f:U00025",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            104,
+            112,
+            "本规定第二十四条"
+          ]
+        }
+      ],
+      "K12": [
+        {
+          "bound": false,
+          "key": "cl-a4e1d2a5e99cde2e8355e2a6f7754386ba5a584d06a0a6b893f1df7a52f052a7",
+          "pair": [
+            "caac-mhgz-20260410_230516:F000:a25fa7ba120e:U00060",
+            "caac-mhgz-20260410_230516:F000:a25fa7ba120e:U00015",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            19,
+            26,
+            "本规则第十五条"
+          ]
+        }
+      ],
+      "K13": [
+        {
+          "bound": false,
+          "key": "cl-41f223e04a9a8aa68d36ef21cbbdd6cf452e84adb16656903615a5feefae3811",
+          "pair": [
+            "caac-mhgz-20160530_37623:F000:c679cd50801e:U00154",
+            "caac-mhgz-20160530_37623:F000:c679cd50801e:U00026",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            22,
+            30,
+            "本规则第二十六条"
+          ]
+        }
+      ],
+      "K14": [
+        {
+          "bound": false,
+          "key": "cl-618134d40c6e05b67cd68b8cf52b61049b55307aade66ef8f0205d586606bb09",
+          "pair": [
+            "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00143",
+            "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00062",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            10,
+            18,
+            "本规则第六十二条"
+          ]
+        }
+      ],
+      "K15": [
+        {
+          "bound": false,
+          "key": "cl-9184620b4c6b40662d79baa48426327c7740483287d8278dc407ea55e6aec7be",
+          "pair": [
+            "caac-mhgz-20170621_44917:F000:cc7ea6138897:U00059",
+            "caac-mhgz-20170621_44917:F000:cc7ea6138897:U00012",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            66,
+            73,
+            "本规定第十二条"
+          ]
+        }
+      ],
+      "K16": [
+        {
+          "bound": false,
+          "key": "cl-afe29f29f5f4a65e15fe91e4426465863b5ffc4b94f7c849a8abbf554cd3f322",
+          "pair": [
+            "caac-mhgz-20241218_226157:F001:d91eae0b1cf4:U00070",
+            "caac-mhgz-20241218_226157:F001:d91eae0b1cf4:U00036",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            13,
+            21,
+            "本规定第三十五条"
+          ]
+        }
+      ]
+    },
+    "release": "80975f8843ca0ac28ce22b643386384565fcb4a792dae34df6255d393b0224ae",
+    "size": 3482
+  },
+  "before": {
+    "all_edges": "6e6a76040a956eeb269d27de892df87630d37c56c4e7aa19e96e4e31c5d33836",
+    "records": {
+      "G01": [
+        {
+          "bound": false,
+          "key": "cl-5860bc114b3068355b33a49587bedd7de2021b580723c1f8265e7c38fe9614aa",
+          "pair": [
+            "caac-flfg-20151029_2794:F000:1512bb6890dc:U00034",
+            "caac-flfg-20151029_2794:F000:1512bb6890dc:U00033",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            27,
+            35,
+            "本条例第三十三条"
+          ]
+        }
+      ],
+      "G02": [],
+      "G03": [
+        {
+          "bound": false,
+          "key": "cl-8a35f5416a263f44f401aa939fc710d4e7993b71104be402054367ab6666c6bf",
+          "pair": [
+            "caac-mhgz-20220429_213093:F000:aeca75c08816:U00037",
+            "caac-mhgz-20220429_213093:F000:aeca75c08816:U00014",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            91,
+            98,
+            "本规则第十四条"
+          ]
+        }
+      ],
+      "G04": [
+        {
+          "bound": false,
+          "key": "cl-34eff239bfcbbf2ceb84753c3475e14e5d3973d264135f6a861cd860b074b49f",
+          "pair": [
+            "caac-mhgz-20210315_206814:F001:e0fa323de85f:U00021",
+            "caac-mhgz-20210315_206814:F001:e0fa323de85f:U00016",
+            "REFERS_TO"
+          ],
+          "scoped": true,
+          "src": [
+            61,
+            71,
+            "本规定第十五条第一款"
+          ]
+        }
+      ],
+      "G05": [
+        {
+          "bound": false,
+          "key": "cl-651ac9d1387cd22b16744fe2c928b6ebe0e8af94dd83e1c39d366ff3fd312fbc",
+          "pair": [
+            "caac-flfg-20151029_2777:F001:81e3a25cb7a6:U00028",
+            "caac-flfg-20151029_2777:F001:81e3a25cb7a6:U00023",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            52,
+            58,
+            "本法第二十条"
+          ]
+        },
+        {
+          "bound": false,
+          "key": "cl-8d54df8701fc355c5d3c9fb7df7d08b71e67ce239a19adc54771d8dcb49ccb16",
+          "pair": [
+            "caac-flfg-20151029_2777:F001:81e3a25cb7a6:U00023",
+            "caac-flfg-20151029_2777:F001:81e3a25cb7a6:U00022",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            5,
+            11,
+            "本法第十九条"
+          ]
+        }
+      ],
+      "G06": [
+        {
+          "bound": false,
+          "key": "cl-48e07a91f77f4032e09a1d1e58bb6d50e9f18879079ccde152be5ddafbe72ac5",
+          "pair": [
+            "caac-flfg-20251227_229597:F000:a9e95890633a:U00188",
+            "caac-flfg-20251227_229597:F000:a9e95890633a:U00187",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            59,
+            68,
+            "本法第一百八十六条"
+          ]
+        },
+        {
+          "bound": false,
+          "key": "cl-ceca10bfa5d7a6d2bd0e7e6a6f8e1df00b0afac7f9cc3c423ca7e23f58cc77b1",
+          "pair": [
+            "caac-flfg-20251227_229597:F000:a9e95890633a:U00187",
+            "caac-flfg-20251227_229597:F000:a9e95890633a:U00186",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            8,
+            17,
+            "本法第一百八十五条"
+          ]
+        }
+      ],
+      "G07": [],
+      "G08": [
+        {
+          "bound": false,
+          "key": "cl-51e1c919f5407088046167cd9fb7caee531dac32cc445d179e9c1f8a6ec127ee",
+          "pair": [
+            "caac-mhgz-20170717_45368:F000:8336fd39f5b4:U00042",
+            "caac-mhgz-20170717_45368:F000:8336fd39f5b4:U00015",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            59,
+            69,
+            "本规定第21.19条"
+          ]
+        },
+        {
+          "bound": false,
+          "key": "cl-cfb69821d6e7cc056647b5a87f47932a37c8988ba58c464ca9141cb9eab661fd",
+          "pair": [
+            "caac-mhgz-20170717_45368:F000:8336fd39f5b4:U00042",
+            "caac-mhgz-20170717_45368:F000:8336fd39f5b4:U00015",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            168,
+            178,
+            "本规定第21.19条"
+          ]
+        }
+      ],
+      "K01": [
+        {
+          "bound": false,
+          "key": "cl-1e663daafd894e4d56cd8f2b75cd950e4283720472829f8436f7766a44734db5",
+          "pair": [
+            "caac-mhgz-20151102_8466:F001:8f2daf55d45c:U00026",
+            "caac-mhgz-20151102_8466:F001:8f2daf55d45c:U00011",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            95,
+            101,
+            "本办法第九条"
+          ]
+        },
+        {
+          "bound": false,
+          "key": "cl-8593712f0dc504748a696534cce124e303aef577526c0b9427c8086e96c87ec9",
+          "pair": [
+            "caac-mhgz-20151102_8466:F001:8f2daf55d45c:U00025",
+            "caac-mhgz-20151102_8466:F001:8f2daf55d45c:U00026",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            7,
+            15,
+            "本办法第二十三条"
+          ]
+        },
+        {
+          "bound": false,
+          "key": "cl-c2ea7753ea0c85cab6079dbf8b9a354f2ce66081e9c567f6e7b6f5003d1fd29d",
+          "pair": [
+            "caac-mhgz-20151102_8466:F001:8f2daf55d45c:U00011",
+            "caac-mhgz-20151102_8466:F001:8f2daf55d45c:U00012",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            165,
+            171,
+            "本办法第十条"
+          ]
+        },
+        {
+          "bound": false,
+          "key": "cl-f6e92133bca1974dea6fce2a1e530def160a46beb0336ff1ce22739d151732a4",
+          "pair": [
+            "caac-mhgz-20151102_8466:F001:8f2daf55d45c:U00026",
+            "caac-mhgz-20151102_8466:F001:8f2daf55d45c:U00011",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            15,
+            21,
+            "本办法第九条"
+          ]
+        }
+      ],
+      "K02": [],
+      "K03": [],
+      "K04": [],
+      "K05": [],
+      "K06": [],
+      "K07": [],
+      "K08": [],
+      "K09": [],
+      "K10": [
+        {
+          "bound": false,
+          "key": "cl-f0600e3cd3cbf84d3e912b22d22f443549fe0a19654e351d236f8c62f350de1d",
+          "pair": [
+            "caac-mhgz-20160622_38640:F000:0d09397f9018:U00131",
+            "caac-mhgz-20160622_38640:F000:0d09397f9018:U00081",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            10,
+            18,
+            "本规则第八十一条"
+          ]
+        }
+      ],
+      "K11": [
+        {
+          "bound": false,
+          "key": "cl-060bcda558004d807a227ad4cf07392e9a70338a994192a3f6589dec718cddf8",
+          "pair": [
+            "caac-mhgz-20210315_206814:F001:e0fa323de85f:U00028",
+            "caac-mhgz-20210315_206814:F001:e0fa323de85f:U00025",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            104,
+            112,
+            "本规定第二十四条"
+          ]
+        }
+      ],
+      "K12": [
+        {
+          "bound": false,
+          "key": "cl-a4e1d2a5e99cde2e8355e2a6f7754386ba5a584d06a0a6b893f1df7a52f052a7",
+          "pair": [
+            "caac-mhgz-20260410_230516:F000:a25fa7ba120e:U00060",
+            "caac-mhgz-20260410_230516:F000:a25fa7ba120e:U00015",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            19,
+            26,
+            "本规则第十五条"
+          ]
+        }
+      ],
+      "K13": [
+        {
+          "bound": false,
+          "key": "cl-41f223e04a9a8aa68d36ef21cbbdd6cf452e84adb16656903615a5feefae3811",
+          "pair": [
+            "caac-mhgz-20160530_37623:F000:c679cd50801e:U00154",
+            "caac-mhgz-20160530_37623:F000:c679cd50801e:U00026",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            22,
+            30,
+            "本规则第二十六条"
+          ]
+        }
+      ],
+      "K14": [
+        {
+          "bound": false,
+          "key": "cl-618134d40c6e05b67cd68b8cf52b61049b55307aade66ef8f0205d586606bb09",
+          "pair": [
+            "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00143",
+            "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00062",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            10,
+            18,
+            "本规则第六十二条"
+          ]
+        }
+      ],
+      "K15": [
+        {
+          "bound": false,
+          "key": "cl-9184620b4c6b40662d79baa48426327c7740483287d8278dc407ea55e6aec7be",
+          "pair": [
+            "caac-mhgz-20170621_44917:F000:cc7ea6138897:U00059",
+            "caac-mhgz-20170621_44917:F000:cc7ea6138897:U00012",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            66,
+            73,
+            "本规定第十二条"
+          ]
+        }
+      ],
+      "K16": [
+        {
+          "bound": false,
+          "key": "cl-afe29f29f5f4a65e15fe91e4426465863b5ffc4b94f7c849a8abbf554cd3f322",
+          "pair": [
+            "caac-mhgz-20241218_226157:F001:d91eae0b1cf4:U00070",
+            "caac-mhgz-20241218_226157:F001:d91eae0b1cf4:U00036",
+            "REFERS_TO"
+          ],
+          "scoped": false,
+          "src": [
+            13,
+            21,
+            "本规定第三十五条"
+          ]
+        }
+      ]
+    },
+    "release": "861c97d110e9bd631b1936e91a9f7cd14476e2e46578bc739abf2277adf1a0dc",
+    "size": 1110
+  }
+}
