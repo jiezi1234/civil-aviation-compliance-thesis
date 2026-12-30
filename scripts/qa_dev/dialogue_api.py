@@ -54,7 +54,7 @@ def record(turn, reply):
         if "inference" in a:
             item["agent"]["inference"] = a["inference"]
     for k in ("answer","status","action","comparison","missing","model_mode","degraded","choices","route",
-              "search","link_release","decision","clarification","unanswered","candidate_only","interrupted_tool",
+              "search","link_release","coverage","decision","clarification","unanswered","candidate_only","interrupted_tool",
               "interrupted_ms"):
         if k in reply:
             item[k] = reply[k]
@@ -73,6 +73,7 @@ def record(turn, reply):
                  for step in path["steps"]]
         trail = dict(source=path["source"], start=labels[path["unit_id"]], steps=links)
         if path["source"]=="neo4j_cross":
+            trail["option"] = path.get("option",1)
             for step,link in zip(path["steps"],links,strict=True):
                 link.update({k:step[k] for k in ("rule","reason","conditions","qualifier","assertion")})
                 # Keep offsets only. The client derives excerpts from the verified citation.

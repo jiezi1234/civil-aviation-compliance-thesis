@@ -12,7 +12,7 @@ from . import local_lookup, paths
 from .agent_contract import REGISTRY, observed_hits, schema_issue
 from .cross_business import TRIGGER
 from .cross_index import KINDS, item_markers, normalized
-from .cross_search import PathRequest, locate, title
+from .cross_search import PathRequest, clause_ids, locate, title
 from .cross_store import Offline, LimitReached
 from .development_index import DevelopmentIndex, RetrievalOffline
 from .keywords import query_terms
@@ -90,12 +90,6 @@ def item_at(text,start,end):
         if m.start()<=start<end<=boundary:
             return m[1]
     return None
-
-
-def clause_ids(chain):
-    ids = [chain[0].src]+[edge.dst for edge in chain]
-    ids.extend(p["unit_id"] for edge in chain for p in edge.evidence)
-    return list(dict.fromkeys(ids))
 
 
 class Toolset:

@@ -133,6 +133,12 @@ def upload_quote(step):
     return uploads[0]
 
 
+def path_basis(out):
+    path = out["coverage"]["chains"][0]
+    support = [c["ref"]+" "+c["label"] for c in out["citations"] if c["origin"]=="support"]
+    return "\n查证路径　"+path+("\n另有佐证　"+"、".join(support) if support else "")
+
+
 def from_procedure(out,facts):
     """Give the verified part of a compound answer before asking about the timing branch."""
     missing = pending(facts)
@@ -141,7 +147,7 @@ def from_procedure(out,facts):
               "Incomplete or ambiguous procedure")
     return annotate(out | dict(status="clarify",route="report_case",missing=missing,
                     answer=f"签字确认表的上传主体可查 E2 原文“{upload_quote(steps[0])}”。\n"
-                    "现有条件还不能确定报告表填报时限。"+"".join(PROMPTS[k] for k in missing)),
+                    "现有条件还不能确定报告表填报时限。"+"".join(PROMPTS[k] for k in missing)+path_basis(out)),
                     reason="missing_fact", partial=True)
 
 
@@ -165,7 +171,7 @@ def from_path(out,facts):
     out["answer"] = (f"按本轮提供的{location}紧急事件条件，E3 的民用航空安全信息报告表填报时限为"
                      f"事件发生后{matches[0]}。签字确认表是另一份材料。\n"
                      f"E2 原文“{upload}”。\nE3 原文“{calls[0]}”。\n"
-                     "跨文件关联仍待复核，不能据此认定个案适用性。")
+                     "跨文件关联仍待复核，不能据此认定个案适用性。"+path_basis(out))
     return out
 
 

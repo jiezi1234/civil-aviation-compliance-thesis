@@ -61,8 +61,21 @@ def segments(sources):
         ensure(row["span"][:2] == [0,len(text)] and digest(text)==row["body_sha256"],"Body mismatch")
         # Offsets are always relative to the stored clause, never to normalized model text.
         for i,m in enumerate(re.finditer(r"[^。\n]+。?",text), 1):
-            catalog[f"{ref}.{i}"] = (ref,m.start(),m.end())
+            a,b = m.span()
+            if "selection_ranges" in row:
+                # Retain the original ID and offset even when a heading and
+                # the first subclause share a line.
+                parts = [(max(a,lo),min(b,hi)) for lo,hi in row["selection_ranges"]
+                         if a<hi and lo<b]
+                if len(parts)!=1:
+                    continue
+                a,b = parts[0]
+            catalog[f"{ref}.{i}"] = (ref,a,b)
     return catalog
+
+
+class OutsideScope(Invalid):
+    """An existing sentence ID lies outside the allowed subclauses."""
 
 
 class TooManyClauses(Invalid):
@@ -74,6 +87,12 @@ def select(models, question, sources, *, instruction=SELECT):
     docs = [dict(id=k,title=v["title"],label=v["label"],
                  sentences={sid:v["span"][2][a:b] for sid,(key,a,b) in catalog.items() if key==k})
             for k,v in sources.items()]
+    for doc in docs:
+        if lead := sources[doc["id"]].get("item_introduction"):
+            doc["item_introduction"] = lead
+    if any("item_introduction" in doc for doc in docs):
+        instruction += ("\n带有 item_introduction 的条款只提供被引用项的句子。总起句仅用于理解"
+                        "所列项的主体、动作和前提，不能单独作答，也不能选取其他项。")
     return models.chat("select", instruction, {"question":question,"sources":docs})
 
 
@@ -124,8 +143,14 @@ def verify(selection, sources):
     ids = selection.get("citations")
     ensure(isinstance(ids,list) and 1<=len(ids)<=6,"Invalid citation count")
     catalog = segments(sources)
-    ensure(all(isinstance(s,str) and s in catalog for s in ids) and len(set(ids))==len(ids),
-           "Unknown or repeated evidence identifier")
+    ensure(all(isinstance(s,str) for s in ids) and len(set(ids))==len(ids),
+           "Invalid or repeated evidence identifier")
+    if set(ids)-catalog.keys():
+        original = segments({ref:{k:v for k,v in row.items() if k!="selection_ranges"}
+                             for ref,row in sources.items()})
+        if set(ids)<=original.keys():
+            raise OutsideScope("Sentence outside selected subclause")
+        raise Invalid("Unknown evidence identifier")
     grouped = {}
     for sid in ids:
         k,a,b = catalog[sid]

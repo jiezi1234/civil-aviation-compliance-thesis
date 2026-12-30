@@ -1,0 +1,1457 @@
+{
+  "additional": {
+    "calls": 0,
+    "code": "5895400d46586606806921366750080ef23c8559b98f69fe306b5e59e02f889c",
+    "correct": {
+      "Y": 25,
+      "Z": 25
+    },
+    "failures": {},
+    "pairs": 25,
+    "result_sha256": "86464de830a75ce894217aa5b913b8548f9bae5936dd7382e094386f01fa80e4"
+  },
+  "after": {
+    "calls": {
+      "chat": 92,
+      "embedding": 30,
+      "failed": 0
+    },
+    "chain_latency": {
+      "median_ms": 206.52,
+      "n": 28,
+      "p95_ms": 302.61
+    },
+    "chains": {
+      "1": {
+        "printed": 9,
+        "referenced": 9,
+        "total": 9,
+        "verified": 9
+      },
+      "2": {
+        "printed": 13,
+        "referenced": 13,
+        "total": 13,
+        "verified": 13
+      },
+      "3": {
+        "printed": 6,
+        "referenced": 6,
+        "total": 6,
+        "verified": 6
+      }
+    },
+    "code": "5895400d46586606806921366750080ef23c8559b98f69fe306b5e59e02f889c",
+    "counts": {
+      "citations": 109,
+      "proofs": 118,
+      "steps": 54
+    },
+    "groups": {
+      "A": {
+        "failures": [],
+        "n": 8,
+        "passed": 8
+      },
+      "B": {
+        "failures": [],
+        "n": 5,
+        "passed": 5
+      },
+      "G": {
+        "failures": [],
+        "n": 8,
+        "passed": 8
+      },
+      "L": {
+        "failures": [],
+        "n": 12,
+        "passed": 12
+      },
+      "M": {
+        "failures": [],
+        "n": 10,
+        "passed": 10
+      },
+      "P": {
+        "failures": [],
+        "n": 8,
+        "passed": 8
+      },
+      "U": {
+        "failures": [],
+        "n": 14,
+        "passed": 14
+      },
+      "X": {
+        "failures": [],
+        "n": 10,
+        "passed": 10
+      }
+    },
+    "passed": 75,
+    "results": {
+      "A01": [
+        {
+          "expected": "original",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "A02": [
+        {
+          "expected": "original",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "A03": [
+        {
+          "expected": "original",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "A04": [
+        {
+          "expected": "original",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "A05": [
+        {
+          "expected": "original",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "A06": [
+        {
+          "expected": "original",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "A07": [
+        {
+          "expected": "original",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "A08": [
+        {
+          "expected": "original",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "B01": [
+        {
+          "expected": "graph",
+          "hops": 2,
+          "passed": true,
+          "refs": true,
+          "text": true
+        }
+      ],
+      "B02": [
+        {
+          "expected": "graph",
+          "hops": 1,
+          "passed": true,
+          "refs": true,
+          "text": true
+        },
+        {
+          "expected": "graph",
+          "hops": 1,
+          "passed": true,
+          "refs": true,
+          "text": true
+        },
+        {
+          "expected": "graph",
+          "hops": 2,
+          "passed": true,
+          "refs": true,
+          "text": true
+        },
+        {
+          "expected": "graph",
+          "hops": 3,
+          "passed": true,
+          "refs": true,
+          "text": true
+        }
+      ],
+      "B03": [
+        {
+          "expected": "graph",
+          "hops": 1,
+          "passed": true,
+          "refs": true,
+          "text": true
+        }
+      ],
+      "B04": [
+        {
+          "expected": "graph",
+          "hops": 1,
+          "passed": true,
+          "refs": true,
+          "text": true
+        }
+      ],
+      "B05": [
+        {
+          "expected": "graph",
+          "hops": 1,
+          "passed": true,
+          "refs": true,
+          "text": true
+        }
+      ],
+      "G01": [
+        {
+          "expected": "graph",
+          "hops": 1,
+          "passed": true,
+          "refs": true,
+          "text": true
+        }
+      ],
+      "G02": [
+        {
+          "expected": "graph",
+          "hops": 1,
+          "passed": true,
+          "refs": true,
+          "text": true
+        }
+      ],
+      "G03": [
+        {
+          "expected": "graph",
+          "hops": 1,
+          "passed": true,
+          "refs": true,
+          "text": true
+        }
+      ],
+      "G04": [
+        {
+          "expected": "graph",
+          "hops": 1,
+          "passed": true,
+          "refs": true,
+          "text": true
+        }
+      ],
+      "G05": [
+        {
+          "expected": "graph",
+          "hops": 2,
+          "passed": true,
+          "refs": true,
+          "text": true
+        }
+      ],
+      "G06": [
+        {
+          "expected": "graph",
+          "hops": 2,
+          "passed": true,
+          "refs": true,
+          "text": true
+        }
+      ],
+      "G07": [
+        {
+          "expected": "graph",
+          "hops": 2,
+          "passed": true,
+          "refs": true,
+          "text": true
+        }
+      ],
+      "G08": [
+        {
+          "expected": "graph",
+          "hops": 2,
+          "passed": true,
+          "refs": true,
+          "text": true
+        }
+      ],
+      "L01": [
+        {
+          "expected": "graph",
+          "hops": 2,
+          "passed": true,
+          "refs": true,
+          "text": true
+        }
+      ],
+      "L02": [
+        {
+          "expected": "graph",
+          "hops": 2,
+          "passed": true,
+          "refs": true,
+          "text": true
+        }
+      ],
+      "L03": [
+        {
+          "expected": "graph",
+          "hops": 2,
+          "passed": true,
+          "refs": true,
+          "text": true
+        }
+      ],
+      "L04": [
+        {
+          "expected": "graph",
+          "hops": 2,
+          "passed": true,
+          "refs": true,
+          "text": true
+        }
+      ],
+      "L05": [
+        {
+          "expected": "graph",
+          "hops": 2,
+          "passed": true,
+          "refs": true,
+          "text": true
+        }
+      ],
+      "L06": [
+        {
+          "expected": "graph",
+          "hops": 2,
+          "passed": true,
+          "refs": true,
+          "text": true
+        }
+      ],
+      "L07": [
+        {
+          "expected": "graph",
+          "hops": 2,
+          "passed": true,
+          "refs": true,
+          "text": true
+        }
+      ],
+      "L08": [
+        {
+          "expected": "graph",
+          "hops": 3,
+          "passed": true,
+          "refs": true,
+          "text": true
+        }
+      ],
+      "L09": [
+        {
+          "expected": "graph",
+          "hops": 3,
+          "passed": true,
+          "refs": true,
+          "text": true
+        }
+      ],
+      "L10": [
+        {
+          "expected": "graph",
+          "hops": 3,
+          "passed": true,
+          "refs": true,
+          "text": true
+        }
+      ],
+      "L11": [
+        {
+          "expected": "graph",
+          "hops": 3,
+          "passed": true,
+          "refs": true,
+          "text": true
+        }
+      ],
+      "L12": [
+        {
+          "expected": "graph",
+          "hops": 3,
+          "passed": true,
+          "refs": true,
+          "text": true
+        }
+      ],
+      "M01": [
+        {
+          "expected": "answer",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "M02": [
+        {
+          "expected": "answer",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "M03": [
+        {
+          "expected": "answer",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "M04": [
+        {
+          "expected": "answer",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "M05": [
+        {
+          "expected": "answer",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "M06": [
+        {
+          "expected": "answer",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "M07": [
+        {
+          "expected": "answer",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "M08": [
+        {
+          "expected": "answer",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "M09": [
+        {
+          "expected": "answer",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "M10": [
+        {
+          "expected": "answer",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "P01": [
+        {
+          "expected": "partial",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "P02": [
+        {
+          "expected": "partial",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "P03": [
+        {
+          "expected": "partial",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "P04": [
+        {
+          "expected": "partial",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "P05": [
+        {
+          "expected": "partial",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "P06": [
+        {
+          "expected": "partial",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "P07": [
+        {
+          "expected": "partial",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "P08": [
+        {
+          "expected": "partial",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "U01": [
+        {
+          "expected": "insufficient",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "U02": [
+        {
+          "expected": "insufficient",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "U03": [
+        {
+          "expected": "insufficient",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "U04": [
+        {
+          "expected": "insufficient",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "U05": [
+        {
+          "expected": "insufficient",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "U06": [
+        {
+          "expected": "insufficient",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "U07": [
+        {
+          "expected": "insufficient",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "U08": [
+        {
+          "expected": "insufficient",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "U09": [
+        {
+          "expected": "insufficient",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "U10": [
+        {
+          "expected": "insufficient",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "U11": [
+        {
+          "expected": "insufficient",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "U12": [
+        {
+          "expected": "insufficient",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "U13": [
+        {
+          "expected": "insufficient",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "U14": [
+        {
+          "expected": "insufficient",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "X01": [
+        {
+          "expected": "clarify",
+          "passed": true,
+          "stopped": true
+        }
+      ],
+      "X02": [
+        {
+          "expected": "insufficient_path",
+          "passed": true,
+          "stopped": true
+        }
+      ],
+      "X03": [
+        {
+          "expected": "insufficient_path",
+          "passed": true,
+          "stopped": true
+        }
+      ],
+      "X04": [
+        {
+          "expected": "insufficient_path",
+          "passed": true,
+          "stopped": true
+        }
+      ],
+      "X05": [
+        {
+          "expected": "clarify",
+          "passed": true,
+          "stopped": true
+        }
+      ],
+      "X06": [
+        {
+          "expected": "clarify",
+          "passed": true,
+          "stopped": true
+        }
+      ],
+      "X07": [
+        {
+          "expected": "insufficient_path",
+          "passed": true,
+          "stopped": true
+        }
+      ],
+      "X08": [
+        {
+          "expected": "clarify",
+          "passed": true,
+          "stopped": true
+        }
+      ],
+      "X09": [
+        {
+          "expected": "clarify",
+          "passed": true,
+          "stopped": true
+        }
+      ],
+      "X10": [
+        {
+          "expected": "insufficient_path",
+          "passed": true,
+          "stopped": true
+        }
+      ]
+    },
+    "sessions": 75,
+    "stopped": 10,
+    "turns": 78
+  },
+  "baseline": "fadf944f41fff62c536f1ea3970d4f8112f75240",
+  "before": {
+    "calls": {
+      "chat": 95,
+      "embedding": 58,
+      "failed": 0
+    },
+    "chain_latency": {
+      "median_ms": 332.13,
+      "n": 28,
+      "p95_ms": 531.92
+    },
+    "chains": {
+      "1": {
+        "printed": 0,
+        "referenced": 0,
+        "total": 9,
+        "verified": 5
+      },
+      "2": {
+        "printed": 0,
+        "referenced": 0,
+        "total": 13,
+        "verified": 3
+      },
+      "3": {
+        "printed": 0,
+        "referenced": 0,
+        "total": 6,
+        "verified": 1
+      }
+    },
+    "code": "e6a66ce80c8a74aac7b06c1b7c8cc4c8b51c42a799e66955135eb34c9f58974b",
+    "counts": {
+      "citations": 52,
+      "proofs": 41,
+      "steps": 16
+    },
+    "groups": {
+      "A": {
+        "failures": [
+          "A03"
+        ],
+        "n": 8,
+        "passed": 7
+      },
+      "B": {
+        "failures": [
+          "B01",
+          "B03",
+          "B05"
+        ],
+        "n": 5,
+        "passed": 2
+      },
+      "G": {
+        "failures": [
+          "G07",
+          "G08",
+          "G02",
+          "G05",
+          "G01"
+        ],
+        "n": 8,
+        "passed": 3
+      },
+      "L": {
+        "failures": [
+          "L01",
+          "L02",
+          "L03",
+          "L04",
+          "L05",
+          "L06",
+          "L08",
+          "L09",
+          "L10",
+          "L11",
+          "L12"
+        ],
+        "n": 12,
+        "passed": 1
+      },
+      "M": {
+        "failures": [],
+        "n": 10,
+        "passed": 10
+      },
+      "P": {
+        "failures": [
+          "P04"
+        ],
+        "n": 8,
+        "passed": 7
+      },
+      "U": {
+        "failures": [],
+        "n": 14,
+        "passed": 14
+      },
+      "X": {
+        "failures": [
+          "X04",
+          "X09"
+        ],
+        "n": 10,
+        "passed": 8
+      }
+    },
+    "passed": 52,
+    "results": {
+      "A01": [
+        {
+          "expected": "original",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "A02": [
+        {
+          "expected": "original",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "A03": [
+        {
+          "expected": "original",
+          "missing": [],
+          "passed": false
+        }
+      ],
+      "A04": [
+        {
+          "expected": "original",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "A05": [
+        {
+          "expected": "original",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "A06": [
+        {
+          "expected": "original",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "A07": [
+        {
+          "expected": "original",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "A08": [
+        {
+          "expected": "original",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "B01": [
+        {
+          "expected": "graph",
+          "hops": 2,
+          "passed": false,
+          "refs": false,
+          "text": false
+        }
+      ],
+      "B02": [
+        {
+          "expected": "graph",
+          "hops": 1,
+          "passed": true,
+          "refs": false,
+          "text": false
+        },
+        {
+          "expected": "graph",
+          "hops": 1,
+          "passed": true,
+          "refs": false,
+          "text": false
+        },
+        {
+          "expected": "graph",
+          "hops": 2,
+          "passed": true,
+          "refs": false,
+          "text": false
+        },
+        {
+          "expected": "graph",
+          "hops": 3,
+          "passed": true,
+          "refs": false,
+          "text": false
+        }
+      ],
+      "B03": [
+        {
+          "expected": "graph",
+          "hops": 1,
+          "passed": false,
+          "refs": false,
+          "text": false
+        }
+      ],
+      "B04": [
+        {
+          "expected": "graph",
+          "hops": 1,
+          "passed": true,
+          "refs": false,
+          "text": false
+        }
+      ],
+      "B05": [
+        {
+          "expected": "graph",
+          "hops": 1,
+          "passed": false,
+          "refs": false,
+          "text": false
+        }
+      ],
+      "G01": [
+        {
+          "expected": "graph",
+          "hops": 1,
+          "passed": false,
+          "refs": false,
+          "text": false
+        }
+      ],
+      "G02": [
+        {
+          "expected": "graph",
+          "hops": 1,
+          "passed": false,
+          "refs": false,
+          "text": false
+        }
+      ],
+      "G03": [
+        {
+          "expected": "graph",
+          "hops": 1,
+          "passed": true,
+          "refs": false,
+          "text": false
+        }
+      ],
+      "G04": [
+        {
+          "expected": "graph",
+          "hops": 1,
+          "passed": true,
+          "refs": false,
+          "text": false
+        }
+      ],
+      "G05": [
+        {
+          "expected": "graph",
+          "hops": 2,
+          "passed": false,
+          "refs": false,
+          "text": false
+        }
+      ],
+      "G06": [
+        {
+          "expected": "graph",
+          "hops": 2,
+          "passed": true,
+          "refs": false,
+          "text": false
+        }
+      ],
+      "G07": [
+        {
+          "expected": "graph",
+          "hops": 2,
+          "passed": false,
+          "refs": false,
+          "text": false
+        }
+      ],
+      "G08": [
+        {
+          "expected": "graph",
+          "hops": 2,
+          "passed": false,
+          "refs": false,
+          "text": false
+        }
+      ],
+      "L01": [
+        {
+          "expected": "graph",
+          "hops": 2,
+          "passed": false,
+          "refs": false,
+          "text": false
+        }
+      ],
+      "L02": [
+        {
+          "expected": "graph",
+          "hops": 2,
+          "passed": false,
+          "refs": false,
+          "text": false
+        }
+      ],
+      "L03": [
+        {
+          "expected": "graph",
+          "hops": 2,
+          "passed": false,
+          "refs": false,
+          "text": false
+        }
+      ],
+      "L04": [
+        {
+          "expected": "graph",
+          "hops": 2,
+          "passed": false,
+          "refs": false,
+          "text": false
+        }
+      ],
+      "L05": [
+        {
+          "expected": "graph",
+          "hops": 2,
+          "passed": false,
+          "refs": false,
+          "text": false
+        }
+      ],
+      "L06": [
+        {
+          "expected": "graph",
+          "hops": 2,
+          "passed": false,
+          "refs": false,
+          "text": false
+        }
+      ],
+      "L07": [
+        {
+          "expected": "graph",
+          "hops": 2,
+          "passed": true,
+          "refs": false,
+          "text": false
+        }
+      ],
+      "L08": [
+        {
+          "expected": "graph",
+          "hops": 3,
+          "passed": false,
+          "refs": false,
+          "text": false
+        }
+      ],
+      "L09": [
+        {
+          "expected": "graph",
+          "hops": 3,
+          "passed": false,
+          "refs": false,
+          "text": false
+        }
+      ],
+      "L10": [
+        {
+          "expected": "graph",
+          "hops": 3,
+          "passed": false,
+          "refs": false,
+          "text": false
+        }
+      ],
+      "L11": [
+        {
+          "expected": "graph",
+          "hops": 3,
+          "passed": false,
+          "refs": false,
+          "text": false
+        }
+      ],
+      "L12": [
+        {
+          "expected": "graph",
+          "hops": 3,
+          "passed": false,
+          "refs": false,
+          "text": false
+        }
+      ],
+      "M01": [
+        {
+          "expected": "answer",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "M02": [
+        {
+          "expected": "answer",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "M03": [
+        {
+          "expected": "answer",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "M04": [
+        {
+          "expected": "answer",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "M05": [
+        {
+          "expected": "answer",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "M06": [
+        {
+          "expected": "answer",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "M07": [
+        {
+          "expected": "answer",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "M08": [
+        {
+          "expected": "answer",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "M09": [
+        {
+          "expected": "answer",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "M10": [
+        {
+          "expected": "answer",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "P01": [
+        {
+          "expected": "partial",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "P02": [
+        {
+          "expected": "partial",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "P03": [
+        {
+          "expected": "partial",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "P04": [
+        {
+          "expected": "partial",
+          "missing": [
+            "报告人应当",
+            "对其报告内容的真实性负责"
+          ],
+          "passed": false
+        }
+      ],
+      "P05": [
+        {
+          "expected": "partial",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "P06": [
+        {
+          "expected": "partial",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "P07": [
+        {
+          "expected": "partial",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "P08": [
+        {
+          "expected": "partial",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "U01": [
+        {
+          "expected": "insufficient",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "U02": [
+        {
+          "expected": "insufficient",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "U03": [
+        {
+          "expected": "insufficient",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "U04": [
+        {
+          "expected": "insufficient",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "U05": [
+        {
+          "expected": "insufficient",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "U06": [
+        {
+          "expected": "insufficient",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "U07": [
+        {
+          "expected": "insufficient",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "U08": [
+        {
+          "expected": "insufficient",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "U09": [
+        {
+          "expected": "insufficient",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "U10": [
+        {
+          "expected": "insufficient",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "U11": [
+        {
+          "expected": "insufficient",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "U12": [
+        {
+          "expected": "insufficient",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "U13": [
+        {
+          "expected": "insufficient",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "U14": [
+        {
+          "expected": "insufficient",
+          "missing": [],
+          "passed": true
+        }
+      ],
+      "X01": [
+        {
+          "expected": "clarify",
+          "passed": true,
+          "stopped": true
+        }
+      ],
+      "X02": [
+        {
+          "expected": "insufficient_path",
+          "passed": true,
+          "stopped": true
+        }
+      ],
+      "X03": [
+        {
+          "expected": "insufficient_path",
+          "passed": true,
+          "stopped": true
+        }
+      ],
+      "X04": [
+        {
+          "expected": "insufficient_path",
+          "passed": false,
+          "stopped": true
+        }
+      ],
+      "X05": [
+        {
+          "expected": "clarify",
+          "passed": true,
+          "stopped": true
+        }
+      ],
+      "X06": [
+        {
+          "expected": "clarify",
+          "passed": true,
+          "stopped": true
+        }
+      ],
+      "X07": [
+        {
+          "expected": "insufficient_path",
+          "passed": true,
+          "stopped": true
+        }
+      ],
+      "X08": [
+        {
+          "expected": "clarify",
+          "passed": true,
+          "stopped": true
+        }
+      ],
+      "X09": [
+        {
+          "expected": "clarify",
+          "passed": false,
+          "stopped": false
+        }
+      ],
+      "X10": [
+        {
+          "expected": "insufficient_path",
+          "passed": true,
+          "stopped": true
+        }
+      ]
+    },
+    "sessions": 75,
+    "stopped": 9,
+    "turns": 78
+  },
+  "files": {
+    "after.jsonl": "9083392c26f991cf1f962da6820a58f648965f3e822e9b7bbe89e338d52344fb",
+    "before.jsonl": "2bfeb89348c3773471259ee0c3dbd566e010d3406cdcb040cf3bb2359f39a563",
+    "delta.json": "5b1d9d3e2d032a0f34d908643bd660d33307dde58e086def1e64e442e9a86b7e",
+    "extras.json": "14a966f06756e3fe6b19fba853b1712cd9387d3af9da004c65bff8073105f80b",
+    "mixed.jsonl": "f5fdc706744c952bd23a9ad4eb84f276375f6035c902dc1eb5886153f942edbc",
+    "probe.json": "5b79f7bda714263764541c1d6ecd5c0592a8d757bf2f1ff770b15262df751ed4",
+    "probe.jsonl": "86464de830a75ce894217aa5b913b8548f9bae5936dd7382e094386f01fa80e4",
+    "questions.json": "8bdbdf5f01dff219161387fc63c9a47ac110bd5c910df6a100676b10a606b73a",
+    "ui.jsonl": "93c61c74ef37767d09de76bd43fe0a384c989cfab93a18b9fb81e9d51484fc1e",
+    "v1.json": "42de9f0a633028f4097e991115ab2fb51f46ab129e383d61db831d57442464d1",
+    "v2.json": "75dad18860ac2fd8708b083df3a1e8749d6c16bf5d94201d1ea3938630a761e6"
+  },
+  "lock": "f3c490f3ae7d398fa29ad4518cab461ef27e88e00c51a4e02fd21b68d73988a5",
+  "mixed": [
+    {
+      "key": "Q01",
+      "passed": true,
+      "status": "source_only"
+    },
+    {
+      "key": "Q02",
+      "passed": true,
+      "status": "partial"
+    },
+    {
+      "key": "Q03",
+      "passed": true,
+      "status": "source_only"
+    },
+    {
+      "key": "Q04",
+      "passed": true,
+      "status": "source_only"
+    },
+    {
+      "key": "Q05",
+      "passed": true,
+      "status": "source_only"
+    }
+  ],
+  "releases": [
+    "861c97d110e9bd631b1936e91a9f7cd14476e2e46578bc739abf2277adf1a0dc",
+    "80975f8843ca0ac28ce22b643386384565fcb4a792dae34df6255d393b0224ae"
+  ],
+  "sources": 55,
+  "ui_turns": 11
+}

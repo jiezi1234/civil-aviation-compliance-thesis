@@ -48,6 +48,40 @@ class ChatAPI(unittest.TestCase):
         self.assertEqual(self.say("选择第五条路径")["status"],"option_unavailable")
         self.assertEqual(self.ctx["path_keys"],b["path_keys"])
 
+    def test_bounded_pages_are_complete_and_maintain_global_branch_numbers(self):
+        law = "《民用航空导航设备开放与运行管理规定》第六十九条"
+        first = self.say(law+"直接引用了哪些条款？")
+        self.assertEqual(first["status"],"partial")
+        self.assertEqual((first["coverage"]["distinct"],len(first["paths"])),(7,4))
+        self.assertEqual(self.ctx["next_offset"],4)
+        second = self.say("下一组路径")
+        self.assertEqual(second["status"],"source_only")
+        self.assertEqual(second["coverage"]["offset"],4)
+        self.assertNotIn("next_offset",self.ctx)
+        self.assertEqual([c["option"] for c in self.ctx["options"]],[5,6,7])
+        self.assertEqual(len({p["steps"][0]["target"] for p in first["paths"]+second["paths"]}),7)
+        self.assertTrue(all(len(page["citations"])<=5 for page in (first,second)))
+        self.assertEqual(self.say("第六条路径")["path_keys"],[second["paths"][1]["steps"][0]["assertion"]])
+        self.assertEqual(self.say("上一组路径")["paths"],first["paths"])
+        self.assertEqual(self.say("上一组路径")["status"],"clarify")
+        self.say(FILING+"追溯两跳")
+        self.assertFalse(self.ctx.get("previous_offsets") or self.ctx.get("next_offset"))
+
+    def test_pages_beyond_ten_never_expand_the_agent_budget(self):
+        r = self.say("《公共航空运输旅客服务管理规定》第五十九条引用了哪些条文？")
+        answers = []
+        while True:
+            answers.extend(p["steps"][0]["target"] for p in r["paths"])
+            self.assertLessEqual(len(r["citations"]),5)
+            self.assertLessEqual(len(self.ctx["options"]),5)
+            if not self.ctx.get("next_offset"):
+                break
+            self.assertEqual(len(answers),self.ctx["next_offset"])
+            r = self.say("下一组路径")
+        self.assertGreater(len(answers),10)
+        self.assertEqual(len(answers),r["search"]["distinct"])
+        self.assertEqual(self.say("下一组路径")["status"],"clarify")
+
     def test_continuation_does_not_change_branches(self):
         self.say(SMOKE+"追一跳")
         self.assertEqual(self.ctx["refs"][1]["label"],"第八条")
@@ -175,6 +209,6 @@ class LiveNeo4j(unittest.TestCase):
     def test_query_controls_on_real_edges(self):
         req = dict(start="《民用航空产品和零部件合格审定规定》第21.407条",hops=3,max_paths=2)
         out = self.h.post("/paths",json=req).json()
-        self.assertEqual((out["search"]["total"],len(out["alternatives"])),(14,2))
+        self.assertEqual((out["search"]["total"],len(out["alternatives"])),(17,2))
         invalid = self.h.post("/paths",json=req|dict(relations=["REFINES_PROCEDURE"])).json()
         self.assertEqual((invalid["status"],invalid["paths"]),("insufficient_path",[]))

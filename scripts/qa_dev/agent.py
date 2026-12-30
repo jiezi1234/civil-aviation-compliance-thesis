@@ -6,14 +6,14 @@ from typing import TypedDict
 from langgraph.graph import END, START, StateGraph
 
 import caac_source_graph as sg
-from . import (answer, clarification, contrasts, cross_reply, decision, followup, local_lookup,
+from . import (answer, clarification, contrasts, cross_content, cross_reply, decision, followup, local_lookup,
                paths, references, reports, scope)
 from .agent_planner import Action, Planner
 from .agent_contract import observed_hits
-from .agent_tools import Toolset, clause_ids, excerpt_of
+from .agent_tools import Toolset, excerpt_of
 from .cross_business import TRIGGER
-from .cross_route import INTENT as CROSS_INTENT
-from .cross_search import ADDRESS, read_suffix
+from .cross_route import INTENT as CROSS_INTENT, substantive
+from .cross_search import ADDRESS, read_suffix, readings
 from .cross_store import LimitReached
 from .provider import FAILURES, Models, ProviderError, reason
 
@@ -77,6 +77,10 @@ class TurnAgent:
         if t.path:
             self.intent,self.graph_required = "multi",True
             t.mentions = [t.path.start]
+            # An explicit versioned address is resolved by lookup_entities.
+            # The required recall tool can use the local index without an embedding.
+            if hasattr(t.base,"pilot"):
+                t.force_lexical = True
             if req.top_k<2 or not t.allowed or ("hops" in req.model_fields_set and t.path.hops>req.hops):
                 self.stop("insufficient_path")
                 return
@@ -269,7 +273,8 @@ class TurnAgent:
                     return [FIND],self._graph_action()
                 self.stop("insufficient_path")
                 return [],None
-            return [GET],self._read_action(clause_ids(chain))
+            plan = readings(t.last_search,t.last_plan,t.req.top_k)
+            return [GET],self._read_action(plan.units)
         if self.graph_required:
             if not self.located and not t.graph_calls:
                 return self._locate_or_expand()
@@ -304,8 +309,7 @@ class TurnAgent:
             if t.last_search and t.last_search.status=="source_only":
                 # An answer must include *all* supports even if the model omitted an ID.
                 expected = self.selected
-                chain = t.last_search.routes[t.last_plan.option-1]
-                proofs = [f"{e.key}:{i}" for e in chain for i in range(1,len(e.evidence)+1)]
+                proofs = readings(t.last_search,t.last_plan,t.req.top_k).proofs
                 if (set(proposed.args.get("clause_version_ids",[]))!=set(expected)
                         or not set(proposed.args.get("evidence_ids",[]))<=set(proofs)):
                     self.planner.errors.append("incomplete_evidence_request")
@@ -447,28 +451,42 @@ class TurnAgent:
         return cross_reply.present(t.explorer.catalog,t.last_search,t.last_plan,t.req.top_k,
                                    self.path_started,fetched=t.read)
 
-    def answer_from_path(self,out):
+    def answer_from_path(self,out,question=""):
         """For a natural question, a graph path alone is not a response to the user's question."""
         t = self.t
+        path_text = out["answer"]
         try:
-            finding = decision.assess(t.models,t.req.question,out["sources"],development=hasattr(t.base,"pilot"))
+            finding = cross_content.assess(t.models,t.explorer.catalog,t.last_plan,out,question,
+                                            t.req.question,development=hasattr(t.base,"pilot"))
         except ProviderError:
             return decision.annotate(out | dict(status="unavailable",degraded="selection_unavailable",
-                                      answer=decision.GAPS["selection_unavailable"]),reason="selection_unavailable")
+                                      answer=decision.GAPS["selection_unavailable"]+"\n"+path_text),
+                                     reason="selection_unavailable")
+        if finding["citations"] and not cross_reply.within_scope(
+                t.explorer.catalog,t.last_plan,out["paths"],finding["citations"]):
+            finding = decision.gap("no_direct_evidence","选出的句子超出已核对的引用范围，不能据此回答。")
         if not finding["citations"]:
             # Retain the checked path for inspection, but never imply it proved the answer.
             out.update({k:v for k,v in finding.items() if k not in ("paths","citations")})
-            out["answer"] += "\n下方路径仅展示条文之间的关联。"
+            out["answer"] += "\n下方路径仅展示条文之间的关联。\n"+path_text
+            if question:
+                out["unanswered"] = question
+                if out["status"]=="empty":
+                    out["status"] = "partial"
+                    decision.annotate(out,reason="partial_evidence",partial=True)
+                else:
+                    out["decision"]["partial"] = True
             return out
         # Keep the selected sentence and the complete path evidence under the same E-number.
-        by_ref = {c["ref"]:c for c in finding["citations"]}
         for i,base in enumerate(out["citations"]):
             ref = base["ref"]
-            if ref in by_ref:
-                selected = by_ref[ref]
+            selected = [c for c in finding["citations"] if c["ref"]==ref]
+            if selected:
+                lo = min(c.get("lead_start",c["start"]) for c in selected)
+                hi = max(c["end"] for c in selected)
                 out["citations"][i] = references.excerpt(
-                    out["sources"][ref],ref,min(base["start"],selected["start"]),
-                    max(base["end"],selected["end"]),origin=base["origin"])
+                    out["sources"][ref],ref,min(base["start"],lo),
+                    max(base["end"],hi),origin=base["origin"])
         out["answer"] = finding["answer"]+"\n"+out["answer"]
         out.update({k:v for k,v in finding.items() if k in ("status","decision","clarification","unanswered")})
         return out
@@ -491,6 +509,12 @@ class TurnAgent:
                 return reports.from_procedure(out,t.req.facts)
             if self.kind=="query" and not t.path:
                 return self.answer_from_path(out)
+            if t.path and (question := substantive(t.req.question)):
+                if out["status"]=="source_only" and len(out["paths"])==1:
+                    return self.answer_from_path(out,question)
+                out["answer"] += "\n涉及多条路径，尚未核对附带的业务问题。请限定一条路径再查证。"
+                out.update(status="partial",unanswered=question)
+                return decision.annotate(out,reason="partial_evidence",partial=True)
             return reports.from_path(out,t.req.facts) if self.kind=="report" else out
         sources = {f"E{i}":t.read[uid] for i,uid in enumerate(self.selected,1)}
         if self.compare_scope and not t.req._scope:

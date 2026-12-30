@@ -156,6 +156,26 @@ def conditional_overview(question, sources, cites, pending):
     return out
 
 
+def quoted_gap(missing, question):
+    """Accept only a verbatim, bounded user subquestion. Never execute it or turn it into a fact."""
+    if not isinstance(missing,str) or not 2<=len(missing)<=48:
+        return False
+    parts = question.split("。用户补充查询范围为")
+    if (not any(missing in part for part in parts)
+            or any(missing.strip("，。？！?！")==part.strip("，。？！?！") for part in parts)
+            or not re.fullmatch(r"[\u3400-\u9fffA-Za-z0-9（）()、·，,. -]+[？?]?",missing)):
+        return False
+    if not clarification.UNSAFE.search(missing):
+        return True
+    # A question about an obligation may itself contain a modal verb. Keep
+    # the stricter prompt/option filter everywhere else, including fragments.
+    prompts = [q.strip() for q in re.split(r"[？?]",parts[0]) if q.strip()]
+    piece = missing.rstrip("?？")
+    return (len(prompts)>1 and piece in prompts and bool(re.search(
+            r"谁|哪|几|多少|多久|何时|何种|什么|怎样|如何|怎么|是否|吗$",piece))
+            and not clarification.UNSAFE.search(re.sub("必须|应当|禁止|无需","",piece)))
+
+
 def assess(models, question, sources, *, development, compare_scope=False):
     """The model supplies IDs and type hints. Only the backend can authorize a follow-up."""
     if development:
@@ -184,11 +204,7 @@ def assess(models, question, sources, *, development, compare_scope=False):
         # A bare "clarify" or an invented choice proves no resolvable ambiguity.
         return gap("no_direct_evidence")
     missing = proposal.get("unanswered")
-    parts = question.split("。用户补充查询范围为")
-    if not (isinstance(missing,str) and 2 <= len(missing) <= 48 and any(missing in part for part in parts)
-            and all(missing.strip("，。？！?！") != part.strip("，。？！?！") for part in parts)
-            and not clarification.UNSAFE.search(missing)
-            and re.fullmatch(r"[\u3400-\u9fffA-Za-z0-9（）()、·，,. -]+[？?]?", missing)):
+    if not quoted_gap(missing,question):
         # Without a verifiable boundary, do not imply the whole question was answered.
         return gap("no_direct_evidence")
     text = "下列原文只能回答其中一部分。\n" + "\n".join(f'[{c["ref"]}] {c["focus"]}' for c in cites)

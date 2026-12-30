@@ -109,10 +109,10 @@ def _answer(sources, previous, turn, plan, run,agent):
             request,prefix = (plan.path,[]) if fresh else cross_route.adjust(current,plan.change)
         if delta.values and not fresh:
             # A correction can invalidate the selected branch. Re-run from the start.
-            request = request.model_copy(update={"option":1})
+            request = request.model_copy(update={"option":1,"offset":0})
             prefix = []
         out = agent(Question(question=root,facts=values),kind="cross",path=request,prefix=prefix)
-        if (plan.change and plan.change[0] in {"branch","extend"} and current.get("path_keys")
+        if (plan.change and plan.change[0] in {"branch","extend","next","previous"} and current.get("path_keys")
                 and out["status"] in {"insufficient_path","option_unavailable"}):
             out["answer"] += "仍保留上次选中的路径。"
             return current,out
@@ -189,6 +189,19 @@ def _answer(sources, previous, turn, plan, run,agent):
         frame.update(path=cross_route.PathRequest(start=seed,hops=len(out["path_keys"])).model_dump(exclude={"facts"}),
                      path_keys=out["path_keys"])
     if topic == "cross":
+        if out.get("coverage") and not delta.values:
+            shift = plan.change[0] if plan.change else ""
+            history = current.get("previous_offsets",[])
+            if shift=="next":
+                frame["previous_offsets"] = [*history,current["path"].get("offset",0)]
+            elif shift=="previous":
+                frame["previous_offsets"] = history[:-1]
+            elif shift in {"branch","retry"}:
+                frame["previous_offsets"] = history
+                if shift=="branch":
+                    frame["next_offset"] = current.get("next_offset")
+        if (more := out.get("coverage",{}).get("next_offset")) is not None:
+            frame["next_offset"] = more
         frame.update(path=request.model_dump(exclude={"facts"}),prefix=prefix,
                      path_keys=out.get("path_keys",[]),
                      options=[{k:a[k] for k in ("option","labels","positions")} for a in out.get("alternatives",[])],
@@ -204,7 +217,7 @@ def _answer(sources, previous, turn, plan, run,agent):
 
 def _forget_links(context):
     return {k:v for k,v in context.items()
-            if k not in ("refs","focus","waiting_question","path_keys","options","prefix","clarification",
+            if k not in ("refs","focus","waiting_question","path_keys","options","prefix","previous_offsets","next_offset","clarification",
                          "resolved_scope","recover_scope","retry_query","retry_turn")}
 
 

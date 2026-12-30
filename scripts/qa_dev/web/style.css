@@ -90,6 +90,13 @@ footer {text-align:center;margin-top:9px;line-height:1.5}
 .meta small {font-weight:400}
 .warning {color:var(--bad)}
 .answer {white-space:pre-wrap;max-width:74ch}
+.clauseRef {display:inline-block;max-width:100%;vertical-align:baseline}
+.answerRef {padding:0 3px;min-height:26px;min-width:32px;line-height:1.4;
+  font-size:.87em;font-weight:600;color:var(--brand);background:var(--dim);
+  vertical-align:baseline;border:1px solid transparent;border-radius:4px}
+.answerRef:hover {text-decoration:underline;text-underline-offset:3px}
+.routeNumber {display:block;margin-top:16px;color:var(--ink)}
+.routeNumber+ol {margin-top:4px}
 .tool-log {color:var(--sub);font-size:.86rem;margin-top:12px;line-height:1.6}
 .tool-log summary {width:fit-content;padding:5px 0;color:var(--brand)}
 .tool-log summary:hover {text-decoration:underline;text-underline-offset:4px}

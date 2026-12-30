@@ -6,15 +6,18 @@ from time import monotonic
 
 from pydantic import BaseModel, ConfigDict, Field, StrictBool, field_validator, model_validator
 
-from .cross_index import KINDS, LABEL, NUMBER, item_markers, allows_next, article, normalized
+from .cross_citations import DECIMAL, LABEL, NUMBER, PAREN, SINGLE, EXTENSION
+from .cross_index import KINDS, allows_next, article, normalized
+from .cross_scope import item_scopes
 from .cross_store import GraphReader, LimitReached
 from .answer import FACT_NAMES
 
 MAX_STATES = 1024
 # Gazette titles often include the title of the amended instrument in nested book marks.
+INNER = re.compile(rf"(第\s*{DECIMAL})((?:\s*{PAREN}){{1,3}})\s*条")
 ADDRESS = re.compile(rf"《((?:[^《》\n]|《[^《》\n]+》)+)》\s*({LABEL})")
-ITEM_SUFFIX = re.compile(rf"\s*(?:第?\s*[（(]\s*({NUMBER})\s*[）)]|第\s*({NUMBER}))\s*项")
-REMAINDER = re.compile(rf"\s*(?:之[一二三四五六七八九十]|(?:第\s*)?(?:[（(]|{NUMBER}[款项目])|、\s*第|至\s*第(?!{NUMBER}条))")
+REMAINDER = re.compile(rf"\s*(?:(?:第\s*)?(?:[（(]|{NUMBER}\s*[款项目、])|"
+                       rf"(?:、|至|或(?:者)?|和|以及|与|及)\s*(?:第\s*)?(?:[（(]|{NUMBER}(?!\s*条)[款项目]))")
 
 
 class PathRequest(BaseModel):
@@ -24,6 +27,8 @@ class PathRequest(BaseModel):
     focus: str = Field(default="",max_length=100)
     hops: int = Field(default=2, ge=1,le=3,strict=True)
     exact: StrictBool = True
+    list_all: StrictBool = False
+    offset: int = Field(default=0,ge=0,lt=MAX_STATES,strict=True)
     max_paths: int = Field(default=5,ge=1,le=10,strict=True)
     option: int = Field(default=1,ge=1,le=10,strict=True)
     relations: list[str] = Field(default_factory=lambda:list(KINDS),min_length=1,max_length=3)
@@ -46,9 +51,16 @@ class PathRequest(BaseModel):
 
     @model_validator(mode="after")
     def selection(self):
+        if self.list_all and self.option!=1:
+            raise ValueError("Choose either a page of paths or a single branch")
         if self.option>self.max_paths:
             raise ValueError("Option outside the candidate budget")
         return self
+
+
+def canonical_scope(text):
+    """Align intra-number notation in user input only. Evidence always retains the original."""
+    return INNER.sub(r"\1条\2",text)
 
 
 def address(catalog, text):
@@ -64,14 +76,15 @@ def address(catalog, text):
 
 def read_suffix(text):
     """Recognize one explicit item. Do not drop a paragraph, range or article extension."""
-    match = ITEM_SUFFIX.match(text)
+    match = SINGLE.match(text)
     stop = match.end() if match else 0
-    if REMAINDER.match(text,stop):
+    if REMAINDER.match(text,stop) or EXTENSION.match(text,stop):
         raise ValueError("Unsupported scope")
     return text[:stop]
 
 
 def locate(catalog,text):
+    text = canonical_scope(text)
     name = ADDRESS.match(text)
     if not name or name.end()==len(text):
         return address(catalog,text),""
@@ -84,12 +97,7 @@ def locate(catalog,text):
 def scope_range(catalog,uid,part):
     if not part:
         return None
-    item = ITEM_SUFFIX.fullmatch(part)
-    wanted = article("第"+(item[1] or item[2])+"条")
-    text = catalog.rows[uid]["body_text"]
-    items = item_markers(text)
-    ranges = [(m.start(),items[i+1].start() if i+1<len(items) else len(text))
-              for i,m in enumerate(items) if article("第"+m[1][1:-1]+"条")==wanted]
+    ranges = item_scopes(part,catalog.rows[uid]["body_text"])
     if len(ranges)!=1:
         raise ValueError("Missing or ambiguous item")
     return ranges[0]
@@ -116,11 +124,56 @@ class Search:
     rejected: int = 0
     expanded: int = 0
     total: int = 0
+    distinct: int = 0
 
     def metrics(self):
         return dict(reached=self.reached,queries=self.queries,cycles=self.loops,
                     scope_stops=self.out_of_scope,excluded_by_facts=self.rejected,
-                    expanded=self.expanded,total=self.total)
+                    expanded=self.expanded,total=self.total,distinct=self.distinct)
+
+
+def route_key(path):
+    """Different occurrences of the same address are not different destinations."""
+    return tuple((e.src,e.dst,e.kind,normalized(e.qualifier),e.requires) for e in path)
+
+
+def clause_ids(chain):
+    ids = [chain[0].src]+[edge.dst for edge in chain]
+    ids.extend(p["unit_id"] for edge in chain for p in edge.evidence)
+    return list(dict.fromkeys(ids))
+
+
+@dataclass
+class ReadPlan:
+    choices: list = field(default_factory=list)
+    units: list = field(default_factory=list)
+    proofs: list = field(default_factory=list)
+
+
+def readings(search, request, max_evidence):
+    """Plan complete paths only. Agent and renderer must agree on the same proof budget."""
+    plan = ReadPlan()
+    seen = set()
+    ordered = [request.option]+[n for n in range(1,len(search.routes)+1) if n!=request.option]
+    for option in ordered:
+        chain = search.routes[option-1]
+        key = route_key(chain)
+        if key in seen:
+            continue
+        units = list(dict.fromkeys(plan.units+clause_ids(chain)))
+        proofs = list(dict.fromkeys(plan.proofs+[
+            f"{e.key}:{i}" for e in chain for i in range(1,len(e.evidence)+1)]))
+        if len(units)>max_evidence or len(proofs)>64:
+            if not plan.choices:
+                raise LimitReached
+            # Pagination is contiguous. Never skip an expensive intermediate route.
+            break
+        plan.choices.append(option)
+        plan.units,plan.proofs = units,proofs
+        seen.add(key)
+        if not request.list_all:
+            break
+    return plan
 
 
 def rank(catalog, path, focus):
@@ -221,8 +274,23 @@ class Explorer:
             raise TimeoutError
         found.sort(key=lambda p:rank(self.catalog,p,request.focus))
         result.total = len(found)
-        result.routes = found[:request.max_paths]
-        if result.routes:
+        first, repeats = {}, []
+        for path in found:
+            key = route_key(path)
+            if key in first:
+                repeats.append(path)
+            else:
+                first[key] = path
+        result.distinct = len(first)
+        # A repeated quote must not push a different answer out of the top k.
+        # Repeated occurrences keep their own selectable offset and assertion.
+        ranked = list(first.values())[request.offset:]
+        if not request.offset:
+            ranked.extend(repeats)
+        result.routes = ranked[:request.max_paths]
+        if request.offset and not result.routes:
+            result.status = "option_unavailable"
+        elif result.routes:
             result.status = "source_only" if len(result.routes)>=request.option else "option_unavailable"
         elif result.missing:
             result.status = "clarify"

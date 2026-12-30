@@ -4,7 +4,6 @@ from contextlib import closing
 from dataclasses import asdict, dataclass
 import json
 import re
-import unicodedata
 
 import caac_holdout as clean
 import caac_neo4j_import as neo
@@ -13,20 +12,11 @@ import caac_source_graph as sg
 from caac_qa_reserve import near
 from .corpus import RESERVE
 
-TAG = "caac-clause-links-v1"
+from .cross_citations import (EXTENSION, LABEL, NUMBER, mentions, normalized, qualifier_at)
+from .cross_scope import item_markers, item_scopes
+
+TAG = "caac-clause-links-v2"
 KINDS = ("REFERS_TO", "REFINES_PROCEDURE", "SPECIFIES_DEADLINE")
-NUMBER = r"[一二三四五六七八九十百千〇零两0-9０-９.．]+"
-LABEL = rf"第\s*{NUMBER}\s*条"
-TITLED = re.compile(rf"《(?P<title>[^《》\n]{{2,90}})》\s*(?:[（(](?P<code>[^()（）《》\n]{{1,80}})[）)]\s*)?(?P<label>{LABEL})")
-ITEM = r"[（(][一二三四五六七八九十百零0-9０-９]+[）)]"
-CLAUSE_PART = rf"(?:第?{ITEM}|第{NUMBER})"
-GROUP = rf"{CLAUSE_PART}(?:\s*[、，至]\s*{CLAUSE_PART})*"
-QUALIFIER = re.compile(rf"\s*(?:{GROUP}款)?(?:{GROUP}项)?")
-MARKER = re.compile(rf"(?m)^\s*({ITEM})")
-
-
-def normalized(text):
-    return re.sub(r"\s+", "", unicodedata.normalize("NFKC", text))
 
 
 def article(label):
@@ -105,52 +95,33 @@ class Link:
                     review_status="pending", published=False)
 
 
-def item_markers(text):
-    # A wrapped reference such as “第（三）、\n（四）项” is not a fourth list item.
-    return [m for m in MARKER.finditer(text)
-            if not text[:m.start()].rstrip().endswith(("、","至","第","和","及"))]
-
-
-def item_scopes(qualifier, text):
-    # Paragraph breaks are not reliable enough to continue through a 款 restriction.
-    # Ranges are never expanded. A link to that article is still displayed verbatim.
-    if not qualifier or "款" in qualifier or "至" in qualifier:
-        return []
-    wanted = {normalized(x) for x in re.findall(ITEM,qualifier)}
-    wanted.update("("+normalized(x)+")" for x in re.findall(rf"第({NUMBER})",qualifier))
-    items = item_markers(text)
-    labels = [normalized(m[1]) for m in items]
-    if not wanted or any(labels.count(k)!=1 for k in wanted):
-        return []
-    return [(m.start(),items[i+1].start() if i+1<len(items) else len(text))
-            for i,m in enumerate(items) if labels[i] in wanted]
-
-
 def allows_next(link, target, offset):
     """An explicit point in a list cannot justify following a different item's citation."""
     return not link.qualifier or any(a<=offset<b for a,b in item_scopes(link.qualifier,target["body_text"]))
 
 
-def reference(origin, target, start, stop, rule, counts):
+def reference(origin, target, start, stop, rule, counts, *, inside=""):
     if origin["unit_id"] == target["unit_id"]:
         counts["self"] += 1
         return
     source = origin["body_text"]
-    if re.match(r"\s*之[一二三四五六七八九十]",source[stop:]):
+    if EXTENSION.match(source,stop):
         counts["article_extension"] += 1
         return
-    # Keep the exact article address. Never create implied edges for a range or a list.
-    m = QUALIFIER.match(source,stop)
-    qualifier = m[0].strip()
-    end = m.end() if qualifier else stop
-    if re.match(r"\s*第?(?:[（(]|[一二三四五六七八九十\d]+[款项])",source[end:]):
+    part = qualifier_at(source,stop)
+    if part is None:
         counts["unparsed_scope"] += 1
         return
+    qualifier = (inside+part).strip()
+    end = stop+len(part)
     address = re.match(r"\s*"+LABEL,target["body_text"])
-    if not address or article(address[0]) != article(target["label"]):
+    if (not address or article(address[0])!=article(target["label"])
+            or EXTENSION.match(target["body_text"],address.end())):
         counts["unverified_header"] += 1
         return
-    desc = "同一文件版本中的明确条号" if rule=="internal" else "原文明写的文件名和条号"
+    desc = {"internal":"同一文件版本中的明确条号", "named":"原文明写的文件名和条号",
+            "bare":"同版条号与引用语境", "chapter":"同版章节与明确条号",
+            "listed":"同一引用中逐一列明的条号"}[rule]
     text = target["body_text"]
     lead = re.search("[。；：\\n]",text[address.end():])
     lead_end = min(len(text),address.end()+160,address.end()+lead.end() if lead else len(text))
@@ -160,42 +131,53 @@ def reference(origin, target, start, stop, rule, counts):
                qualifier=qualifier)
 
 
+def chapter_conflict(row, target, mention):
+    """Do not resolve a literal chapter to a known different chapter."""
+    prefix = normalized(row["body_text"][mention.start:mention.end])
+    kind = "章" if "章" in prefix else "节"
+    pattern = re.compile(rf"(?:第{NUMBER}|[A-Z]){kind}")
+    def identified(record):
+        headings = json.loads(record.get("heading_path") or "[]")
+        return next((m[0] for h in headings if (m:=pattern.match(normalized(h)))),None)
+    expected = identified(row) if prefix.startswith("本"+kind) else None
+    if match := pattern.search(prefix):
+        expected = match[0]
+    actual = identified(target)
+    return expected and actual and actual!=expected
+
+
 def direct(rows, titles, db, counts):
     labels = defaultdict(list)
     for uid,row in rows.items():
         labels[row["doc_version_id"],article(row["label"])].append(uid)
-    for hint in db.execute("SELECT * FROM citation_hint ORDER BY origin,start"):
-        row = rows.get(hint["origin"])
-        if not row:
-            continue
-        if hint["reason"] != "pending":
-            counts[hint["reason"]] += 1
-            continue
-        a,b = hint["start"],hint["stop"]
-        sg.span(row["body_text"],a,b,hint["quote"])
-        m = sg.CITE.fullmatch(hint["quote"])
-        sg.ensure(m and m[1] == hint["target_label"], "Invalid citation pointer")
-        uids = labels[row["doc_version_id"],article(m[1])]
-        if uids != [hint["target"]]:
-            counts["internal_unresolved"] += 1
-            continue
-        yield from reference(row,rows[uids[0]],a,b,"internal",counts)
+    # Count even omitted clauses in a version. Removing one of two identical
+    # numbers from development must not make the remaining one unambiguous.
+    all_labels = Counter((r["doc_version_id"],article(r["label"])) for r in
+                         db.execute("SELECT doc_version_id,label FROM clause"))
     for row in rows.values():
-        for m in TITLED.finditer(row["body_text"]):
-            versions = titles.get(normalized(m["title"]),set())
-            if len(versions)!=1:
-                counts["title_missing_or_ambiguous"] += 1
-                continue
-            version, = versions
-            uids = labels[version,article(m["label"])]
-            if len(uids)!=1:
+        for mention in mentions(row["body_text"],counts):
+            version = row["doc_version_id"]
+            if mention.title:
+                versions = titles.get(normalized(mention.title),set())
+                if len(versions)!=1:
+                    counts["title_missing_or_ambiguous"] += 1
+                    continue
+                version, = versions
+            key = version,article(mention.label)
+            uids = labels.get(key,())
+            if len(uids)!=1 or all_labels[key]!=1:
                 counts["article_missing_or_ambiguous"] += 1
                 continue
             target = rows[uids[0]]
-            if m["code"] and clean.canonical(m["code"]).lower()!=clean.canonical(target["catalog_code"] or "").lower():
+            if mention.rule=="chapter" and chapter_conflict(row,target,mention):
+                counts["chapter_mismatch"] += 1
+                continue
+            if (mention.code and
+                    clean.canonical(mention.code).lower()!=clean.canonical(target["catalog_code"] or "").lower()):
                 counts["version_code_unconfirmed"] += 1
                 continue
-            yield from reference(row,target,*m.span(),"named" if version!=row["doc_version_id"] else "internal",counts)
+            yield from reference(row,target,mention.start,mention.end,mention.rule,counts,
+                                 inside=mention.inside)
 
 
 class Catalog:

@@ -7,6 +7,10 @@ import caac_source_graph as sg
 from .corpus import Corpus, MODEL, WIDTH, WORK
 
 RETRIEVAL_ROOT = WORK.parent / "qa-development-v1"
+# The initial index used the then-current graph digest as a namespace. Keep
+# that format for compatibility. Content is still hashed piece by piece below.
+# DialogueSources separately binds each session to the active graph release.
+INDEX_NAMESPACE = "861c97d110e9bd631b1936e91a9f7cd14476e2e46578bc739abf2277adf1a0dc"
 
 
 def read_pieces(db, rows):
@@ -50,7 +54,7 @@ class DevelopmentCorpus(Corpus):
         with closing(sg.readonly()) as db:
             self.pieces = read_pieces(db, self.rows)
         sg.ensure(all(self.pieces.get(k) == p for k, p in self.pilot.pieces.items()), "Pilot mismatch")
-        signature = sha256(sg.pack(["development-retrieval-v1", self.pilot.release, catalog.release,
+        signature = sha256(sg.pack(["development-retrieval-v1", self.pilot.release, INDEX_NAMESPACE,
                                     MODEL, WIDTH]).encode())
         for key in sorted(self.pieces):
             signature.update(sg.pack([key, self.pieces[key]]).encode())

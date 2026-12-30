@@ -32,9 +32,11 @@ class IndexChecks(unittest.TestCase):
 
     def test_frozen_inventory(self):
         d = self.c.describe()
-        self.assertEqual((d["clauses"],d["sources"],d["edges"],d["linked_and_support"]),(13762,237,1110,1447))
-        self.assertEqual(d["by_type"],dict(zip(KINDS,[1105,3,2])))
-        self.assertEqual(d["by_rule"]["named"],21)
+        self.assertEqual((d["clauses"],d["sources"],d["edges"],d["linked_and_support"]),(13762,237,3482,3145))
+        self.assertEqual(d["by_type"],dict(zip(KINDS,[3477,3,2])))
+        self.assertEqual(d["by_rule"]["named"],22)
+        self.assertEqual((d["starts"],d["carriers"]),(1549,244))
+        self.assertEqual(d["release_id"],"80975f8843ca0ac28ce22b643386384565fcb4a792dae34df6255d393b0224ae")
         self.assertFalse(d["published"])
 
     def test_excludes_reserved_endpoints_and_support(self):
@@ -71,7 +73,7 @@ class IndexChecks(unittest.TestCase):
                 nxt = self.c.links[k]
                 if not allows_next(link,self.c.rows[link.dst],nxt.evidence[0]["span"][0]):
                     blocked.append((link,nxt))
-        self.assertEqual(len(blocked),12)
+        self.assertEqual(len(blocked),535)
         first,second = blocked[0]
         out = query(development(self.c),PathRequest(start=first.src,hops=2,end=second.dst),
                     prefix=[first.key,second.key])
