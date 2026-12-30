@@ -22,12 +22,16 @@ FACT_NAMES = {"confirmed":"是否已确认损伤事件","reportable":"是否符�
               "domestic":"是否发生在境内","scope_mismatch":"关联条件与当前事实不符"}
 
 
+def check_plan(data):
+    ensure(isinstance(data,dict) and data.get("intent") in ("actor","condition","time","multi","lookup","outside"),
+           "Unexpected intent")
+    ensure(isinstance(data.get("terms"),list),"Unexpected keywords")
+
+
 def parse(models, question):
     data = models.chat("parse",PLAN,{"question":question})
-    ensure(data.get("intent") in ("actor","condition","time","multi","lookup","outside"),
-           "Unexpected intent")
-    terms = data.get("terms")
-    ensure(isinstance(terms,list),"Unexpected keywords")
+    check_plan(data)
+    terms = data["terms"]
     return dict(intent=data["intent"],terms=list(dict.fromkeys(
         t for t in terms if isinstance(t,str) and 2<=len(t)<=30 and t in question))[:6])
 

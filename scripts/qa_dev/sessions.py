@@ -41,7 +41,7 @@ class Sessions:
     def __init__(self, release, path=":memory:", *, ttl=3600, clock=time, capacity=128):
         self.release, self.ttl, self.clock, self.capacity = release, ttl, clock, capacity
         self.lock = Lock()
-        self.db = sqlite3.connect(path, check_same_thread=False)
+        self.db = sqlite3.connect(path, check_same_thread=False, timeout=0.5)
         self.db.execute("PRAGMA secure_delete=ON")
         self.db.execute("""
           CREATE TABLE IF NOT EXISTS sessions(
@@ -83,7 +83,7 @@ class Sessions:
         return Snapshot(*row[:4], *json.loads(row[4]))
 
     def read(self, token, revision=None):
-        self.purge()
+        # _read excludes expired sessions. Purging on a read would also require a write lock.
         with self.lock:
             return self._read(token_key(token), int(self.clock()), revision)
 

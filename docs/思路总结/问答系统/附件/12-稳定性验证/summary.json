@@ -1,0 +1,229 @@
+{
+  "articles": "0832b96e4c275e1fa2316fee9093b11d68c71421e9b757d168edb718b57d16a6",
+  "drills": {
+    "drill": {
+      "actual_requests": {
+        "agent": 2,
+        "embedding": 7,
+        "parse": 2,
+        "select": 2
+      },
+      "candidates": 6,
+      "citations_checked": 10,
+      "code": "5ace6ab850050c01aeace549e50ed2457c234f32cbaeba8ed96f182bb02f627f",
+      "end": "2026-12-29T10:27:41.924+00:00",
+      "sessions": {
+        "C09": {
+          "candidates": 5,
+          "final_reason": "verified_source",
+          "reason": "chat_timeout",
+          "retry_ms": 953.12
+        },
+        "G04": {
+          "candidates": 0,
+          "final_reason": "verified_source",
+          "reason": "graph_unavailable",
+          "retry_ms": 413.59
+        },
+        "N49": {
+          "candidates": 1,
+          "final_reason": "verified_source",
+          "reason": "chat_timeout",
+          "retry_ms": 1843.26
+        }
+      },
+      "sha256": "d4c467fdf44d17fc1be96792dcd74a0927dc7cad8afbbbcefcdd1daebfcbc604",
+      "start": "2026-12-29T10:27:34.690+00:00"
+    },
+    "final-drill": {
+      "actual_requests": {
+        "agent": 2,
+        "embedding": 7,
+        "parse": 2,
+        "select": 2
+      },
+      "candidates": 6,
+      "citations_checked": 10,
+      "code": "e6a66ce80c8a74aac7b06c1b7c8cc4c8b51c42a799e66955135eb34c9f58974b",
+      "end": "2026-12-30T01:40:23.814+00:00",
+      "sessions": {
+        "C09": {
+          "candidates": 5,
+          "final_reason": "verified_source",
+          "reason": "chat_timeout",
+          "retry_ms": 790.61
+        },
+        "G04": {
+          "candidates": 0,
+          "final_reason": "verified_source",
+          "reason": "graph_unavailable",
+          "retry_ms": 367.62
+        },
+        "N49": {
+          "candidates": 1,
+          "final_reason": "verified_source",
+          "reason": "chat_timeout",
+          "retry_ms": 1668.17
+        }
+      },
+      "sha256": "03b5674707f9ec453aea1ab5fa94c731646b5ff60f007ceab533fe4fc5bfd6d1",
+      "start": "2026-12-30T01:40:16.563+00:00"
+    }
+  },
+  "lock": "bbabb90bda825378d94a3ca6141f205894f8c695e16e95a69166750e34deb905",
+  "runs": {
+    "after": {
+      "actions": {
+        "answer": 18,
+        "clarify": 10,
+        "insufficient_evidence": 6
+      },
+      "auto_pass": 34,
+      "calls": {
+        "agent": 13,
+        "embedding": 31,
+        "failed": 0,
+        "parse": 12,
+        "rejected": 0,
+        "select": 21
+      },
+      "citations_checked": 21,
+      "code": "e6a66ce80c8a74aac7b06c1b7c8cc4c8b51c42a799e66955135eb34c9f58974b",
+      "end": "2026-12-30T01:39:51.266+00:00",
+      "errors": [],
+      "latency": {
+        "max_ms": 2195.58,
+        "median_ms": 714.18,
+        "n": 34,
+        "p95_ms": 1958.4
+      },
+      "missed": [],
+      "requests": 77,
+      "sessions": 24,
+      "sha256": "9fdf827488ee15f9db5e56b64b292660746215ed35809dff1cc43a930615f741",
+      "stage_latency": {
+        "agent": {
+          "max_ms": 714.12,
+          "median_ms": 511.82,
+          "n": 13,
+          "p95_ms": 714.12
+        },
+        "embedding": {
+          "max_ms": 785.97,
+          "median_ms": 147.86,
+          "n": 31,
+          "p95_ms": 252.91
+        },
+        "parse": {
+          "max_ms": 693.66,
+          "median_ms": 421.54,
+          "n": 12,
+          "p95_ms": 693.66
+        },
+        "select": {
+          "max_ms": 628.57,
+          "median_ms": 383.41,
+          "n": 21,
+          "p95_ms": 573.57
+        }
+      },
+      "start": "2026-12-30T01:39:18.499+00:00",
+      "step_status": {
+        "ok": 77
+      }
+    },
+    "before": {
+      "actions": {
+        "answer": 18,
+        "clarify": 10,
+        "insufficient_evidence": 6
+      },
+      "auto_pass": 34,
+      "calls": {
+        "agent": 13,
+        "embedding": 31,
+        "failed": 0,
+        "parse": 12,
+        "rejected": 0,
+        "select": 21
+      },
+      "citations_checked": 21,
+      "code": "77ec68cdb2b3838a409d27887bac4635801786ed29a8d80c4e0acfc9ea4a4fb7",
+      "end": "2026-12-29T10:11:16.791+00:00",
+      "errors": [],
+      "latency": {
+        "max_ms": 2997.52,
+        "median_ms": 811.11,
+        "n": 34,
+        "p95_ms": 2371.1
+      },
+      "missed": [],
+      "requests": 77,
+      "sessions": 24,
+      "sha256": "a1550871e7aad7ae5455c04be95519ec684be8cac3edd7ad61ee6bf886964e94",
+      "stage_latency": {},
+      "start": "2026-12-29T10:10:39.651+00:00",
+      "step_status": {}
+    },
+    "v1": {
+      "actions": {
+        "answer": 18,
+        "clarify": 10,
+        "insufficient_evidence": 6
+      },
+      "auto_pass": 34,
+      "calls": {
+        "agent": 13,
+        "embedding": 31,
+        "failed": 0,
+        "parse": 12,
+        "rejected": 0,
+        "select": 21
+      },
+      "citations_checked": 21,
+      "code": "37cb7a3be73f8518a4f98814fa2d4239fbf8975d4826226ede2b341bb1d7668d",
+      "end": "2026-12-29T10:21:47.159+00:00",
+      "errors": [],
+      "latency": {
+        "max_ms": 2385.72,
+        "median_ms": 813.68,
+        "n": 34,
+        "p95_ms": 2204.91
+      },
+      "missed": [],
+      "requests": 77,
+      "sessions": 24,
+      "sha256": "28971addbe940406e65f4237e6b35acdc0d9a58d765cd668c683883f4883870a",
+      "stage_latency": {
+        "agent": {
+          "max_ms": 903.48,
+          "median_ms": 556.33,
+          "n": 13,
+          "p95_ms": 903.48
+        },
+        "embedding": {
+          "max_ms": 844.69,
+          "median_ms": 147.1,
+          "n": 31,
+          "p95_ms": 238.78
+        },
+        "parse": {
+          "max_ms": 619.78,
+          "median_ms": 427.21,
+          "n": 12,
+          "p95_ms": 619.78
+        },
+        "select": {
+          "max_ms": 740.34,
+          "median_ms": 481.57,
+          "n": 21,
+          "p95_ms": 732.88
+        }
+      },
+      "start": "2026-12-29T10:21:11.972+00:00",
+      "step_status": {
+        "ok": 77
+      }
+    }
+  }
+}

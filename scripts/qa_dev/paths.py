@@ -56,7 +56,7 @@ def verified_path(corpus, row):
                 steps=trail, focus_start=action["focus_start"])
 
 
-def live_paths(settings, corpus, seeds, request):
+def live_paths(settings, corpus, seeds, request, *, timeout=4.0):
     if "STATES" not in request.relations:
         return []
     # Expanded retrieval also returns source-only clauses with no business projection.
@@ -64,12 +64,14 @@ def live_paths(settings, corpus, seeds, request):
     if not uids:
         return []
     try:
-        with imp.connect(settings) as driver, driver.session(database="neo4j",default_access_mode=READ_ACCESS) as s:
-            rows = s.run(Query(READ,timeout=4.0), uids=uids, tag=imp.TAG, depth=request.hops,
+        with imp.connect(settings,timeout=timeout) as driver, driver.session(database="neo4j",default_access_mode=READ_ACCESS) as s:
+            rows = s.run(Query(READ,timeout=timeout), uids=uids, tag=imp.TAG, depth=request.hops,
                          relations=sorted(set(request.relations)&ROLES))
             result = [verified_path(corpus, row) for row in rows]
-    except (Neo4jError,DriverError,OSError,KeyError) as exc:
-        raise Unavailable(type(exc).__name__) from None
+    except (Neo4jError,DriverError,OSError) as exc:
+        if isinstance(exc,TimeoutError) or "TimedOut" in str(getattr(exc,"code","")):
+            raise TimeoutError from None
+        raise Unavailable from None
     ensure({r["unit_id"] for r in result}==set(uids),"Graph snapshot incomplete")
     return result
 

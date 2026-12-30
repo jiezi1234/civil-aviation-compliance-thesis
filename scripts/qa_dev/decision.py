@@ -48,6 +48,41 @@ def annotate(out, *, reason=None, partial=False):
     return out
 
 
+SERVICE_ERRORS = {
+    "chat_timeout":"在线模型未在时限内完成判断。",
+    "chat_circuit":"模型服务连续出现故障，本轮暂缓调用。",
+    "model_budget":"本轮剩余时间不足，已停止在线调用。",
+    "model_unavailable":"模型服务暂时不可用，本轮未完成判断。",
+    "invalid_response":"模型返回的内容未通过格式检查，本轮未完成判断。",
+    "index_unavailable":"检索服务暂时不可用，未能查证条文。",
+    "index_incomplete":"部分检索服务不可用，现有结果不足以完成查证。",
+    "source_unavailable":"原文读取服务暂时不可用，本轮无法核对依据。",
+    "tool_error":"查证工具执行异常，已停止本轮查证。",
+    "service_error":"本轮处理异常，未生成查证结果。",
+    "turn_timeout":"本轮已达到处理时限，已停止等待。",
+    "tool_timeout":"本轮查证工具超过时限，已停止等待。",
+}
+
+
+def failure(reason, candidates=None, *, tool=None):
+    """An operational failure is neither a missing fact nor a finding about the corpus."""
+    if reason not in SERVICE_ERRORS:
+        reason = "service_error"
+    out = candidates or result("unavailable","")
+    text = SERVICE_ERRORS[reason]
+    stages = {"search_clauses":"检索条款","lookup_entities":"定位实体",
+              "find_clause_paths":"追溯图谱路径","get_clauses":"核验原文"}
+    if reason=="tool_timeout" and tool in stages:
+        text = stages[tool]+"超时，本轮未完成查证。"
+        out["interrupted_tool"] = tool
+    if out["citations"]:
+        text += "下方条文已核对原文，仅供查阅，尚未确认能否回答问题。"
+        out["candidate_only"] = True
+    out.update(status="timeout" if reason in {"tool_timeout","turn_timeout"} else "unavailable",
+               answer=text+"请稍后重试。")
+    return annotate(out,reason=reason)
+
+
 def gap(reason, message=None):
     return annotate(result("empty", message or GAPS[reason]), reason=reason)
 

@@ -68,6 +68,12 @@ class GatewayTests(unittest.TestCase):
             self.assertEqual(self.request("/ask", "POST", b"", {"Content-Length": "2000000"})[0], 413)
             send.assert_not_called()
 
+    def test_stalled_channel_is_closed_without_a_second_request(self):
+        peer = "import sys,time; sys.stdin.buffer.read(1); time.sleep(8)"
+        with patch("dialogue_gateway.CHANNEL_SECONDS",.25):
+            with self.assertRaises(OSError):
+                exchange([sys.executable, "-I", "-c", peer], b"x")
+
     def test_keep_stdin_open_while_server_computes(self):
         # Simulate a backend that cancels work when it sees EOF before writing its answer.
         payload = b"GET /health HTTP/1.1\r\nConnection: close\r\n\r\n"

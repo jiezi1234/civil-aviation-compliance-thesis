@@ -77,7 +77,8 @@ class Planner:
             cause = str(exc)
             known = {"invalid_proposal","cache_miss","expected_one_tool","invalid_tool_arguments",
                      "missing_tool_call","multiple_tool_calls","invalid_tool_type","incomplete_tool_response",
-                     "chat_timeout","call_limit","deepseek_unconfigured","JSONDecodeError"}
+                     "chat_timeout","call_limit","deepseek_unconfigured","JSONDecodeError",
+                     "planner_budget","model_budget","chat_circuit","rate_limited"}
             self.errors.append(cause if cause in known else "planner_unavailable")
             return default
 

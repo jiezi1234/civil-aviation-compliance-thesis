@@ -15,10 +15,17 @@ from .cross_business import TRIGGER
 from .cross_route import INTENT as CROSS_INTENT
 from .cross_search import ADDRESS, read_suffix
 from .cross_store import LimitReached
-from .provider import Models, ProviderError
+from .provider import FAILURES, Models, ProviderError, reason
 
 SEARCH,LOOKUP,FIND,GET = "search_clauses","lookup_entities","find_clause_paths","get_clauses"
 EVENT = "外来物损伤航空器事件"
+
+
+def model_failure(exc):
+    code = reason(exc)
+    if code=="JSONDecodeError":
+        return "invalid_response"
+    return code if code in decision.SERVICE_ERRORS else "model_unavailable"
 
 
 class TurnAgent:
@@ -40,7 +47,7 @@ class TurnAgent:
         self.path_started = None
         self.last_observation = {}
         self.fallback = False
-        self.chat_timed_out = False
+        self.lookup_failure = None
         self.compare_scope = False
 
     def stop(self,status,detail=None):
@@ -158,16 +165,20 @@ class TurnAgent:
                 parsed = answer.parse(t.models,q)
             except ProviderError as exc:
                 offline_library = hasattr(t.base,"pilot") and req.mode=="hybrid"
-                self.chat_timed_out = (offline_library and str(exc)=="chat_timeout"
-                                       and not CROSS_INTENT.search(q))
-                if not self.chat_timed_out and (not (t.allow_local or offline_library) or str(exc)!="cache_miss"):
-                    raise
-                parsed = dict(intent="lookup",terms=[])
-                if self.chat_timed_out:
+                if reason(exc)=="cache_miss" and (t.allow_local or offline_library):
+                    parsed = dict(intent="lookup",terms=[])
+                    t.force_lexical = offline_library
+                elif offline_library and not (CROSS_INTENT.search(q) or
+                                             re.search(r"多份文件|多步流程|跨文件|跨法规|不同文件",q)):
+                    # A failed parse cannot authorize a substantive answer. Still let
+                    # the user inspect verified originals. Avoid paid calls on an outage.
+                    self.lookup_failure = model_failure(exc)
                     t.anchors = anchors
+                    t.force_lexical = isinstance(t.models,Models) and t.models.budget is not None
                     self.planner.enabled = False
                     return
-                t.force_lexical = offline_library
+                else:
+                    raise
             self.intent,self.terms = parsed["intent"],parsed["terms"]
             if self.intent=="outside":
                 self.stop("outside")
@@ -370,28 +381,38 @@ class TurnAgent:
             self.stop("invalid_evidence","本轮工具参数未通过核验，无法完成查证。")
             decision.annotate(self.reply,reason="tool_rejected")
             return
-        if status in {"invalid_evidence","budget_exceeded","timeout"}:
+        graph_timeout = status=="timeout" and a.name in {FIND,LOOKUP} and t.remaining()["time_ms"]>0
+        if data.get("error")=="graph_unavailable" or graph_timeout:
+            if self.procedure_only:
+                t.degraded = "graph_unavailable"
+                self._scoped_readings()
+            elif self.graph_required or self.address or self.readings:
+                self.stop("timeout" if graph_timeout else "graph_unavailable")
+            else:
+                self.fallback = True
+                t.degraded = "graph_unavailable"
+            return
+        if status=="timeout":
+            self.reply = decision.failure("tool_timeout",tool=a.name)
+            return
+        if status in {"invalid_evidence","budget_exceeded"}:
             self.stop(status)
             return
         if status=="unavailable":
-            if data.get("error")=="graph_unavailable":
-                if self.procedure_only:
-                    t.degraded = "graph_unavailable"
-                    self._scoped_readings()
-                elif self.graph_required:
-                    self.stop("graph_unavailable")
-                else:
-                    self.fallback = True
-                    t.degraded = "graph_unavailable"
-                return
-            self.stop("unavailable")
+            code = data.get("error")
+            if code=="cache_miss":
+                self.stop("unavailable")
+            else:
+                self.reply = decision.failure(code if code in decision.SERVICE_ERRORS else "index_unavailable")
             return
         self.planner.observe(a,data)
         if a.name==SEARCH:
             self.searched = True
             if not t.hits and not self.graph_required and not self.readings and not self.address:
-                if self.chat_timed_out:
-                    self.reply = local_lookup.lookup(t.base,t.req.question,selected={},timeout=True)
+                if self.lookup_failure:
+                    self.reply = decision.failure(self.lookup_failure)
+                elif t.degraded in {"vector_unavailable","keyword_unavailable"}:
+                    self.reply = decision.failure("index_incomplete")
                 else:
                     self.stop("clarify" if status=="ambiguous" else "empty")
         elif a.name==LOOKUP:
@@ -476,17 +497,21 @@ class TurnAgent:
             pending = contrasts.discover(t.req.question,sources)
             if pending:
                 return decision.ask(pending) | dict(model_mode="local")
-        if t.lookup_mode=="lexical" or self.chat_timed_out:
-            return local_lookup.lookup(t.base,t.req.question,selected=t.read,timeout=self.chat_timed_out)
+        if t.lookup_mode=="lexical" or self.lookup_failure:
+            matches = local_lookup.lookup(t.base,t.req.question,selected=t.read)
+            return decision.failure(self.lookup_failure,matches) if self.lookup_failure else matches
         try:
             out = decision.assess(t.models,t.req.question,sources,development=hasattr(t.base,"pilot"),
                                   compare_scope=self.compare_scope)
         except ProviderError as exc:
-            if str(exc)!="chat_timeout" or not hasattr(t.base,"pilot") or t.req.mode!="hybrid":
+            if not hasattr(t.base,"pilot") or t.req.mode!="hybrid" or str(exc) not in FAILURES-{"cache_miss"}:
                 raise
-            return local_lookup.lookup(t.base,t.req.question,selected=t.read,timeout=True)
+            return decision.failure(model_failure(exc),local_lookup.lookup(t.base,t.req.question,selected=t.read))
         cites = out["citations"]
         if not cites:
+            if (out["status"]=="empty" and t.degraded in {"vector_unavailable","keyword_unavailable"}
+                    and out["decision"]["reason"]=="no_direct_evidence"):
+                return decision.failure("index_incomplete")
             return out
         if t.req._scope and not contrasts.covers(t.req._scope, sources, cites):
             return decision.gap("no_direct_evidence")
@@ -527,6 +552,8 @@ class TurnAgent:
         out.setdefault("model_mode","online" if getattr(t.models,"live",False) else "replay")
         if self.kind in {"source","followup"}:
             out["model_mode"] = "local"
+        if out["status"] in decision.FAILURES and out["citations"]:
+            out["candidate_only"] = True
         if t.degraded:
             out["degraded"] = t.degraded
         sources = {e["by"] for e in t.trace}
@@ -567,12 +594,15 @@ def guarded(method):
             else:
                 getattr(turn,method)()
         except ProviderError as exc:
-            turn.plan_note = dict(stage=method,error=str(exc),outcome="unavailable")
-            turn.stop("unavailable")
+            turn.plan_note = dict(stage=method,error=reason(exc),outcome="unavailable")
+            if str(exc) not in FAILURES-{"cache_miss"}:
+                turn.stop("unavailable")
+            else:
+                turn.reply = decision.failure(model_failure(exc))
         except LimitReached:
             turn.stop("budget_exceeded")
         except TimeoutError:
-            turn.stop("timeout")
+            turn.reply = decision.failure("turn_timeout")
         except (sg.Invalid,OSError,KeyError,ValueError):
             turn.stop("invalid_evidence")
         return {"turn":turn}

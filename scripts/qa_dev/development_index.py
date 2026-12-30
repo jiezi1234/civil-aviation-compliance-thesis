@@ -3,6 +3,7 @@ from collections import defaultdict
 from contextlib import closing
 import hashlib
 import json
+import sqlite3
 
 import caac_source_graph as sg
 from .corpus import WIDTH
@@ -15,6 +16,10 @@ from .vector_cache import VectorCache, vector_key
 BATCH_SIZE = 384
 POOL = 50
 RRF_K = 20
+
+
+class RetrievalOffline(Exception):
+    """A read failed operationally. Never use this for a source mismatch."""
 
 
 def fuse(vector_hits, keyword_hits, limit=20):
@@ -119,8 +124,14 @@ class DevelopmentIndex(Index):
         if allowed is not None and not allowed:
             return []
         where = {"unit_id":{"$in":sorted(allowed)}} if allowed is not None else None
-        found = self.collection.query(query_embeddings=[vector], n_results=min(limit*2, len(self.corpus.pieces)),
-                                      where=where, include=["distances","metadatas","documents"])
+        try:
+            found = self.collection.query(query_embeddings=[vector], n_results=min(limit*2,len(self.corpus.pieces)),
+                                          where=where, include=["distances","metadatas","documents"])
+        except (sg.Invalid,KeyError,ValueError):
+            raise
+        except Exception:
+            # Keep the native driver boundary narrow. Never hide validation below.
+            raise RetrievalOffline from None
         best = {}
         for key, distance, meta, doc in zip(*(found[k][0] for k in
                 ("ids","distances","metadatas","documents")), strict=True):
@@ -133,8 +144,21 @@ class DevelopmentIndex(Index):
         return sorted(best.values(), key=lambda h: (-h["score"], h["unit_id"]))[:limit]
 
     def retrieve(self, query, vector, *, allowed=None, hybrid=True, limit=20):
-        lexical = self.keywords.search(query, allowed=allowed, limit=POOL) if hybrid else []
-        vectors = self.search(vector, allowed=allowed) if vector is not None else []
+        lexical, vectors, trace = [], [], {}
+        if hybrid:
+            try:
+                lexical = self.keywords.search(query,allowed=allowed,limit=POOL)
+            except (sqlite3.OperationalError,OSError,RuntimeError):
+                if vector is None:
+                    raise RetrievalOffline from None
+                trace["degraded"] = "keyword_unavailable"
+        if vector is not None:
+            try:
+                vectors = self.search(vector,allowed=allowed)
+            except (RetrievalOffline,OSError,RuntimeError):
+                if not hybrid or trace:
+                    raise RetrievalOffline from None
+                trace["degraded"] = "vector_unavailable"
         hits = fuse(vectors, lexical, limit) if hybrid else vectors[:limit]
         terms = query_terms(query)
         for hit in hits:
@@ -146,5 +170,5 @@ class DevelopmentIndex(Index):
                     text = self.corpus.rows[uid]["body_text"][piece["start"]:piece["end"]]
                     return sum(len(t) for t in terms if t in text)
                 hit["chunk_id"] = max(self.chunks[uid], key=relevance)
-        return hits, dict(vector_count=len(vectors), keyword_count=len(lexical),
+        return hits, dict(**trace,vector_count=len(vectors), keyword_count=len(lexical),
                           overlap=len({h["unit_id"] for h in vectors} & {h["unit_id"] for h in lexical}))

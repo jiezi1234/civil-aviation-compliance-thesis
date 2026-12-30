@@ -18,6 +18,8 @@ border-radius:.45em;text-decoration:none}small{color:#46635c}</style>
 <a href="/chat">重新连接</a></html>""".encode()
 DESTINATION = "127.0.0.1:18781"
 MAX_BODY = 1024 * 1024
+# Server work is bounded at 35s. Include SSH handshake, serialization and cleanup.
+CHANNEL_SECONDS = 50
 
 
 def exchange(command, request):
@@ -25,7 +27,7 @@ def exchange(command, request):
     # Wait for the remote HTTP "Connection: close" instead of using communicate(input=...).
     with subprocess.Popen(command, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
                           stderr=subprocess.DEVNULL, creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0)) as ssh:
-        deadline = Timer(330, ssh.kill)
+        deadline = Timer(CHANNEL_SECONDS, ssh.kill)
         deadline.start()
         try:
             ssh.stdin.write(request)

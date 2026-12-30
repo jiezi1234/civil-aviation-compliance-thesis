@@ -72,7 +72,8 @@ select {max-width:100%;padding-inline:6px;font-size:.85rem;color:var(--sub)}
 #send {display:flex;gap:8px;align-items:center;padding-inline:18px}
 footer {text-align:center;margin-top:9px;line-height:1.5}
 #notice:not(:empty),#quick:not(:empty) {margin-bottom:10px;font-size:.9rem}
-#notice {color:var(--bad)}
+#notice {color:var(--bad);overflow-wrap:anywhere}
+#notice button {color:var(--brand);margin-inline-start:6px}
 #quick {display:flex;flex-wrap:wrap;gap:7px}
 #quick button {color:var(--brand);font-size:.85rem;max-width:100%;white-space:normal;overflow-wrap:anywhere}
 #quick select {color:var(--brand);min-width:0;text-overflow:ellipsis}
@@ -102,7 +103,8 @@ footer {text-align:center;margin-top:9px;line-height:1.5}
 .tool-log .candidate-ids {grid-column:2/-1;min-width:0}
 .tool-log .candidate-ids code {display:block;margin:0;overflow-wrap:anywhere;font-size:.76rem}
 .tool-log .observed {overflow-wrap:anywhere;min-width:0}
-.tool-log>small {display:block}
+.tool-log>small {display:block;font-variant-numeric:tabular-nums}
+.tool-log>small.guard,.support.warning {color:var(--bad)}
 .guard {color:var(--bad);margin-top:3px}
 .provision {white-space:pre-wrap;background:var(--paper);padding:10px 14px;margin-top:12px;font-size:.94rem}
 .evidence {margin-top:15px;border-top:1px solid var(--line)}

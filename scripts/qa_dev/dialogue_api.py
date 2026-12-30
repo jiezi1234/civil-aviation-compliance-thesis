@@ -1,16 +1,19 @@
 """Session credentials are sent as bearer headers, never in URLs."""
 from contextlib import asynccontextmanager, suppress
+from copy import deepcopy
 
 import asyncio
+import sqlite3
 from fastapi import APIRouter, Depends, HTTPException, Response
 from fastapi.responses import JSONResponse
 from fastapi.security import HTTPBearer
 from pydantic import BaseModel, ConfigDict, Field
 
 import caac_source_graph as sg
-from .dialogue import transition
+from .dialogue import interrupted, transition
+from .resilience import Expired
 from .facts import Turn
-from .sessions import SessionError, Sessions
+from .sessions import SessionError, Sessions, token_key
 
 
 class Revision(BaseModel):
@@ -34,6 +37,10 @@ def record(turn, reply):
     item = dict(revision=turn.revision+1, message=turn.message)
     if turn.facts:
         item["submitted_facts"] = turn.facts
+    if turn.action!="auto":
+        item["submitted_action"] = turn.action
+    if turn.ref:
+        item["submitted_ref"] = turn.ref
     if "agent" in reply:
         a = reply["agent"]
         item["agent"] = {k:a[k] for k in ("request_id","release_id","as_of","mode","elapsed_ms",
@@ -41,13 +48,14 @@ def record(turn, reply):
         item["agent"]["tools"] = [
             {k:e[k] for k in ("order","tool","by","status","backend","elapsed_ms","count","roles","proofs",
                               "hops","max_hops","queries","guard","vector_count","keyword_count","overlap",
-                              "guard_detail","diagnostic","replaces","entity_matches","candidate_ids")
+                              "guard_detail","diagnostic","replaces","entity_matches","candidate_ids","error","degraded")
                              if k in e} for e in a["tools"]]
         item["agent"]["fallback"] = bool(a["planner_errors"])
         if "inference" in a:
             item["agent"]["inference"] = a["inference"]
     for k in ("answer","status","action","comparison","missing","model_mode","degraded","choices","route",
-              "search","link_release","decision","clarification","unanswered"):
+              "search","link_release","decision","clarification","unanswered","candidate_only","interrupted_tool",
+              "interrupted_ms"):
         if k in reply:
             item[k] = reply[k]
     item["citations"] = []
@@ -97,14 +105,17 @@ def history_source(sources, session, revision, ref):
     return dict(source=row, start=c["start"], end=c["end"], focus=c["focus"])
 
 
-def mount(app, sources, path, exclusive, run):
+def mount(app, sources, path, runtime, live, run):
     store = Sessions(sources.release, path)
     bearer = HTTPBearer(auto_error=False)
 
     async def expire():
         while True:
             await asyncio.sleep(60)
-            store.purge()
+            try:
+                await asyncio.to_thread(store.purge)
+            except sqlite3.Error:
+                runtime.count("session_error")
 
     @asynccontextmanager
     async def lifespan(_):
@@ -125,6 +136,12 @@ def mount(app, sources, path, exclusive, run):
         if request.url.path.startswith("/sessions"):
             response.headers["Cache-Control"] = "no-store"
         return response
+
+    @app.exception_handler(sqlite3.Error)
+    async def db_failure(_, exc):
+        runtime.count("session_error")
+        return JSONResponse(status_code=503,content={"detail":"会话存储暂时不可用，请稍后核对记录。"},
+                            headers={"Retry-After":"2","Cache-Control":"no-store"})
 
     @app.exception_handler(SessionError)
     async def invalid_session(_, exc):
@@ -150,12 +167,33 @@ def mount(app, sources, path, exclusive, run):
 
     @router.post("/turns", summary="提问、补充条件、追问或回查引用")
     def respond(turn:Turn, key=Depends(token)):
-        with exclusive():
+        with runtime.admit(token_key(key),online=live) as budget:
             before = store.read(key,turn.revision)
+
             def agent(request,**ctx):
-                return run(request,as_of=before.as_of,**ctx)
-            context, reply = transition(sources, before.context, turn, agent,agent=agent)
-            after = store.advance(key,before.revision,context,record(turn,reply))
+                budget.check()
+                return run(request,budget=budget,as_of=before.as_of,**ctx)
+
+            def read_only():
+                # The timeout path keeps the last committed context even if a
+                # stalled handler has started constructing an updated frame.
+                context, reply = transition(sources,deepcopy(before.context),turn,agent,agent=agent)
+                return context,reply,record(turn,reply)
+
+            try:
+                context,reply,item = budget.execute(read_only)
+            except Exception as exc:
+                code,tool = "service_error",None
+                if isinstance(exc,Expired):
+                    tool = exc.tool
+                    code = "tool_timeout" if tool else "turn_timeout"
+                runtime.count(code)
+                context,reply = interrupted(before.context,turn,code,tool)
+                reply["interrupted_ms"] = budget.elapsed_ms()
+                item = record(turn,reply)
+            # The worker has no authority to write. Reset/delete still win a revision race.
+            after = store.advance(key,before.revision,context,item)
+            runtime.count("decision_"+reply["decision"]["action"])
             return dict(session=after.public(), reply=reply)
 
     @router.post("/reset", summary="清空当前上下文和历史记录")

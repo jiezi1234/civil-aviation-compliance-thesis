@@ -1,5 +1,7 @@
 """Request-local, read-only tool dispatcher. It grants IDs from observations, never from a prompt."""
+from contextlib import nullcontext
 from datetime import datetime
+import sqlite3
 from time import monotonic
 from uuid import uuid4
 
@@ -12,10 +14,15 @@ from .cross_business import TRIGGER
 from .cross_index import KINDS, item_markers, normalized
 from .cross_search import PathRequest, locate, title
 from .cross_store import Offline, LimitReached
-from .development_index import DevelopmentIndex
+from .development_index import DevelopmentIndex, RetrievalOffline
 from .keywords import query_terms
-from .provider import ProviderError
+from .provider import ProviderError, reason
+from .resilience import Budget
 from .sessions import CHINA
+
+PAYLOADS = {"search_clauses":"hits","lookup_entities":"entities",
+            "find_clause_paths":"paths","get_clauses":"clauses"}
+OUTCOMES = {"ok","empty","ambiguous","partial","unsupported_scope","option_unavailable"}
 
 
 class Rejected(Exception):
@@ -106,6 +113,10 @@ class Toolset:
         self.started = monotonic()
         self.deadline = self.started + (time_limit if time_limit is not None else
                                         (90 if getattr(models,"live",False) else 12))
+        budget = getattr(models,"budget",None)
+        self.budget = budget if isinstance(budget,Budget) else None
+        if self.budget:
+            self.deadline = min(self.deadline,self.started+self.budget.remaining())
         self.limit = call_limit
         self.trace = []
         self.path,self.prefix = path,tuple(prefix)
@@ -136,6 +147,8 @@ class Toolset:
 
     def check(self):
         sg.ensure(self._snapshot()==self.snapshot,"Release changed")
+        if self.budget:
+            self.budget.check()
         if monotonic()>=self.deadline:
             raise TimeoutError
 
@@ -154,7 +167,11 @@ class Toolset:
                 args = schema.model_validate(arguments)
             except ValidationError as exc:
                 raise Rejected(**schema_issue(schema,exc)) from None
-            data = getattr(self,name)(args)
+            with self.budget.tool(name) if self.budget else nullcontext():
+                data = getattr(self,name)(args)
+            if (not isinstance(data,dict) or data.get("status") not in OUTCOMES or
+                    not isinstance(data.get(PAYLOADS[name]),list) or not isinstance(data.get("_trace"),dict)):
+                raise RuntimeError("Malformed tool result")
             method = data.get("backend","none")
             info = data.pop("_trace",{})
             self.check()
@@ -162,15 +179,21 @@ class Toolset:
             info = dict(diagnostic=exc.issue)
             data = dict(status="invalid_args")
         except ProviderError as exc:
-            data = dict(status="unavailable",error=str(exc))
+            data = dict(status="unavailable",error=reason(exc))
         except (Offline,paths.Unavailable):
             data = dict(status="unavailable",error="graph_unavailable")
         except TimeoutError:
-            data = dict(status="timeout")
+            data = dict(status="timeout",error="tool_timeout")
         except LimitReached:
             data = dict(status="budget_exceeded")
-        except (sg.Invalid,KeyError,ValueError,OSError):
+        except (sg.Invalid,KeyError,ValueError):
             data = dict(status="invalid_evidence")
+        except (RetrievalOffline,sqlite3.Error,OSError):
+            code = "index_unavailable" if name=="search_clauses" else "source_unavailable"
+            data = dict(status="unavailable",error=code)
+        except Exception:
+            # Never pass exception strings, driver settings or partial output to a planner.
+            data = dict(status="unavailable",error="tool_error")
         elapsed = round((monotonic()-start)*1000,2)
         event = dict(order=len(self.trace)+1,tool=name if isinstance(name,str) and name in REGISTRY else "unknown",by=by,
                      status=data["status"],backend=method,elapsed_ms=elapsed,**info)
@@ -179,6 +202,10 @@ class Toolset:
         if "diagnostic" in info:
             data["diagnostic"] = info["diagnostic"]
         self.trace.append(event)
+        if self.budget and "error" in event:
+            self.budget.runtime.count(event["error"])
+        if self.budget and "degraded" in event:
+            self.budget.runtime.count(event["degraded"])
         return dict(data,request_id=self.request_id,release_id=self.release,as_of=self.as_of,
                     elapsed_ms=elapsed,remaining=self.remaining())
 
@@ -217,13 +244,20 @@ class Toolset:
                     # The text index remains usable during a provider outage. Keep the
                     # original evidence-selection step when the chat model is online.
                     self.degraded = "vector_unavailable"
+        self.check()
         if not hybrid and vector is None:
             raise ProviderError("cache_miss")
         hits, trace = self.index.retrieve(args.query, vector, allowed=allowed, hybrid=hybrid,
                                           limit=args.top_k)
         if local:
             self.local_status = "local"
-        backend = "fts5" if vector is None else "chroma+fts5" if hybrid else "chroma"
+        self.degraded = trace.get("degraded",self.degraded)
+        if self.degraded:
+            trace["degraded"] = self.degraded
+        if vector is None or self.degraded=="vector_unavailable":
+            backend = "fts5"
+        else:
+            backend = "chroma+fts5" if hybrid and not self.degraded else "chroma"
         return hits, backend, trace
 
     def search_clauses(self,args):
@@ -311,6 +345,23 @@ class Toolset:
                     results[uid] = entry(uid,row,"Clause","retrieved_text")
         return list(results.values())
 
+    def _graph(self, read):
+        self.check()
+        if not self.budget:
+            return read()
+        circuit = self.budget.runtime.circuits["graph"]
+        generation = circuit.enter()
+        if generation is None:
+            raise Offline
+        failed = False
+        try:
+            return read()
+        except (Offline,paths.Unavailable,TimeoutError,OSError):
+            failed = True
+            raise
+        finally:
+            circuit.leave(generation,failed=failed)
+
     def lookup_entities(self,args):
         # A model may resolve a full name introduced by the preceding tool, e.g. a
         # form's official title. Match only the same passages the planner could see.
@@ -332,7 +383,15 @@ class Toolset:
         # Within-clause role context belongs to entity resolution. It never counts as a clause hop.
         backend = "entity_index"
         if self.check_roles and self.hits and "STATES" in self.req.relations:
-            self.roles = self.reader(self.settings,self.base,[h["unit_id"] for h in self.hits],self.req)
+            uids = [h["unit_id"] for h in self.hits]
+            # live_paths can finish without contacting Neo4j for clauses with no
+            # business projection. Such a no-op cannot demonstrate graph recovery.
+            if self.reader!=paths.live_paths or any(
+                    u in self.base.samples and not self.base.samples[u].startswith("fixture/") for u in uids):
+                opts = {}
+                if self.reader==paths.live_paths:
+                    opts["timeout"] = max(0.01,min(4,self.deadline-monotonic()))
+                self.roles = self._graph(lambda:self.reader(self.settings,self.base,uids,self.req,**opts))
             backend = "entity_index+neo4j"
         statuses = {g["match_status"] for g in groups}
         status = ("ambiguous" if "ambiguous" in statuses else "empty" if statuses=={"empty"} and not self.roles else
@@ -370,7 +429,7 @@ class Toolset:
         plan = PathRequest(**(data|dict(hops=depth,relations=relations,facts=self.req.facts,
                                         max_paths=count,timeout_ms=ms)))
         self.graph_calls += 1
-        search = self.explorer.search(plan,prefix=self.prefix)
+        search = self._graph(lambda:self.explorer.search(plan,prefix=self.prefix))
         self.last_plan = plan
         self.last_search = search
         self.depth = max(self.depth,search.reached)
@@ -408,6 +467,7 @@ class Toolset:
             raise LimitReached
         rows,clauses,evidence = {},[],[]
         for uid in ids:
+            self.check()
             row = self.sources.clause(uid)
             # The source projection may omit validity fields. Check the index record as well.
             indexed = self.base.rows.get(uid)

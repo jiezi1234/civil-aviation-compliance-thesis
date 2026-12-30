@@ -22,8 +22,13 @@ def _point(sources, previous, turn, plan,agent):
     choice = plan.message.strip("。？!！? ")
     selection_only = (references.REFERENCE.fullmatch(choice) or
                       references.ORDINAL.fullmatch(choice.removeprefix("选").removesuffix("吧")))
-    if plan.kind == "source" and not (selection_only and pending):
+    if previous.get("retry_query") or plan.kind == "source" and not (selection_only and pending):
+        # Reading an outage candidate is allowed. It cannot become a selected
+        # answer merely by asking a follow-up about its E-number.
         out = agent(Question(question="查原文"),kind="source",handle=handle)
+        if previous.get("retry_query") and out["citations"]:
+            out["candidate_only"] = True
+            out["answer"] = "这是待核对的候选原文，尚未确认能否回答原问题。"
         return (_forget_links(current) if out["status"]=="invalid_evidence" else current),out
     question = pending if selection_only and pending else plan.message
     out = agent(Question(question=question if len(question)>1 else question+"？"),kind="followup",handle=handle)
@@ -145,8 +150,10 @@ def _answer(sources, previous, turn, plan, run,agent):
         return _forget_links(current),out
     if out["status"] == "outside":
         return {}, out
-    retry_query = topic=="query" and out.get("decision",{}).get("reason")=="chat_timeout"
+    retry_query = (topic=="query" and out["status"] in {"timeout","unavailable"} and
+                   out.get("decision",{}).get("reason") in decision.SERVICE_ERRORS)
     if out["status"] in decision.FAILURES and not retry_query:
+        # Preserve the context awaiting a refinement when no failure category is available.
         if (topic=="query" and (fresh and scope.individual(root) or resolved)
                 and out["status"] in {"timeout","unavailable"}):
             retry = dict(root=root,topic=topic,facts=values,basis=basis,pending=[],refs=[],retry_query=True)
@@ -198,11 +205,41 @@ def _answer(sources, previous, turn, plan, run,agent):
 def _forget_links(context):
     return {k:v for k,v in context.items()
             if k not in ("refs","focus","waiting_question","path_keys","options","prefix","clarification",
-                         "resolved_scope","recover_scope","retry_query")}
+                         "resolved_scope","recover_scope","retry_query","retry_turn")}
+
+
+def _retry(turn):
+    return (turn.message.strip(" ！？。?!")=="重试本题" and turn.action in {"auto","followup"}
+            and not turn.ref and not turn.facts)
+
+
+def _saved(turn):
+    return turn.model_dump(exclude={"revision"},exclude_defaults=True)
+
+
+def interrupted(previous,turn,code,tool=None):
+    """No late worker result is trusted, even for reconstructing the query."""
+    if _retry(turn) and (previous.get("retry_query") or previous.get("retry_turn")):
+        current = previous
+    else:
+        try:
+            action = decide(previous,turn).kind
+        except Exception:
+            action = "new"
+        current = {} if action in {"new","cross_new","report_new"} else previous
+        current = current | {"retry_turn":_saved(turn)}
+    return current,decision.failure(code,tool=tool) | dict(action="interrupted",model_mode="local")
 
 
 def transition(sources, previous, turn, run,*,agent=None):
     """Pure turn boundary. The caller commits only after all reference checks succeed."""
+    if "retry_turn" in previous:
+        if _retry(turn):
+            turn = facts.Turn(revision=turn.revision,**previous["retry_turn"])
+        previous = {k:v for k,v in previous.items() if k!="retry_turn"}
+    elif _retry(turn) and not previous.get("retry_query"):
+        out = decision.annotate(references.result("clarify","当前没有待重试的问题，请直接输入要查证的事项。"))
+        return previous,out | dict(action="clarify",model_mode="local")
     action = "clarify"
     try:
         plan = decide(previous, turn)
@@ -221,6 +258,13 @@ def transition(sources, previous, turn, run,*,agent=None):
         # Do not expose old quotes after source drift. Keep facts for a later retry.
         current = _forget_links(previous)
         reply = references.result("invalid_evidence", MESSAGES["invalid_evidence"])
+    temporary = (reply["status"] in {"timeout","graph_unavailable"} or
+                 reply["status"]=="unavailable" and reply.get("decision",{}).get("reason") in
+                 {*decision.SERVICE_ERRORS,"selection_unavailable"})
+    if temporary and (not current.get("retry_query") or action in {"source","followup"}):
+        # Report, path and citation requests must replay the exact user action,
+        # including explicitly submitted facts. Never replay a model proposal.
+        current = current | {"retry_turn":_saved(turn)}
     reply.setdefault("model_mode","local")
     reply.setdefault("citations",[])
     reply.setdefault("paths",[])

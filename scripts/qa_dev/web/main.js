@@ -12,10 +12,14 @@ const reasons = {ambiguous_goal:"确认问题方向", ambiguous_document:"确认
   tool_rejected:"工具参数未通过核验",
   missing_fact:"待补充条件", missing_event:"确认事件情况", conflicting_facts:"条件冲突", choose_reference:"选择引用",
   conflicting_sources:"依据待核对", no_candidates:"未检索到依据", document_not_found:"未定位到条文",
-  keyword_only:"仅有关键词候选", chat_timeout:"模型响应超时",
+  keyword_only:"仅有关键词候选", chat_timeout:"模型响应超时", model_budget:"本轮时间不足",
+  model_unavailable:"模型暂不可用", chat_circuit:"模型调用已暂停", invalid_response:"模型返回格式异常",
+  index_unavailable:"检索服务暂不可用", index_incomplete:"部分检索未完成", source_unavailable:"原文暂时无法读取",
+  tool_error:"工具执行异常", tool_timeout:"工具执行超时", service_error:"查证中断", turn_timeout:"本轮查证超时",
   no_direct_evidence:"依据不足", unresolved_scope:"适用范围未确定", selection_unavailable:"选句服务不可用"};
 function resultLabel(t) {
   const choice = t.decision;
+  if (t.candidate_only && t.status==="source_only") return "候选原文，待核对";
   if (choice?.conditional) return "分情形查证";
   if (choice?.partial) return choice.action==="clarify" ? "部分已查证，需补充信息" : "部分已查证，仍缺依据";
   return reasons[choice?.reason] || names[t.status] || "查证结果";
@@ -43,6 +47,8 @@ const safeguards = {
   JSONDecodeError:"模型返回的参数无法解析，已按规则处理。",
   planner_unavailable:"模型暂时无法选择工具，已按规则处理。",
   chat_timeout:"模型选择工具时超时，已按规则处理。",
+  planner_budget:"已改用规则选择工具，留出核对原文的时间。",
+  chat_circuit:"模型服务暂时中断，已改用本地规则。",
   cache_miss:"本轮没有匹配的模型决策，后续由本地规则选择工具。"
 };
 const issueNames = {
@@ -87,15 +93,22 @@ async function api(path, method="GET", data) {
   const headers = {};
   if (token && path.startsWith("/sessions/")) headers.Authorization = "Bearer " + token;
   if (data) headers["Content-Type"] = "application/json";
-  const r = await fetch(path,{headers, method, body:data ? JSON.stringify(data) : undefined, cache:"no-store"});
-  if (r.status === 204) return;
-  const reply = await r.json();
-  if (!r.ok) {
-    const err = new Error(typeof reply.detail === "string" ? reply.detail : "无法提交，请检查输入内容。");
-    err.status = r.status;
-    throw err;
+  const controller = new AbortController();
+  const timer = setTimeout(()=>controller.abort(), path==="/sessions/turns" ? 45000 : 12000);
+  try {
+    const r = await fetch(path,{headers,method,body:data ? JSON.stringify(data) : undefined,
+      cache:"no-store",signal:controller.signal});
+    if (r.status===204) return;
+    const reply = await r.json();
+    if (!r.ok) {
+      const err = new Error(typeof reply.detail==="string" ? reply.detail : "无法提交，请检查输入内容。");
+      err.status = r.status;
+      throw err;
+    }
+    return reply;
+  } finally {
+    clearTimeout(timer);
   }
-  return reply;
 }
 function lock(value) {
   busy = value;
@@ -105,7 +118,7 @@ function lock(value) {
   $("clear").disabled = busy || !session?.history.length;
   $("action").disabled = busy;
   $("browse").disabled = busy;
-  for (const b of document.querySelectorAll("#starters button,#quick button,#quick select,#conditions select,#references button,#traceControls select"))
+  for (const b of document.querySelectorAll("#starters button,#notice button,#quick button,#quick select,#conditions select,#references button,#traceControls select"))
     b.disabled = value;
   if ($("apply")) $("apply").disabled = value || !editing;
 }
@@ -145,7 +158,8 @@ function sourceDetails(t,c) {
   box.dataset.ref = c.ref;
   const title = node("summary");
   const label = node("span",c.title+" · "+c.label);
-  if (c.origin==="support") label.append(node("small","佐证","support"));
+  if (t.candidate_only) label.append(node("small","候选","support warning"));
+  else if (c.origin==="support") label.append(node("small","佐证","support"));
   title.append(node("b",c.ref),label,node("span","查原文","hint"));
   const body = node("div",undefined,"sourceText");
   box.append(title,body);
@@ -295,7 +309,7 @@ function readout(step) {
     unavailable:"服务不可用",timeout:"已超时",budget_exceeded:"达到上限",invalid_evidence:"校验失败"};
   const parts = [];
     if (step.status!=="ok" && !step.entity_matches)
-      parts.push(status[step.status] || names[step.status] || step.status);
+      parts.push(reasons[step.error] || names[step.error] || status[step.status] || names[step.status] || step.status);
   if (step.tool==="search_clauses") {
     if (step.backend==="chroma+fts5") {
       parts.push("向量 "+step.vector_count+" 条","关键词 "+step.keyword_count+" 条",
@@ -322,9 +336,24 @@ function readout(step) {
   }
   return parts.join(" · ");
 }
+function inferenceLog(box,data) {
+  const issues = {rate_limited:"请求受限",embedding_timeout:"向量请求超时",connection_failed:"连接失败",
+    embedding_circuit:"向量服务暂停调用",provider_unavailable:"上游服务暂不可用",provider_auth:"服务认证失败",
+    planner_budget:"留出选句时间",call_limit:"达到调用上限"};
+  for (const s of data.steps) {
+    const stage = s.stage==="embedding" ? "生成检索向量" : phases[s.stage] || "模型请求";
+    const cause = reasons[s.reason] || issues[s.reason] || "服务不可用";
+    const result = s.status==="ok" ? "完成" : s.status==="skipped" ? "未发出（"+cause+"）" :
+      s.status==="rejected" ? "返回格式未通过核验" : cause;
+    const seconds = s.elapsed_ms<10 ? "少于 0.01 秒" : (s.elapsed_ms/1000).toFixed(2)+" 秒";
+    const duration = s.status==="skipped" ? "" : " · "+seconds;
+    const label = stage+(s.attempt>1 ? "（重试）" : "")+" · "+result+duration;
+    box.append(node("small",label,s.status==="ok" ? "" : "guard"));
+  }
+}
 function toolLog(a) {
   const box = node("details",undefined,"tool-log");
-  const label = "Agent 工具记录 · "+a.tools.length+" 次调用";
+  const label = a.tools.length ? "Agent 工具记录 · "+a.tools.length+" 次调用" : "模型调用记录";
   box.append(node("summary",label));
   const list = node("ol");
   for (const step of a.tools) {
@@ -352,8 +381,10 @@ function toolLog(a) {
     }
     list.append(row);
   }
-  box.append(list);
-  if (a.inference) {
+  if (a.tools.length) box.append(list);
+  if (a.inference?.steps?.length) {
+    inferenceLog(box,a.inference);
+  } else if (a.inference) {
     const data = a.inference;
     const counts = Object.entries(phases).map(([k,label])=>{
       const n = data.chat_stages.filter(s=>s===k).length;
@@ -366,8 +397,8 @@ function toolLog(a) {
       box.append(node("small",stepNames.join("、")+"有返回，但未通过格式核验。","warning"));
     }
     if (data.failed) box.append(node("small",data.failed+" 次在线请求未完成。","warning"));
-    box.append(node("small","本轮用时 "+(a.elapsed_ms/1000).toFixed(2)+" 秒"));
   }
+  box.append(node("small","本轮用时 "+(a.elapsed_ms/1000).toFixed(2)+" 秒"));
   if (a.mode==="replay") box.append(node("small","回放的是模型选择，工具会重新查库。"));
   box.append(node("small","查询日期 "+a.as_of+" · 开发版本 "+a.release_id.slice(0,8)+" · 条款有效期未核定"));
   box.ontoggle = ()=>reveal(box);
@@ -376,22 +407,26 @@ function toolLog(a) {
 function renderTurn(t) {
   const wrap = node("article",undefined,"turn");
   wrap.setAttribute("aria-label","第 " + t.revision + " 轮");
-  const meta = node("div",resultLabel(t),"meta" + (t.status==="source_only"?"":" warning"));
+  const meta = node("div",resultLabel(t),"meta" + (t.status==="source_only" && !t.candidate_only?"":" warning"));
   let strategy = t.agent?.tools.length ?
     [...new Set(t.agent.tools.map(step=>decisions[step.by]))].join(" + ") : modes[t.model_mode];
   const inference = t.agent?.inference;
   const returned = (inference?.chat_stages.length || 0)
     + (inference?.rejected_stages?.filter(s=>s!=="embedding").length || 0);
-  if (returned) {
+  const attempts = inference?.steps?.filter(s=>s.stage!=="embedding" && s.status!=="skipped").length;
+  if (attempts && attempts!==returned) {
+    strategy = modelName(inference.chat_model)+" · "+attempts+" 次请求，"+returned+" 次返回";
+  } else if (returned) {
     strategy = modelName(inference.chat_model)+" 实时 · "+returned+" 次模型调用";
   } else if (inference?.failed) {
     strategy = "在线调用未完成";
   }
+  if (t.interrupted_ms!=null) strategy = "已停止等待 · "+(t.interrupted_ms/1000).toFixed(2)+" 秒";
   meta.append(node("small","第 " + t.revision + " 轮 · " + strategy));
   let content = t.answer;
-  if (t.citations.length && t.status==="source_only" && (t.action==="source" || t.model_mode!=="local"))
+  if (!t.candidate_only && t.citations.length && t.status==="source_only" && (t.action==="source" || t.model_mode!=="local"))
     content = t.citations.map(c=>"["+c.ref+"] "+c.focus).join("\n");
-  if (t.action==="followup" && t.citations.length)
+  if (t.action==="followup" && t.citations.length && !t.candidate_only)
     content = t.citations.map(c=>c.focus).join("\n");
   if (t.decision?.conditional)
     content = "原文按不同情形列出要求，尚未判定你的情况适用哪一项。\n"+content;
@@ -407,10 +442,11 @@ function renderTurn(t) {
   wrap.append(node("p",[t.message,...submitted].join("\n"),"message"),meta,node("p",content,"answer"));
   if (t.degraded && t.degraded!=="selection_unavailable") {
     const reason = {insufficient_path:"图谱路径不足，仅展示原文。",
-      vector_unavailable:"向量服务暂时不可用，本轮已改用关键词检索。"};
+      vector_unavailable:"向量服务暂时不可用，本轮已改用关键词检索。",
+      keyword_unavailable:"关键词检索暂时不可用，本轮只使用向量检索。"};
     wrap.append(node("small",reason[t.degraded] || "图谱服务暂时不可用，本轮未完成图谱增强。","warning"));
   }
-  if (t.agent?.tools.length) wrap.append(toolLog(t.agent));
+  if (t.agent?.tools.length || inference?.steps?.length) wrap.append(toolLog(t.agent));
   const first = t.citations[0];
   if (first && t.route==="report_case" && t.status==="clarify" && first.label==="第七十五条")
     wrap.append(node("p",first.focus,"provision"));
@@ -543,8 +579,9 @@ function renderPanel(c) {
     for (const label of q.options)
       $("quick").append(button(label,()=>send(label,{action:"followup"})));
   }
-  if (c.retry_query)
-    $("quick").append(button("重试本题",()=>send("重试本题",{action:"followup"})));
+  if (c.retry_turn) $("scope").append(node("small","待重试"),node("p",c.retry_turn.message));
+  if (c.retry_query || c.retry_turn)
+    $("quick").prepend(button("重试本题",()=>send("重试本题",{action:"auto"})));
   $("question").placeholder = c.clarification ?
     (c.clarification.slot==="document" ? "直接回复文件名，或选择新话题…" :
      c.clarification.slot==="version" ? "选择一个版本，或直接输入年份…" : "点选上方选项，或直接补充查询范围…") :
@@ -571,7 +608,7 @@ function renderPanel(c) {
   }
   if (c.refs?.length) {
     const list = node("section");
-    list.append(node("h3","可追问条款"));
+    list.append(node("h3",c.retry_query?"候选原文，待核对":"可追问条款"));
     for (const r of c.refs) {
       const b = button("",()=>send(r.ref,{action:"auto"}));
       b.append(node("b",r.ref),node("span",r.title+" · "+r.label));
@@ -602,7 +639,7 @@ function render() {
   $("history").replaceChildren(...items.map(renderTurn));
   $("quick").replaceChildren();
   const last = items.at(-1);
-  if (last?.choices) {
+  if (last?.choices && !last.candidate_only) {
     for (const c of last.choices) $("quick").append(button(c.ref+" "+c.label,()=>send(c.ref)));
   }
   renderPanel(session.context);
@@ -610,6 +647,34 @@ function render() {
   const active = $("history").lastElementChild;
   thread.scrollTop = active ? Math.min(thread.scrollHeight - thread.clientHeight,
     active.offsetTop - thread.offsetTop - 12) : 0;
+}
+async function reconcile(body) {
+  // A lost response may already have advanced the session. Only GET is safe
+  // here. The server checks revision again before any later manual submission.
+  lock(true);
+  const notice = $("notice");
+  notice.textContent = "连接中断，正在核对上一轮记录…";
+  try {
+    const current = await api("/sessions/current");
+    if (current.revision!==body.revision) {
+      session = current;
+      render();
+      const entry = current.history.find(t=>t.revision===body.revision+1);
+      const same = entry?.message===body.message.trim() && (entry.submitted_action || "auto")===body.action &&
+        entry.submitted_ref===body.ref && JSON.stringify(entry.submitted_facts || {})===JSON.stringify(body.facts || {});
+      if (same && $("question").value===body.message) $("question").value = "";
+      if (same) $("action").value = "auto";
+      notice.textContent = same ? "已从会话记录恢复本轮结果，没有重复发送。" :
+        "会话记录已更新，请核对最新一轮。输入已保留。";
+      return;
+    }
+    notice.textContent = "暂未查到本轮记录。输入已保留，请稍后核对。";
+  } catch {
+    notice.textContent = "无法确认本轮是否已保存。输入已保留，网络恢复后请先核对记录。";
+  } finally {
+    lock(false);
+  }
+  notice.append(button("核对最新记录",()=>reconcile(body)));
 }
 async function send(message, extra={}) {
   if (busy || !session || !message.trim()) return;
@@ -620,8 +685,8 @@ async function send(message, extra={}) {
   }
   lock(true);
   $("notice").textContent = "";
+  const body = {message,revision:session.revision,action:$("action").value,...extra};
   try {
-    const body = {message,revision:session.revision,action:$("action").value,...extra};
     const data = await api("/sessions/turns","POST",body);
     session = data.session;
     if ($("question").value === message) $("question").value = "";
@@ -629,11 +694,19 @@ async function send(message, extra={}) {
     panel(false);
     render();
   } catch (e) {
-    if ([401,404,409].includes(e.status)) {
-      await connect();
-      render();
+    if (!e.status || e.status>=500) {
+      await reconcile(body);
+    } else {
+      $("notice").textContent = e.message+" 输入已保留。";
+      if ([401,404,409].includes(e.status)) {
+        try {
+          await connect();
+          render();
+        } catch {
+          $("notice").textContent = "暂时无法恢复会话，输入已保留。请检查连接。";
+        }
+      }
     }
-    $("notice").textContent = (e.status ? e.message : "连接中断，请刷新并检查上一轮记录。") + " 输入已保留。";
   } finally {
     lock(false);
     if (matchMedia("(min-width:761px)").matches) $("question").focus();
@@ -717,7 +790,8 @@ async function init() {
     lock(false);
   } catch {
     $("mode").textContent = "连接失败";
-    $("notice").textContent = "无法连接问答服务，请检查本地转发后刷新。";
+    $("notice").textContent = "暂时无法连接问答服务。请检查本地转发。";
+    $("notice").append(button("重新连接",()=>location.reload()));
   }
 }
 init();
