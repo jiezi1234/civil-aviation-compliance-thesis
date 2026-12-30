@@ -1,0 +1,42 @@
+[
+  {
+    "message": "hi",
+    "answer": "我能查证民航法规和相关程序。这个问题超出了当前资料范围。",
+    "status": "outside",
+    "action": "new",
+    "decision": {
+      "action": "outside",
+      "reason": "outside",
+      "partial": false
+    },
+    "route": null,
+    "intent": "outside",
+    "model_mode": "online",
+    "stages": [
+      "parse"
+    ],
+    "tools": [],
+    "context": {},
+    "revision": 1
+  },
+  {
+    "message": "你能做什么？",
+    "answer": "我能查证民航法规和相关程序。这个问题超出了当前资料范围。",
+    "status": "outside",
+    "action": "new",
+    "decision": {
+      "action": "outside",
+      "reason": "outside",
+      "partial": false
+    },
+    "route": null,
+    "intent": "outside",
+    "model_mode": "online",
+    "stages": [
+      "parse"
+    ],
+    "tools": [],
+    "context": {},
+    "revision": 2
+  }
+]

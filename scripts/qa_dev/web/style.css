@@ -88,6 +88,10 @@ footer {text-align:center;margin-top:9px;line-height:1.5}
 .meta {color:var(--good);font-size:.86rem;display:flex;align-items:center;
   gap:12px;margin-bottom:8px;flex-wrap:wrap;font-weight:600}
 .meta small {font-weight:400}
+.meta.conversational {color:var(--brand)}
+.suggestions {margin-top:20px}
+.suggestions .starter:not(:hover) {background:var(--surface)}
+.suggestions>small {display:block;padding-bottom:8px;border-bottom:1px solid var(--line)}
 .warning {color:var(--bad)}
 .answer {white-space:pre-wrap;max-width:74ch}
 .clauseRef {display:inline-block;max-width:100%;vertical-align:baseline}

@@ -1,6 +1,6 @@
 """Dialogue policy. Context contains user facts and validated citation handles only."""
 from caac_source_graph import Invalid
-from . import clarification, decision, facts, references, reports, scope
+from . import clarification, conversation, decision, facts, references, reports, scope
 from .answer import FACT_NAMES, MESSAGES
 from .flow import Question, run_scoped
 from .routing import NEW, decide
@@ -246,6 +246,18 @@ def interrupted(previous,turn,code,tool=None):
 
 def transition(sources, previous, turn, run,*,agent=None):
     """Pure turn boundary. The caller commits only after all reference checks succeed."""
+    # Classify before consuming a pending retry or interpreting a short reply
+    # as a clarification. The API still records the user's original wording.
+    if not turn.ref and turn.action!="source" and not turn.facts:
+        kind,body = conversation.interpret(turn.message)
+        fresh = turn.action=="new" or bool(NEW.match(body))
+        if fresh and not kind:
+            kind,_ = conversation.interpret(NEW.sub("",body).strip())
+        if kind:
+            current = {} if fresh else previous
+            return current,conversation.reply(kind,current)
+        if body!=turn.message:
+            turn = turn.model_copy(update={"message":body})
     if "retry_turn" in previous:
         if _retry(turn):
             turn = facts.Turn(revision=turn.revision,**previous["retry_turn"])

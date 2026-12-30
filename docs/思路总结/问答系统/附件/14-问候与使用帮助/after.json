@@ -1,0 +1,372 @@
+{
+  "calls": {
+    "embedding": 0,
+    "parse_or_select": 0,
+    "plan": 0,
+    "tool": 0
+  },
+  "counts": {
+    "farewell": 5,
+    "greeting": 18,
+    "help": 22,
+    "presence": 7,
+    "thanks": 9
+  },
+  "health": {
+    "agent": {
+      "decision_policy": "evidence-v1",
+      "engine": "LangGraph",
+      "read_only": true,
+      "tool_diagnostics": "v1",
+      "tools": [
+        "search_clauses",
+        "lookup_entities",
+        "find_clause_paths",
+        "get_clauses"
+      ]
+    },
+    "chat_model": "deepseek-flash",
+    "clauses": 13762,
+    "cross": {
+      "by_rule": {
+        "bare": 660,
+        "chapter": 27,
+        "event_form": 1,
+        "form_channel": 2,
+        "internal": 2037,
+        "listed": 731,
+        "named": 22,
+        "system_time": 2
+      },
+      "by_type": {
+        "REFERS_TO": 3477,
+        "REFINES_PROCEDURE": 3,
+        "SPECIFIES_DEADLINE": 2
+      },
+      "carriers": 244,
+      "clauses": 13762,
+      "edges": 3482,
+      "excluded": {
+        "article_missing_or_ambiguous": 187,
+        "no_local_cue": 81,
+        "self": 19,
+        "title_missing_or_ambiguous": 70,
+        "unparsed_scope": 4,
+        "unqualified_decimal": 2,
+        "unresolved_list": 11,
+        "version_code_unconfirmed": 27
+      },
+      "linked_and_support": 3145,
+      "published": false,
+      "release_id": "80975f8843ca0ac28ce22b643386384565fcb4a792dae34df6255d393b0224ae",
+      "sources": 237,
+      "starts": 1549
+    },
+    "dialogue_release": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+    "embedding_model": "text-embedding-v3",
+    "live_models": true,
+    "pieces": 21694,
+    "published": false,
+    "release_id": "f13c8f4dbc0f2996d8fc9035fd9978b250a2a2219d96ccd6e579be943a1f7f06",
+    "retrieval": {
+      "fusion": "rrf",
+      "keyword_clauses": 13762,
+      "methods": [
+        "chroma",
+        "fts5"
+      ],
+      "scope": "development",
+      "vector_pieces": 21694
+    }
+  },
+  "sessions": [
+    [
+      {
+        "active": "report",
+        "message": "境内运输机场发现航空器疑似受到外来物损伤。能确定12小时内提交报告表吗？",
+        "reason": "missing_fact",
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "stages": [],
+        "status": "clarify",
+        "tools": [
+          "search_clauses",
+          "lookup_entities",
+          "get_clauses"
+        ]
+      },
+      {
+        "active": "report",
+        "context_unchanged": true,
+        "message": "你好",
+        "reason": "greeting",
+        "refs": [],
+        "stages": [],
+        "status": "conversation",
+        "tools": []
+      },
+      {
+        "active": "report",
+        "message": "已确认损伤，符合报告标准。",
+        "reason": "missing_fact",
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "stages": [],
+        "status": "clarify",
+        "tools": [
+          "search_clauses",
+          "lookup_entities",
+          "get_clauses"
+        ]
+      },
+      {
+        "active": "report",
+        "context_unchanged": true,
+        "message": "谢谢",
+        "reason": "thanks",
+        "refs": [],
+        "stages": [],
+        "status": "conversation",
+        "tools": []
+      },
+      {
+        "active": "report",
+        "message": "是",
+        "reason": "missing_fact",
+        "refs": [
+          "E1"
+        ],
+        "stages": [],
+        "status": "clarify",
+        "tools": [
+          "search_clauses",
+          "lookup_entities",
+          "get_clauses"
+        ]
+      },
+      {
+        "active": "report",
+        "context_unchanged": true,
+        "message": "在吗",
+        "reason": "presence",
+        "refs": [],
+        "stages": [],
+        "status": "conversation",
+        "tools": []
+      },
+      {
+        "active": "report",
+        "message": "否",
+        "reason": "verified_source",
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "stages": [
+          "agent",
+          "agent",
+          "agent"
+        ],
+        "status": "source_only",
+        "tools": [
+          "search_clauses",
+          "lookup_entities",
+          "find_clause_paths",
+          "get_clauses"
+        ]
+      }
+    ],
+    [
+      {
+        "active": "cross",
+        "message": "Hi，《公共航空危险品运输地面服务代理人备案管理办法》第十四条追溯两跳，关注备案材料",
+        "reason": "verified_source",
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "stages": [],
+        "status": "source_only",
+        "tools": [
+          "search_clauses",
+          "lookup_entities",
+          "find_clause_paths",
+          "get_clauses"
+        ]
+      },
+      {
+        "active": "cross",
+        "context_unchanged": true,
+        "message": "谢谢你",
+        "reason": "thanks",
+        "refs": [],
+        "stages": [],
+        "status": "conversation",
+        "tools": []
+      },
+      {
+        "active": "cross",
+        "message": "你好，E1 原文",
+        "reason": "verified_source",
+        "refs": [
+          "E1"
+        ],
+        "same_original": true,
+        "stages": [],
+        "status": "source_only",
+        "tools": [
+          "get_clauses"
+        ]
+      }
+    ],
+    [
+      {
+        "active": "query",
+        "message": "嗨，托运行李因非旅客原因延误，旅客要求直接送达，承运人有哪些处理方式？",
+        "reason": "verified_source",
+        "refs": [
+          "E1"
+        ],
+        "stages": [
+          "parse",
+          "agent",
+          "select"
+        ],
+        "status": "source_only",
+        "tools": [
+          "search_clauses",
+          "get_clauses"
+        ]
+      },
+      {
+        "active": "query",
+        "context_unchanged": true,
+        "message": "谢谢",
+        "reason": "thanks",
+        "refs": [],
+        "stages": [],
+        "status": "conversation",
+        "tools": []
+      },
+      {
+        "active": "query",
+        "message": "E1 原文",
+        "reason": "verified_source",
+        "refs": [
+          "E1"
+        ],
+        "same_original": true,
+        "stages": [],
+        "status": "source_only",
+        "tools": [
+          "get_clauses"
+        ]
+      }
+    ],
+    [
+      {
+        "active": null,
+        "message": "Hi，如何在家制作南瓜面包？",
+        "reason": "outside",
+        "refs": [],
+        "stages": [
+          "parse"
+        ],
+        "status": "outside",
+        "tools": []
+      }
+    ]
+  ],
+  "sha256": "8558cbe47a625464f761e7f2e05314cc186ef9eb7f22029ccddaf398e1888064",
+  "starters": [
+    {
+      "message": "境内运输机场的维修单位发现一架航空器疑似受到外来物损伤。现有信息能确定必须在 12 小时内向监管局提交报告表吗？",
+      "title": "事件报告"
+    },
+    {
+      "message": "残损航空器搬移综合性演练由谁组织，至少多久组织一次？",
+      "title": "演练责任"
+    },
+    {
+      "message": "境内机场已确认外来物损伤航空器事件，符合报告标准，属于紧急事件，空管单位不是事发相关单位。谁上传签字确认表，报告表何时填报？",
+      "title": "Agent 查证"
+    },
+    {
+      "message": "《公共航空危险品运输地面服务代理人备案管理办法》第十四条追溯两跳，关注备案材料",
+      "suggested": true,
+      "title": "跨文件追溯"
+    },
+    {
+      "message": "从《民用机场和民用航空器内禁止吸烟的规定》第十二条追溯三跳。",
+      "title": "款项限定"
+    },
+    {
+      "message": "托运行李因非旅客原因延误，旅客要求直接送达，承运人有哪些处理方式？",
+      "suggested": true,
+      "title": "旅客服务"
+    },
+    {
+      "message": "民用航空器事件调查中，事发相关单位无正当理由可以拒绝配合吗？请定位原文。",
+      "title": "调查配合"
+    }
+  ],
+  "turns": [
+    {
+      "action": "conversation",
+      "answer": "你好！你想了解哪方面的民航规定？直接描述情况就行，我会帮你找对应的条文。",
+      "citations": [],
+      "decision": {
+        "action": "conversation",
+        "partial": false,
+        "reason": "greeting"
+      },
+      "message": "hi",
+      "model_mode": "local",
+      "paths": [],
+      "revision": 1,
+      "route": "conversation",
+      "status": "conversation"
+    },
+    {
+      "action": "conversation",
+      "answer": "我是民航合规问答助手。可以帮你查法规原文、核对责任和时限，也可以沿条文引用追溯 1 到 3 跳。\n你可以直接描述遇到的情况，或输入《文件名》和条号。查到依据后，点引用编号就能看原文。",
+      "citations": [],
+      "decision": {
+        "action": "conversation",
+        "partial": false,
+        "reason": "help"
+      },
+      "message": "你能做什么？",
+      "model_mode": "local",
+      "paths": [],
+      "revision": 2,
+      "route": "conversation",
+      "status": "conversation"
+    },
+    {
+      "action": "conversation",
+      "answer": "不客气！",
+      "citations": [],
+      "decision": {
+        "action": "conversation",
+        "partial": false,
+        "reason": "thanks"
+      },
+      "message": "谢谢",
+      "model_mode": "local",
+      "paths": [],
+      "revision": 3,
+      "route": "conversation",
+      "status": "conversation"
+    }
+  ]
+}

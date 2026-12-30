@@ -23,7 +23,9 @@ def annotate(out, *, reason=None, partial=False):
     if "decision" in out and not reason:
         return out
     status = out["status"]
-    if status == "clarify":
+    if status=="conversation":
+        action = "conversation"
+    elif status == "clarify":
         action = "clarify"
         if not reason:
             if out.get("missing"):

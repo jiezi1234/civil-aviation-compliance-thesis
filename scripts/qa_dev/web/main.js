@@ -2,7 +2,7 @@
 const $ = id => document.getElementById(id);
 const KEY = "caac.conversation";
 const names = {clarify:"待补充",source_only:"条文查证",insufficient_path:"路径不足",
-  outside:"超出样本范围",empty:"未找到依据",scope_mismatch:"需重新核对条件",
+  conversation:"民航合规助手",outside:"超出服务范围",empty:"未找到依据",scope_mismatch:"需重新核对条件",
   invalid_evidence:"依据核验失败",unavailable:"服务不可用",graph_unavailable:"图谱暂不可用",
   timeout:"查询超时",budget_exceeded:"超出查询范围",option_unavailable:"分支不可选",
   unsupported_scope:"款项无法定位"};
@@ -119,7 +119,7 @@ function lock(value) {
   $("clear").disabled = busy || !session?.history.length;
   $("action").disabled = busy;
   $("browse").disabled = busy;
-  for (const b of document.querySelectorAll("#starters button,#notice button,#quick button,#quick select,#conditions select,#references button,#traceControls select"))
+  for (const b of document.querySelectorAll("#starters button,.suggestions button,#notice button,#quick button,#quick select,#conditions select,#references button,#traceControls select"))
     b.disabled = value;
   if ($("apply")) $("apply").disabled = value || !editing;
 }
@@ -441,10 +441,51 @@ function toolLog(a) {
   box.ontoggle = ()=>reveal(box);
   return box;
 }
+let prompts = [];
+function starter(s,action) {
+  const b = button("",action,"starter");
+  const arrow = document.createElementNS("http://www.w3.org/2000/svg","svg");
+  arrow.setAttribute("viewBox","0 0 20 20");
+  arrow.setAttribute("aria-hidden","true");
+  const line = document.createElementNS(arrow.namespaceURI,"path");
+  line.setAttribute("d","M3 10h13M10 4l6 6-6 6");
+  line.setAttribute("fill","none");
+  line.setAttribute("stroke","currentColor");
+  line.setAttribute("stroke-width","1.6");
+  arrow.append(line);
+  b.append(node("b",s.title),node("span",s.message),arrow);
+  return b;
+}
+function fillExample(s) {
+  const input = $("question");
+  if (busy || !session) return;
+  if (input.value.trim() && !prompts.some(item=>item.message===input.value)) {
+    $("notice").textContent = "输入框里还有草稿。请先发送或清空，再选择示例。";
+    input.focus();
+    return;
+  }
+  $("notice").textContent = "";
+  input.value = s.message;
+  input.dispatchEvent(new Event("input"));
+  input.focus();
+}
+function promptExamples() {
+  const box = node("div",undefined,"suggestions");
+  box.append(node("small","点选示例，可编辑后发送"));
+  for (const s of prompts) {
+    const b = starter(s,()=>fillExample(s));
+    b.setAttribute("aria-label","填入示例　"+s.message);
+    box.append(b);
+  }
+  return box;
+}
 function renderTurn(t) {
   const wrap = node("article",undefined,"turn");
   wrap.setAttribute("aria-label","第 " + t.revision + " 轮");
-  const meta = node("div",resultLabel(t),"meta" + (t.status==="source_only" && !t.candidate_only?"":" warning"));
+  const social = t.status==="conversation";
+  const meta = node("div",resultLabel(t),"meta");
+  if (social) meta.classList.add("conversational");
+  else if (t.status!=="source_only" || t.candidate_only) meta.classList.add("warning");
   let strategy = t.agent?.tools.length ?
     [...new Set(t.agent.tools.map(step=>decisions[step.by]))].join(" + ") : modes[t.model_mode];
   const inference = t.agent?.inference;
@@ -459,7 +500,7 @@ function renderTurn(t) {
     strategy = "在线调用未完成";
   }
   if (t.interrupted_ms!=null) strategy = "已停止等待 · "+(t.interrupted_ms/1000).toFixed(2)+" 秒";
-  meta.append(node("small","第 " + t.revision + " 轮 · " + strategy));
+  meta.append(node("small","第 " + t.revision + " 轮 · " + (social ? "本地回复" : strategy)));
   let content = t.answer;
   if (!t.coverage && !t.candidate_only && t.citations.length && t.status==="source_only" &&
       (t.action==="source" || t.model_mode!=="local"))
@@ -608,7 +649,7 @@ function pathPanel(c) {
   return box;
 }
 function renderPanel(c) {
-  $("scope").replaceChildren(node("small",c.root?"起始问题":"尚未开始"),
+  $("scope").replaceChildren(node("small",c.root?"起始问题":"等待法规问题"),
     node("p",c.root || "提问后，这里会显示已知条件、待补信息和可追问的条款。"));
   for (const r of c.refinements || []) {
     $("scope").append(node("small","第 "+r.turn+" 轮补充"),node("p",r.value));
@@ -680,8 +721,14 @@ function render() {
   $("history").replaceChildren(...items.map(renderTurn));
   $("quick").replaceChildren();
   const last = items.at(-1);
-  if (last?.choices && !last.candidate_only) {
-    for (const c of last.choices) $("quick").append(button(c.ref+" "+c.label,()=>send(c.ref)));
+  if (last?.status==="conversation" && !session.context.root && !session.context.retry_turn && prompts.length &&
+      ["greeting","presence","help"].includes(last.decision?.reason))
+    $("history").lastElementChild.append(promptExamples());
+  // A polite aside doesn't resolve a pending request to choose an E number.
+  const activeReply = last?.status==="conversation" && session.context.refs?.length ?
+    items.findLast(item=>item.status!=="conversation") : last;
+  if (activeReply?.choices && !activeReply.candidate_only) {
+    for (const c of activeReply.choices) $("quick").append(button(c.ref+" "+c.label,()=>send(c.ref)));
   }
   renderPanel(session.context);
   const thread = $("thread");
@@ -813,20 +860,9 @@ async function init() {
         " · 在线调用消耗额度。开发资料仅供查证。";
     }
     await connect();
-    for (const s of starters) {
-      const b = button("",()=>send(s.message,{action:"new"}),"starter");
-      const arrow = document.createElementNS("http://www.w3.org/2000/svg","svg");
-      arrow.setAttribute("viewBox","0 0 20 20");
-      arrow.setAttribute("aria-hidden","true");
-      const line = document.createElementNS(arrow.namespaceURI,"path");
-      line.setAttribute("d","M3 10h13M10 4l6 6-6 6");
-      line.setAttribute("fill","none");
-      line.setAttribute("stroke","currentColor");
-      line.setAttribute("stroke-width","1.6");
-      arrow.append(line);
-      b.append(node("b",s.title),node("span",s.message),arrow);
-      $("starters").append(b);
-    }
+    prompts = starters.filter(s=>s.suggested);
+    for (const s of starters)
+      $("starters").append(starter(s,()=>send(s.message,{action:"new"})));
     render();
     lock(false);
   } catch {
