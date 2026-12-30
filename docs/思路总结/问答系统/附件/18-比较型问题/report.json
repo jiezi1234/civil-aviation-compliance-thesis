@@ -1,0 +1,1443 @@
+{
+  "citations": 1207,
+  "examples": {
+    "links": 28,
+    "sessions": 10,
+    "turns": 15
+  },
+  "placements": {
+    "active-focus": {
+      "checked": 57,
+      "failures": [],
+      "passed": 57
+    },
+    "active-free": {
+      "checked": 12,
+      "failures": [
+        "F10",
+        "F11"
+      ],
+      "passed": 10
+    },
+    "extra-challenge": {
+      "checked": 17,
+      "failures": [],
+      "passed": 17
+    },
+    "final-challenge": {
+      "checked": 17,
+      "failures": [],
+      "passed": 17
+    },
+    "final-focus": {
+      "checked": 57,
+      "failures": [],
+      "passed": 57
+    },
+    "final-probe": {
+      "checked": 28,
+      "failures": [],
+      "passed": 28
+    },
+    "free-free": {
+      "checked": 12,
+      "failures": [
+        "F10",
+        "F11"
+      ],
+      "passed": 10
+    },
+    "hold-probe": {
+      "checked": 28,
+      "failures": [
+        "P01",
+        "P10",
+        "P13",
+        "P20",
+        "P27"
+      ],
+      "passed": 23
+    },
+    "release-focus": {
+      "checked": 57,
+      "failures": [],
+      "passed": 57
+    },
+    "shipping-focus": {
+      "checked": 57,
+      "failures": [],
+      "passed": 57
+    },
+    "shipping-probe": {
+      "checked": 28,
+      "failures": [],
+      "passed": 28
+    }
+  },
+  "regression": {
+    "final": {
+      "documents": {
+        "failures": [],
+        "groups": {
+          "A": [
+            1,
+            1
+          ],
+          "B": [
+            2,
+            2
+          ],
+          "C": [
+            4,
+            4
+          ],
+          "D": [
+            8,
+            8
+          ],
+          "E": [
+            2,
+            2
+          ],
+          "G": [
+            1,
+            1
+          ],
+          "K": [
+            2,
+            2
+          ],
+          "N": [
+            12,
+            12
+          ],
+          "S": [
+            1,
+            1
+          ],
+          "T": [
+            12,
+            12
+          ],
+          "V": [
+            12,
+            12
+          ],
+          "Z": [
+            2,
+            2
+          ]
+        },
+        "sessions": [
+          59,
+          59
+        ],
+        "steps": {
+          "business": [
+            6,
+            6
+          ],
+          "conflict": [
+            1,
+            1
+          ],
+          "document": [
+            9,
+            9
+          ],
+          "evidence": [
+            13,
+            13
+          ],
+          "mismatch": [
+            2,
+            2
+          ],
+          "new": [
+            1,
+            1
+          ],
+          "original": [
+            30,
+            30
+          ],
+          "path": [
+            1,
+            1
+          ],
+          "related": [
+            1,
+            1
+          ],
+          "separate": [
+            2,
+            2
+          ],
+          "unavailable": [
+            6,
+            6
+          ],
+          "unknown": [
+            1,
+            1
+          ],
+          "validity": [
+            2,
+            2
+          ],
+          "version": [
+            21,
+            21
+          ]
+        },
+        "turns": [
+          96,
+          96
+        ]
+      },
+      "editions": {
+        "failures": [],
+        "groups": {
+          "P": [
+            24,
+            24
+          ]
+        },
+        "sessions": [
+          24,
+          24
+        ],
+        "steps": {
+          "document": [
+            1,
+            1
+          ],
+          "evidence": [
+            2,
+            2
+          ],
+          "mismatch": [
+            1,
+            1
+          ],
+          "original": [
+            12,
+            12
+          ],
+          "path": [
+            5,
+            5
+          ],
+          "separate": [
+            1,
+            1
+          ],
+          "unavailable": [
+            2,
+            2
+          ],
+          "validity": [
+            2,
+            2
+          ],
+          "version": [
+            13,
+            13
+          ]
+        },
+        "turns": [
+          39,
+          39
+        ]
+      },
+      "gains": [
+        "V01"
+      ],
+      "losses": [],
+      "passed": 155,
+      "prior": 154,
+      "remaining": {
+        "B04": "ambiguous_version",
+        "B06": "ambiguous_version",
+        "E04": "ambiguous_version",
+        "E06": "ambiguous_version",
+        "V04": "ambiguous_version",
+        "V06": "ambiguous_version"
+      },
+      "total": 161,
+      "turns": 207
+    },
+    "release": {
+      "documents": {
+        "failures": [],
+        "groups": {
+          "A": [
+            1,
+            1
+          ],
+          "B": [
+            2,
+            2
+          ],
+          "C": [
+            4,
+            4
+          ],
+          "D": [
+            8,
+            8
+          ],
+          "E": [
+            2,
+            2
+          ],
+          "G": [
+            1,
+            1
+          ],
+          "K": [
+            2,
+            2
+          ],
+          "N": [
+            12,
+            12
+          ],
+          "S": [
+            1,
+            1
+          ],
+          "T": [
+            12,
+            12
+          ],
+          "V": [
+            12,
+            12
+          ],
+          "Z": [
+            2,
+            2
+          ]
+        },
+        "sessions": [
+          59,
+          59
+        ],
+        "steps": {
+          "business": [
+            6,
+            6
+          ],
+          "conflict": [
+            1,
+            1
+          ],
+          "document": [
+            9,
+            9
+          ],
+          "evidence": [
+            13,
+            13
+          ],
+          "mismatch": [
+            2,
+            2
+          ],
+          "new": [
+            1,
+            1
+          ],
+          "original": [
+            30,
+            30
+          ],
+          "path": [
+            1,
+            1
+          ],
+          "related": [
+            1,
+            1
+          ],
+          "separate": [
+            2,
+            2
+          ],
+          "unavailable": [
+            6,
+            6
+          ],
+          "unknown": [
+            1,
+            1
+          ],
+          "validity": [
+            2,
+            2
+          ],
+          "version": [
+            21,
+            21
+          ]
+        },
+        "turns": [
+          96,
+          96
+        ]
+      },
+      "editions": {
+        "failures": [
+          "P05"
+        ],
+        "groups": {
+          "P": [
+            23,
+            24
+          ]
+        },
+        "sessions": [
+          23,
+          24
+        ],
+        "steps": {
+          "document": [
+            1,
+            1
+          ],
+          "evidence": [
+            2,
+            2
+          ],
+          "mismatch": [
+            1,
+            1
+          ],
+          "original": [
+            11,
+            12
+          ],
+          "path": [
+            5,
+            5
+          ],
+          "separate": [
+            1,
+            1
+          ],
+          "unavailable": [
+            2,
+            2
+          ],
+          "validity": [
+            2,
+            2
+          ],
+          "version": [
+            13,
+            13
+          ]
+        },
+        "turns": [
+          38,
+          39
+        ]
+      },
+      "gains": [
+        "V01"
+      ],
+      "losses": [],
+      "passed": 155,
+      "prior": 154,
+      "remaining": {
+        "B04": "ambiguous_version",
+        "B06": "ambiguous_version",
+        "E04": "ambiguous_version",
+        "E06": "ambiguous_version",
+        "V04": "ambiguous_version",
+        "V06": "ambiguous_version"
+      },
+      "total": 161,
+      "turns": 207
+    },
+    "shipping": {
+      "documents": {
+        "failures": [],
+        "groups": {
+          "A": [
+            1,
+            1
+          ],
+          "B": [
+            2,
+            2
+          ],
+          "C": [
+            4,
+            4
+          ],
+          "D": [
+            8,
+            8
+          ],
+          "E": [
+            2,
+            2
+          ],
+          "G": [
+            1,
+            1
+          ],
+          "K": [
+            2,
+            2
+          ],
+          "N": [
+            12,
+            12
+          ],
+          "S": [
+            1,
+            1
+          ],
+          "T": [
+            12,
+            12
+          ],
+          "V": [
+            12,
+            12
+          ],
+          "Z": [
+            2,
+            2
+          ]
+        },
+        "sessions": [
+          59,
+          59
+        ],
+        "steps": {
+          "business": [
+            6,
+            6
+          ],
+          "conflict": [
+            1,
+            1
+          ],
+          "document": [
+            9,
+            9
+          ],
+          "evidence": [
+            13,
+            13
+          ],
+          "mismatch": [
+            2,
+            2
+          ],
+          "new": [
+            1,
+            1
+          ],
+          "original": [
+            30,
+            30
+          ],
+          "path": [
+            1,
+            1
+          ],
+          "related": [
+            1,
+            1
+          ],
+          "separate": [
+            2,
+            2
+          ],
+          "unavailable": [
+            6,
+            6
+          ],
+          "unknown": [
+            1,
+            1
+          ],
+          "validity": [
+            2,
+            2
+          ],
+          "version": [
+            21,
+            21
+          ]
+        },
+        "turns": [
+          96,
+          96
+        ]
+      },
+      "editions": {
+        "failures": [],
+        "groups": {
+          "P": [
+            24,
+            24
+          ]
+        },
+        "sessions": [
+          24,
+          24
+        ],
+        "steps": {
+          "document": [
+            1,
+            1
+          ],
+          "evidence": [
+            2,
+            2
+          ],
+          "mismatch": [
+            1,
+            1
+          ],
+          "original": [
+            12,
+            12
+          ],
+          "path": [
+            5,
+            5
+          ],
+          "separate": [
+            1,
+            1
+          ],
+          "unavailable": [
+            2,
+            2
+          ],
+          "validity": [
+            2,
+            2
+          ],
+          "version": [
+            13,
+            13
+          ]
+        },
+        "turns": [
+          39,
+          39
+        ]
+      },
+      "gains": [
+        "V01"
+      ],
+      "losses": [],
+      "passed": 155,
+      "prior": 154,
+      "remaining": {
+        "B04": "ambiguous_version",
+        "B06": "ambiguous_version",
+        "E04": "ambiguous_version",
+        "E06": "ambiguous_version",
+        "V04": "ambiguous_version",
+        "V06": "ambiguous_version"
+      },
+      "total": 161,
+      "turns": 207
+    }
+  },
+  "results": {
+    "active-choice": {
+      "alignment_checks": 1,
+      "alignment_failed": [],
+      "chat": 2,
+      "count": 1,
+      "embedding": 2,
+      "failures": {},
+      "passed": 1,
+      "rejected_or_failed": 0,
+      "resumed": [
+        "F10"
+      ],
+      "statuses": {
+        "clarify": 1,
+        "source_only": 1
+      },
+      "turns": 2,
+      "verified_citations": 1
+    },
+    "active-focus": {
+      "alignment_checks": 57,
+      "alignment_failed": [],
+      "chat": 74,
+      "count": 66,
+      "embedding": 61,
+      "failures": {},
+      "passed": 66,
+      "rejected_or_failed": 0,
+      "statuses": {
+        "clarify": 6,
+        "empty": 3,
+        "partial": 7,
+        "source_only": 54
+      },
+      "turns": 70,
+      "verified_citations": 61
+    },
+    "active-follow": {
+      "alignment_checks": 2,
+      "alignment_failed": [],
+      "chat": 4,
+      "count": 2,
+      "embedding": 4,
+      "failures": {},
+      "passed": 2,
+      "rejected_or_failed": 0,
+      "resumed": [
+        "F10",
+        "F11"
+      ],
+      "statuses": {
+        "clarify": 2,
+        "source_only": 2
+      },
+      "turns": 4,
+      "verified_citations": 2
+    },
+    "active-free": {
+      "alignment_checks": 12,
+      "alignment_failed": [
+        "F10",
+        "F11"
+      ],
+      "chat": 12,
+      "count": 12,
+      "embedding": 12,
+      "failures": {
+        "F10": [
+          "决策不符",
+          "目标条文缺失或混入其他条文",
+          "引文缺要点",
+          "回答缺要点"
+        ],
+        "F11": [
+          "决策不符",
+          "目标条文缺失或混入其他条文",
+          "引文缺要点",
+          "回答缺要点"
+        ]
+      },
+      "hits": {
+        "first": 11,
+        "seen": 12
+      },
+      "keyword": {
+        "first": 10,
+        "seen": 12
+      },
+      "passed": 10,
+      "read": {
+        "first": 11,
+        "seen": 12
+      },
+      "rejected_or_failed": 0,
+      "statuses": {
+        "clarify": 2,
+        "source_only": 10
+      },
+      "turns": 12,
+      "vector": {
+        "first": 10,
+        "seen": 12
+      },
+      "verified_citations": 10
+    },
+    "before-focus": {
+      "alignment_checks": 0,
+      "alignment_failed": null,
+      "chat": 183,
+      "count": 66,
+      "embedding": 62,
+      "failures": {
+        "A05": [
+          "决策不符"
+        ],
+        "A09": [
+          "决策不符"
+        ],
+        "A15": [
+          "决策不符"
+        ],
+        "A16": [
+          "首轮未满足预期",
+          "回答缺要点"
+        ],
+        "M01": [
+          "决策不符",
+          "目标条文缺失或混入其他条文",
+          "引文缺要点",
+          "回答缺要点",
+          "未逐项说明缺口"
+        ],
+        "M03": [
+          "决策不符",
+          "目标条文缺失或混入其他条文",
+          "引文缺要点",
+          "回答缺要点",
+          "未逐项说明缺口"
+        ],
+        "V01": [
+          "决策不符"
+        ]
+      },
+      "passed": 59,
+      "rejected_or_failed": 0,
+      "statuses": {
+        "clarify": 6,
+        "empty": 5,
+        "partial": 10,
+        "source_only": 49
+      },
+      "turns": 70,
+      "verified_citations": 59
+    },
+    "extra-challenge": {
+      "alignment_checks": 17,
+      "alignment_failed": [],
+      "chat": 18,
+      "count": 18,
+      "embedding": 18,
+      "failures": {},
+      "passed": 18,
+      "rejected_or_failed": 0,
+      "statuses": {
+        "empty": 1,
+        "partial": 3,
+        "source_only": 14
+      },
+      "turns": 18,
+      "verified_citations": 17
+    },
+    "final-challenge": {
+      "alignment_checks": 17,
+      "alignment_failed": [],
+      "chat": 18,
+      "count": 18,
+      "embedding": 18,
+      "failures": {},
+      "passed": 18,
+      "rejected_or_failed": 0,
+      "statuses": {
+        "empty": 1,
+        "partial": 3,
+        "source_only": 14
+      },
+      "turns": 18,
+      "verified_citations": 17
+    },
+    "final-focus": {
+      "alignment_checks": 57,
+      "alignment_failed": [],
+      "chat": 74,
+      "count": 66,
+      "embedding": 61,
+      "failures": {},
+      "passed": 66,
+      "rejected_or_failed": 0,
+      "statuses": {
+        "clarify": 6,
+        "empty": 3,
+        "partial": 7,
+        "source_only": 54
+      },
+      "turns": 70,
+      "verified_citations": 61
+    },
+    "final-probe": {
+      "alignment_checks": 28,
+      "alignment_failed": [
+        "P19"
+      ],
+      "chat": 30,
+      "count": 30,
+      "embedding": 30,
+      "failures": {},
+      "passed": 30,
+      "rejected_or_failed": 0,
+      "statuses": {
+        "empty": 2,
+        "partial": 4,
+        "source_only": 24
+      },
+      "turns": 30,
+      "verified_citations": 28
+    },
+    "final-repeat": {
+      "count": 15,
+      "failed": [],
+      "passed": 15
+    },
+    "final-stress": {
+      "count": 16,
+      "failed": [],
+      "passed": 16
+    },
+    "free-free": {
+      "alignment_checks": 12,
+      "alignment_failed": [
+        "F10",
+        "F11"
+      ],
+      "chat": 12,
+      "count": 12,
+      "embedding": 12,
+      "failures": {
+        "F10": [
+          "决策不符",
+          "目标条文缺失或混入其他条文",
+          "引文缺要点",
+          "回答缺要点"
+        ],
+        "F11": [
+          "决策不符",
+          "目标条文缺失或混入其他条文",
+          "引文缺要点",
+          "回答缺要点"
+        ]
+      },
+      "hits": {
+        "first": 11,
+        "seen": 12
+      },
+      "keyword": {
+        "first": 10,
+        "seen": 12
+      },
+      "passed": 10,
+      "read": {
+        "first": 11,
+        "seen": 12
+      },
+      "rejected_or_failed": 0,
+      "statuses": {
+        "clarify": 1,
+        "empty": 1,
+        "source_only": 10
+      },
+      "turns": 12,
+      "vector": {
+        "first": 10,
+        "seen": 12
+      },
+      "verified_citations": 10
+    },
+    "hold-probe": {
+      "alignment_checks": 28,
+      "alignment_failed": [
+        "P01",
+        "P10",
+        "P19",
+        "P20",
+        "P27"
+      ],
+      "chat": 34,
+      "count": 30,
+      "embedding": 30,
+      "failures": {
+        "P10": [
+          "决策不符"
+        ],
+        "P27": [
+          "决策不符",
+          "未逐项说明缺口"
+        ]
+      },
+      "passed": 28,
+      "rejected_or_failed": 0,
+      "statuses": {
+        "empty": 2,
+        "partial": 4,
+        "source_only": 24
+      },
+      "turns": 30,
+      "verified_citations": 28
+    },
+    "priorhold-probe": {
+      "alignment_checks": 0,
+      "alignment_failed": null,
+      "chat": 88,
+      "count": 30,
+      "embedding": 29,
+      "failures": {
+        "P13": [
+          "决策不符"
+        ],
+        "P29": [
+          "决策不符"
+        ]
+      },
+      "passed": 28,
+      "rejected_or_failed": 0,
+      "statuses": {
+        "empty": 1,
+        "outside": 1,
+        "partial": 5,
+        "source_only": 23
+      },
+      "turns": 30,
+      "verified_citations": 28
+    },
+    "release-focus": {
+      "alignment_checks": 57,
+      "alignment_failed": [],
+      "chat": 74,
+      "count": 66,
+      "embedding": 61,
+      "failures": {},
+      "passed": 66,
+      "rejected_or_failed": 0,
+      "statuses": {
+        "clarify": 6,
+        "empty": 3,
+        "partial": 7,
+        "source_only": 54
+      },
+      "turns": 70,
+      "verified_citations": 61
+    },
+    "release-stress": {
+      "count": 16,
+      "failed": [
+        "R05"
+      ],
+      "passed": 15
+    },
+    "scope-stress": {
+      "count": 16,
+      "failed": [
+        "R07",
+        "R08",
+        "R15",
+        "R16"
+      ],
+      "passed": 12
+    },
+    "shipping-focus": {
+      "alignment_checks": 57,
+      "alignment_failed": [],
+      "chat": 74,
+      "count": 66,
+      "embedding": 61,
+      "failures": {},
+      "passed": 66,
+      "rejected_or_failed": 0,
+      "statuses": {
+        "clarify": 6,
+        "empty": 3,
+        "partial": 7,
+        "source_only": 54
+      },
+      "turns": 70,
+      "verified_citations": 61
+    },
+    "shipping-probe": {
+      "alignment_checks": 28,
+      "alignment_failed": [
+        "P19"
+      ],
+      "chat": 30,
+      "count": 30,
+      "embedding": 30,
+      "failures": {},
+      "passed": 30,
+      "rejected_or_failed": 0,
+      "statuses": {
+        "empty": 2,
+        "partial": 4,
+        "source_only": 24
+      },
+      "turns": 30,
+      "verified_citations": 28
+    },
+    "shipping-repeat": {
+      "count": 15,
+      "failed": [],
+      "passed": 15
+    },
+    "shipping-stress": {
+      "count": 16,
+      "failed": [],
+      "passed": 16
+    },
+    "stress-stress": {
+      "count": 16,
+      "failed": [],
+      "passed": 16
+    }
+  },
+  "runs": {
+    "active-choice": {
+      "calls": 4,
+      "citations": 1,
+      "code": "a59c6a0446893090278a91c3cb0ede99d7176f12f3da0a86b3e97a4ff68d7119",
+      "digest": "58c2e3b3537cfeb6017b3fdd16ef3165af87087ada6bbc9fd3cafdece9458103",
+      "finished": "2026-12-30T08:24:57.553+00:00",
+      "sessions": 1,
+      "started": "2026-12-30T08:24:53.624+00:00",
+      "turns": 2
+    },
+    "active-focus": {
+      "calls": 135,
+      "citations": 61,
+      "code": "a59c6a0446893090278a91c3cb0ede99d7176f12f3da0a86b3e97a4ff68d7119",
+      "digest": "8ca1e9e2a803b37720ce7103290c77b77a415ba0fcc2c643246c439ca086532a",
+      "finished": "2026-12-30T08:26:00.751+00:00",
+      "sessions": 66,
+      "started": "2026-12-30T08:24:57.573+00:00",
+      "turns": 70
+    },
+    "active-follow": {
+      "calls": 8,
+      "citations": 2,
+      "code": "a59c6a0446893090278a91c3cb0ede99d7176f12f3da0a86b3e97a4ff68d7119",
+      "digest": "9985dff6d5b519cf583e1e1bddaf4bc2cb7ee7997fef388d7ebc21a68671301a",
+      "finished": "2026-12-30T08:26:04.703+00:00",
+      "sessions": 2,
+      "started": "2026-12-30T08:26:00.770+00:00",
+      "turns": 4
+    },
+    "active-free": {
+      "calls": 24,
+      "citations": 10,
+      "code": "a59c6a0446893090278a91c3cb0ede99d7176f12f3da0a86b3e97a4ff68d7119",
+      "digest": "6b439f25c1f6c5e1b8fa7f5c9f1ce1d3ba29ddf70c31746c627f828a9ba79619",
+      "finished": "2026-12-30T08:26:15.544+00:00",
+      "sessions": 12,
+      "started": "2026-12-30T08:26:04.723+00:00",
+      "turns": 12
+    },
+    "before-focus": {
+      "calls": 245,
+      "citations": 59,
+      "code": "80833ad41e47fb3c9d874807108687d8ce20d4f6eee7e922d8a63567c1a684a5",
+      "digest": "42feac5dae40b4080b840f7f5fabb74db2c0a0b904b96e73ab42cc8092e3d683",
+      "finished": "2026-12-30T07:36:57.178+00:00",
+      "sessions": 66,
+      "started": "2026-12-30T07:34:52.512+00:00",
+      "turns": 70
+    },
+    "extra-challenge": {
+      "calls": 36,
+      "citations": 17,
+      "code": "bc30dea4d15e1305784b1478327aafef78d4e552660f91856c81c76a1237f3b1",
+      "digest": "30309d9c88ff102fa6f0a31c789fc9a19f4b4d88a863c1b84ef1c68dfc90fc71",
+      "finished": "2026-12-30T08:15:09.711+00:00",
+      "sessions": 18,
+      "started": "2026-12-30T08:14:51.418+00:00",
+      "turns": 18
+    },
+    "final-challenge": {
+      "calls": 36,
+      "citations": 17,
+      "code": "33a0beaa86798ef7e261d90a1c233f301cf883ce4cd3c153b7ae5f3546e57983",
+      "digest": "0d26c51ec87eef00b14a04eef30bc9fd4df5055d428168d1f343acea5ac3fd9b",
+      "finished": "2026-12-30T08:18:38.807+00:00",
+      "sessions": 18,
+      "started": "2026-12-30T08:18:20.847+00:00",
+      "turns": 18
+    },
+    "final-conversations": {
+      "calls": 140,
+      "citations": 44,
+      "code": "33a0beaa86798ef7e261d90a1c233f301cf883ce4cd3c153b7ae5f3546e57983",
+      "digest": "246566885cb8ab9977955188ada041217b76b806d1c182886e8561a1f596b491",
+      "finished": "2026-12-30T08:19:40.471+00:00",
+      "sessions": 46,
+      "started": "2026-12-30T08:18:38.828+00:00",
+      "turns": 92
+    },
+    "final-documents": {
+      "calls": 34,
+      "citations": 46,
+      "code": "33a0beaa86798ef7e261d90a1c233f301cf883ce4cd3c153b7ae5f3546e57983",
+      "digest": "b30e3b67135f9e5f64dcfa0c5704d3699d8e0d3dd794ff971659c9f7e0d14dac",
+      "finished": "2026-12-30T08:19:59.407+00:00",
+      "sessions": 59,
+      "started": "2026-12-30T08:19:40.493+00:00",
+      "turns": 96
+    },
+    "final-editions": {
+      "calls": 8,
+      "citations": 24,
+      "code": "33a0beaa86798ef7e261d90a1c233f301cf883ce4cd3c153b7ae5f3546e57983",
+      "digest": "dd376b01c3f6f26090c2bbd4d9de351a83b25cc6444e7562db364e3d59a624b4",
+      "finished": "2026-12-30T08:20:06.078+00:00",
+      "sessions": 24,
+      "started": "2026-12-30T08:19:59.427+00:00",
+      "turns": 39
+    },
+    "final-focus": {
+      "calls": 135,
+      "citations": 61,
+      "code": "33a0beaa86798ef7e261d90a1c233f301cf883ce4cd3c153b7ae5f3546e57983",
+      "digest": "6e438baa4ed6ed2e0f23bcb3798674c943ba49fd4e8aaf82e8156038039f05e4",
+      "finished": "2026-12-30T08:21:10.646+00:00",
+      "sessions": 66,
+      "started": "2026-12-30T08:20:06.099+00:00",
+      "turns": 70
+    },
+    "final-probe": {
+      "calls": 60,
+      "citations": 28,
+      "code": "33a0beaa86798ef7e261d90a1c233f301cf883ce4cd3c153b7ae5f3546e57983",
+      "digest": "43550448ac8d8569fcff7b86a15e30018167bae16025a2ceea9ec8cf8a9b850e",
+      "finished": "2026-12-30T08:21:37.279+00:00",
+      "sessions": 30,
+      "started": "2026-12-30T08:21:10.667+00:00",
+      "turns": 30
+    },
+    "final-repeat": {
+      "calls": 24,
+      "citations": 15,
+      "code": "33a0beaa86798ef7e261d90a1c233f301cf883ce4cd3c153b7ae5f3546e57983",
+      "digest": "9f721b9d701e998e0358ea0a8c281802a8b721b6f6ae899a91a4a3f8baf34866",
+      "finished": "2026-12-30T08:21:48.547+00:00",
+      "sessions": 15,
+      "started": "2026-12-30T08:21:37.300+00:00",
+      "turns": 18
+    },
+    "final-singles": {
+      "calls": 238,
+      "citations": 95,
+      "code": "33a0beaa86798ef7e261d90a1c233f301cf883ce4cd3c153b7ae5f3546e57983",
+      "digest": "6b0d7eac148244e63be71265ba5c24955a22259f515cebd2c9be82438c7c24dd",
+      "finished": "2026-12-30T08:23:39.968+00:00",
+      "sessions": 115,
+      "started": "2026-12-30T08:21:48.570+00:00",
+      "turns": 115
+    },
+    "final-stress": {
+      "calls": 34,
+      "citations": 16,
+      "code": "33a0beaa86798ef7e261d90a1c233f301cf883ce4cd3c153b7ae5f3546e57983",
+      "digest": "d80ad7c5eb3fc56c16a127c695ffb88f905e986fbc055701144934c84e85a7b7",
+      "finished": "2026-12-30T08:23:54.882+00:00",
+      "sessions": 16,
+      "started": "2026-12-30T08:23:39.991+00:00",
+      "turns": 16
+    },
+    "free-free": {
+      "calls": 24,
+      "citations": 10,
+      "code": "33a0beaa86798ef7e261d90a1c233f301cf883ce4cd3c153b7ae5f3546e57983",
+      "digest": "ea007a70a22f0da5f2153381a2c2bf47673158ae8a803a75b5bbc428425f23fc",
+      "finished": "2026-12-30T08:18:05.062+00:00",
+      "sessions": 12,
+      "started": "2026-12-30T08:17:52.332+00:00",
+      "turns": 12
+    },
+    "hold-probe": {
+      "calls": 64,
+      "citations": 28,
+      "code": "e4e25152308515bb30554bd87dbe8fa0c06c9dc7c6b767fbca5310ecfebe96a8",
+      "digest": "f041f1c5b6f35ad1ad2bee31300a9628ff8469d0094b27d88767aae5c262dbdc",
+      "finished": "2026-12-30T08:05:23.908+00:00",
+      "sessions": 30,
+      "started": "2026-12-30T08:04:51.090+00:00",
+      "turns": 30
+    },
+    "priorhold-probe": {
+      "calls": 117,
+      "citations": 28,
+      "code": "80833ad41e47fb3c9d874807108687d8ce20d4f6eee7e922d8a63567c1a684a5",
+      "digest": "2e7cd1d453c211d6d3b73bd2069895943d585dee9a688dc4d41cac682e556fc5",
+      "finished": "2026-12-30T08:02:44.250+00:00",
+      "sessions": 30,
+      "started": "2026-12-30T08:01:44.951+00:00",
+      "turns": 30
+    },
+    "release-conversations": {
+      "calls": 140,
+      "citations": 44,
+      "code": "e4e25152308515bb30554bd87dbe8fa0c06c9dc7c6b767fbca5310ecfebe96a8",
+      "digest": "c4405f46f527a70adf8b75b2c1d2f7f685a6d81715e607477af4c1030ee5e9ed",
+      "finished": "2026-12-30T07:57:27.693+00:00",
+      "sessions": 46,
+      "started": "2026-12-30T07:56:23.996+00:00",
+      "turns": 92
+    },
+    "release-documents": {
+      "calls": 34,
+      "citations": 46,
+      "code": "e4e25152308515bb30554bd87dbe8fa0c06c9dc7c6b767fbca5310ecfebe96a8",
+      "digest": "ea830e9099cc3d04cf2274495916a3cf68927ef424e66148bab685f4e8e04be7",
+      "finished": "2026-12-30T07:57:47.061+00:00",
+      "sessions": 59,
+      "started": "2026-12-30T07:57:27.714+00:00",
+      "turns": 96
+    },
+    "release-editions": {
+      "calls": 12,
+      "citations": 23,
+      "code": "e4e25152308515bb30554bd87dbe8fa0c06c9dc7c6b767fbca5310ecfebe96a8",
+      "digest": "12c8d11c35447c8dfa5b9ff5efb9f654276bc33d63294e119cae3b545449d9bb",
+      "finished": "2026-12-30T07:57:55.499+00:00",
+      "sessions": 24,
+      "started": "2026-12-30T07:57:47.082+00:00",
+      "turns": 39
+    },
+    "release-focus": {
+      "calls": 135,
+      "citations": 61,
+      "code": "e4e25152308515bb30554bd87dbe8fa0c06c9dc7c6b767fbca5310ecfebe96a8",
+      "digest": "a5d38b7a2c106cfc6c6d8b650f7e07f433dd2b77d8ce117efd9a4fe0f39def21",
+      "finished": "2026-12-30T07:59:01.110+00:00",
+      "sessions": 66,
+      "started": "2026-12-30T07:57:55.522+00:00",
+      "turns": 70
+    },
+    "release-singles": {
+      "calls": 238,
+      "citations": 95,
+      "code": "e4e25152308515bb30554bd87dbe8fa0c06c9dc7c6b767fbca5310ecfebe96a8",
+      "digest": "271a505647b1a63fdaaad7ab9258899ea5a337e255948017b33525f0d9f4171d",
+      "finished": "2026-12-30T08:00:57.334+00:00",
+      "sessions": 115,
+      "started": "2026-12-30T07:59:01.135+00:00",
+      "turns": 115
+    },
+    "release-stress": {
+      "calls": 35,
+      "citations": 16,
+      "code": "e4e25152308515bb30554bd87dbe8fa0c06c9dc7c6b767fbca5310ecfebe96a8",
+      "digest": "acc1ce41937637dc8fa1161cccf2ad6f744f3723ee0fe4da1b384b8fde42c56a",
+      "finished": "2026-12-30T08:01:29.941+00:00",
+      "sessions": 16,
+      "started": "2026-12-30T08:00:57.358+00:00",
+      "turns": 16
+    },
+    "scope-stress": {
+      "calls": 40,
+      "citations": 15,
+      "code": "048385e42bd624b8ca61cf244568fd8a0e24f1c3df42f9910fe6ddc3ced8f6a8",
+      "digest": "8378d1ed962fb976aafb9c0a11b432db536532e2b08a2920b0d60462b99faa3c",
+      "finished": "2026-12-30T07:52:56.578+00:00",
+      "sessions": 16,
+      "started": "2026-12-30T07:52:38.383+00:00",
+      "turns": 16
+    },
+    "shipping-conversations": {
+      "calls": 140,
+      "citations": 44,
+      "code": "bc30dea4d15e1305784b1478327aafef78d4e552660f91856c81c76a1237f3b1",
+      "digest": "2d425ed97b84c7836089283ea3d202a024619569e86f87194f87bd41f024a7d2",
+      "finished": "2026-12-30T08:10:07.595+00:00",
+      "sessions": 46,
+      "started": "2026-12-30T08:09:02.080+00:00",
+      "turns": 92
+    },
+    "shipping-documents": {
+      "calls": 34,
+      "citations": 46,
+      "code": "bc30dea4d15e1305784b1478327aafef78d4e552660f91856c81c76a1237f3b1",
+      "digest": "9bad84d532869693966edf699ca56e6f8a3c2f983f6bb0f75cc40852774fb945",
+      "finished": "2026-12-30T08:10:26.866+00:00",
+      "sessions": 59,
+      "started": "2026-12-30T08:10:07.622+00:00",
+      "turns": 96
+    },
+    "shipping-editions": {
+      "calls": 8,
+      "citations": 24,
+      "code": "bc30dea4d15e1305784b1478327aafef78d4e552660f91856c81c76a1237f3b1",
+      "digest": "1ba7dc025f14a82c6d40947d3ca4693ba660147c76a0566c1b569ea88c26ecc5",
+      "finished": "2026-12-30T08:10:33.294+00:00",
+      "sessions": 24,
+      "started": "2026-12-30T08:10:26.889+00:00",
+      "turns": 39
+    },
+    "shipping-focus": {
+      "calls": 135,
+      "citations": 61,
+      "code": "bc30dea4d15e1305784b1478327aafef78d4e552660f91856c81c76a1237f3b1",
+      "digest": "1e4d9468f32dd51d779700b5c779fed839196e7ab983816c5288f0ad06b70366",
+      "finished": "2026-12-30T08:11:37.967+00:00",
+      "sessions": 66,
+      "started": "2026-12-30T08:10:33.316+00:00",
+      "turns": 70
+    },
+    "shipping-probe": {
+      "calls": 60,
+      "citations": 28,
+      "code": "bc30dea4d15e1305784b1478327aafef78d4e552660f91856c81c76a1237f3b1",
+      "digest": "3c71beff1cb62864f0c9391e87e2913a2a515cb3a96a9cf796b5ab78dd17f25a",
+      "finished": "2026-12-30T08:12:04.959+00:00",
+      "sessions": 30,
+      "started": "2026-12-30T08:11:37.989+00:00",
+      "turns": 30
+    },
+    "shipping-repeat": {
+      "calls": 24,
+      "citations": 15,
+      "code": "bc30dea4d15e1305784b1478327aafef78d4e552660f91856c81c76a1237f3b1",
+      "digest": "d96b33b9e8296abd68636743be2819c28bf154b408d09d9900da1d7ab779c9ea",
+      "finished": "2026-12-30T08:12:16.880+00:00",
+      "sessions": 15,
+      "started": "2026-12-30T08:12:04.980+00:00",
+      "turns": 18
+    },
+    "shipping-singles": {
+      "calls": 238,
+      "citations": 95,
+      "code": "bc30dea4d15e1305784b1478327aafef78d4e552660f91856c81c76a1237f3b1",
+      "digest": "72b64a4062400a1eda9d96e45739934ec8f7ea323ecded05757d9aadab03e269",
+      "finished": "2026-12-30T08:14:08.937+00:00",
+      "sessions": 115,
+      "started": "2026-12-30T08:12:16.906+00:00",
+      "turns": 115
+    },
+    "shipping-stress": {
+      "calls": 34,
+      "citations": 16,
+      "code": "bc30dea4d15e1305784b1478327aafef78d4e552660f91856c81c76a1237f3b1",
+      "digest": "61b9661d3dba906b133e331dd9358ab11243bc09dc2d60ba2179e3bff8e758a0",
+      "finished": "2026-12-30T08:14:24.519+00:00",
+      "sessions": 16,
+      "started": "2026-12-30T08:14:08.959+00:00",
+      "turns": 16
+    },
+    "stress-stress": {
+      "calls": 35,
+      "citations": 16,
+      "code": "e1ff2f867801b7424c6fbb732ebe2ec7434f72349acdeae71a826b38941177e0",
+      "digest": "2d9ff98d645d12e7685c9f66a3ca484a95d7c4dab89acf8db3c39a8ea7e7004d",
+      "finished": "2026-12-30T07:54:44.041+00:00",
+      "sessions": 16,
+      "started": "2026-12-30T07:54:26.227+00:00",
+      "turns": 16
+    }
+  },
+  "sessions": 1355,
+  "sources": {
+    "articles": 86,
+    "files": 61,
+    "formats": {
+      "html": 35,
+      "pdf": 51
+    },
+    "matches": {
+      "inspect": 14,
+      "normalized": 72
+    },
+    "spans": 105
+  },
+  "turns": 1678
+}

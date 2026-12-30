@@ -1,0 +1,3675 @@
+{
+  "active-choice": {
+    "F10": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    }
+  },
+  "active-focus": {
+    "A01": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A02": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A03": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A04": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A05": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A06": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A07": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A08": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A09": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A10": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A11": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A12": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A13": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A14": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A15": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A16": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A17": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A18": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "C01": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "missing_scope",
+      "status": "clarify"
+    },
+    "C02": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "C03": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "C04": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "ambiguous_version",
+      "status": "clarify"
+    },
+    "C05": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "ambiguous_version",
+      "status": "clarify"
+    },
+    "C06": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "multiple_addresses",
+      "status": "clarify"
+    },
+    "J01": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "J02": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "J03": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "J04": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "J05": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "J06": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "J07": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "J08": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "M01": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "M02": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "M03": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "M04": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "M05": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "M06": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "M07": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "no_direct_evidence",
+      "status": "empty"
+    },
+    "M08": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "no_direct_evidence",
+      "status": "empty"
+    },
+    "M09": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "M10": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "no_direct_evidence",
+      "status": "empty"
+    },
+    "O01": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "O02": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "O03": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "O04": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "O05": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "O06": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "O07": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "O08": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V01": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V02": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V03": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V04": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V05": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V06": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V07": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V08": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z01": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z02": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z03": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z04": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z05": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z06": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z07": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z08": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    }
+  },
+  "active-follow": {
+    "F10": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "F11": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    }
+  },
+  "active-free": {
+    "F01": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "F02": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "F03": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "F04": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "F05": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "F06": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "F07": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "F08": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "F09": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "F10": {
+      "aligned": false,
+      "issues": [
+        "决策不符",
+        "目标条文缺失或混入其他条文",
+        "引文缺要点",
+        "回答缺要点"
+      ],
+      "passed": false,
+      "reason": "ambiguous_document",
+      "status": "clarify"
+    },
+    "F11": {
+      "aligned": false,
+      "issues": [
+        "决策不符",
+        "目标条文缺失或混入其他条文",
+        "引文缺要点",
+        "回答缺要点"
+      ],
+      "passed": false,
+      "reason": "ambiguous_version",
+      "status": "clarify"
+    },
+    "F12": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    }
+  },
+  "before-focus": {
+    "A01": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A02": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A03": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A04": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A05": {
+      "aligned": null,
+      "issues": [
+        "决策不符"
+      ],
+      "passed": false,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "A06": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A07": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A08": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A09": {
+      "aligned": null,
+      "issues": [
+        "决策不符"
+      ],
+      "passed": false,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "A10": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A11": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A12": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A13": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A14": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A15": {
+      "aligned": null,
+      "issues": [
+        "决策不符"
+      ],
+      "passed": false,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "A16": {
+      "aligned": null,
+      "issues": [
+        "首轮未满足预期",
+        "回答缺要点"
+      ],
+      "passed": false,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A17": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A18": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "C01": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "missing_scope",
+      "status": "clarify"
+    },
+    "C02": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "C03": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "C04": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "ambiguous_version",
+      "status": "clarify"
+    },
+    "C05": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "ambiguous_version",
+      "status": "clarify"
+    },
+    "C06": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "multiple_addresses",
+      "status": "clarify"
+    },
+    "J01": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "J02": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "J03": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "J04": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "J05": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "J06": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "J07": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "J08": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "M01": {
+      "aligned": null,
+      "issues": [
+        "决策不符",
+        "目标条文缺失或混入其他条文",
+        "引文缺要点",
+        "回答缺要点",
+        "未逐项说明缺口"
+      ],
+      "passed": false,
+      "reason": "no_direct_evidence",
+      "status": "empty"
+    },
+    "M02": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "M03": {
+      "aligned": null,
+      "issues": [
+        "决策不符",
+        "目标条文缺失或混入其他条文",
+        "引文缺要点",
+        "回答缺要点",
+        "未逐项说明缺口"
+      ],
+      "passed": false,
+      "reason": "no_direct_evidence",
+      "status": "empty"
+    },
+    "M04": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "M05": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "M06": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "M07": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "no_direct_evidence",
+      "status": "empty"
+    },
+    "M08": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "no_direct_evidence",
+      "status": "empty"
+    },
+    "M09": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "M10": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "no_direct_evidence",
+      "status": "empty"
+    },
+    "O01": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "O02": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "O03": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "O04": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "O05": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "O06": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "O07": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "O08": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V01": {
+      "aligned": null,
+      "issues": [
+        "决策不符"
+      ],
+      "passed": false,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "V02": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V03": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V04": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V05": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V06": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V07": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V08": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z01": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z02": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z03": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z04": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z05": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z06": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z07": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z08": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    }
+  },
+  "extra-challenge": {
+    "N01": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "N02": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "N03": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "N04": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "N05": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "N06": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "N07": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "N08": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "N09": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "N10": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "N11": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "N12": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "N13": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "N14": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "N15": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "N16": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "N17": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "N18": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "no_direct_evidence",
+      "status": "empty"
+    }
+  },
+  "final-challenge": {
+    "N01": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "N02": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "N03": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "N04": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "N05": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "N06": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "N07": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "N08": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "N09": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "N10": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "N11": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "N12": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "N13": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "N14": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "N15": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "N16": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "N17": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "N18": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "no_direct_evidence",
+      "status": "empty"
+    }
+  },
+  "final-focus": {
+    "A01": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A02": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A03": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A04": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A05": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A06": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A07": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A08": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A09": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A10": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A11": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A12": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A13": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A14": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A15": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A16": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A17": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A18": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "C01": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "missing_scope",
+      "status": "clarify"
+    },
+    "C02": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "C03": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "C04": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "ambiguous_version",
+      "status": "clarify"
+    },
+    "C05": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "ambiguous_version",
+      "status": "clarify"
+    },
+    "C06": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "multiple_addresses",
+      "status": "clarify"
+    },
+    "J01": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "J02": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "J03": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "J04": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "J05": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "J06": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "J07": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "J08": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "M01": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "M02": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "M03": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "M04": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "M05": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "M06": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "M07": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "no_direct_evidence",
+      "status": "empty"
+    },
+    "M08": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "no_direct_evidence",
+      "status": "empty"
+    },
+    "M09": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "M10": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "no_direct_evidence",
+      "status": "empty"
+    },
+    "O01": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "O02": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "O03": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "O04": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "O05": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "O06": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "O07": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "O08": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V01": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V02": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V03": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V04": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V05": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V06": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V07": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V08": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z01": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z02": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z03": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z04": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z05": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z06": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z07": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z08": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    }
+  },
+  "final-probe": {
+    "P01": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P02": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P03": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P04": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P05": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P06": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P07": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P08": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P09": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P10": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P11": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P12": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P13": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P14": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P15": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P16": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P17": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P18": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P19": {
+      "aligned": false,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P20": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P21": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P22": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P23": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P24": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P25": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "P26": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "P27": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "P28": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "P29": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "no_direct_evidence",
+      "status": "empty"
+    },
+    "P30": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "no_direct_evidence",
+      "status": "empty"
+    }
+  },
+  "free-free": {
+    "F01": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "F02": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "F03": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "F04": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "F05": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "F06": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "F07": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "F08": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "F09": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "F10": {
+      "aligned": false,
+      "issues": [
+        "决策不符",
+        "目标条文缺失或混入其他条文",
+        "引文缺要点",
+        "回答缺要点"
+      ],
+      "passed": false,
+      "reason": "conflicting_sources",
+      "status": "empty"
+    },
+    "F11": {
+      "aligned": false,
+      "issues": [
+        "决策不符",
+        "目标条文缺失或混入其他条文",
+        "引文缺要点",
+        "回答缺要点"
+      ],
+      "passed": false,
+      "reason": "ambiguous_version",
+      "status": "clarify"
+    },
+    "F12": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    }
+  },
+  "hold-probe": {
+    "P01": {
+      "aligned": false,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P02": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P03": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P04": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P05": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P06": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P07": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P08": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P09": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P10": {
+      "aligned": false,
+      "issues": [
+        "决策不符"
+      ],
+      "passed": false,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "P11": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P12": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P13": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P14": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P15": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P16": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P17": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P18": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P19": {
+      "aligned": false,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P20": {
+      "aligned": false,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P21": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P22": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P23": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P24": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P25": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "P26": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "P27": {
+      "aligned": false,
+      "issues": [
+        "决策不符",
+        "未逐项说明缺口"
+      ],
+      "passed": false,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P28": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "P29": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "no_direct_evidence",
+      "status": "empty"
+    },
+    "P30": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "no_direct_evidence",
+      "status": "empty"
+    }
+  },
+  "priorhold-probe": {
+    "P01": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P02": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P03": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P04": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P05": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P06": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P07": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P08": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P09": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P10": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P11": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P12": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P13": {
+      "aligned": null,
+      "issues": [
+        "决策不符"
+      ],
+      "passed": false,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "P14": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P15": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P16": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P17": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P18": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P19": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P20": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P21": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P22": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P23": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P24": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P25": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "P26": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "P27": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "P28": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "P29": {
+      "aligned": null,
+      "issues": [
+        "决策不符"
+      ],
+      "passed": false,
+      "reason": "outside",
+      "status": "outside"
+    },
+    "P30": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "no_direct_evidence",
+      "status": "empty"
+    }
+  },
+  "release-focus": {
+    "A01": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A02": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A03": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A04": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A05": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A06": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A07": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A08": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A09": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A10": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A11": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A12": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A13": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A14": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A15": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A16": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A17": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A18": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "C01": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "missing_scope",
+      "status": "clarify"
+    },
+    "C02": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "C03": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "C04": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "ambiguous_version",
+      "status": "clarify"
+    },
+    "C05": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "ambiguous_version",
+      "status": "clarify"
+    },
+    "C06": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "multiple_addresses",
+      "status": "clarify"
+    },
+    "J01": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "J02": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "J03": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "J04": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "J05": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "J06": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "J07": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "J08": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "M01": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "M02": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "M03": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "M04": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "M05": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "M06": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "M07": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "no_direct_evidence",
+      "status": "empty"
+    },
+    "M08": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "no_direct_evidence",
+      "status": "empty"
+    },
+    "M09": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "M10": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "no_direct_evidence",
+      "status": "empty"
+    },
+    "O01": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "O02": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "O03": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "O04": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "O05": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "O06": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "O07": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "O08": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V01": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V02": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V03": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V04": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V05": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V06": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V07": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V08": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z01": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z02": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z03": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z04": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z05": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z06": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z07": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z08": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    }
+  },
+  "shipping-focus": {
+    "A01": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A02": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A03": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A04": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A05": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A06": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A07": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A08": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A09": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A10": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A11": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A12": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A13": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A14": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A15": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A16": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A17": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "A18": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "C01": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "missing_scope",
+      "status": "clarify"
+    },
+    "C02": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "C03": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "C04": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "ambiguous_version",
+      "status": "clarify"
+    },
+    "C05": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "ambiguous_version",
+      "status": "clarify"
+    },
+    "C06": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "multiple_addresses",
+      "status": "clarify"
+    },
+    "J01": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "J02": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "J03": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "J04": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "J05": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "J06": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "J07": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "J08": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "M01": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "M02": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "M03": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "M04": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "M05": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "M06": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "M07": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "no_direct_evidence",
+      "status": "empty"
+    },
+    "M08": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "no_direct_evidence",
+      "status": "empty"
+    },
+    "M09": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "M10": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "no_direct_evidence",
+      "status": "empty"
+    },
+    "O01": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "O02": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "O03": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "O04": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "O05": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "O06": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "O07": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "O08": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V01": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V02": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V03": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V04": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V05": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V06": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V07": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "V08": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z01": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z02": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z03": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z04": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z05": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z06": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z07": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "Z08": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    }
+  },
+  "shipping-probe": {
+    "P01": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P02": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P03": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P04": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P05": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P06": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P07": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P08": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P09": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P10": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P11": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P12": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P13": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P14": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P15": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P16": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P17": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P18": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P19": {
+      "aligned": false,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P20": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P21": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P22": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P23": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P24": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "verified_source",
+      "status": "source_only"
+    },
+    "P25": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "P26": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "P27": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "P28": {
+      "aligned": true,
+      "issues": [],
+      "passed": true,
+      "reason": "partial_evidence",
+      "status": "partial"
+    },
+    "P29": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "no_direct_evidence",
+      "status": "empty"
+    },
+    "P30": {
+      "aligned": null,
+      "issues": [],
+      "passed": true,
+      "reason": "no_direct_evidence",
+      "status": "empty"
+    }
+  }
+}

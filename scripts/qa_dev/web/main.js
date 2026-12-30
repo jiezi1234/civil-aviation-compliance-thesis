@@ -22,13 +22,16 @@ function resultLabel(t) {
   const choice = t.decision;
   if (t.candidate_only && t.status==="source_only") return "候选原文，待核对";
   if (t.coverage?.complete===false) return "已核对部分路径";
+  if (t.breakdown?.complete) return "分项对照";
+  if (choice?.reason==="comparison_targets") return "待确认比较项";
   if (choice?.conditional) return "分情形查证";
   if (choice?.partial) return choice.action==="clarify" ? "部分已查证，需补充信息" : "部分已查证，仍缺依据";
   return reasons[choice?.reason] || names[t.status] || "查证结果";
 }
 const decisions = {policy:"本地规则",model:"在线模型",replay:"模型回放"};
 const modelName = id => id==="deepseek-flash" ? "DeepSeek Flash" : id;
-const phases = {parse:"理解问题",agent:"选择工具",select:"选取原文"};
+const phases = {parse:"理解问题",agent:"选择工具",select:"选取原文",
+  compare_plan:"拆分比较项",compare_align:"逐项核对原文"};
 const toolNames = {search_clauses:"检索条款",lookup_entities:"定位实体",
   find_clause_paths:"查图谱路径",get_clauses:"核验原文"};
 const backends = {chroma:"Chroma",lexical:"本地关键词",entity_index:"实体索引",
@@ -149,7 +152,16 @@ function reveal(box) {
   requestAnimationFrame(()=>{
     if (!box.open || !box.isConnected) return;
     const thread = $("thread");
-    const rect = box.getBoundingClientRect(), viewport = thread.getBoundingClientRect();
+    let focus;
+    if (box.dataset.part!=null) {
+      for (const mark of box.querySelectorAll("mark[data-pos]")) {
+        const active = mark.dataset.pos===box.dataset.part;
+        mark.classList.toggle("picked",active);
+        mark.classList.toggle("other",!active);
+        if (active) focus = mark;
+      }
+    }
+    const rect = (focus || box).getBoundingClientRect(), viewport = thread.getBoundingClientRect();
     if (rect.bottom>viewport.bottom || rect.top<viewport.top) {
       thread.scrollTop += Math.min(rect.top-viewport.top-8,rect.bottom-viewport.bottom+12);
     }
@@ -180,12 +192,13 @@ function sourceDetails(t,c) {
     try {
       const {source,start,end,focus} = await api("/sessions/turns/"+t.revision+"/sources/"+c.ref);
       const chars = Array.from(source.span[2]);
-      if (source.unit_id!==c.unit_id || chars.slice(start,end).join("")!==focus || focus!==c.focus)
+      if (source.unit_id!==c.unit_id || start!==c.start || end!==c.end ||
+          chars.slice(start,end).join("")!==focus || focus!==c.focus)
         throw new Error("evidence mismatch");
       const text = node("p");
-      const anchors = t.paths.filter(path=>path.source==="neo4j_cross")
-        .flatMap(path=>path.steps.flatMap(step=>step.evidence))
-        .filter(e=>e.ref===c.ref).sort((a,b)=>a.start-b.start);
+      const positions = t.breakdown ? comparisonSpans(t) : t.paths
+        .filter(path=>path.source==="neo4j_cross").flatMap(path=>path.steps.flatMap(step=>step.evidence));
+      const anchors = positions.filter(e=>e.ref===c.ref).sort((a,b)=>a.start-b.start);
       if (anchors.length) {
         // The citation envelope may contain unrelated provisions between two anchors.
         const ranges = [];
@@ -197,7 +210,10 @@ function sourceDetails(t,c) {
         }
         let at = 0;
         for (const r of ranges) {
-          text.append(chars.slice(at,r.start).join(""),node("mark",chars.slice(r.start,r.end).join("")));
+          const mark = node("mark");
+          appendExcerpt(mark,chars.slice(r.start,r.end).join(""));
+          if (t.breakdown) mark.dataset.pos = r.start+"-"+r.end;
+          text.append(chars.slice(at,r.start).join(""),mark);
           at = r.end;
         }
         text.append(chars.slice(at).join(""));
@@ -237,14 +253,64 @@ const relationNames = {
   REQUIRES_CONDITION:"适用条件",EXCEPT_WHEN:"例外情形",NOTIFIES:"通知对象",
   TARGETS_PARTY:"适用对象",USES_MATERIAL:"使用材料",ENFORCED_BY:"执行主体"
 };
-function openProof(turn,ref) {
+function openProof(turn,ref,part) {
   const source = [...turn.querySelectorAll(".source")].find(el=>el.dataset.ref===ref);
   if (!source) return;
+  if (part) source.dataset.part = part.start+"-"+part.end;
   if (source.open) reveal(source);
   else source.open = true;
   source.querySelector("summary").focus({preventScroll:true});
 }
+function comparisonSpans(t) {
+  return [...t.breakdown.common,...t.breakdown.items.flatMap(item=>item.evidence)];
+}
+function appendExcerpt(container,text) {
+  // Wide digits break individually on mobile. Preserve the literal characters
+  // and offsets, while keeping short measurements together on one line.
+  let at = 0;
+  const measurement = /[0-9０-９]{1,8}(?:[.．][0-9０-９]{1,3})?[ 　]?(?:个工作日|个日历月|工作日|小时|分钟|厘米|毫米|千米|千克|万元|元|米|天|日|月|年|倍|块|Wh|kg|g|%|％)/gu;
+  for (const found of text.matchAll(measurement)) {
+    container.append(text.slice(at,found.index),node("span",found[0],"measurement"));
+    at = found.index + found[0].length;
+  }
+  container.append(text.slice(at));
+}
+
+function comparisonBody(turn,t,content) {
+  // Only bind an actual, position-checked quote in this turn. An E-number
+  // occurring in the user's label or inside a quotation is just text.
+  const result = node("p",undefined,"answer comparison");
+  const labels = new Map(t.breakdown.items.map((it,i)=>[
+    t.breakdown.group ? it.label : (i+1)+". "+it.label, it.evidence.length>0
+  ]));
+  if (t.breakdown.common.length) labels.set("共同依据",true);
+  function prose(s) {
+    for (const line of s.split(/(\n)/)) {
+      if (labels.has(line)) result.append(node("strong",line,labels.get(line)?"":"warning"));
+      else result.append(line);
+    }
+  }
+  let at = 0;
+  for (const part of comparisonSpans(t)) {
+    const c = t.citations.find(c=>c.ref===part.ref);
+    if (!c || !(c.start<=part.start && part.start<part.end && part.end<=c.end)) continue;
+    const excerpt = Array.from(c.focus).slice(part.start-c.start,part.end-c.start).join("");
+    const ref = "["+c.ref+"]";
+    const pos = content.indexOf(ref+" "+excerpt,at);
+    if (pos<0) continue;
+    prose(content.slice(at,pos));
+    const jump = button(ref,()=>openProof(turn,c.ref,part),"answerRef");
+    jump.title = "定位《"+c.title+"》"+c.label+"中的这段原文";
+    jump.setAttribute("aria-label",jump.title);
+    result.append(jump," ");
+    appendExcerpt(result,excerpt);
+    at = pos+ref.length+1+excerpt.length;
+  }
+  prose(content.slice(at));
+  return result;
+}
 function answerBody(turn,t,content) {
+  if (t.breakdown) return comparisonBody(turn,t,content);
   const answer = node("p",undefined,"answer");
   if (!t.coverage) {
     answer.textContent = content;
@@ -509,10 +575,10 @@ function renderTurn(t) {
   if (t.interrupted_ms!=null) strategy = "已停止等待 · "+(t.interrupted_ms/1000).toFixed(2)+" 秒";
   meta.append(node("small","第 " + t.revision + " 轮 · " + (social ? "本地回复" : strategy)));
   let content = t.answer;
-  if (!t.coverage && !t.candidate_only && t.citations.length && t.status==="source_only" &&
+  if (!t.coverage && !t.breakdown && !t.candidate_only && t.citations.length && t.status==="source_only" &&
       (t.action==="source" || t.model_mode!=="local"))
     content = t.citations.map(c=>"["+c.ref+"] "+c.focus).join("\n");
-  if (t.action==="followup" && t.citations.length && !t.candidate_only)
+  if (t.action==="followup" && !t.breakdown && t.citations.length && !t.candidate_only)
     content = t.citations.map(c=>c.focus).join("\n");
   if (t.decision?.conditional)
     content = "原文按不同情形列出要求，尚未判定你的情况适用哪一项。\n"+content;

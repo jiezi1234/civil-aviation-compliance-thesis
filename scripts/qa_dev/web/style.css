@@ -134,6 +134,10 @@ summary {cursor:pointer}
 .variants small {width:100%}
 .variants a {color:var(--brand);text-underline-offset:3px}
 mark {background:var(--mark);color:var(--ink)}
+.sourceText mark.other {background:transparent}
+.sourceText mark.picked {text-decoration:underline solid var(--brand);text-underline-offset:4px}
+.comparison strong:not(.warning) {color:var(--brand)}
+.measurement {white-space:nowrap;overflow-wrap:normal;font-variant-numeric:tabular-nums}
 .origin {display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;
   color:var(--sub);font-size:.86rem;margin-top:12px}
 .routes {margin-top:12px;color:var(--sub);font-size:.86rem}

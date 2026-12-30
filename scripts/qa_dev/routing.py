@@ -115,6 +115,7 @@ def decide(context, turn, *, base=None):
             (not active or pending) and SPECIFIED.search(text)):
         return Plan("new", message, extract(turn))
     wants_more = (turn.action == "followup" or same_label or FOLLOW.match(text)
+                  or (active.get("refs") and re.match(r"^(?:按|根据|就|依照)(?:这条|该条|上条|上一条|刚才这条)", text))
                   or SHORT.fullmatch(text) or text in VAGUE)
     is_update = bool(delta.values or delta.ambiguous or text in BOOLEAN)
     if active.get("topic")=="cross" and is_update and active.get("business"):

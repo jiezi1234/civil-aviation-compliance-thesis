@@ -12,11 +12,22 @@ VERBATIM = re.compile(
 )
 
 
+# A dated autobiographical preface can precede an explicit text lookup. Do
+# not discard additional questions or turn the user's date into an edition.
+EXPERIENCE = re.compile(
+    r"^(?:我(?:们)?|本人)(?:曾经|曾)?(?:于|在)(?:19|20)\d{2}年(?:\d{1,2}月(?:\d{1,2}日)?)?"
+    r"(?:参加(?:了|过)?(?:考试|考核|培训)|报(?:了|过)?名|提交(?:了|过)?申请)[,。]"
+    r"(?=(?:请|帮我|麻烦|我想|我)?(?:查|看|核对|给我|提供|贴出))"
+)
+
+
 def original_request(question, base=None):
     """A unique address permits a local full-text read, never a substantive conclusion."""
     q = clarification.marked_address(question,base)
     if not re.search(clarification.LABEL,q):
         return False
+    if len(clarification.NAMES.findall(q)) == 1:
+        q = EXPERIENCE.sub("", q, count=1)
     rest = docnames.bare_request(q)
     return not rest or references.looks_like_source(rest) or bool(VERBATIM.fullmatch(rest))
 

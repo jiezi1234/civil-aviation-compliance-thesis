@@ -6,7 +6,7 @@ from typing import TypedDict
 from langgraph.graph import END, START, StateGraph
 
 import caac_source_graph as sg
-from . import (answer, clarification, contrasts, cross_content, cross_reply, decision, followup, local_lookup,
+from . import (answer, clarification, comparison, contrasts, cross_content, cross_reply, decision, followup, local_lookup,
                paths, references, reports, scope)
 from .agent_planner import Action, Planner
 from .agent_contract import observed_hits
@@ -49,6 +49,7 @@ class TurnAgent:
         self.fallback = False
         self.lookup_failure = None
         self.compare_scope = False
+        self.comparison = None
 
     def stop(self,status,detail=None):
         if status in answer.MESSAGES:
@@ -136,6 +137,20 @@ class TurnAgent:
                     self.reply = decision.ask(pending)
                     self.reply["model_mode"] = "local"
                     return
+                # Fix requested contrasts before seeing retrieval results. A planner
+                # that reads only the first hit may otherwise discard a whole arm.
+                if (req.mode=="hybrid" and not req._scope and (anchors or scope.DOMAIN.search(q))
+                        and getattr(t.models,"live",False)
+                        and not CROSS_INTENT.search(q) and hasattr(t.base,"pilot")):
+                    plan = comparison.prepare(t.models,q)
+                    if isinstance(plan,dict):
+                        self.reply = plan
+                        return
+                    if plan:
+                        self.comparison = plan
+                        self.intent,t.anchors = "condition",anchors
+                        self.planner.enabled = False
+                        return
                 if req.mode=="hybrid" and len(anchors)==1 and local_lookup.original_request(q,t.base):
                     t.anchors,t.force_lexical = anchors,True
                     return
@@ -292,7 +307,7 @@ class TurnAgent:
             if not self.located and not t.graph_calls:
                 return self._locate_or_expand()
             return [FIND],self._graph_action()
-        if self.compare_scope or t.req.mode=="vector" or t.lookup_mode=="lexical" or self.fallback:
+        if self.comparison or self.compare_scope or t.req.mode=="vector" or t.lookup_mode=="lexical" or self.fallback:
             return [GET],self._read_action(self.ranked())
         # For ordinary questions the first passages may already suffice. A model can also request
         # related clauses directly from the discovered hits, or resolve role candidates first.
@@ -534,12 +549,15 @@ class TurnAgent:
             pending = contrasts.discover(t.req.question,sources)
             if pending:
                 return decision.ask(pending) | dict(model_mode="local")
-        if t.lookup_mode=="lexical" or self.lookup_failure:
+        if (t.lookup_mode=="lexical" and not self.comparison) or self.lookup_failure:
             matches = local_lookup.lookup(t.base,t.req.question,selected=t.read,publication=t.req._publication)
             return decision.failure(self.lookup_failure,matches) if self.lookup_failure else matches
         try:
-            out = decision.assess(t.models,t.req.question,sources,development=hasattr(t.base,"pilot"),
-                                  compare_scope=self.compare_scope)
+            if self.comparison:
+                out = comparison.assess(t.models,t.req.question,sources,self.comparison)
+            else:
+                out = decision.assess(t.models,t.req.question,sources,development=hasattr(t.base,"pilot"),
+                                      compare_scope=self.compare_scope)
         except ProviderError as exc:
             if not hasattr(t.base,"pilot") or t.req.mode!="hybrid" or str(exc) not in FAILURES-{"cache_miss"}:
                 raise
@@ -552,7 +570,7 @@ class TurnAgent:
             return out
         if t.req._scope and not contrasts.covers(t.req._scope, sources, cites):
             return decision.gap("no_direct_evidence")
-        if out["status"]=="source_only" and hasattr(t.base,"pilot") and t.req.mode=="hybrid":
+        if not self.comparison and out["status"]=="source_only" and hasattr(t.base,"pilot") and t.req.mode=="hybrid":
             complete = contrasts.include_limits(t.req.question,sources,cites)
             if not complete:
                 return decision.gap("no_direct_evidence")
@@ -579,6 +597,17 @@ class TurnAgent:
                 return t.read[uid]
         if self.kind=="source":
             return references.original(Checked(),self.handle)
+        if getattr(t.models,"live",False) and hasattr(t.base,"pilot") and comparison.requested(t.req.question):
+            # Verify the historical handle *before* re-reading the clause for comparison.
+            row = references.read(Checked(),self.handle)
+            plan = comparison.prepare(t.models,t.req.question)
+            if isinstance(plan,dict):
+                return plan
+            if plan:
+                sources = {self.handle["ref"]:row}
+                self.comparison = plan
+                out = comparison.assess(t.models,t.req.question,sources,plan)
+                return out | dict(sources=sources if out["citations"] else {},model_mode="online")
         return followup.query(Checked(),self.handle,t.req.question)
 
     def output(self):
@@ -587,7 +616,7 @@ class TurnAgent:
         out.setdefault("citations",[])
         out.setdefault("paths",[])
         out.setdefault("model_mode","online" if getattr(t.models,"live",False) else "replay")
-        if self.kind in {"source","followup"}:
+        if self.kind in {"source","followup"} and not self.comparison:
             out["model_mode"] = "local"
         directory = getattr(t.base,"directory",None)
         if (directory and self.kind in {"query","local"} and not t.anchors and not t.path

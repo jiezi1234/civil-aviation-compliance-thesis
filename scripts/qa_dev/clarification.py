@@ -235,6 +235,15 @@ def resolve(pending, message, *, explicit=False):
         return ("unknown", "") if UNSURE.fullmatch(options[i]) else ("refine", options[i])
     if pending["slot"] in DOC_SLOTS:
         from . import docnames
+        if pending.get("comparison_documents"):
+            # A bare address for one of the offered documents keeps the comparison.
+            # New substantive questions and explicit requests for a full text do not.
+            for title in options:
+                address = re.fullmatch(
+                    r"(?:按|查|请按|就按|选)?" + re.escape(title) + r"(?:的)?(?P<article>" + LABEL +
+                    r")(?:查|查一下|核对|比较|对照)?", docnames.fold(text))
+                if address:
+                    return "refine", title + address["article"]
         if pending["slot"]=="version" and pending.get("publications"):
             return docnames.version_reply(pending, text)
         if (len(options)==1 and "修改决定" in pending["question"]

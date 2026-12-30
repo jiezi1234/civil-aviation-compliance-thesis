@@ -1,0 +1,9 @@
+{
+  "at": "2026-12-30T08:14:45.623+00:00",
+  "files": {
+    "index.html": "e86e5d05e20e4f33f823d269e60a843429c019fdc8c56d6a81afb7fec6b261f6",
+    "main.js": "8537b33a20d012e5449bce5faa7201a50d0a7a9c0cf507f71409ec071a0bdb90",
+    "style.css": "98a6877468a6ef677a2e4d9c01159d2c10926c2532ecc75efe2a4c4bcbf25895"
+  },
+  "note": "浏览器核对后增加移动端数字与单位不拆行处理，接口与服务端代码不变。"
+}

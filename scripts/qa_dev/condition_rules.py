@@ -169,7 +169,11 @@ def escalation_pairs(parts):
 
 
 def sanctions(q, parts):
-    if not PENALTY.search(q):
+    # Learning of a problem today does not establish when an order was
+    # issued or whether it was carried out. Ask only after proving both stages.
+    picking = bool(re.search("刚(?:刚)?(?:发现|查出|得知|知道)", q)
+                   and re.search("选哪|属于哪|是哪种情况|适用哪|处在哪", q))
+    if not PENALTY.search(q) and not picking:
         return None
     fines = []
     for p in parts:
@@ -213,7 +217,7 @@ def sanctions(q, parts):
             )
             if prompt:
                 return prompt
-    if not re.search("这一步|阶段|现在|目前|现状|这次|现时", q):
+    if not picking and not re.search("这一步|阶段|现在|目前|现状|这次|现时", q):
         return None
     if re.search("责令|警告|拒不|逾期|整改|改正|已改|首次|初次|未到期", q):
         return None

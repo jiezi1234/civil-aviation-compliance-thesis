@@ -1,0 +1,198 @@
+{
+  "caac-gfxwj-20151102_8015:F001:c02cb55f3997:U00056": {
+    "body": "10b517518168b6ffc29e58c7bccd6685253720fb28a0eab49555a78d2ae2b581",
+    "changes": [
+      [
+        25,
+        "",
+        "13"
+      ]
+    ],
+    "figure": 1,
+    "note": "页码混入文本层，核对断点前后文字无缺漏。",
+    "page": "b4eeda4206bd47a778b627635fa14dbfc71182b8ddab50c7e4a9bc93e3aacd00"
+  },
+  "caac-gfxwj-20151102_8089:F001:c0ad357e9e97:U00026": {
+    "body": "02e17e47cf485712af009a6e6b495f3efdd8b4f493fe94451d38566c078f39bc",
+    "changes": [
+      [
+        172,
+        "",
+        "6缩小垂直间隔空中交通管制规程"
+      ]
+    ],
+    "figure": 2,
+    "note": "页码和紧接的页眉混入文本层。",
+    "page": "e7104a44e9c575c24d36d19d49185dfc7d77a6d116ef95b72c8fee7425b45cf0"
+  },
+  "caac-gfxwj-20151102_8274:F001:b95a60b11ff8:U00004": {
+    "body": "1ef4df7743a52bb6ed3b115a015cf72024ded19f1cb530cf100372c633ee2ac3",
+    "changes_sha256": "735d0ef73cb237458cfda6d2078043c4f89f64b1ab46743ba94d2004d782ba59",
+    "figure": "N05",
+    "note": "原件第3页的文字层编码异常，按页图逐字核对第四条的两段职责，与归档条文一致。",
+    "page": "9c8b4fcd6acb76626513afc589b1d15ee2fef016f13903c9290805c584c12106"
+  },
+  "caac-gfxwj-20151102_8305:F001:4d22ba70b319:U00033": {
+    "body": "c14d26201b9639e6756bfea4f538fb5e6419b03477a9bc34d81e99bf7089ecf2",
+    "changes": [
+      [
+        83,
+        "",
+        "7"
+      ]
+    ],
+    "figure": 3,
+    "note": "页码混入文本层，核对断点前后文字无缺漏。",
+    "page": "3d2437649c7c253976c8ecebb39d1718ef5bdd1b915bada5eaac587ff0fd8bc6"
+  },
+  "caac-gfxwj-20210910_209159:F001:7acdbfbeee20:U00007": {
+    "body": "82863bf2789e28436d2728157581a5f72fd848f0c0baf38914dfd683d55c0558",
+    "changes": [
+      [
+        25,
+        "",
+        "—2—"
+      ]
+    ],
+    "figure": 4,
+    "note": "页码混入文本层，核对断点前后文字无缺漏。",
+    "page": "2d38e630d7ba5b2b48c7e57960ca4f82c990f3c60cdc661352c2192bd3641022"
+  },
+  "caac-gfxwj-20210910_209159:F001:7acdbfbeee20:U00021": {
+    "body": "3a17316e3958f65d8004259325ed96cfa7de5e3deb0fa958cb49ce6d6db11787",
+    "changes": [
+      [
+        26,
+        "",
+        "—4—"
+      ]
+    ],
+    "figure": 5,
+    "note": "页码混入文本层，核对断点前后文字无缺漏。",
+    "page": "583f8766dae1e580d59aa088e0452967a900ae082ac12eaf87a75712128db378"
+  },
+  "caac-gfxwj-20220127_211342:F001:9ff6d01425b6:U00024": {
+    "body": "d38d39357e5eb2e74a517acede2b51835dd03e1919a782ed73fae696c068d3e6",
+    "changes": [
+      [
+        53,
+        "",
+        "—6—"
+      ]
+    ],
+    "figure": 6,
+    "note": "页码混入文本层，核对断点前后文字无缺漏。",
+    "page": "ed5b5095e176dfabd594677fa0c04662ca58c104effaa494dfefa01038c9cf44"
+  },
+  "caac-gfxwj-20231204_222226:F001:29e50f60f00a:U00014": {
+    "body": "72051b28402851315ae3c78a38b6841f49f9aceeb2e79db9891ae25040f3c6ad",
+    "changes": [
+      [
+        115,
+        "",
+        "—5—"
+      ]
+    ],
+    "figure": 7,
+    "note": "页码混入文本层，核对断点前后文字无缺漏。",
+    "page": "682498a479339118e765e90adb300703eb7e0ca1251a1e9d78d139e7c09443b8"
+  },
+  "caac-gfxwj-20231221_222394:F001:95018994d122:U00058": {
+    "body": "9e238bcc64509ad570a7b4e0fd561e745383ac4393aea19d3fbee60a2107f6b7",
+    "changes": [
+      [
+        137,
+        ",",
+        "9"
+      ],
+      [
+        232,
+        ",",
+        "9"
+      ],
+      [
+        248,
+        ",",
+        "9"
+      ],
+      [
+        264,
+        ",",
+        "9"
+      ],
+      [
+        272,
+        ",",
+        "9"
+      ]
+    ],
+    "figure": 8,
+    "note": "页图五处均为逗号，文字层均误读成数字9。",
+    "page": "4e9644d308462ccf8b0b101ea47a240f26b6e86869a5ab6bf9fc1a1f7f22e788"
+  },
+  "caac-gfxwj-20240126_222788:F001:20cef2b08a00:U00020": {
+    "body": "fb95065d5448cd83e02dfa0b91437c386ed5e195ed670b7880a5913b9151e935",
+    "changes": [
+      [
+        118,
+        "",
+        "—6—"
+      ]
+    ],
+    "figure": 9,
+    "note": "页码混入文本层，核对断点前后文字无缺漏。",
+    "page": "890b92f23ae5d8c2c7ba42688b547373ac2c78f1e62a00752a92e5a08d93f284"
+  },
+  "caac-gfxwj-20240315_223235:F001:d6aeb465c224:U00015": {
+    "body": "c6d9e0c704a7b1b24ad871b9939bedfeb1f1f38576d7722b366ad4a09148d006",
+    "changes": [
+      [
+        68,
+        "",
+        "—5—"
+      ]
+    ],
+    "figure": 10,
+    "note": "页码混入文本层，核对断点前后文字无缺漏。",
+    "page": "f5708c03543fca5866800e4500697f6dceb91001edde4c1f60f848ea7b52e930"
+  },
+  "caac-mhgz-20181219_193580:F001:66d8619d4b51:U00046": {
+    "body": "18602beee71d7b4382043e41b21020fe8cf07916f8877465c047e43419ce4051",
+    "changes": [
+      [
+        362,
+        "",
+        "—65—"
+      ]
+    ],
+    "figure": 11,
+    "note": "页脚显示56，文字层提取顺序为65。",
+    "page": "dbe69c5995501ba162ab8dcf65973bd94dd6aee61b7b2b375e42d79809ed2c8a"
+  },
+  "caac-mhgz-20220209_211630:F001:5a7d6b8505ca:U00021": {
+    "body": "ac8270b24ed966ae7999a4c4fa929bb45ea436a174a6b7da0ec40b6e8c482c5b",
+    "changes": [
+      [
+        206,
+        "",
+        "15"
+      ]
+    ],
+    "figure": 12,
+    "note": "页码混入文本层，核对断点前后文字无缺漏。",
+    "page": "6bb0d223f293f6aa5ad0fa2d54fe73e2ddffbd4a6d0d8fdb515614413632b5d8"
+  },
+  "caac-mhgz-20241218_226157:F001:d91eae0b1cf4:U00037": {
+    "body": "89540a7817d3c5f9036ffff52e59145b24635865ed13d37e520debd1f488ed49",
+    "changes": [
+      [
+        49,
+        "",
+        "9"
+      ]
+    ],
+    "figure": 13,
+    "note": "页码混入文本层，核对断点前后文字无缺漏。",
+    "page": "b52a2a11d7b9f80193de1b0e5645c3ce0dd5c08ea281b329dc5f1cee4c305c78"
+  }
+}

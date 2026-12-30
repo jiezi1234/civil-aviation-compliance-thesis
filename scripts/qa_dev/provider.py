@@ -277,6 +277,13 @@ class Models:
                         check_plan(value)
                     if budget and stage=="select":
                         ensure(value.get("status") in ("found","partial","clarify","empty"),"Invalid status")
+                    if budget and stage=="compare_plan":
+                        ensure(value.get("single") is True or isinstance(value.get("targets"),list)
+                               or isinstance(value.get("group"),str),"Invalid comparison plan")
+                    if budget and stage=="compare_align":
+                        ensure(value.get("conflict") is True or (
+                            isinstance(value.get("items"),list) and type(value.get("complete")) is bool
+                        ),"Invalid comparison evidence")
                     log["usage"] = reply.usage.model_dump(exclude_none=True) if reply.usage else {}
                     failed = False
                     return value, log

@@ -1,0 +1,2736 @@
+{
+  "finished": "2026-12-30T08:27:12.493+00:00",
+  "health": {
+    "agent": {
+      "decision_policy": "evidence-v1",
+      "engine": "LangGraph",
+      "read_only": true,
+      "tool_diagnostics": "v1",
+      "tools": [
+        "search_clauses",
+        "lookup_entities",
+        "find_clause_paths",
+        "get_clauses"
+      ]
+    },
+    "chat_model": "deepseek-flash",
+    "clauses": 13762,
+    "cross": {
+      "by_rule": {
+        "bare": 660,
+        "chapter": 27,
+        "event_form": 1,
+        "form_channel": 2,
+        "internal": 2037,
+        "listed": 731,
+        "named": 22,
+        "system_time": 2
+      },
+      "by_type": {
+        "REFERS_TO": 3477,
+        "REFINES_PROCEDURE": 3,
+        "SPECIFIES_DEADLINE": 2
+      },
+      "carriers": 244,
+      "clauses": 13762,
+      "edges": 3482,
+      "excluded": {
+        "article_missing_or_ambiguous": 187,
+        "no_local_cue": 81,
+        "self": 19,
+        "title_missing_or_ambiguous": 70,
+        "unparsed_scope": 4,
+        "unqualified_decimal": 2,
+        "unresolved_list": 11,
+        "version_code_unconfirmed": 27
+      },
+      "linked_and_support": 3145,
+      "published": false,
+      "release_id": "80975f8843ca0ac28ce22b643386384565fcb4a792dae34df6255d393b0224ae",
+      "sources": 237,
+      "starts": 1549
+    },
+    "dialogue_release": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+    "embedding_model": "text-embedding-v3",
+    "live_models": true,
+    "pieces": 21694,
+    "published": false,
+    "release_id": "f13c8f4dbc0f2996d8fc9035fd9978b250a2a2219d96ccd6e579be943a1f7f06",
+    "retrieval": {
+      "fusion": "rrf",
+      "keyword_clauses": 13762,
+      "methods": [
+        "chroma",
+        "fts5"
+      ],
+      "scope": "development",
+      "vector_pieces": 21694
+    }
+  },
+  "lock": "0c18a014f44f9a915ded394a36b88717a0657bbf873bcc785ac03e0badae1719",
+  "runs": {
+    "conditional": [
+      {
+        "context": {
+          "basis": {},
+          "facts": {},
+          "pending": [],
+          "refs": [
+            {
+              "end": 190,
+              "file": "9106430edf5ac00cf76b484dbc8a6978d9b9f71ed95fe55033a7955916380e45",
+              "label": "第91.801条",
+              "quote_sha": "8bbf0fd5128e98572aadcf5328595f38d9a48251496687df7e57592ddb607140",
+              "ref": "E1",
+              "sha": "f6202869e384fce61b13778f22413303edc38769ec59de6de0ecaa54a7fef983",
+              "start": 40,
+              "title": "一般运行和飞行规则",
+              "unit_id": "caac-mhgz-20220209_211633:F001:9106430edf5a:U00110",
+              "version": "caac-mhgz-20220209_211633:F001:9106430edf5a"
+            }
+          ],
+          "root": "按《一般运行和飞行规则》第91.801条，有动力和无动力超轻型飞行器的空机重量界限各是多少？",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "new",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 2177.07,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [
+                "compare_align"
+              ],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 1,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": [
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 893.75,
+                  "limit_ms": 4316,
+                  "stage": "embedding",
+                  "status": "ok"
+                },
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 502.09,
+                  "limit_ms": 14994,
+                  "stage": "compare_align",
+                  "status": "ok"
+                }
+              ]
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "source_only",
+            "tools": [
+              {
+                "backend": "chroma+fts5",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 1653.32,
+                "keyword_count": 1,
+                "order": 1,
+                "overlap": 1,
+                "status": "ok",
+                "tool": "search_clauses",
+                "vector_count": 1
+              },
+              {
+                "backend": "sqlite",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 2.83,
+                "order": 2,
+                "proofs": 0,
+                "status": "ok",
+                "tool": "get_clauses"
+              }
+            ],
+            "validity": "unknown"
+          },
+          "answer": "共同依据\n[E1] 在本章中，超轻型飞行器是指由单人驾驶、仅用于娱乐或者体育活动、不需要任何适航证的空中飞行器具，并且符合下列条件之一：\n\n1. 有动力\n[E1] (b)如有动力驱动，应当满足下列限制：\n[E1] (1)空机重量小于116 千克（254 磅），不包括在遇险时使用的飘浮和安全器械；\n\n2. 无动力\n[E1] (a)如无动力驱动，空机重量小于71 千克（155 磅）。\n\n以上按原文对照，未判定个案适用性。",
+          "breakdown": {
+            "common": [
+              {
+                "end": 98,
+                "ref": "E1",
+                "start": 40
+              }
+            ],
+            "complete": true,
+            "gaps": [],
+            "group": "",
+            "items": [
+              {
+                "evidence": [
+                  {
+                    "end": 148,
+                    "ref": "E1",
+                    "start": 129
+                  },
+                  {
+                    "end": 190,
+                    "ref": "E1",
+                    "start": 149
+                  }
+                ],
+                "label": "有动力"
+              },
+              {
+                "evidence": [
+                  {
+                    "end": 128,
+                    "ref": "E1",
+                    "start": 99
+                  }
+                ],
+                "label": "无动力"
+              }
+            ],
+            "stage_context": false
+          },
+          "citations": [
+            {
+              "body_sha256": "f6202869e384fce61b13778f22413303edc38769ec59de6de0ecaa54a7fef983",
+              "doc_version_id": "caac-mhgz-20220209_211633:F001:9106430edf5a",
+              "end": 190,
+              "file_sha256": "9106430edf5ac00cf76b484dbc8a6978d9b9f71ed95fe55033a7955916380e45",
+              "flags": "",
+              "focus": "在本章中，超轻型飞行器是指由单人驾驶、仅用于娱乐或者体育活动、不需要任何适航证的空中飞行器具，并且符合下列条件之一：\n(a)如无动力驱动，空机重量小于71 千克（155 磅）。\n(b)如有动力驱动，应当满足下列限制：\n(1)空机重量小于116 千克（254 磅），不包括在遇险时使用的飘浮和安全器械；",
+              "label": "第91.801条",
+              "origin": "selection",
+              "ref": "E1",
+              "start": 40,
+              "title": "一般运行和飞行规则",
+              "unit_id": "caac-mhgz-20220209_211633:F001:9106430edf5a:U00110",
+              "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202202/P020220209518466960506.pdf"
+            }
+          ],
+          "decision": {
+            "action": "answer",
+            "partial": false,
+            "reason": "verified_source"
+          },
+          "document_info": {
+            "E1": {
+              "amendment": false,
+              "code": "CCAR-91-R4",
+              "conflict": false,
+              "copies": 1,
+              "listed": "2022-01-04"
+            }
+          },
+          "message": "按《一般运行和飞行规则》第91.801条，有动力和无动力超轻型飞行器的空机重量界限各是多少？",
+          "model_mode": "online",
+          "paths": [],
+          "revision": 1,
+          "status": "source_only"
+        },
+        "sources": {
+          "E1": {
+            "end": 190,
+            "focus": "在本章中，超轻型飞行器是指由单人驾驶、仅用于娱乐或者体育活动、不需要任何适航证的空中飞行器具，并且符合下列条件之一：\n(a)如无动力驱动，空机重量小于71 千克（155 磅）。\n(b)如有动力驱动，应当满足下列限制：\n(1)空机重量小于116 千克（254 磅），不包括在遇险时使用的飘浮和安全器械；",
+            "source": {
+              "authority": "source_only",
+              "body_sha256": "f6202869e384fce61b13778f22413303edc38769ec59de6de0ecaa54a7fef983",
+              "doc_version_id": "caac-mhgz-20220209_211633:F001:9106430edf5a",
+              "file_sha256": "9106430edf5ac00cf76b484dbc8a6978d9b9f71ed95fe55033a7955916380e45",
+              "flags": "",
+              "label": "第91.801条",
+              "page_end": 81,
+              "page_start": 81,
+              "review_status": "pending",
+              "source_id": "caac-mhgz-20220209_211633",
+              "span": [
+                0,
+                290,
+                "第91.801 条适用范围本章规定了超轻型飞行器在中华人民共和国境内运行的规则。在本章中，超轻型飞行器是指由单人驾驶、仅用于娱乐或者体育活动、不需要任何适航证的空中飞行器具，并且符合下列条件之一：\n(a)如无动力驱动，空机重量小于71 千克（155 磅）。\n(b)如有动力驱动，应当满足下列限制：\n(1)空机重量小于116 千克（254 磅），不包括在遇险时使用的飘浮和安全器械；\n(2)燃油容量不超过20 升（5 美制加仑）；\n(3)全马力平飞中，校正空速小于100 千米/小时（55 海里/小时）；\n(4)发动机停车后的失速速度不超过校正空速45千米/小时（24海里/小时）。"
+              ],
+              "title": "一般运行和飞行规则",
+              "unit_id": "caac-mhgz-20220209_211633:F001:9106430edf5a:U00110",
+              "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202202/P020220209518466960506.pdf"
+            },
+            "start": 40
+          }
+        }
+      }
+    ],
+    "document": [
+      {
+        "context": {
+          "basis": {},
+          "clarification": {
+            "comparison_documents": true,
+            "options": [
+              "《关于印发《运输机场鸟击及动物侵入防范管理办法》的通知》",
+              "《运输机场运行安全管理规定》"
+            ],
+            "question": "比较项涉及不同文件，暂时不能合并为同一套要求。你想先按哪份文件逐项核对？",
+            "slot": "document"
+          },
+          "facts": {},
+          "pending": [],
+          "refs": [],
+          "root": "货运部门在防止动物逃逸方面，日常防范和动物已在飞行区内逃逸时分别有什么要求？",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "new",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 667.94,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [
+                "compare_align"
+              ],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 1,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": [
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 113.66,
+                  "limit_ms": 4993,
+                  "stage": "embedding",
+                  "status": "ok"
+                },
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 426.48,
+                  "limit_ms": 14994,
+                  "stage": "compare_align",
+                  "status": "ok"
+                }
+              ]
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "clarify",
+            "tools": [
+              {
+                "backend": "chroma+fts5",
+                "by": "policy",
+                "count": 20,
+                "elapsed_ms": 208.26,
+                "keyword_count": 50,
+                "order": 1,
+                "overlap": 12,
+                "status": "ok",
+                "tool": "search_clauses",
+                "vector_count": 50
+              },
+              {
+                "backend": "sqlite",
+                "by": "policy",
+                "count": 5,
+                "elapsed_ms": 20.18,
+                "order": 2,
+                "proofs": 0,
+                "status": "ok",
+                "tool": "get_clauses"
+              }
+            ],
+            "validity": "unknown"
+          },
+          "answer": "比较项涉及不同文件，暂时不能合并为同一套要求。你想先按哪份文件逐项核对？",
+          "citations": [],
+          "clarification": {
+            "comparison_documents": true,
+            "options": [
+              "《关于印发《运输机场鸟击及动物侵入防范管理办法》的通知》",
+              "《运输机场运行安全管理规定》"
+            ],
+            "question": "比较项涉及不同文件，暂时不能合并为同一套要求。你想先按哪份文件逐项核对？",
+            "slot": "document"
+          },
+          "decision": {
+            "action": "clarify",
+            "partial": false,
+            "reason": "ambiguous_document"
+          },
+          "message": "货运部门在防止动物逃逸方面，日常防范和动物已在飞行区内逃逸时分别有什么要求？",
+          "model_mode": "online",
+          "paths": [],
+          "revision": 1,
+          "status": "clarify"
+        },
+        "sources": {}
+      },
+      {
+        "context": {
+          "basis": {},
+          "facts": {},
+          "pending": [],
+          "refinements": [
+            {
+              "slot": "document",
+              "turn": 2,
+              "value": "《关于印发《运输机场鸟击及动物侵入防范管理办法》的通知》"
+            }
+          ],
+          "refs": [
+            {
+              "end": 103,
+              "file": "9ff6d01425b63c8a588ea72309f62e6919916bee48acd7b1a138447b1aea00f6",
+              "label": "第二十条",
+              "quote_sha": "d38d39357e5eb2e74a517acede2b51835dd03e1919a782ed73fae696c068d3e6",
+              "ref": "E1",
+              "sha": "d38d39357e5eb2e74a517acede2b51835dd03e1919a782ed73fae696c068d3e6",
+              "start": 0,
+              "title": "关于印发《运输机场鸟击及动物侵入防范管理办法》的通知",
+              "unit_id": "caac-gfxwj-20220127_211342:F001:9ff6d01425b6:U00024",
+              "version": "caac-gfxwj-20220127_211342:F001:9ff6d01425b6"
+            }
+          ],
+          "root": "货运部门在防止动物逃逸方面，日常防范和动物已在飞行区内逃逸时分别有什么要求？",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "refine",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 729.51,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [
+                "compare_align"
+              ],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 1,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": [
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 121.68,
+                  "limit_ms": 4993,
+                  "stage": "embedding",
+                  "status": "ok"
+                },
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 453.94,
+                  "limit_ms": 14994,
+                  "stage": "compare_align",
+                  "status": "ok"
+                }
+              ]
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "source_only",
+            "tools": [
+              {
+                "backend": "chroma+fts5",
+                "by": "policy",
+                "count": 20,
+                "elapsed_ms": 240.26,
+                "keyword_count": 37,
+                "order": 1,
+                "overlap": 37,
+                "status": "ok",
+                "tool": "search_clauses",
+                "vector_count": 37
+              },
+              {
+                "backend": "sqlite",
+                "by": "policy",
+                "count": 5,
+                "elapsed_ms": 21.95,
+                "order": 2,
+                "proofs": 0,
+                "status": "ok",
+                "tool": "get_clauses"
+              }
+            ],
+            "validity": "unknown"
+          },
+          "answer": "1. 日常防范\n[E1] 第二十条货物运输部门应当采取必要的防范措施防止货运区逃逸动物进入飞行区。\n\n2. 动物已在飞行区内逃逸\n[E1] 货物运输部门所载运的动物在飞行区内逃逸时，或者控制区道口监护人员发现动物通过道口进入飞行区时，应当立即组织抓捕并及时通报机场管理机构。\n\n以上按原文对照，未判定个案适用性。",
+          "breakdown": {
+            "common": [],
+            "complete": true,
+            "gaps": [],
+            "group": "",
+            "items": [
+              {
+                "evidence": [
+                  {
+                    "end": 36,
+                    "ref": "E1",
+                    "start": 0
+                  }
+                ],
+                "label": "日常防范"
+              },
+              {
+                "evidence": [
+                  {
+                    "end": 103,
+                    "ref": "E1",
+                    "start": 36
+                  }
+                ],
+                "label": "动物已在飞行区内逃逸"
+              }
+            ],
+            "stage_context": false
+          },
+          "citations": [
+            {
+              "body_sha256": "d38d39357e5eb2e74a517acede2b51835dd03e1919a782ed73fae696c068d3e6",
+              "doc_version_id": "caac-gfxwj-20220127_211342:F001:9ff6d01425b6",
+              "end": 103,
+              "file_sha256": "9ff6d01425b63c8a588ea72309f62e6919916bee48acd7b1a138447b1aea00f6",
+              "flags": "",
+              "focus": "第二十条货物运输部门应当采取必要的防范措施防止货运区逃逸动物进入飞行区。货物运输部门所载运的动物在飞行区内逃逸时，或者控制区道口监护人员发现动物通过道口进入飞行区时，应当立即组织抓捕并及时通报机场管理机构。",
+              "label": "第二十条",
+              "origin": "selection",
+              "ref": "E1",
+              "start": 0,
+              "title": "关于印发《运输机场鸟击及动物侵入防范管理办法》的通知",
+              "unit_id": "caac-gfxwj-20220127_211342:F001:9ff6d01425b6:U00024",
+              "url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202201/P020220209322797315356.pdf"
+            }
+          ],
+          "decision": {
+            "action": "answer",
+            "partial": false,
+            "reason": "verified_source"
+          },
+          "document_info": {
+            "E1": {
+              "amendment": false,
+              "code": "AP-140-CA-2022-02",
+              "conflict": false,
+              "copies": 1,
+              "listed": "2022-01-13"
+            }
+          },
+          "message": "《关于印发《运输机场鸟击及动物侵入防范管理办法》的通知》",
+          "model_mode": "online",
+          "paths": [],
+          "revision": 2,
+          "status": "source_only",
+          "submitted_action": "followup"
+        },
+        "sources": {
+          "E1": {
+            "end": 103,
+            "focus": "第二十条货物运输部门应当采取必要的防范措施防止货运区逃逸动物进入飞行区。货物运输部门所载运的动物在飞行区内逃逸时，或者控制区道口监护人员发现动物通过道口进入飞行区时，应当立即组织抓捕并及时通报机场管理机构。",
+            "source": {
+              "authority": "source_only",
+              "body_sha256": "d38d39357e5eb2e74a517acede2b51835dd03e1919a782ed73fae696c068d3e6",
+              "doc_version_id": "caac-gfxwj-20220127_211342:F001:9ff6d01425b6",
+              "file_sha256": "9ff6d01425b63c8a588ea72309f62e6919916bee48acd7b1a138447b1aea00f6",
+              "flags": "",
+              "label": "第二十条",
+              "page_end": 9,
+              "page_start": 8,
+              "review_status": "pending",
+              "source_id": "caac-gfxwj-20220127_211342",
+              "span": [
+                0,
+                103,
+                "第二十条货物运输部门应当采取必要的防范措施防止货运区逃逸动物进入飞行区。货物运输部门所载运的动物在飞行区内逃逸时，或者控制区道口监护人员发现动物通过道口进入飞行区时，应当立即组织抓捕并及时通报机场管理机构。"
+              ],
+              "title": "关于印发《运输机场鸟击及动物侵入防范管理办法》的通知",
+              "unit_id": "caac-gfxwj-20220127_211342:F001:9ff6d01425b6:U00024",
+              "url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202201/P020220209322797315356.pdf"
+            },
+            "start": 0
+          }
+        }
+      }
+    ],
+    "edition": [
+      {
+        "context": {
+          "basis": {},
+          "clarification": {
+            "options": [
+              "《中华人民共和国民用航空法(2021年版)》",
+              "《中华人民共和国民用航空法(2026年7月1日起施行)》"
+            ],
+            "publications": [
+              {
+                "code": "",
+                "effective": "",
+                "listed": "2021-08-13",
+                "source": "caac-flfg-20151029_2777",
+                "title": "中华人民共和国民用航空法(2021年版)",
+                "year": "2021"
+              },
+              {
+                "code": "中华人民共和国主席令第六十五号",
+                "effective": "2026-07-01",
+                "listed": "2025-12-27",
+                "source": "caac-flfg-20251227_229597",
+                "title": "中华人民共和国民用航空法(2026年7月1日起施行)",
+                "year": "2026"
+              }
+            ],
+            "question": "《中华人民共和国民用航空法》有多个版本。你要核对哪个版本？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+            "slot": "version"
+          },
+          "facts": {},
+          "pending": [],
+          "refs": [],
+          "root": "旅客因航空运输延误遭受损失时，一般责任和承运人举证免责的条件各是什么？",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "new",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 1015.21,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [
+                "compare_align"
+              ],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 1,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": [
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 115.95,
+                  "limit_ms": 4994,
+                  "stage": "embedding",
+                  "status": "ok"
+                },
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 644.81,
+                  "limit_ms": 14994,
+                  "stage": "compare_align",
+                  "status": "ok"
+                }
+              ]
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "clarify",
+            "tools": [
+              {
+                "backend": "chroma+fts5",
+                "by": "policy",
+                "count": 20,
+                "elapsed_ms": 268.71,
+                "keyword_count": 50,
+                "order": 1,
+                "overlap": 25,
+                "status": "ok",
+                "tool": "search_clauses",
+                "vector_count": 50
+              },
+              {
+                "backend": "sqlite",
+                "by": "policy",
+                "count": 5,
+                "elapsed_ms": 88.81,
+                "order": 2,
+                "proofs": 0,
+                "status": "ok",
+                "tool": "get_clauses"
+              }
+            ],
+            "validity": "unknown"
+          },
+          "answer": "《中华人民共和国民用航空法》有多个版本。你要核对哪个版本？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+          "citations": [],
+          "clarification": {
+            "options": [
+              "《中华人民共和国民用航空法(2021年版)》",
+              "《中华人民共和国民用航空法(2026年7月1日起施行)》"
+            ],
+            "publications": [
+              {
+                "code": "",
+                "effective": "",
+                "listed": "2021-08-13",
+                "source": "caac-flfg-20151029_2777",
+                "title": "中华人民共和国民用航空法(2021年版)",
+                "year": "2021"
+              },
+              {
+                "code": "中华人民共和国主席令第六十五号",
+                "effective": "2026-07-01",
+                "listed": "2025-12-27",
+                "source": "caac-flfg-20251227_229597",
+                "title": "中华人民共和国民用航空法(2026年7月1日起施行)",
+                "year": "2026"
+              }
+            ],
+            "question": "《中华人民共和国民用航空法》有多个版本。你要核对哪个版本？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+            "slot": "version"
+          },
+          "decision": {
+            "action": "clarify",
+            "partial": false,
+            "reason": "ambiguous_version"
+          },
+          "message": "旅客因航空运输延误遭受损失时，一般责任和承运人举证免责的条件各是什么？",
+          "model_mode": "online",
+          "paths": [],
+          "revision": 1,
+          "status": "clarify"
+        },
+        "sources": {}
+      },
+      {
+        "context": {
+          "basis": {},
+          "facts": {},
+          "pending": [],
+          "refinements": [
+            {
+              "name": "《中华人民共和国民用航空法(2026年7月1日起施行)》",
+              "publication": "caac-flfg-20251227_229597",
+              "publication_choice": {
+                "options": [
+                  "《中华人民共和国民用航空法(2021年版)》",
+                  "《中华人民共和国民用航空法(2026年7月1日起施行)》"
+                ],
+                "publications": [
+                  {
+                    "code": "",
+                    "effective": "",
+                    "listed": "2021-08-13",
+                    "source": "caac-flfg-20151029_2777",
+                    "title": "中华人民共和国民用航空法(2021年版)",
+                    "year": "2021"
+                  },
+                  {
+                    "code": "中华人民共和国主席令第六十五号",
+                    "effective": "2026-07-01",
+                    "listed": "2025-12-27",
+                    "source": "caac-flfg-20251227_229597",
+                    "title": "中华人民共和国民用航空法(2026年7月1日起施行)",
+                    "year": "2026"
+                  }
+                ],
+                "question": "《中华人民共和国民用航空法》有多个版本。你要核对哪个版本？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+                "slot": "version"
+              },
+              "slot": "version",
+              "supplement": null,
+              "turn": 2,
+              "value": "《中华人民共和国民用航空法(2026年7月1日起施行)》"
+            }
+          ],
+          "refs": [
+            {
+              "end": 101,
+              "file": "a9e95890633acc35874e1113fb05539d3ade0d6e6fa7cceef1278032e5ae8014",
+              "label": "第一百三十二条",
+              "quote_sha": "7517f9738bf3a2470dbf061ee6aa97de3a97d05003a6a335b100d81e2a1b285d",
+              "ref": "E1",
+              "sha": "7517f9738bf3a2470dbf061ee6aa97de3a97d05003a6a335b100d81e2a1b285d",
+              "start": 0,
+              "title": "中华人民共和国民用航空法（2026年7月1日起施行）",
+              "unit_id": "caac-flfg-20251227_229597:F000:a9e95890633a:U00133",
+              "version": "caac-flfg-20251227_229597:F000:a9e95890633a"
+            }
+          ],
+          "root": "旅客因航空运输延误遭受损失时，一般责任和承运人举证免责的条件各是什么？",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "refine",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 847.54,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [
+                "compare_align"
+              ],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 1,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": [
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 192.24,
+                  "limit_ms": 4994,
+                  "stage": "embedding",
+                  "status": "ok"
+                },
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 515.73,
+                  "limit_ms": 14994,
+                  "stage": "compare_align",
+                  "status": "ok"
+                }
+              ]
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "source_only",
+            "tools": [
+              {
+                "backend": "chroma+fts5",
+                "by": "policy",
+                "count": 20,
+                "elapsed_ms": 311.44,
+                "keyword_count": 50,
+                "order": 1,
+                "overlap": 18,
+                "status": "ok",
+                "tool": "search_clauses",
+                "vector_count": 50
+              },
+              {
+                "backend": "sqlite",
+                "by": "policy",
+                "count": 5,
+                "elapsed_ms": 6.74,
+                "order": 2,
+                "proofs": 0,
+                "status": "ok",
+                "tool": "get_clauses"
+              }
+            ],
+            "validity": "unknown"
+          },
+          "answer": "1. 一般责任\n[E1] 第一百三十二条　旅客、行李或者货物在航空运输中因延误造成的损失，\n[E1] 承运人应当承担责任；\n\n2. 承运人举证免责\n[E1] 但是，承运人证明本人或者其受雇人、代理人为了避免损失的发生，已经采取一切合理措施或者不可能采取此种措施的，不承担责任。\n\n以上按原文对照，未判定个案适用性。",
+          "breakdown": {
+            "common": [],
+            "complete": true,
+            "gaps": [],
+            "group": "",
+            "items": [
+              {
+                "evidence": [
+                  {
+                    "end": 32,
+                    "ref": "E1",
+                    "start": 0
+                  },
+                  {
+                    "end": 42,
+                    "ref": "E1",
+                    "start": 32
+                  }
+                ],
+                "label": "一般责任"
+              },
+              {
+                "evidence": [
+                  {
+                    "end": 101,
+                    "ref": "E1",
+                    "start": 42
+                  }
+                ],
+                "label": "承运人举证免责"
+              }
+            ],
+            "stage_context": false
+          },
+          "citations": [
+            {
+              "body_sha256": "7517f9738bf3a2470dbf061ee6aa97de3a97d05003a6a335b100d81e2a1b285d",
+              "doc_version_id": "caac-flfg-20251227_229597:F000:a9e95890633a",
+              "end": 101,
+              "file_sha256": "a9e95890633acc35874e1113fb05539d3ade0d6e6fa7cceef1278032e5ae8014",
+              "flags": "",
+              "focus": "第一百三十二条　旅客、行李或者货物在航空运输中因延误造成的损失，承运人应当承担责任；但是，承运人证明本人或者其受雇人、代理人为了避免损失的发生，已经采取一切合理措施或者不可能采取此种措施的，不承担责任。",
+              "label": "第一百三十二条",
+              "origin": "selection",
+              "ref": "E1",
+              "start": 0,
+              "title": "中华人民共和国民用航空法（2026年7月1日起施行）",
+              "unit_id": "caac-flfg-20251227_229597:F000:a9e95890633a:U00133",
+              "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/FLFG/202512/t20251227_229597.html"
+            }
+          ],
+          "decision": {
+            "action": "answer",
+            "partial": false,
+            "reason": "verified_source"
+          },
+          "document_info": {
+            "E1": {
+              "amendment": false,
+              "code": "中华人民共和国主席令第六十五号",
+              "conflict": false,
+              "copies": 1,
+              "listed": "2025-12-27"
+            }
+          },
+          "message": "《中华人民共和国民用航空法(2026年7月1日起施行)》",
+          "model_mode": "online",
+          "paths": [],
+          "revision": 2,
+          "status": "source_only",
+          "submitted_action": "followup"
+        },
+        "sources": {
+          "E1": {
+            "end": 101,
+            "focus": "第一百三十二条　旅客、行李或者货物在航空运输中因延误造成的损失，承运人应当承担责任；但是，承运人证明本人或者其受雇人、代理人为了避免损失的发生，已经采取一切合理措施或者不可能采取此种措施的，不承担责任。",
+            "source": {
+              "authority": "source_only",
+              "body_sha256": "7517f9738bf3a2470dbf061ee6aa97de3a97d05003a6a335b100d81e2a1b285d",
+              "doc_version_id": "caac-flfg-20251227_229597:F000:a9e95890633a",
+              "file_sha256": "a9e95890633acc35874e1113fb05539d3ade0d6e6fa7cceef1278032e5ae8014",
+              "flags": "",
+              "label": "第一百三十二条",
+              "page_end": null,
+              "page_start": null,
+              "review_status": "pending",
+              "source_id": "caac-flfg-20251227_229597",
+              "span": [
+                0,
+                101,
+                "第一百三十二条　旅客、行李或者货物在航空运输中因延误造成的损失，承运人应当承担责任；但是，承运人证明本人或者其受雇人、代理人为了避免损失的发生，已经采取一切合理措施或者不可能采取此种措施的，不承担责任。"
+              ],
+              "title": "中华人民共和国民用航空法（2026年7月1日起施行）",
+              "unit_id": "caac-flfg-20251227_229597:F000:a9e95890633a:U00133",
+              "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/FLFG/202512/t20251227_229597.html"
+            },
+            "start": 0
+          }
+        }
+      }
+    ],
+    "gap": [
+      {
+        "context": {
+          "basis": {},
+          "facts": {},
+          "pending": [],
+          "refs": [
+            {
+              "end": 101,
+              "file": "f4f0b54501daa0c6f7115544f6bdc9a89c305281c8a83438ff434d604c6899a6",
+              "label": "第一百三十八条",
+              "quote_sha": "9fa8d76375c99a7c38c68618ab75e7a2a408a670fe8b701e4e14e9011ed49c55",
+              "ref": "E1",
+              "sha": "9fa8d76375c99a7c38c68618ab75e7a2a408a670fe8b701e4e14e9011ed49c55",
+              "start": 0,
+              "title": "民用航空运输机场航空安全保卫规则",
+              "unit_id": "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00138",
+              "version": "caac-mhgz-20160622_38641:F000:f4f0b54501da"
+            }
+          ],
+          "root": "按《民用航空运输机场航空安全保卫规则》第一百三十八条，机场安保经费保障不足，刚发现和逾期不改正分别怎么处理？另问申诉期限是多少天？",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "new",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 845.67,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [
+                "compare_align"
+              ],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 1,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": [
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 176.02,
+                  "limit_ms": 4993,
+                  "stage": "embedding",
+                  "status": "ok"
+                },
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 530.37,
+                  "limit_ms": 14994,
+                  "stage": "compare_align",
+                  "status": "ok"
+                }
+              ]
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "partial",
+            "tools": [
+              {
+                "backend": "chroma+fts5",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 301.4,
+                "keyword_count": 1,
+                "order": 1,
+                "overlap": 1,
+                "status": "ok",
+                "tool": "search_clauses",
+                "vector_count": 1
+              },
+              {
+                "backend": "sqlite",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 1.58,
+                "order": 2,
+                "proofs": 0,
+                "status": "ok",
+                "tool": "get_clauses"
+              }
+            ],
+            "validity": "unknown"
+          },
+          "answer": "1. 刚发现\n[E1] 第一百三十八条　违反本规则第二十一条规定，机场未建立完善的航空安保经费投入和保障制度或机场的经费保障不能达到航空安保运行需要的，由民航地区管理局责令限期改正；\n\n2. 逾期不改正\n[E1] 逾期不改正的，处以1万元以上3万元以下罚款。\n\n3. 申诉期限是多少天\n本轮核对的原文未直接说明这一项。\n\n发现时间是提问中的说法。仅凭发现时间，不能判定个案处于哪个阶段。",
+          "breakdown": {
+            "common": [],
+            "complete": false,
+            "gaps": [
+              "申诉期限是多少天"
+            ],
+            "group": "",
+            "items": [
+              {
+                "evidence": [
+                  {
+                    "end": 79,
+                    "ref": "E1",
+                    "start": 0
+                  }
+                ],
+                "label": "刚发现"
+              },
+              {
+                "evidence": [
+                  {
+                    "end": 101,
+                    "ref": "E1",
+                    "start": 79
+                  }
+                ],
+                "label": "逾期不改正"
+              },
+              {
+                "evidence": [],
+                "label": "申诉期限是多少天"
+              }
+            ],
+            "stage_context": true
+          },
+          "citations": [
+            {
+              "body_sha256": "9fa8d76375c99a7c38c68618ab75e7a2a408a670fe8b701e4e14e9011ed49c55",
+              "doc_version_id": "caac-mhgz-20160622_38641:F000:f4f0b54501da",
+              "end": 101,
+              "file_sha256": "f4f0b54501daa0c6f7115544f6bdc9a89c305281c8a83438ff434d604c6899a6",
+              "flags": "",
+              "focus": "第一百三十八条　违反本规则第二十一条规定，机场未建立完善的航空安保经费投入和保障制度或机场的经费保障不能达到航空安保运行需要的，由民航地区管理局责令限期改正；逾期不改正的，处以1万元以上3万元以下罚款。",
+              "label": "第一百三十八条",
+              "origin": "selection",
+              "ref": "E1",
+              "start": 0,
+              "title": "民用航空运输机场航空安全保卫规则",
+              "unit_id": "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00138",
+              "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201606/t20160622_38641.html"
+            }
+          ],
+          "decision": {
+            "action": "insufficient_evidence",
+            "partial": true,
+            "reason": "partial_evidence"
+          },
+          "document_info": {
+            "E1": {
+              "amendment": false,
+              "code": "CCAR-329",
+              "conflict": false,
+              "copies": 1,
+              "listed": "2016-04-21"
+            }
+          },
+          "message": "按《民用航空运输机场航空安全保卫规则》第一百三十八条，机场安保经费保障不足，刚发现和逾期不改正分别怎么处理？另问申诉期限是多少天？",
+          "model_mode": "online",
+          "paths": [],
+          "revision": 1,
+          "status": "partial",
+          "unanswered": "申诉期限是多少天"
+        },
+        "sources": {
+          "E1": {
+            "end": 101,
+            "focus": "第一百三十八条　违反本规则第二十一条规定，机场未建立完善的航空安保经费投入和保障制度或机场的经费保障不能达到航空安保运行需要的，由民航地区管理局责令限期改正；逾期不改正的，处以1万元以上3万元以下罚款。",
+            "source": {
+              "authority": "source_only",
+              "body_sha256": "9fa8d76375c99a7c38c68618ab75e7a2a408a670fe8b701e4e14e9011ed49c55",
+              "doc_version_id": "caac-mhgz-20160622_38641:F000:f4f0b54501da",
+              "file_sha256": "f4f0b54501daa0c6f7115544f6bdc9a89c305281c8a83438ff434d604c6899a6",
+              "flags": "",
+              "label": "第一百三十八条",
+              "page_end": null,
+              "page_start": null,
+              "review_status": "pending",
+              "source_id": "caac-mhgz-20160622_38641",
+              "span": [
+                0,
+                101,
+                "第一百三十八条　违反本规则第二十一条规定，机场未建立完善的航空安保经费投入和保障制度或机场的经费保障不能达到航空安保运行需要的，由民航地区管理局责令限期改正；逾期不改正的，处以1万元以上3万元以下罚款。"
+              ],
+              "title": "民用航空运输机场航空安全保卫规则",
+              "unit_id": "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00138",
+              "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201606/t20160622_38641.html"
+            },
+            "start": 0
+          }
+        }
+      }
+    ],
+    "individual": [
+      {
+        "context": {
+          "basis": {},
+          "clarification": {
+            "basis": "escalation",
+            "binary": "逾期不改正",
+            "options": [
+              "已被要求改正且逾期不改正",
+              "尚未进入逾期不改正阶段"
+            ],
+            "ordered_action": "改正",
+            "proofs": [
+              {
+                "body": "9fa8d76375c99a7c38c68618ab75e7a2a408a670fe8b701e4e14e9011ed49c55",
+                "then": [
+                  98,
+                  100
+                ],
+                "unit": "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00138",
+                "when": [
+                  79,
+                  84
+                ]
+              },
+              {
+                "body": "9fa8d76375c99a7c38c68618ab75e7a2a408a670fe8b701e4e14e9011ed49c55",
+                "then": [
+                  0,
+                  78
+                ],
+                "unit": "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00138",
+                "when": [
+                  0,
+                  78
+                ]
+              }
+            ],
+            "question": "已经被要求限期改正，且超过期限仍未改正吗？",
+            "slot": "phase",
+            "support": {
+              "尚未进入逾期不改正阶段": [
+                "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00138"
+              ],
+              "已被要求改正且逾期不改正": [
+                "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00138"
+              ]
+            },
+            "version": "caac-mhgz-20160622_38641:F000:f4f0b54501da"
+          },
+          "facts": {},
+          "pending": [],
+          "refs": [],
+          "root": "按《民用航空运输机场航空安全保卫规则》第一百三十八条，我们机场的经费保障达不到航空安保运行需要，按我们目前的阶段，地区管理局会怎么处理？",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "new",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 284.8,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 1,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": [
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 141.17,
+                  "limit_ms": 4994,
+                  "stage": "embedding",
+                  "status": "ok"
+                }
+              ]
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "clarify",
+            "tools": [
+              {
+                "backend": "chroma+fts5",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 270.31,
+                "keyword_count": 1,
+                "order": 1,
+                "overlap": 1,
+                "status": "ok",
+                "tool": "search_clauses",
+                "vector_count": 1
+              },
+              {
+                "backend": "sqlite",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 1.57,
+                "order": 2,
+                "proofs": 0,
+                "status": "ok",
+                "tool": "get_clauses"
+              }
+            ],
+            "validity": "unknown"
+          },
+          "answer": "已经被要求限期改正，且超过期限仍未改正吗？",
+          "citations": [],
+          "clarification": {
+            "basis": "escalation",
+            "binary": "逾期不改正",
+            "options": [
+              "已被要求改正且逾期不改正",
+              "尚未进入逾期不改正阶段"
+            ],
+            "ordered_action": "改正",
+            "proofs": [
+              {
+                "body": "9fa8d76375c99a7c38c68618ab75e7a2a408a670fe8b701e4e14e9011ed49c55",
+                "then": [
+                  98,
+                  100
+                ],
+                "unit": "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00138",
+                "when": [
+                  79,
+                  84
+                ]
+              },
+              {
+                "body": "9fa8d76375c99a7c38c68618ab75e7a2a408a670fe8b701e4e14e9011ed49c55",
+                "then": [
+                  0,
+                  78
+                ],
+                "unit": "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00138",
+                "when": [
+                  0,
+                  78
+                ]
+              }
+            ],
+            "question": "已经被要求限期改正，且超过期限仍未改正吗？",
+            "slot": "phase",
+            "support": {
+              "尚未进入逾期不改正阶段": [
+                "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00138"
+              ],
+              "已被要求改正且逾期不改正": [
+                "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00138"
+              ]
+            },
+            "version": "caac-mhgz-20160622_38641:F000:f4f0b54501da"
+          },
+          "decision": {
+            "action": "clarify",
+            "partial": false,
+            "reason": "missing_scope"
+          },
+          "message": "按《民用航空运输机场航空安全保卫规则》第一百三十八条，我们机场的经费保障达不到航空安保运行需要，按我们目前的阶段，地区管理局会怎么处理？",
+          "model_mode": "local",
+          "paths": [],
+          "revision": 1,
+          "status": "clarify"
+        },
+        "sources": {}
+      },
+      {
+        "context": {
+          "basis": {},
+          "facts": {},
+          "pending": [],
+          "refinements": [
+            {
+              "slot": "phase",
+              "turn": 2,
+              "value": "已被要求改正且逾期不改正"
+            }
+          ],
+          "refs": [
+            {
+              "end": 101,
+              "file": "f4f0b54501daa0c6f7115544f6bdc9a89c305281c8a83438ff434d604c6899a6",
+              "label": "第一百三十八条",
+              "quote_sha": "9fa8d76375c99a7c38c68618ab75e7a2a408a670fe8b701e4e14e9011ed49c55",
+              "ref": "E1",
+              "sha": "9fa8d76375c99a7c38c68618ab75e7a2a408a670fe8b701e4e14e9011ed49c55",
+              "start": 0,
+              "title": "民用航空运输机场航空安全保卫规则",
+              "unit_id": "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00138",
+              "version": "caac-mhgz-20160622_38641:F000:f4f0b54501da"
+            }
+          ],
+          "resolved_scope": {
+            "basis": "escalation",
+            "binary": "逾期不改正",
+            "options": [
+              "已被要求改正且逾期不改正",
+              "尚未进入逾期不改正阶段"
+            ],
+            "ordered_action": "改正",
+            "proofs": [
+              {
+                "body": "9fa8d76375c99a7c38c68618ab75e7a2a408a670fe8b701e4e14e9011ed49c55",
+                "then": [
+                  98,
+                  100
+                ],
+                "unit": "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00138",
+                "when": [
+                  79,
+                  84
+                ]
+              },
+              {
+                "body": "9fa8d76375c99a7c38c68618ab75e7a2a408a670fe8b701e4e14e9011ed49c55",
+                "then": [
+                  0,
+                  78
+                ],
+                "unit": "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00138",
+                "when": [
+                  0,
+                  78
+                ]
+              }
+            ],
+            "question": "已经被要求限期改正，且超过期限仍未改正吗？",
+            "slot": "phase",
+            "support": {
+              "尚未进入逾期不改正阶段": [
+                "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00138"
+              ],
+              "已被要求改正且逾期不改正": [
+                "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00138"
+              ]
+            },
+            "version": "caac-mhgz-20160622_38641:F000:f4f0b54501da"
+          },
+          "root": "按《民用航空运输机场航空安全保卫规则》第一百三十八条，我们机场的经费保障达不到航空安保运行需要，按我们目前的阶段，地区管理局会怎么处理？",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "refine",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 901.58,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [
+                "select"
+              ],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 1,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": [
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 153.65,
+                  "limit_ms": 4994,
+                  "stage": "embedding",
+                  "status": "ok"
+                },
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 601.08,
+                  "limit_ms": 14994,
+                  "stage": "select",
+                  "status": "ok"
+                }
+              ]
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "source_only",
+            "tools": [
+              {
+                "backend": "chroma+fts5",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 286.69,
+                "keyword_count": 1,
+                "order": 1,
+                "overlap": 1,
+                "status": "ok",
+                "tool": "search_clauses",
+                "vector_count": 1
+              },
+              {
+                "backend": "sqlite",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 1.61,
+                "order": 2,
+                "proofs": 0,
+                "status": "ok",
+                "tool": "get_clauses"
+              }
+            ],
+            "validity": "unknown"
+          },
+          "answer": "以下为法规原文摘录，适用版本与个案条件尚未核定。\n[E1] 《民用航空运输机场航空安全保卫规则》第一百三十八条\n第一百三十八条　违反本规则第二十一条规定，机场未建立完善的航空安保经费投入和保障制度或机场的经费保障不能达到航空安保运行需要的，由民航地区管理局责令限期改正；逾期不改正的，处以1万元以上3万元以下罚款。",
+          "citations": [
+            {
+              "body_sha256": "9fa8d76375c99a7c38c68618ab75e7a2a408a670fe8b701e4e14e9011ed49c55",
+              "doc_version_id": "caac-mhgz-20160622_38641:F000:f4f0b54501da",
+              "end": 101,
+              "file_sha256": "f4f0b54501daa0c6f7115544f6bdc9a89c305281c8a83438ff434d604c6899a6",
+              "flags": "",
+              "focus": "第一百三十八条　违反本规则第二十一条规定，机场未建立完善的航空安保经费投入和保障制度或机场的经费保障不能达到航空安保运行需要的，由民航地区管理局责令限期改正；逾期不改正的，处以1万元以上3万元以下罚款。",
+              "label": "第一百三十八条",
+              "origin": "selection",
+              "ref": "E1",
+              "start": 0,
+              "title": "民用航空运输机场航空安全保卫规则",
+              "unit_id": "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00138",
+              "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201606/t20160622_38641.html"
+            }
+          ],
+          "decision": {
+            "action": "answer",
+            "partial": false,
+            "reason": "verified_source"
+          },
+          "document_info": {
+            "E1": {
+              "amendment": false,
+              "code": "CCAR-329",
+              "conflict": false,
+              "copies": 1,
+              "listed": "2016-04-21"
+            }
+          },
+          "message": "已被要求改正且逾期不改正",
+          "model_mode": "online",
+          "paths": [],
+          "revision": 2,
+          "status": "source_only",
+          "submitted_action": "followup"
+        },
+        "sources": {
+          "E1": {
+            "end": 101,
+            "focus": "第一百三十八条　违反本规则第二十一条规定，机场未建立完善的航空安保经费投入和保障制度或机场的经费保障不能达到航空安保运行需要的，由民航地区管理局责令限期改正；逾期不改正的，处以1万元以上3万元以下罚款。",
+            "source": {
+              "authority": "source_only",
+              "body_sha256": "9fa8d76375c99a7c38c68618ab75e7a2a408a670fe8b701e4e14e9011ed49c55",
+              "doc_version_id": "caac-mhgz-20160622_38641:F000:f4f0b54501da",
+              "file_sha256": "f4f0b54501daa0c6f7115544f6bdc9a89c305281c8a83438ff434d604c6899a6",
+              "flags": "",
+              "label": "第一百三十八条",
+              "page_end": null,
+              "page_start": null,
+              "review_status": "pending",
+              "source_id": "caac-mhgz-20160622_38641",
+              "span": [
+                0,
+                101,
+                "第一百三十八条　违反本规则第二十一条规定，机场未建立完善的航空安保经费投入和保障制度或机场的经费保障不能达到航空安保运行需要的，由民航地区管理局责令限期改正；逾期不改正的，处以1万元以上3万元以下罚款。"
+              ],
+              "title": "民用航空运输机场航空安全保卫规则",
+              "unit_id": "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00138",
+              "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201606/t20160622_38641.html"
+            },
+            "start": 0
+          }
+        }
+      }
+    ],
+    "joint": [
+      {
+        "context": {
+          "basis": {},
+          "facts": {},
+          "pending": [],
+          "refs": [
+            {
+              "end": 162,
+              "file": "a9e95890633acc35874e1113fb05539d3ade0d6e6fa7cceef1278032e5ae8014",
+              "label": "第二百四十一条",
+              "quote_sha": "5f840bb7058210e55b5b2bd7bfddefc476f19e609f6b129cfab5f22d9358cb32",
+              "ref": "E1",
+              "sha": "96b228a6cf462ad29dc675f5b3d85afdc8d6b03ad1951beb2aa744b1ddc5f9eb",
+              "start": 0,
+              "title": "中华人民共和国民用航空法（2026年7月1日起施行）",
+              "unit_id": "caac-flfg-20251227_229597:F000:a9e95890633a:U00242",
+              "version": "caac-flfg-20251227_229597:F000:a9e95890633a"
+            }
+          ],
+          "root": "按《中华人民共和国民用航空法（2026年7月1日起施行）》第二百四十一条，未经许可飞行时，所有人、承租人和机长的罚款幅度各是多少？",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "new",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 900.65,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [
+                "compare_align"
+              ],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 1,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": [
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 155.23,
+                  "limit_ms": 4993,
+                  "stage": "embedding",
+                  "status": "ok"
+                },
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 611.79,
+                  "limit_ms": 14994,
+                  "stage": "compare_align",
+                  "status": "ok"
+                }
+              ]
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "source_only",
+            "tools": [
+              {
+                "backend": "chroma+fts5",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 275.25,
+                "keyword_count": 1,
+                "order": 1,
+                "overlap": 1,
+                "status": "ok",
+                "tool": "search_clauses",
+                "vector_count": 1
+              },
+              {
+                "backend": "sqlite",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 1.72,
+                "order": 2,
+                "proofs": 0,
+                "status": "ok",
+                "tool": "get_clauses"
+              }
+            ],
+            "validity": "unknown"
+          },
+          "answer": "共同依据\n[E1] 第二百四十一条　违反本法规定，民用航空器未按照有关规定经空中交通管制单位许可进行飞行活动的，由国务院民用航空主管部门责令停止飞行，\n\n1. 所有人\n[E1] 对该民用航空器所有人或者承租人处五万元以上五十万元以下的罚款，暂扣相关许可证件一个月至三个月，\n\n2. 承租人\n[E1] 对该民用航空器所有人或者承租人处五万元以上五十万元以下的罚款，暂扣相关许可证件一个月至三个月，\n\n3. 机长\n[E1] 对机长给予警告，处一万元以上五万元以下的罚款，暂扣执照一个月至六个月，\n\n以上按原文对照，未判定个案适用性。",
+          "breakdown": {
+            "common": [
+              {
+                "end": 65,
+                "ref": "E1",
+                "start": 0
+              }
+            ],
+            "complete": true,
+            "gaps": [],
+            "group": "",
+            "items": [
+              {
+                "evidence": [
+                  {
+                    "end": 112,
+                    "ref": "E1",
+                    "start": 65
+                  }
+                ],
+                "label": "所有人"
+              },
+              {
+                "evidence": [
+                  {
+                    "end": 112,
+                    "ref": "E1",
+                    "start": 65
+                  }
+                ],
+                "label": "承租人"
+              },
+              {
+                "evidence": [
+                  {
+                    "end": 162,
+                    "ref": "E1",
+                    "start": 127
+                  }
+                ],
+                "label": "机长"
+              }
+            ],
+            "stage_context": false
+          },
+          "citations": [
+            {
+              "body_sha256": "96b228a6cf462ad29dc675f5b3d85afdc8d6b03ad1951beb2aa744b1ddc5f9eb",
+              "doc_version_id": "caac-flfg-20251227_229597:F000:a9e95890633a",
+              "end": 162,
+              "file_sha256": "a9e95890633acc35874e1113fb05539d3ade0d6e6fa7cceef1278032e5ae8014",
+              "flags": "",
+              "focus": "第二百四十一条　违反本法规定，民用航空器未按照有关规定经空中交通管制单位许可进行飞行活动的，由国务院民用航空主管部门责令停止飞行，对该民用航空器所有人或者承租人处五万元以上五十万元以下的罚款，暂扣相关许可证件一个月至三个月，情节严重的，吊销相关许可证件；对机长给予警告，处一万元以上五万元以下的罚款，暂扣执照一个月至六个月，",
+              "label": "第二百四十一条",
+              "origin": "selection",
+              "ref": "E1",
+              "start": 0,
+              "title": "中华人民共和国民用航空法（2026年7月1日起施行）",
+              "unit_id": "caac-flfg-20251227_229597:F000:a9e95890633a:U00242",
+              "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/FLFG/202512/t20251227_229597.html"
+            }
+          ],
+          "decision": {
+            "action": "answer",
+            "partial": false,
+            "reason": "verified_source"
+          },
+          "document_info": {
+            "E1": {
+              "amendment": false,
+              "code": "中华人民共和国主席令第六十五号",
+              "conflict": false,
+              "copies": 1,
+              "listed": "2025-12-27"
+            }
+          },
+          "message": "按《中华人民共和国民用航空法（2026年7月1日起施行）》第二百四十一条，未经许可飞行时，所有人、承租人和机长的罚款幅度各是多少？",
+          "model_mode": "online",
+          "paths": [],
+          "revision": 1,
+          "status": "source_only"
+        },
+        "sources": {
+          "E1": {
+            "end": 162,
+            "focus": "第二百四十一条　违反本法规定，民用航空器未按照有关规定经空中交通管制单位许可进行飞行活动的，由国务院民用航空主管部门责令停止飞行，对该民用航空器所有人或者承租人处五万元以上五十万元以下的罚款，暂扣相关许可证件一个月至三个月，情节严重的，吊销相关许可证件；对机长给予警告，处一万元以上五万元以下的罚款，暂扣执照一个月至六个月，",
+            "source": {
+              "authority": "source_only",
+              "body_sha256": "96b228a6cf462ad29dc675f5b3d85afdc8d6b03ad1951beb2aa744b1ddc5f9eb",
+              "doc_version_id": "caac-flfg-20251227_229597:F000:a9e95890633a",
+              "file_sha256": "a9e95890633acc35874e1113fb05539d3ade0d6e6fa7cceef1278032e5ae8014",
+              "flags": "",
+              "label": "第二百四十一条",
+              "page_end": null,
+              "page_start": null,
+              "review_status": "pending",
+              "source_id": "caac-flfg-20251227_229597",
+              "span": [
+                0,
+                173,
+                "第二百四十一条　违反本法规定，民用航空器未按照有关规定经空中交通管制单位许可进行飞行活动的，由国务院民用航空主管部门责令停止飞行，对该民用航空器所有人或者承租人处五万元以上五十万元以下的罚款，暂扣相关许可证件一个月至三个月，情节严重的，吊销相关许可证件；对机长给予警告，处一万元以上五万元以下的罚款，暂扣执照一个月至六个月，情节严重的，吊销执照。"
+              ],
+              "title": "中华人民共和国民用航空法（2026年7月1日起施行）",
+              "unit_id": "caac-flfg-20251227_229597:F000:a9e95890633a:U00242",
+              "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/FLFG/202512/t20251227_229597.html"
+            },
+            "start": 0
+          }
+        }
+      }
+    ],
+    "order": [
+      {
+        "context": {
+          "basis": {},
+          "facts": {},
+          "pending": [],
+          "refs": [
+            {
+              "end": 101,
+              "file": "f4f0b54501daa0c6f7115544f6bdc9a89c305281c8a83438ff434d604c6899a6",
+              "label": "第一百三十八条",
+              "quote_sha": "9fa8d76375c99a7c38c68618ab75e7a2a408a670fe8b701e4e14e9011ed49c55",
+              "ref": "E1",
+              "sha": "9fa8d76375c99a7c38c68618ab75e7a2a408a670fe8b701e4e14e9011ed49c55",
+              "start": 0,
+              "title": "民用航空运输机场航空安全保卫规则",
+              "unit_id": "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00138",
+              "version": "caac-mhgz-20160622_38641:F000:f4f0b54501da"
+            }
+          ],
+          "root": "按《民用航空运输机场航空安全保卫规则》第一百三十八条，机场安保经费保障不足，刚发现和逾期不改正分别怎样处理？",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "new",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 886.13,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [
+                "compare_align"
+              ],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 1,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": [
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 176.61,
+                  "limit_ms": 4994,
+                  "stage": "embedding",
+                  "status": "ok"
+                },
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 568.5,
+                  "limit_ms": 14994,
+                  "stage": "compare_align",
+                  "status": "ok"
+                }
+              ]
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "source_only",
+            "tools": [
+              {
+                "backend": "chroma+fts5",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 304.46,
+                "keyword_count": 1,
+                "order": 1,
+                "overlap": 1,
+                "status": "ok",
+                "tool": "search_clauses",
+                "vector_count": 1
+              },
+              {
+                "backend": "sqlite",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 1.66,
+                "order": 2,
+                "proofs": 0,
+                "status": "ok",
+                "tool": "get_clauses"
+              }
+            ],
+            "validity": "unknown"
+          },
+          "answer": "1. 刚发现\n[E1] 第一百三十八条　违反本规则第二十一条规定，机场未建立完善的航空安保经费投入和保障制度或机场的经费保障不能达到航空安保运行需要的，由民航地区管理局责令限期改正；\n\n2. 逾期不改正\n[E1] 逾期不改正的，处以1万元以上3万元以下罚款。\n\n发现时间是提问中的说法。仅凭发现时间，不能判定个案处于哪个阶段。",
+          "breakdown": {
+            "common": [],
+            "complete": true,
+            "gaps": [],
+            "group": "",
+            "items": [
+              {
+                "evidence": [
+                  {
+                    "end": 79,
+                    "ref": "E1",
+                    "start": 0
+                  }
+                ],
+                "label": "刚发现"
+              },
+              {
+                "evidence": [
+                  {
+                    "end": 101,
+                    "ref": "E1",
+                    "start": 79
+                  }
+                ],
+                "label": "逾期不改正"
+              }
+            ],
+            "stage_context": true
+          },
+          "citations": [
+            {
+              "body_sha256": "9fa8d76375c99a7c38c68618ab75e7a2a408a670fe8b701e4e14e9011ed49c55",
+              "doc_version_id": "caac-mhgz-20160622_38641:F000:f4f0b54501da",
+              "end": 101,
+              "file_sha256": "f4f0b54501daa0c6f7115544f6bdc9a89c305281c8a83438ff434d604c6899a6",
+              "flags": "",
+              "focus": "第一百三十八条　违反本规则第二十一条规定，机场未建立完善的航空安保经费投入和保障制度或机场的经费保障不能达到航空安保运行需要的，由民航地区管理局责令限期改正；逾期不改正的，处以1万元以上3万元以下罚款。",
+              "label": "第一百三十八条",
+              "origin": "selection",
+              "ref": "E1",
+              "start": 0,
+              "title": "民用航空运输机场航空安全保卫规则",
+              "unit_id": "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00138",
+              "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201606/t20160622_38641.html"
+            }
+          ],
+          "decision": {
+            "action": "answer",
+            "partial": false,
+            "reason": "verified_source"
+          },
+          "document_info": {
+            "E1": {
+              "amendment": false,
+              "code": "CCAR-329",
+              "conflict": false,
+              "copies": 1,
+              "listed": "2016-04-21"
+            }
+          },
+          "message": "按《民用航空运输机场航空安全保卫规则》第一百三十八条，机场安保经费保障不足，刚发现和逾期不改正分别怎样处理？",
+          "model_mode": "online",
+          "paths": [],
+          "revision": 1,
+          "status": "source_only"
+        },
+        "sources": {
+          "E1": {
+            "end": 101,
+            "focus": "第一百三十八条　违反本规则第二十一条规定，机场未建立完善的航空安保经费投入和保障制度或机场的经费保障不能达到航空安保运行需要的，由民航地区管理局责令限期改正；逾期不改正的，处以1万元以上3万元以下罚款。",
+            "source": {
+              "authority": "source_only",
+              "body_sha256": "9fa8d76375c99a7c38c68618ab75e7a2a408a670fe8b701e4e14e9011ed49c55",
+              "doc_version_id": "caac-mhgz-20160622_38641:F000:f4f0b54501da",
+              "file_sha256": "f4f0b54501daa0c6f7115544f6bdc9a89c305281c8a83438ff434d604c6899a6",
+              "flags": "",
+              "label": "第一百三十八条",
+              "page_end": null,
+              "page_start": null,
+              "review_status": "pending",
+              "source_id": "caac-mhgz-20160622_38641",
+              "span": [
+                0,
+                101,
+                "第一百三十八条　违反本规则第二十一条规定，机场未建立完善的航空安保经费投入和保障制度或机场的经费保障不能达到航空安保运行需要的，由民航地区管理局责令限期改正；逾期不改正的，处以1万元以上3万元以下罚款。"
+              ],
+              "title": "民用航空运输机场航空安全保卫规则",
+              "unit_id": "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00138",
+              "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201606/t20160622_38641.html"
+            },
+            "start": 0
+          }
+        }
+      },
+      {
+        "context": {
+          "basis": {},
+          "facts": {},
+          "focus": "E1",
+          "pending": [],
+          "refs": [
+            {
+              "end": 101,
+              "file": "f4f0b54501daa0c6f7115544f6bdc9a89c305281c8a83438ff434d604c6899a6",
+              "label": "第一百三十八条",
+              "quote_sha": "9fa8d76375c99a7c38c68618ab75e7a2a408a670fe8b701e4e14e9011ed49c55",
+              "ref": "E1",
+              "sha": "9fa8d76375c99a7c38c68618ab75e7a2a408a670fe8b701e4e14e9011ed49c55",
+              "start": 0,
+              "title": "民用航空运输机场航空安全保卫规则",
+              "unit_id": "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00138",
+              "version": "caac-mhgz-20160622_38641:F000:f4f0b54501da"
+            }
+          ],
+          "root": "按《民用航空运输机场航空安全保卫规则》第一百三十八条，机场安保经费保障不足，刚发现和逾期不改正分别怎样处理？",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "followup",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 903.67,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [
+                "compare_plan",
+                "compare_align"
+              ],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 0,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": [
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 482.21,
+                  "limit_ms": 14994,
+                  "stage": "compare_plan",
+                  "status": "ok"
+                },
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 408.02,
+                  "limit_ms": 15000,
+                  "stage": "compare_align",
+                  "status": "ok"
+                }
+              ]
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "source_only",
+            "tools": [
+              {
+                "backend": "sqlite",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 1.55,
+                "order": 1,
+                "proofs": 0,
+                "status": "ok",
+                "tool": "get_clauses"
+              }
+            ],
+            "validity": "unknown"
+          },
+          "answer": "1. 机场安保经费不足的一般处理\n[E1] 第一百三十八条　违反本规则第二十一条规定，机场未建立完善的航空安保经费投入和保障制度或机场的经费保障不能达到航空安保运行需要的，由民航地区管理局责令限期改正；\n\n2. 逾期不改正的处理\n[E1] 逾期不改正的，处以1万元以上3万元以下罚款。\n\n以上按原文对照，未判定个案适用性。",
+          "breakdown": {
+            "common": [],
+            "complete": true,
+            "gaps": [],
+            "group": "",
+            "items": [
+              {
+                "evidence": [
+                  {
+                    "end": 79,
+                    "ref": "E1",
+                    "start": 0
+                  }
+                ],
+                "label": "机场安保经费不足的一般处理"
+              },
+              {
+                "evidence": [
+                  {
+                    "end": 101,
+                    "ref": "E1",
+                    "start": 79
+                  }
+                ],
+                "label": "逾期不改正的处理"
+              }
+            ],
+            "stage_context": true
+          },
+          "citations": [
+            {
+              "body_sha256": "9fa8d76375c99a7c38c68618ab75e7a2a408a670fe8b701e4e14e9011ed49c55",
+              "doc_version_id": "caac-mhgz-20160622_38641:F000:f4f0b54501da",
+              "end": 101,
+              "file_sha256": "f4f0b54501daa0c6f7115544f6bdc9a89c305281c8a83438ff434d604c6899a6",
+              "flags": "",
+              "focus": "第一百三十八条　违反本规则第二十一条规定，机场未建立完善的航空安保经费投入和保障制度或机场的经费保障不能达到航空安保运行需要的，由民航地区管理局责令限期改正；逾期不改正的，处以1万元以上3万元以下罚款。",
+              "label": "第一百三十八条",
+              "origin": "selection",
+              "ref": "E1",
+              "start": 0,
+              "title": "民用航空运输机场航空安全保卫规则",
+              "unit_id": "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00138",
+              "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201606/t20160622_38641.html"
+            }
+          ],
+          "decision": {
+            "action": "answer",
+            "partial": false,
+            "reason": "verified_source"
+          },
+          "document_info": {
+            "E1": {
+              "amendment": false,
+              "code": "CCAR-329",
+              "conflict": false,
+              "copies": 1,
+              "listed": "2016-04-21"
+            }
+          },
+          "message": "请对比 E1 里机场安保经费不足的一般处理和逾期不改正的处理。",
+          "model_mode": "online",
+          "paths": [],
+          "revision": 2,
+          "status": "source_only"
+        },
+        "sources": {
+          "E1": {
+            "end": 101,
+            "focus": "第一百三十八条　违反本规则第二十一条规定，机场未建立完善的航空安保经费投入和保障制度或机场的经费保障不能达到航空安保运行需要的，由民航地区管理局责令限期改正；逾期不改正的，处以1万元以上3万元以下罚款。",
+            "source": {
+              "authority": "source_only",
+              "body_sha256": "9fa8d76375c99a7c38c68618ab75e7a2a408a670fe8b701e4e14e9011ed49c55",
+              "doc_version_id": "caac-mhgz-20160622_38641:F000:f4f0b54501da",
+              "file_sha256": "f4f0b54501daa0c6f7115544f6bdc9a89c305281c8a83438ff434d604c6899a6",
+              "flags": "",
+              "label": "第一百三十八条",
+              "page_end": null,
+              "page_start": null,
+              "review_status": "pending",
+              "source_id": "caac-mhgz-20160622_38641",
+              "span": [
+                0,
+                101,
+                "第一百三十八条　违反本规则第二十一条规定，机场未建立完善的航空安保经费投入和保障制度或机场的经费保障不能达到航空安保运行需要的，由民航地区管理局责令限期改正；逾期不改正的，处以1万元以上3万元以下罚款。"
+              ],
+              "title": "民用航空运输机场航空安全保卫规则",
+              "unit_id": "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00138",
+              "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201606/t20160622_38641.html"
+            },
+            "start": 0
+          }
+        }
+      }
+    ],
+    "partial": [
+      {
+        "context": {
+          "basis": {},
+          "facts": {},
+          "pending": [],
+          "refs": [
+            {
+              "end": 101,
+              "file": "f4f0b54501daa0c6f7115544f6bdc9a89c305281c8a83438ff434d604c6899a6",
+              "label": "第一百三十八条",
+              "quote_sha": "9fa8d76375c99a7c38c68618ab75e7a2a408a670fe8b701e4e14e9011ed49c55",
+              "ref": "E1",
+              "sha": "9fa8d76375c99a7c38c68618ab75e7a2a408a670fe8b701e4e14e9011ed49c55",
+              "start": 0,
+              "title": "民用航空运输机场航空安全保卫规则",
+              "unit_id": "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00138",
+              "version": "caac-mhgz-20160622_38641:F000:f4f0b54501da"
+            }
+          ],
+          "root": "按《民用航空运输机场航空安全保卫规则》第一百三十八条，机场安保经费保障不足，逾期不改正、按期改正和拒缴罚款分别怎么处理？",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "new",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 827.81,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [
+                "compare_align"
+              ],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 1,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": [
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 141.0,
+                  "limit_ms": 4993,
+                  "stage": "embedding",
+                  "status": "ok"
+                },
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 547.47,
+                  "limit_ms": 14994,
+                  "stage": "compare_align",
+                  "status": "ok"
+                }
+              ]
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "partial",
+            "tools": [
+              {
+                "backend": "chroma+fts5",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 267.18,
+                "keyword_count": 1,
+                "order": 1,
+                "overlap": 1,
+                "status": "ok",
+                "tool": "search_clauses",
+                "vector_count": 1
+              },
+              {
+                "backend": "sqlite",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 1.56,
+                "order": 2,
+                "proofs": 0,
+                "status": "ok",
+                "tool": "get_clauses"
+              }
+            ],
+            "validity": "unknown"
+          },
+          "answer": "1. 逾期不改正\n[E1] 第一百三十八条　违反本规则第二十一条规定，机场未建立完善的航空安保经费投入和保障制度或机场的经费保障不能达到航空安保运行需要的，由民航地区管理局责令限期改正；\n[E1] 逾期不改正的，处以1万元以上3万元以下罚款。\n\n2. 按期改正\n本轮核对的原文未直接说明这一项。\n\n3. 拒缴罚款\n本轮核对的原文未直接说明这一项。",
+          "breakdown": {
+            "common": [],
+            "complete": false,
+            "gaps": [
+              "按期改正",
+              "拒缴罚款"
+            ],
+            "group": "",
+            "items": [
+              {
+                "evidence": [
+                  {
+                    "end": 79,
+                    "ref": "E1",
+                    "start": 0
+                  },
+                  {
+                    "end": 101,
+                    "ref": "E1",
+                    "start": 79
+                  }
+                ],
+                "label": "逾期不改正"
+              },
+              {
+                "evidence": [],
+                "label": "按期改正"
+              },
+              {
+                "evidence": [],
+                "label": "拒缴罚款"
+              }
+            ],
+            "stage_context": false
+          },
+          "citations": [
+            {
+              "body_sha256": "9fa8d76375c99a7c38c68618ab75e7a2a408a670fe8b701e4e14e9011ed49c55",
+              "doc_version_id": "caac-mhgz-20160622_38641:F000:f4f0b54501da",
+              "end": 101,
+              "file_sha256": "f4f0b54501daa0c6f7115544f6bdc9a89c305281c8a83438ff434d604c6899a6",
+              "flags": "",
+              "focus": "第一百三十八条　违反本规则第二十一条规定，机场未建立完善的航空安保经费投入和保障制度或机场的经费保障不能达到航空安保运行需要的，由民航地区管理局责令限期改正；逾期不改正的，处以1万元以上3万元以下罚款。",
+              "label": "第一百三十八条",
+              "origin": "selection",
+              "ref": "E1",
+              "start": 0,
+              "title": "民用航空运输机场航空安全保卫规则",
+              "unit_id": "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00138",
+              "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201606/t20160622_38641.html"
+            }
+          ],
+          "decision": {
+            "action": "insufficient_evidence",
+            "partial": true,
+            "reason": "partial_evidence"
+          },
+          "document_info": {
+            "E1": {
+              "amendment": false,
+              "code": "CCAR-329",
+              "conflict": false,
+              "copies": 1,
+              "listed": "2016-04-21"
+            }
+          },
+          "message": "按《民用航空运输机场航空安全保卫规则》第一百三十八条，机场安保经费保障不足，逾期不改正、按期改正和拒缴罚款分别怎么处理？",
+          "model_mode": "online",
+          "paths": [],
+          "revision": 1,
+          "status": "partial",
+          "unanswered": "按期改正、拒缴罚款"
+        },
+        "sources": {
+          "E1": {
+            "end": 101,
+            "focus": "第一百三十八条　违反本规则第二十一条规定，机场未建立完善的航空安保经费投入和保障制度或机场的经费保障不能达到航空安保运行需要的，由民航地区管理局责令限期改正；逾期不改正的，处以1万元以上3万元以下罚款。",
+            "source": {
+              "authority": "source_only",
+              "body_sha256": "9fa8d76375c99a7c38c68618ab75e7a2a408a670fe8b701e4e14e9011ed49c55",
+              "doc_version_id": "caac-mhgz-20160622_38641:F000:f4f0b54501da",
+              "file_sha256": "f4f0b54501daa0c6f7115544f6bdc9a89c305281c8a83438ff434d604c6899a6",
+              "flags": "",
+              "label": "第一百三十八条",
+              "page_end": null,
+              "page_start": null,
+              "review_status": "pending",
+              "source_id": "caac-mhgz-20160622_38641",
+              "span": [
+                0,
+                101,
+                "第一百三十八条　违反本规则第二十一条规定，机场未建立完善的航空安保经费投入和保障制度或机场的经费保障不能达到航空安保运行需要的，由民航地区管理局责令限期改正；逾期不改正的，处以1万元以上3万元以下罚款。"
+              ],
+              "title": "民用航空运输机场航空安全保卫规则",
+              "unit_id": "caac-mhgz-20160622_38641:F000:f4f0b54501da:U00138",
+              "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/201606/t20160622_38641.html"
+            },
+            "start": 0
+          }
+        }
+      }
+    ],
+    "third": [
+      {
+        "context": {
+          "basis": {},
+          "facts": {},
+          "pending": [],
+          "refs": [
+            {
+              "end": 127,
+              "file": "1ba04c53c13dcdd6a01df063fbc8a1f51818d48e7b1b816d30e6d52f4f5f8e7b",
+              "label": "第五十二条",
+              "quote_sha": "a8283a793f03600ae4523ff04373cf696b5eeaf8450ea428c4117889d2668492",
+              "ref": "E1",
+              "sha": "a8283a793f03600ae4523ff04373cf696b5eeaf8450ea428c4117889d2668492",
+              "start": 0,
+              "title": "民用航空导航设备开放与运行管理规定",
+              "unit_id": "caac-mhgz-20210402_207032:F008:1ba04c53c13d:U00053",
+              "version": "caac-mhgz-20210402_207032:F008:1ba04c53c13d"
+            }
+          ],
+          "root": "按《民用航空导航设备开放与运行管理规定》第五十二条，通用航空导航设备撤除许可申请材料齐全合格和材料不齐两种情况分别如何处理，逾期不通知又如何算？",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "new",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 819.99,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [
+                "compare_align"
+              ],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 1,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": [
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 122.65,
+                  "limit_ms": 4994,
+                  "stage": "embedding",
+                  "status": "ok"
+                },
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 552.11,
+                  "limit_ms": 14994,
+                  "stage": "compare_align",
+                  "status": "ok"
+                }
+              ]
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "source_only",
+            "tools": [
+              {
+                "backend": "chroma+fts5",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 253.92,
+                "keyword_count": 1,
+                "order": 1,
+                "overlap": 1,
+                "status": "ok",
+                "tool": "search_clauses",
+                "vector_count": 1
+              },
+              {
+                "backend": "sqlite",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 2.34,
+                "order": 2,
+                "proofs": 0,
+                "status": "ok",
+                "tool": "get_clauses"
+              }
+            ],
+            "validity": "unknown"
+          },
+          "answer": "1. 通用航空导航设备撤除许可申请材料齐全合格\n[E1] 第五十二条　民航地区管理局收到通用航空导航设备撤除许可的申请材料后，对于申请材料齐全且符合要求的，应当当场受理；\n\n2. 材料不齐\n[E1] 对于申请材料不齐全或者不符合要求的，应当当场或者在5 个工作日内一次告知申请人需要补正的全部内容，\n\n3. 逾期不通知\n[E1] 逾期不告知的，自收到申请材料之日起即为受理。\n\n以上按原文对照，未判定个案适用性。",
+          "breakdown": {
+            "common": [],
+            "complete": true,
+            "gaps": [],
+            "group": "",
+            "items": [
+              {
+                "evidence": [
+                  {
+                    "end": 56,
+                    "ref": "E1",
+                    "start": 0
+                  }
+                ],
+                "label": "通用航空导航设备撤除许可申请材料齐全合格"
+              },
+              {
+                "evidence": [
+                  {
+                    "end": 105,
+                    "ref": "E1",
+                    "start": 56
+                  }
+                ],
+                "label": "材料不齐"
+              },
+              {
+                "evidence": [
+                  {
+                    "end": 127,
+                    "ref": "E1",
+                    "start": 105
+                  }
+                ],
+                "label": "逾期不通知"
+              }
+            ],
+            "stage_context": false
+          },
+          "citations": [
+            {
+              "body_sha256": "a8283a793f03600ae4523ff04373cf696b5eeaf8450ea428c4117889d2668492",
+              "doc_version_id": "caac-mhgz-20210402_207032:F008:1ba04c53c13d",
+              "end": 127,
+              "file_sha256": "1ba04c53c13dcdd6a01df063fbc8a1f51818d48e7b1b816d30e6d52f4f5f8e7b",
+              "flags": "",
+              "focus": "第五十二条　民航地区管理局收到通用航空导航设备撤除许可的申请材料后，对于申请材料齐全且符合要求的，应当当场受理；对于申请材料不齐全或者不符合要求的，应当当场或者在5 个工作日内一次告知申请人需要补正的全部内容，逾期不告知的，自收到申请材料之日起即为受理。",
+              "label": "第五十二条",
+              "origin": "selection",
+              "ref": "E1",
+              "start": 0,
+              "title": "民用航空导航设备开放与运行管理规定",
+              "unit_id": "caac-mhgz-20210402_207032:F008:1ba04c53c13d:U00053",
+              "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202104/P020210402391375903137.pdf"
+            }
+          ],
+          "decision": {
+            "action": "answer",
+            "partial": false,
+            "reason": "verified_source"
+          },
+          "document_info": {
+            "E1": {
+              "amendment": false,
+              "code": "CCAR-85-R2",
+              "conflict": false,
+              "copies": 1,
+              "listed": "2021-03-01"
+            }
+          },
+          "message": "按《民用航空导航设备开放与运行管理规定》第五十二条，通用航空导航设备撤除许可申请材料齐全合格和材料不齐两种情况分别如何处理，逾期不通知又如何算？",
+          "model_mode": "online",
+          "paths": [],
+          "revision": 1,
+          "status": "source_only"
+        },
+        "sources": {
+          "E1": {
+            "end": 127,
+            "focus": "第五十二条　民航地区管理局收到通用航空导航设备撤除许可的申请材料后，对于申请材料齐全且符合要求的，应当当场受理；对于申请材料不齐全或者不符合要求的，应当当场或者在5 个工作日内一次告知申请人需要补正的全部内容，逾期不告知的，自收到申请材料之日起即为受理。",
+            "source": {
+              "authority": "source_only",
+              "body_sha256": "a8283a793f03600ae4523ff04373cf696b5eeaf8450ea428c4117889d2668492",
+              "doc_version_id": "caac-mhgz-20210402_207032:F008:1ba04c53c13d",
+              "file_sha256": "1ba04c53c13dcdd6a01df063fbc8a1f51818d48e7b1b816d30e6d52f4f5f8e7b",
+              "flags": "",
+              "label": "第五十二条",
+              "page_end": 15,
+              "page_start": 15,
+              "review_status": "pending",
+              "source_id": "caac-mhgz-20210402_207032",
+              "span": [
+                0,
+                127,
+                "第五十二条　民航地区管理局收到通用航空导航设备撤除许可的申请材料后，对于申请材料齐全且符合要求的，应当当场受理；对于申请材料不齐全或者不符合要求的，应当当场或者在5 个工作日内一次告知申请人需要补正的全部内容，逾期不告知的，自收到申请材料之日起即为受理。"
+              ],
+              "title": "民用航空导航设备开放与运行管理规定",
+              "unit_id": "caac-mhgz-20210402_207032:F008:1ba04c53c13d:U00053",
+              "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202104/P020210402391375903137.pdf"
+            },
+            "start": 0
+          }
+        }
+      }
+    ],
+    "version": [
+      {
+        "context": {
+          "basis": {},
+          "clarification": {
+            "options": [
+              "CCAR-45-R3 · 目录日期 2022-07-12",
+              "CCAR-45-R4 · 目录日期 2026-11-11"
+            ],
+            "publications": [
+              {
+                "code": "CCAR-45-R3",
+                "effective": "",
+                "listed": "2022-07-12",
+                "source": "caac-mhgz-20220815_214953",
+                "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                "year": "2022"
+              },
+              {
+                "code": "CCAR-45-R4",
+                "effective": "",
+                "listed": "2026-11-11",
+                "source": "caac-mhgz-20261201_232154",
+                "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                "year": "2026"
+              }
+            ],
+            "question": "《交通运输部关于修改《民用航空器国籍登记规定》的决定》有多个版本。你要核对哪个版本的第二十五条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+            "slot": "version"
+          },
+          "facts": {},
+          "pending": [],
+          "refs": [],
+          "root": "按《交通运输部关于修改《民用航空器国籍登记规定》的决定》第二十五条，国籍标志和登记标志中，除短横线外，机翼和机身的最低字高分别是多少？",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "new",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 2.44,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 0,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": []
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "clarify",
+            "tools": [],
+            "validity": "unknown"
+          },
+          "answer": "《交通运输部关于修改《民用航空器国籍登记规定》的决定》有多个版本。你要核对哪个版本的第二十五条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+          "citations": [],
+          "clarification": {
+            "options": [
+              "CCAR-45-R3 · 目录日期 2022-07-12",
+              "CCAR-45-R4 · 目录日期 2026-11-11"
+            ],
+            "publications": [
+              {
+                "code": "CCAR-45-R3",
+                "effective": "",
+                "listed": "2022-07-12",
+                "source": "caac-mhgz-20220815_214953",
+                "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                "year": "2022"
+              },
+              {
+                "code": "CCAR-45-R4",
+                "effective": "",
+                "listed": "2026-11-11",
+                "source": "caac-mhgz-20261201_232154",
+                "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                "year": "2026"
+              }
+            ],
+            "question": "《交通运输部关于修改《民用航空器国籍登记规定》的决定》有多个版本。你要核对哪个版本的第二十五条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+            "slot": "version"
+          },
+          "decision": {
+            "action": "clarify",
+            "partial": false,
+            "reason": "ambiguous_version"
+          },
+          "message": "按《交通运输部关于修改《民用航空器国籍登记规定》的决定》第二十五条，国籍标志和登记标志中，除短横线外，机翼和机身的最低字高分别是多少？",
+          "model_mode": "local",
+          "paths": [],
+          "revision": 1,
+          "status": "clarify"
+        },
+        "sources": {}
+      },
+      {
+        "context": {
+          "basis": {},
+          "facts": {},
+          "pending": [],
+          "refinements": [
+            {
+              "name": "《交通运输部关于修改《民用航空器国籍登记规定》的决定》",
+              "publication": "caac-mhgz-20261201_232154",
+              "publication_choice": {
+                "options": [
+                  "CCAR-45-R3 · 目录日期 2022-07-12",
+                  "CCAR-45-R4 · 目录日期 2026-11-11"
+                ],
+                "publications": [
+                  {
+                    "code": "CCAR-45-R3",
+                    "effective": "",
+                    "listed": "2022-07-12",
+                    "source": "caac-mhgz-20220815_214953",
+                    "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                    "year": "2022"
+                  },
+                  {
+                    "code": "CCAR-45-R4",
+                    "effective": "",
+                    "listed": "2026-11-11",
+                    "source": "caac-mhgz-20261201_232154",
+                    "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+                    "year": "2026"
+                  }
+                ],
+                "question": "《交通运输部关于修改《民用航空器国籍登记规定》的决定》有多个版本。你要核对哪个版本的第二十五条？可选下方版本，或回复年份、文号。目录日期不代表现行效力。",
+                "slot": "version"
+              },
+              "slot": "version",
+              "supplement": null,
+              "turn": 2,
+              "value": "CCAR-45-R4 · 目录日期 2026-11-11"
+            }
+          ],
+          "refs": [
+            {
+              "end": 126,
+              "file": "4cf08414458ee032d42a9ed71da34bef022e2235fb365141e07578a88fd1a846",
+              "label": "第二十五条",
+              "quote_sha": "ee3ad161e9188b131435d8003672e64a0c401bdc21241f33bb6e720557e43682",
+              "ref": "E1",
+              "sha": "a4a9aff7113693ea85fa3063881610f85457a3fd5b6cae6ee8c571ee73c85db0",
+              "start": 0,
+              "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+              "unit_id": "caac-mhgz-20261201_232154:F000:4cf08414458e:U00029",
+              "version": "caac-mhgz-20261201_232154:F000:4cf08414458e"
+            }
+          ],
+          "root": "按《交通运输部关于修改《民用航空器国籍登记规定》的决定》第二十五条，国籍标志和登记标志中，除短横线外，机翼和机身的最低字高分别是多少？",
+          "topic": "query"
+        },
+        "entry": {
+          "action": "refine",
+          "agent": {
+            "as_of": "2026-12-30",
+            "elapsed_ms": 907.9,
+            "fallback": false,
+            "graph_hops": 0,
+            "inference": {
+              "chat_model": "deepseek-flash",
+              "chat_stages": [
+                "compare_align"
+              ],
+              "embedding_model": "text-embedding-v3",
+              "embeddings": 1,
+              "failed": 0,
+              "rejected_stages": [],
+              "steps": [
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 187.57,
+                  "limit_ms": 4994,
+                  "stage": "embedding",
+                  "status": "ok"
+                },
+                {
+                  "attempt": 1,
+                  "elapsed_ms": 565.86,
+                  "limit_ms": 14994,
+                  "stage": "compare_align",
+                  "status": "ok"
+                }
+              ]
+            },
+            "mode": "policy",
+            "release_id": "4f4daf81e4bec6db9aaf1701890193aecc160853f5e89cb85cfa8e98d10b4281",
+            "stop": "source_only",
+            "tools": [
+              {
+                "backend": "chroma+fts5",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 328.68,
+                "keyword_count": 1,
+                "order": 1,
+                "overlap": 1,
+                "status": "ok",
+                "tool": "search_clauses",
+                "vector_count": 1
+              },
+              {
+                "backend": "sqlite",
+                "by": "policy",
+                "count": 1,
+                "elapsed_ms": 1.51,
+                "order": 2,
+                "proofs": 0,
+                "status": "ok",
+                "tool": "get_clauses"
+              }
+            ],
+            "validity": "unknown"
+          },
+          "answer": "共同依据\n[E1] 第二十五条　民用航空器上国籍标志和登记标志的字体和尺寸应当符合下列规定：\n[E1] （二）除短横线外，\n\n1. 机翼\n[E1] 机翼及飞艇、气球上每个字的字高不小于５０厘米，\n\n2. 机身\n[E1] 机身、垂直尾翼、尾梁上每个字的字高不小于３０厘米；\n\n以上按原文对照，未判定个案适用性。",
+          "breakdown": {
+            "common": [
+              {
+                "end": 36,
+                "ref": "E1",
+                "start": 0
+              },
+              {
+                "end": 78,
+                "ref": "E1",
+                "start": 69
+              }
+            ],
+            "complete": true,
+            "gaps": [],
+            "group": "",
+            "items": [
+              {
+                "evidence": [
+                  {
+                    "end": 101,
+                    "ref": "E1",
+                    "start": 78
+                  }
+                ],
+                "label": "机翼"
+              },
+              {
+                "evidence": [
+                  {
+                    "end": 126,
+                    "ref": "E1",
+                    "start": 101
+                  }
+                ],
+                "label": "机身"
+              }
+            ],
+            "stage_context": false
+          },
+          "citations": [
+            {
+              "body_sha256": "a4a9aff7113693ea85fa3063881610f85457a3fd5b6cae6ee8c571ee73c85db0",
+              "doc_version_id": "caac-mhgz-20261201_232154:F000:4cf08414458e",
+              "end": 126,
+              "file_sha256": "4cf08414458ee032d42a9ed71da34bef022e2235fb365141e07578a88fd1a846",
+              "flags": "",
+              "focus": "第二十五条　民用航空器上国籍标志和登记标志的字体和尺寸应当符合下列规定：\n（一）字母、数字、短横线（以下简称字）均由不加装饰的实线构成；\n（二）除短横线外，机翼及飞艇、气球上每个字的字高不小于５０厘米，机身、垂直尾翼、尾梁上每个字的字高不小于３０厘米；",
+              "label": "第二十五条",
+              "origin": "selection",
+              "ref": "E1",
+              "start": 0,
+              "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+              "unit_id": "caac-mhgz-20261201_232154:F000:4cf08414458e:U00029",
+              "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202612/t20261201_232154.html"
+            }
+          ],
+          "decision": {
+            "action": "answer",
+            "partial": false,
+            "reason": "verified_source"
+          },
+          "document_info": {
+            "E1": {
+              "amendment": true,
+              "code": "CCAR-45-R4",
+              "conflict": false,
+              "copies": 1,
+              "listed": "2026-11-11"
+            }
+          },
+          "message": "CCAR-45-R4 · 目录日期 2026-11-11",
+          "model_mode": "online",
+          "paths": [],
+          "revision": 2,
+          "status": "source_only",
+          "submitted_action": "followup"
+        },
+        "sources": {
+          "E1": {
+            "end": 126,
+            "focus": "第二十五条　民用航空器上国籍标志和登记标志的字体和尺寸应当符合下列规定：\n（一）字母、数字、短横线（以下简称字）均由不加装饰的实线构成；\n（二）除短横线外，机翼及飞艇、气球上每个字的字高不小于５０厘米，机身、垂直尾翼、尾梁上每个字的字高不小于３０厘米；",
+            "source": {
+              "authority": "source_only",
+              "body_sha256": "a4a9aff7113693ea85fa3063881610f85457a3fd5b6cae6ee8c571ee73c85db0",
+              "doc_version_id": "caac-mhgz-20261201_232154:F000:4cf08414458e",
+              "file_sha256": "4cf08414458ee032d42a9ed71da34bef022e2235fb365141e07578a88fd1a846",
+              "flags": "",
+              "label": "第二十五条",
+              "page_end": null,
+              "page_start": null,
+              "review_status": "pending",
+              "source_id": "caac-mhgz-20261201_232154",
+              "span": [
+                0,
+                277,
+                "第二十五条　民用航空器上国籍标志和登记标志的字体和尺寸应当符合下列规定：\n（一）字母、数字、短横线（以下简称字）均由不加装饰的实线构成；\n（二）除短横线外，机翼及飞艇、气球上每个字的字高不小于５０厘米，机身、垂直尾翼、尾梁上每个字的字高不小于３０厘米；\n（三）每个字的字宽和短横线的长度为字高的三分之二；\n（四）每个字的笔画的宽度为字高的六分之一；\n（五）每两个字的间隔不小于字宽的四分之一，不大于字宽的四分之三；\n（六）每个单独一组的国籍标志和登记标志的字高应相等。\n民用航空器上国籍标志和登记标志的字体或尺寸不符合本条前款规定的，应当经过民航局核准。"
+              ],
+              "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+              "unit_id": "caac-mhgz-20261201_232154:F000:4cf08414458e:U00029",
+              "url": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/MHGZ/202612/t20261201_232154.html"
+            },
+            "start": 0
+          }
+        }
+      }
+    ]
+  },
+  "started": "2026-12-30T08:26:47.480+00:00"
+}
